@@ -1,0 +1,31 @@
+lock verified: tag phase783-lock = f05466b4a5e6fe2a22d587667f6bf912775ad021
+K12: minP 0.30092 (guard 0.27493)  Fisher 0.44114 (guard 0.49688)  best pair ['A1_f67r1_radii', 'A2_f67r2_red_outer'] p 0.17071
+   A1_f67r1_radii + A2_f67r2_red_outer: T 2.00 (null mean 1.25, q99 2.00) p 0.17071; To 1.00 p 0.17071; rotation 8; identical 2, one-off 0; order-free 2.50
+   A1_f67r1_radii + A3_f67r2_sectors: T 1.50 (null mean 1.35, q99 2.00) p 0.62734; To 0.50 p 0.98075; rotation 2; identical 1, one-off 1; order-free 3.00
+   A1_f67r1_radii + A4_f67r2_face_labels: T 0.50 (null mean 0.59, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 5; identical 0, one-off 1; order-free 1.00
+   A1_f67r1_radii + A5_f67v1_outer: T 1.00 (null mean 1.32, q99 2.50) p 1.00000; To 0.00 p 1.00000; rotation 10; identical 1, one-off 0; order-free 2.50
+   A1_f67r1_radii + A6_f68v2_radii: T 1.00 (null mean 1.10, q99 1.50) p 1.00000; To 0.00 p 1.00000; rotation 7; identical 1, one-off 0; order-free 2.50
+   [same page, descriptive] A2_f67r2_red_outer + A3_f67r2_sectors: T 0.50 (null mean 0.79, q99 1.50) p 1.00000; To 0.00 p 1.00000; rotation 3; identical 0, one-off 1; order-free 1.50
+   [same page, descriptive] A2_f67r2_red_outer + A4_f67r2_face_labels: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+   A2_f67r2_red_outer + A5_f67v1_outer: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+   A2_f67r2_red_outer + A6_f68v2_radii: T 0.50 (null mean 0.59, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 1; identical 0, one-off 1; order-free 1.00
+   [same page, descriptive] A3_f67r2_sectors + A4_f67r2_face_labels: T 0.50 (null mean 0.50, q99 0.50) p 1.00000; To 0.00 p 1.00000; rotation 5; identical 0, one-off 1; order-free 0.50
+   A3_f67r2_sectors + A5_f67v1_outer: T 2.00 (null mean 1.59, q99 2.00) p 0.33242; To 1.00 p 0.33242; reflection 4; identical 2, one-off 0; order-free 4.50
+   A3_f67r2_sectors + A6_f68v2_radii: T 0.50 (null mean 0.95, q99 1.50) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 1; order-free 2.00
+   A4_f67r2_face_labels + A5_f67v1_outer: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+   A4_f67r2_face_labels + A6_f68v2_radii: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 5; identical 1, one-off 0; order-free 1.00
+   A5_f67v1_outer + A6_f68v2_radii: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+K12 VERDICT: NOT DETECTED (bounded)  fired []  guarded []
+K8: minP 0.93852 (guard 0.80180)  Fisher 0.93852 (guard 0.78030)  best pair ['B4_f68r3_radii', 'B5_f68v3_spirals'] p 0.83754
+   B2_f67v2_radii + B3_f68v1_radii: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 6; identical 1, one-off 0; order-free 1.00
+   B2_f67v2_radii + B4_f68r3_radii: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 5; identical 1, one-off 0; order-free 1.00
+   B2_f67v2_radii + B5_f68v3_spirals: T 0.50 (null mean 0.50, q99 0.50) p 1.00000; To 0.00 p 1.00000; rotation 3; identical 0, one-off 1; order-free 0.50
+   B3_f68v1_radii + B4_f68r3_radii: T 1.00 (null mean 1.15, q99 1.50) p 1.00000; To 0.50 p 0.91252; rotation 1; identical 0, one-off 2; order-free 2.00
+   B3_f68v1_radii + B5_f68v3_spirals: T 1.00 (null mean 1.38, q99 2.00) p 1.00000; To 0.00 p 1.00000; rotation 2; identical 1, one-off 0; order-free 2.00
+   B4_f68r3_radii + B5_f68v3_spirals: T 2.00 (null mean 2.03, q99 3.00) p 0.83754; To 1.50 p 0.58235; rotation 3; identical 0, one-off 4; order-free 4.00
+K8 VERDICT: NOT DETECTED (unpowered)  fired []  guarded []
+descriptive N0 K12: minP 0.63309  Fisher 0.49363
+descriptive N0 K8: minP 0.45439  Fisher 0.45439
+descriptive N2 K12: minP 0.54261  Fisher 0.27193
+descriptive N2 K8: minP 0.07698  Fisher 0.11397
+done [2s]
