@@ -1,0 +1,3145 @@
+{
+ "seed": 7831,
+ "R": 4000,
+ "J": 4000,
+ "pool_tokens": 838,
+ "pool_types": 570,
+ "name_pool_types": 503,
+ "b_pages": 49,
+ "z_blocks": 8,
+ "sizes": {
+  "K12": {
+   "A1_f67r1_radii": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "A2_f67r2_red_outer": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    3,
+    1,
+    2,
+    2,
+    3,
+    2
+   ],
+   "A3_f67r2_sectors": [
+    8,
+    10,
+    10,
+    6,
+    8,
+    5,
+    9,
+    7,
+    8,
+    9,
+    9,
+    8
+   ],
+   "A4_f67r2_face_labels": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A5_f67v1_outer": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A6_f68v2_radii": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "K8": {
+   "B2_f67v2_radii": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "B3_f68v1_radii": [
+    3,
+    2,
+    2,
+    1,
+    3,
+    3,
+    3,
+    2
+   ],
+   "B4_f68r3_radii": [
+    4,
+    5,
+    4,
+    5,
+    5,
+    4,
+    5,
+    5
+   ],
+   "B5_f68v3_spirals": [
+    8,
+    5,
+    8,
+    4,
+    6,
+    4,
+    6,
+    4
+   ]
+  }
+ },
+ "alpha_test": 0.0025,
+ "alpha_guard": 0.01,
+ "scenarios": {
+  "K12|null": {
+   "family": "K12",
+   "model": "null",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 1000,
+   "rate_correspondence": 0.002,
+   "wilson95": [
+    0.000548632102457155,
+    0.007262958889587807
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.001,
+    "Fisher": 0.002
+   },
+   "p_lt_0.05": {
+    "minP": 0.046,
+    "Fisher": 0.062
+   },
+   "p_lt_0.01": {
+    "minP": 0.014,
+    "Fisher": 0.013
+   },
+   "by_pair": {}
+  },
+  "K12|periodic": {
+   "family": "K12",
+   "model": "periodic",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.0033333333333333335,
+   "wilson95": [
+    0.0005886425761407378,
+    0.018637164554943353
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0033333333333333335,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.043333333333333335,
+    "Fisher": 0.043333333333333335
+   },
+   "p_lt_0.01": {
+    "minP": 0.01,
+    "Fisher": 0.013333333333333334
+   },
+   "by_pair": {}
+  },
+  "K12|start": {
+   "family": "K12",
+   "model": "start",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.012643429997735661
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.06,
+    "Fisher": 0.056666666666666664
+   },
+   "p_lt_0.01": {
+    "minP": 0.01,
+    "Fisher": 0.006666666666666667
+   },
+   "by_pair": {}
+  },
+  "K12|drift_B": {
+   "family": "K12",
+   "model": "drift",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.012643429997735661
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.04666666666666667,
+    "Fisher": 0.06
+   },
+   "p_lt_0.01": {
+    "minP": 0.006666666666666667,
+    "Fisher": 0.016666666666666666
+   },
+   "by_pair": {}
+  },
+  "K12|drift_Z": {
+   "family": "K12",
+   "model": "drift",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.0033333333333333335,
+   "wilson95": [
+    0.0005886425761407378,
+    0.018637164554943353
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0033333333333333335
+   },
+   "p_lt_0.05": {
+    "minP": 0.05,
+    "Fisher": 0.06
+   },
+   "p_lt_0.01": {
+    "minP": 0.0033333333333333335,
+    "Fisher": 0.0033333333333333335
+   },
+   "by_pair": {}
+  },
+  "K12|pair|phi0.25|lam0.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.25,
+   "m": 3,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.05,
+   "wilson95": [
+    0.027382349028644982,
+    0.08957905629784384
+   ],
+   "rate_not_resolved": 0.005,
+   "fires": {
+    "minP": 0.03,
+    "Fisher": 0.025
+   },
+   "p_lt_0.05": {
+    "minP": 0.265,
+    "Fisher": 0.21
+   },
+   "p_lt_0.01": {
+    "minP": 0.07,
+    "Fisher": 0.08
+   },
+   "by_pair": {
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     11,
+     0
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     19,
+     0
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     19,
+     1
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     13,
+     0
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     14,
+     0
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     15,
+     2
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     13,
+     1
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     22,
+     1
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     15,
+     0
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     18,
+     2
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     23,
+     3
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     18,
+     0
+    ]
+   }
+  },
+  "K12|pair|phi0.33|lam0.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.33,
+   "m": 4,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.17,
+   "wilson95": [
+    0.12427835351105657,
+    0.22816001039503528
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.13,
+    "Fisher": 0.065
+   },
+   "p_lt_0.05": {
+    "minP": 0.69,
+    "Fisher": 0.55
+   },
+   "p_lt_0.01": {
+    "minP": 0.45,
+    "Fisher": 0.185
+   },
+   "by_pair": {
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     25,
+     6
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     16,
+     4
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     20,
+     5
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     10,
+     0
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     20,
+     2
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     16,
+     1
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     9,
+     0
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     15,
+     7
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     22,
+     6
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     19,
+     2
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     16,
+     0
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     12,
+     1
+    ]
+   }
+  },
+  "K12|pair|phi0.5|lam0.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.5,
+   "m": 6,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.855,
+   "wilson95": [
+    0.7995121871510563,
+    0.897107148646936
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.855,
+    "Fisher": 0.23
+   },
+   "p_lt_0.05": {
+    "minP": 0.995,
+    "Fisher": 0.9
+   },
+   "p_lt_0.01": {
+    "minP": 0.95,
+    "Fisher": 0.545
+   },
+   "by_pair": {
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     17,
+     13
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     13,
+     10
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     19,
+     18
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     14,
+     13
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     14,
+     6
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     23,
+     23
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     17,
+     10
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     15,
+     15
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     23,
+     20
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     16,
+     15
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     15,
+     15
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     14,
+     13
+    ]
+   }
+  },
+  "K12|pair|phi0.67|lam0.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.67,
+   "m": 8,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.985,
+   "wilson95": [
+    0.9568335194437212,
+    0.9948858548155077
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.985,
+    "Fisher": 0.33
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 0.965
+   },
+   "p_lt_0.01": {
+    "minP": 1.0,
+    "Fisher": 0.635
+   },
+   "by_pair": {
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     15,
+     15
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     19,
+     19
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     23,
+     22
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     21,
+     21
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     11,
+     11
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     23,
+     23
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     18,
+     17
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     11,
+     11
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     15,
+     15
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     16,
+     16
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     19,
+     19
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     9,
+     8
+    ]
+   }
+  },
+  "K12|pair|phi1.0|lam0.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 1.0,
+   "m": 12,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 1.0,
+    "Fisher": 0.375
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 0.98
+   },
+   "p_lt_0.01": {
+    "minP": 1.0,
+    "Fisher": 0.71
+   },
+   "by_pair": {
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     21,
+     21
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     15,
+     15
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     17,
+     17
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     15,
+     15
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     19,
+     19
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     16,
+     16
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     17,
+     17
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     16,
+     16
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     14,
+     14
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     17,
+     17
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     16,
+     16
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     17,
+     17
+    ]
+   }
+  },
+  "K12|pair|phi0.25|lam1.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.25,
+   "m": 3,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.01,
+   "wilson95": [
+    0.0027466006037749346,
+    0.03572248519617954
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.01,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.125,
+    "Fisher": 0.145
+   },
+   "p_lt_0.01": {
+    "minP": 0.02,
+    "Fisher": 0.035
+   },
+   "by_pair": {
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     18,
+     0
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     19,
+     0
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     23,
+     1
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     15,
+     0
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     15,
+     1
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     13,
+     0
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     11,
+     0
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     22,
+     0
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     19,
+     0
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     22,
+     0
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     14,
+     0
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     9,
+     0
+    ]
+   }
+  },
+  "K12|pair|phi0.33|lam1.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.33,
+   "m": 4,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.075,
+   "wilson95": [
+    0.045974507057252416,
+    0.12004459797332036
+   ],
+   "rate_not_resolved": 0.005,
+   "fires": {
+    "minP": 0.055,
+    "Fisher": 0.035
+   },
+   "p_lt_0.05": {
+    "minP": 0.36,
+    "Fisher": 0.3
+   },
+   "p_lt_0.01": {
+    "minP": 0.16,
+    "Fisher": 0.09
+   },
+   "by_pair": {
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     12,
+     3
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     20,
+     2
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     22,
+     1
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     17,
+     0
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     19,
+     1
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     14,
+     2
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     17,
+     0
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     14,
+     1
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     16,
+     1
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     18,
+     3
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     17,
+     0
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     14,
+     1
+    ]
+   }
+  },
+  "K12|pair|phi0.5|lam1.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.5,
+   "m": 6,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.445,
+   "wilson95": [
+    0.3778048169746545,
+    0.5142682436763608
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.435,
+    "Fisher": 0.08
+   },
+   "p_lt_0.05": {
+    "minP": 0.75,
+    "Fisher": 0.61
+   },
+   "p_lt_0.01": {
+    "minP": 0.54,
+    "Fisher": 0.275
+   },
+   "by_pair": {
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     23,
+     12
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     15,
+     5
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     24,
+     13
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     17,
+     2
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     13,
+     7
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     14,
+     7
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     16,
+     12
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     21,
+     4
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     12,
+     9
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     12,
+     7
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     17,
+     8
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     16,
+     3
+    ]
+   }
+  },
+  "K12|pair|phi0.67|lam1.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.67,
+   "m": 8,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.78,
+   "wilson95": [
+    0.7176107720803744,
+    0.8318354646053661
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.78,
+    "Fisher": 0.26
+   },
+   "p_lt_0.05": {
+    "minP": 0.925,
+    "Fisher": 0.86
+   },
+   "p_lt_0.01": {
+    "minP": 0.86,
+    "Fisher": 0.58
+   },
+   "by_pair": {
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     19,
+     9
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     13,
+     11
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     18,
+     11
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     19,
+     16
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     17,
+     11
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     19,
+     16
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     17,
+     11
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     15,
+     13
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     22,
+     21
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     14,
+     12
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     14,
+     14
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     13,
+     11
+    ]
+   }
+  },
+  "K12|pair|phi1.0|lam1.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 1.0,
+   "m": 12,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.99,
+   "wilson95": [
+    0.9642775148038205,
+    0.9972533993962251
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.99,
+    "Fisher": 0.36
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 0.995
+   },
+   "p_lt_0.01": {
+    "minP": 0.995,
+    "Fisher": 0.67
+   },
+   "by_pair": {
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     17,
+     17
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     16,
+     16
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     16,
+     16
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     19,
+     18
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     16,
+     16
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     22,
+     22
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     18,
+     18
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     15,
+     15
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     17,
+     16
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     13,
+     13
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     14,
+     14
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     17,
+     17
+    ]
+   }
+  },
+  "K12|pair|phi0.25|lam2.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.25,
+   "m": 3,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.01,
+   "wilson95": [
+    0.0027466006037749346,
+    0.03572248519617954
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.01
+   },
+   "p_lt_0.05": {
+    "minP": 0.08,
+    "Fisher": 0.115
+   },
+   "p_lt_0.01": {
+    "minP": 0.01,
+    "Fisher": 0.02
+   },
+   "by_pair": {
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     15,
+     0
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     13,
+     0
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     20,
+     0
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     16,
+     0
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     16,
+     0
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     21,
+     1
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     15,
+     0
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     18,
+     0
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     18,
+     0
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     21,
+     1
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     15,
+     0
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     12,
+     0
+    ]
+   }
+  },
+  "K12|pair|phi0.33|lam2.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.33,
+   "m": 4,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.025,
+   "wilson95": [
+    0.010724561470787711,
+    0.057179144151617144
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.015,
+    "Fisher": 0.02
+   },
+   "p_lt_0.05": {
+    "minP": 0.225,
+    "Fisher": 0.175
+   },
+   "p_lt_0.01": {
+    "minP": 0.085,
+    "Fisher": 0.055
+   },
+   "by_pair": {
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     23,
+     0
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     18,
+     0
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     16,
+     0
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     16,
+     0
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     15,
+     0
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     16,
+     2
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     16,
+     0
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     19,
+     0
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     16,
+     0
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     11,
+     0
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     16,
+     1
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     18,
+     2
+    ]
+   }
+  },
+  "K12|pair|phi0.5|lam2.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.5,
+   "m": 6,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.2,
+   "wilson95": [
+    0.15045120743928825,
+    0.2608563961117043
+   ],
+   "rate_not_resolved": 0.005,
+   "fires": {
+    "minP": 0.17,
+    "Fisher": 0.1
+   },
+   "p_lt_0.05": {
+    "minP": 0.475,
+    "Fisher": 0.365
+   },
+   "p_lt_0.01": {
+    "minP": 0.3,
+    "Fisher": 0.175
+   },
+   "by_pair": {
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     14,
+     4
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     18,
+     1
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     13,
+     0
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     16,
+     3
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     22,
+     5
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     21,
+     6
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     24,
+     3
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     17,
+     5
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     13,
+     2
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     20,
+     4
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     13,
+     6
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     9,
+     1
+    ]
+   }
+  },
+  "K12|pair|phi0.67|lam2.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 0.67,
+   "m": 8,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.51,
+   "wilson95": [
+    0.4411846327091609,
+    0.5784384471724726
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.48,
+    "Fisher": 0.19
+   },
+   "p_lt_0.05": {
+    "minP": 0.745,
+    "Fisher": 0.65
+   },
+   "p_lt_0.01": {
+    "minP": 0.62,
+    "Fisher": 0.375
+   },
+   "by_pair": {
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     18,
+     13
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     14,
+     11
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     22,
+     3
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     24,
+     13
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     16,
+     1
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     11,
+     5
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     13,
+     12
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     20,
+     13
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     12,
+     7
+    ],
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     15,
+     4
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     18,
+     13
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     17,
+     7
+    ]
+   }
+  },
+  "K12|pair|phi1.0|lam2.0": {
+   "family": "K12",
+   "model": "pair",
+   "phi": 1.0,
+   "m": 12,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.895,
+   "wilson95": [
+    0.8448186177864638,
+    0.9302930375380628
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.895,
+    "Fisher": 0.335
+   },
+   "p_lt_0.05": {
+    "minP": 0.965,
+    "Fisher": 0.94
+   },
+   "p_lt_0.01": {
+    "minP": 0.945,
+    "Fisher": 0.68
+   },
+   "by_pair": {
+    "A2_f67r2_red_outer + A6_f68v2_radii": [
+     18,
+     16
+    ],
+    "A4_f67r2_face_labels + A5_f67v1_outer": [
+     14,
+     14
+    ],
+    "A1_f67r1_radii + A5_f67v1_outer": [
+     16,
+     16
+    ],
+    "A4_f67r2_face_labels + A6_f68v2_radii": [
+     15,
+     13
+    ],
+    "A5_f67v1_outer + A6_f68v2_radii": [
+     19,
+     18
+    ],
+    "A3_f67r2_sectors + A5_f67v1_outer": [
+     22,
+     17
+    ],
+    "A1_f67r1_radii + A6_f68v2_radii": [
+     20,
+     20
+    ],
+    "A1_f67r1_radii + A4_f67r2_face_labels": [
+     21,
+     21
+    ],
+    "A1_f67r1_radii + A3_f67r2_sectors": [
+     14,
+     12
+    ],
+    "A2_f67r2_red_outer + A5_f67v1_outer": [
+     15,
+     13
+    ],
+    "A1_f67r1_radii + A2_f67r2_red_outer": [
+     12,
+     10
+    ],
+    "A3_f67r2_sectors + A6_f68v2_radii": [
+     14,
+     9
+    ]
+   }
+  },
+  "K12|all|phi0.25|lam0.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.25,
+   "m": 3,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.025,
+   "wilson95": [
+    0.010724561470787711,
+    0.057179144151617144
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.02
+   },
+   "p_lt_0.05": {
+    "minP": 0.075,
+    "Fisher": 0.13
+   },
+   "p_lt_0.01": {
+    "minP": 0.015,
+    "Fisher": 0.045
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.33|lam0.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.33,
+   "m": 4,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.13,
+   "wilson95": [
+    0.0902814136522563,
+    0.18366463072730121
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.01,
+    "Fisher": 0.13
+   },
+   "p_lt_0.05": {
+    "minP": 0.175,
+    "Fisher": 0.48
+   },
+   "p_lt_0.01": {
+    "minP": 0.025,
+    "Fisher": 0.25
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.5|lam0.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.5,
+   "m": 6,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.995,
+   "wilson95": [
+    0.9722256001302287,
+    0.9991168540106339
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.35,
+    "Fisher": 0.995
+   },
+   "p_lt_0.05": {
+    "minP": 0.965,
+    "Fisher": 0.995
+   },
+   "p_lt_0.01": {
+    "minP": 0.73,
+    "Fisher": 0.995
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.67|lam0.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.67,
+   "m": 8,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.965,
+    "Fisher": 1.0
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi1.0|lam0.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 1.0,
+   "m": 12,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.855,
+    "Fisher": 1.0
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.25|lam1.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.25,
+   "m": 3,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.005
+   },
+   "p_lt_0.05": {
+    "minP": 0.05,
+    "Fisher": 0.1
+   },
+   "p_lt_0.01": {
+    "minP": 0.0,
+    "Fisher": 0.015
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.33|lam1.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.33,
+   "m": 4,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.04,
+   "wilson95": [
+    0.02040538715065641,
+    0.07693293829419882
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.04
+   },
+   "p_lt_0.05": {
+    "minP": 0.14,
+    "Fisher": 0.275
+   },
+   "p_lt_0.01": {
+    "minP": 0.045,
+    "Fisher": 0.085
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.5|lam1.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.5,
+   "m": 6,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.86,
+   "wilson95": [
+    0.8051000619915238,
+    0.9013308137472852
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.13,
+    "Fisher": 0.86
+   },
+   "p_lt_0.05": {
+    "minP": 0.74,
+    "Fisher": 0.985
+   },
+   "p_lt_0.01": {
+    "minP": 0.375,
+    "Fisher": 0.94
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.67|lam1.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.67,
+   "m": 8,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.85,
+    "Fisher": 1.0
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 0.995,
+    "Fisher": 1.0
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi1.0|lam1.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 1.0,
+   "m": 12,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.83,
+    "Fisher": 1.0
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.25|lam2.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.25,
+   "m": 3,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.018846005918320894
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.07,
+    "Fisher": 0.09
+   },
+   "p_lt_0.01": {
+    "minP": 0.005,
+    "Fisher": 0.0
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.33|lam2.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.33,
+   "m": 4,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.015,
+   "wilson95": [
+    0.005114145184492386,
+    0.04316648055627889
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.015
+   },
+   "p_lt_0.05": {
+    "minP": 0.1,
+    "Fisher": 0.13
+   },
+   "p_lt_0.01": {
+    "minP": 0.02,
+    "Fisher": 0.035
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.5|lam2.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.5,
+   "m": 6,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.505,
+   "wilson95": [
+    0.4362687594824017,
+    0.5735427804584151
+   ],
+   "rate_not_resolved": 0.005,
+   "fires": {
+    "minP": 0.05,
+    "Fisher": 0.5
+   },
+   "p_lt_0.05": {
+    "minP": 0.51,
+    "Fisher": 0.82
+   },
+   "p_lt_0.01": {
+    "minP": 0.24,
+    "Fisher": 0.655
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi0.67|lam2.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 0.67,
+   "m": 8,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.99,
+   "wilson95": [
+    0.9642775148038205,
+    0.9972533993962251
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.605,
+    "Fisher": 0.99
+   },
+   "p_lt_0.05": {
+    "minP": 0.98,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 0.84,
+    "Fisher": 0.995
+   },
+   "by_pair": {}
+  },
+  "K12|all|phi1.0|lam2.0": {
+   "family": "K12",
+   "model": "all",
+   "phi": 1.0,
+   "m": 12,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.925,
+    "Fisher": 1.0
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "by_pair": {}
+  },
+  "K8|null": {
+   "family": "K8",
+   "model": "null",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 1000,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.00213750399576525,
+    0.011651125604761366
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.002,
+    "Fisher": 0.004
+   },
+   "p_lt_0.05": {
+    "minP": 0.029,
+    "Fisher": 0.06
+   },
+   "p_lt_0.01": {
+    "minP": 0.003,
+    "Fisher": 0.012
+   },
+   "by_pair": {}
+  },
+  "K8|periodic": {
+   "family": "K8",
+   "model": "periodic",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.012643429997735661
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.03,
+    "Fisher": 0.056666666666666664
+   },
+   "p_lt_0.01": {
+    "minP": 0.0,
+    "Fisher": 0.0033333333333333335
+   },
+   "by_pair": {}
+  },
+  "K8|start": {
+   "family": "K8",
+   "model": "start",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.012643429997735661
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.03,
+    "Fisher": 0.04
+   },
+   "p_lt_0.01": {
+    "minP": 0.006666666666666667,
+    "Fisher": 0.006666666666666667
+   },
+   "by_pair": {}
+  },
+  "K8|drift_B": {
+   "family": "K8",
+   "model": "drift",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.006666666666666667,
+   "wilson95": [
+    0.0018301100329710777,
+    0.02397807423146144
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0033333333333333335,
+    "Fisher": 0.0033333333333333335
+   },
+   "p_lt_0.05": {
+    "minP": 0.03333333333333333,
+    "Fisher": 0.023333333333333334
+   },
+   "p_lt_0.01": {
+    "minP": 0.006666666666666667,
+    "Fisher": 0.01
+   },
+   "by_pair": {}
+  },
+  "K8|drift_Z": {
+   "family": "K8",
+   "model": "drift",
+   "phi": 0.0,
+   "m": 0,
+   "lam": 0.0,
+   "n": 300,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.012643429997735661
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.02,
+    "Fisher": 0.05
+   },
+   "p_lt_0.01": {
+    "minP": 0.0,
+    "Fisher": 0.006666666666666667
+   },
+   "by_pair": {}
+  },
+  "K8|pair|phi0.25|lam0.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.25,
+   "m": 2,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.005
+   },
+   "p_lt_0.05": {
+    "minP": 0.055,
+    "Fisher": 0.095
+   },
+   "p_lt_0.01": {
+    "minP": 0.01,
+    "Fisher": 0.02
+   },
+   "by_pair": {
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     26,
+     0
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     38,
+     0
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     39,
+     0
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     36,
+     0
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     21,
+     0
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     40,
+     1
+    ]
+   }
+  },
+  "K8|pair|phi0.33|lam0.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.33,
+   "m": 3,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.01,
+   "wilson95": [
+    0.0027466006037749346,
+    0.03572248519617954
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.005
+   },
+   "p_lt_0.05": {
+    "minP": 0.115,
+    "Fisher": 0.16
+   },
+   "p_lt_0.01": {
+    "minP": 0.03,
+    "Fisher": 0.025
+   },
+   "by_pair": {
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     35,
+     1
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     33,
+     0
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     33,
+     0
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     34,
+     0
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     40,
+     1
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     25,
+     0
+    ]
+   }
+  },
+  "K8|pair|phi0.5|lam0.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.5,
+   "m": 4,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.085,
+   "wilson95": [
+    0.05374529946985246,
+    0.13189688544235392
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.04,
+    "Fisher": 0.06
+   },
+   "p_lt_0.05": {
+    "minP": 0.55,
+    "Fisher": 0.475
+   },
+   "p_lt_0.01": {
+    "minP": 0.17,
+    "Fisher": 0.165
+   },
+   "by_pair": {
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     38,
+     3
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     31,
+     1
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     26,
+     2
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     36,
+     1
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     38,
+     9
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     31,
+     1
+    ]
+   }
+  },
+  "K8|pair|phi0.67|lam0.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.67,
+   "m": 5,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.235,
+   "wilson95": [
+    0.18157345326946356,
+    0.29841492986724655
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.15,
+    "Fisher": 0.12
+   },
+   "p_lt_0.05": {
+    "minP": 0.85,
+    "Fisher": 0.685
+   },
+   "p_lt_0.01": {
+    "minP": 0.545,
+    "Fisher": 0.315
+   },
+   "by_pair": {
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     36,
+     8
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     31,
+     10
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     50,
+     11
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     33,
+     8
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     33,
+     7
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     17,
+     3
+    ]
+   }
+  },
+  "K8|pair|phi1.0|lam0.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 1.0,
+   "m": 8,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.95,
+   "wilson95": [
+    0.9104209437021562,
+    0.972617650971355
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.935,
+    "Fisher": 0.43
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 0.995
+   },
+   "p_lt_0.01": {
+    "minP": 0.99,
+    "Fisher": 0.785
+   },
+   "by_pair": {
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     33,
+     33
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     38,
+     34
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     32,
+     31
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     34,
+     34
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     36,
+     36
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     27,
+     22
+    ]
+   }
+  },
+  "K8|pair|phi0.25|lam1.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.25,
+   "m": 2,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.018846005918320894
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.04,
+    "Fisher": 0.055
+   },
+   "p_lt_0.01": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "by_pair": {
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     35,
+     0
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     35,
+     0
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     26,
+     0
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     35,
+     0
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     36,
+     0
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     33,
+     0
+    ]
+   }
+  },
+  "K8|pair|phi0.33|lam1.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.33,
+   "m": 3,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.005
+   },
+   "p_lt_0.05": {
+    "minP": 0.09,
+    "Fisher": 0.125
+   },
+   "p_lt_0.01": {
+    "minP": 0.015,
+    "Fisher": 0.02
+   },
+   "by_pair": {
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     29,
+     0
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     29,
+     0
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     32,
+     0
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     37,
+     0
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     45,
+     1
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     28,
+     0
+    ]
+   }
+  },
+  "K8|pair|phi0.5|lam1.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.5,
+   "m": 4,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.035,
+   "wilson95": [
+    0.017055324637357108,
+    0.07047146086668134
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.01,
+    "Fisher": 0.025
+   },
+   "p_lt_0.05": {
+    "minP": 0.195,
+    "Fisher": 0.215
+   },
+   "p_lt_0.01": {
+    "minP": 0.07,
+    "Fisher": 0.055
+   },
+   "by_pair": {
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     30,
+     3
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     28,
+     1
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     30,
+     1
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     42,
+     1
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     30,
+     1
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     40,
+     0
+    ]
+   }
+  },
+  "K8|pair|phi0.67|lam1.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.67,
+   "m": 5,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.115,
+   "wilson95": [
+    0.07786317221824318,
+    0.16664825233886393
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.08,
+    "Fisher": 0.06
+   },
+   "p_lt_0.05": {
+    "minP": 0.43,
+    "Fisher": 0.37
+   },
+   "p_lt_0.01": {
+    "minP": 0.21,
+    "Fisher": 0.16
+   },
+   "by_pair": {
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     29,
+     2
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     40,
+     8
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     21,
+     0
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     35,
+     2
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     40,
+     8
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     35,
+     3
+    ]
+   }
+  },
+  "K8|pair|phi1.0|lam1.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 1.0,
+   "m": 8,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.595,
+   "wilson95": [
+    0.5257958199999483,
+    0.6606234388755706
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.57,
+    "Fisher": 0.235
+   },
+   "p_lt_0.05": {
+    "minP": 0.915,
+    "Fisher": 0.83
+   },
+   "p_lt_0.01": {
+    "minP": 0.78,
+    "Fisher": 0.555
+   },
+   "by_pair": {
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     34,
+     14
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     40,
+     26
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     24,
+     17
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     26,
+     15
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     28,
+     13
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     48,
+     34
+    ]
+   }
+  },
+  "K8|pair|phi0.25|lam2.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.25,
+   "m": 2,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.01,
+   "wilson95": [
+    0.0027466006037749346,
+    0.03572248519617954
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.01
+   },
+   "p_lt_0.05": {
+    "minP": 0.05,
+    "Fisher": 0.075
+   },
+   "p_lt_0.01": {
+    "minP": 0.015,
+    "Fisher": 0.02
+   },
+   "by_pair": {
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     32,
+     0
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     28,
+     0
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     34,
+     0
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     37,
+     1
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     37,
+     1
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     32,
+     0
+    ]
+   }
+  },
+  "K8|pair|phi0.33|lam2.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.33,
+   "m": 3,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.005
+   },
+   "p_lt_0.05": {
+    "minP": 0.06,
+    "Fisher": 0.115
+   },
+   "p_lt_0.01": {
+    "minP": 0.005,
+    "Fisher": 0.025
+   },
+   "by_pair": {
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     31,
+     0
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     29,
+     0
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     35,
+     0
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     32,
+     0
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     39,
+     1
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     34,
+     0
+    ]
+   }
+  },
+  "K8|pair|phi0.5|lam2.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.5,
+   "m": 4,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.01,
+   "wilson95": [
+    0.0027466006037749346,
+    0.03572248519617954
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.01
+   },
+   "p_lt_0.05": {
+    "minP": 0.12,
+    "Fisher": 0.145
+   },
+   "p_lt_0.01": {
+    "minP": 0.03,
+    "Fisher": 0.04
+   },
+   "by_pair": {
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     29,
+     0
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     38,
+     1
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     32,
+     0
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     30,
+     0
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     33,
+     0
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     38,
+     1
+    ]
+   }
+  },
+  "K8|pair|phi0.67|lam2.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 0.67,
+   "m": 5,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.04,
+   "wilson95": [
+    0.02040538715065641,
+    0.07693293829419882
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.015,
+    "Fisher": 0.025
+   },
+   "p_lt_0.05": {
+    "minP": 0.185,
+    "Fisher": 0.175
+   },
+   "p_lt_0.01": {
+    "minP": 0.055,
+    "Fisher": 0.065
+   },
+   "by_pair": {
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     38,
+     4
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     35,
+     1
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     40,
+     0
+    ],
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     24,
+     2
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     22,
+     0
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     41,
+     1
+    ]
+   }
+  },
+  "K8|pair|phi1.0|lam2.0": {
+   "family": "K8",
+   "model": "pair",
+   "phi": 1.0,
+   "m": 8,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.34,
+   "wilson95": [
+    0.2779143922159556,
+    0.4081163296779072
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.315,
+    "Fisher": 0.14
+   },
+   "p_lt_0.05": {
+    "minP": 0.665,
+    "Fisher": 0.62
+   },
+   "p_lt_0.01": {
+    "minP": 0.46,
+    "Fisher": 0.36
+   },
+   "by_pair": {
+    "B3_f68v1_radii + B5_f68v3_spirals": [
+     34,
+     8
+    ],
+    "B2_f67v2_radii + B5_f68v3_spirals": [
+     37,
+     20
+    ],
+    "B2_f67v2_radii + B3_f68v1_radii": [
+     27,
+     12
+    ],
+    "B3_f68v1_radii + B4_f68r3_radii": [
+     33,
+     13
+    ],
+    "B4_f68r3_radii + B5_f68v3_spirals": [
+     32,
+     4
+    ],
+    "B2_f67v2_radii + B4_f68r3_radii": [
+     37,
+     11
+    ]
+   }
+  },
+  "K8|all|phi0.25|lam0.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.25,
+   "m": 2,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.0,
+   "wilson95": [
+    0.0,
+    0.018846005918320894
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.04,
+    "Fisher": 0.06
+   },
+   "p_lt_0.01": {
+    "minP": 0.005,
+    "Fisher": 0.015
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.33|lam0.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.33,
+   "m": 3,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.01,
+   "wilson95": [
+    0.0027466006037749346,
+    0.03572248519617954
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.01
+   },
+   "p_lt_0.05": {
+    "minP": 0.07,
+    "Fisher": 0.14
+   },
+   "p_lt_0.01": {
+    "minP": 0.01,
+    "Fisher": 0.05
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.5|lam0.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.5,
+   "m": 4,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.2,
+   "wilson95": [
+    0.15045120743928825,
+    0.2608563961117043
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.015,
+    "Fisher": 0.19
+   },
+   "p_lt_0.05": {
+    "minP": 0.29,
+    "Fisher": 0.495
+   },
+   "p_lt_0.01": {
+    "minP": 0.035,
+    "Fisher": 0.285
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.67|lam0.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.67,
+   "m": 5,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 0.72,
+   "wilson95": [
+    0.65407568582229,
+    0.7776320715736488
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.03,
+    "Fisher": 0.72
+   },
+   "p_lt_0.05": {
+    "minP": 0.665,
+    "Fisher": 0.975
+   },
+   "p_lt_0.01": {
+    "minP": 0.195,
+    "Fisher": 0.9
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi1.0|lam0.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 1.0,
+   "m": 8,
+   "lam": 0.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.975,
+    "Fisher": 1.0
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.25|lam1.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.25,
+   "m": 2,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.055,
+    "Fisher": 0.035
+   },
+   "p_lt_0.01": {
+    "minP": 0.015,
+    "Fisher": 0.005
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.33|lam1.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.33,
+   "m": 3,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.0
+   },
+   "p_lt_0.05": {
+    "minP": 0.055,
+    "Fisher": 0.095
+   },
+   "p_lt_0.01": {
+    "minP": 0.01,
+    "Fisher": 0.03
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.5|lam1.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.5,
+   "m": 4,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.02,
+   "wilson95": [
+    0.007804300176394187,
+    0.05028786550519387
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.015
+   },
+   "p_lt_0.05": {
+    "minP": 0.115,
+    "Fisher": 0.21
+   },
+   "p_lt_0.01": {
+    "minP": 0.015,
+    "Fisher": 0.075
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.67|lam1.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.67,
+   "m": 5,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 0.25,
+   "wilson95": [
+    0.1950807681629653,
+    0.3143422347961952
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.035,
+    "Fisher": 0.235
+   },
+   "p_lt_0.05": {
+    "minP": 0.36,
+    "Fisher": 0.65
+   },
+   "p_lt_0.01": {
+    "minP": 0.1,
+    "Fisher": 0.435
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi1.0|lam1.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 1.0,
+   "m": 8,
+   "lam": 1.0,
+   "n": 200,
+   "rate_correspondence": 1.0,
+   "wilson95": [
+    0.9811539940816792,
+    1.0
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.915,
+    "Fisher": 1.0
+   },
+   "p_lt_0.05": {
+    "minP": 1.0,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 0.995,
+    "Fisher": 1.0
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.25|lam2.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.25,
+   "m": 2,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.005,
+   "wilson95": [
+    0.0008831459893662051,
+    0.02777439986977148
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.005
+   },
+   "p_lt_0.05": {
+    "minP": 0.045,
+    "Fisher": 0.06
+   },
+   "p_lt_0.01": {
+    "minP": 0.005,
+    "Fisher": 0.01
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.33|lam2.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.33,
+   "m": 3,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.01,
+   "wilson95": [
+    0.0027466006037749346,
+    0.03572248519617954
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.005
+   },
+   "p_lt_0.05": {
+    "minP": 0.055,
+    "Fisher": 0.065
+   },
+   "p_lt_0.01": {
+    "minP": 0.02,
+    "Fisher": 0.02
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.5|lam2.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.5,
+   "m": 4,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.03,
+   "wilson95": [
+    0.013820125830748323,
+    0.06389511973247333
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.0,
+    "Fisher": 0.03
+   },
+   "p_lt_0.05": {
+    "minP": 0.08,
+    "Fisher": 0.17
+   },
+   "p_lt_0.01": {
+    "minP": 0.01,
+    "Fisher": 0.06
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi0.67|lam2.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 0.67,
+   "m": 5,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.1,
+   "wilson95": [
+    0.06566994117157123,
+    0.14940686356308555
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.005,
+    "Fisher": 0.095
+   },
+   "p_lt_0.05": {
+    "minP": 0.185,
+    "Fisher": 0.31
+   },
+   "p_lt_0.01": {
+    "minP": 0.055,
+    "Fisher": 0.195
+   },
+   "by_pair": {}
+  },
+  "K8|all|phi1.0|lam2.0": {
+   "family": "K8",
+   "model": "all",
+   "phi": 1.0,
+   "m": 8,
+   "lam": 2.0,
+   "n": 200,
+   "rate_correspondence": 0.985,
+   "wilson95": [
+    0.9568335194437212,
+    0.9948858548155077
+   ],
+   "rate_not_resolved": 0.0,
+   "fires": {
+    "minP": 0.705,
+    "Fisher": 0.985
+   },
+   "p_lt_0.05": {
+    "minP": 0.985,
+    "Fisher": 1.0
+   },
+   "p_lt_0.01": {
+    "minP": 0.925,
+    "Fisher": 0.985
+   },
+   "by_pair": {}
+  }
+ },
+ "runtime_s": 4317.614766836166
+}

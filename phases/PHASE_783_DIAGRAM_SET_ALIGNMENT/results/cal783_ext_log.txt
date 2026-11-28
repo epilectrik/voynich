@@ -1,0 +1,48 @@
+250: CORR 0  fired 0  [26s]
+500: CORR 0  fired 0  [52s]
+750: CORR 0  fired 0  [78s]
+1000: CORR 0  fired 0  [104s]
+1250: CORR 0  fired 0  [127s]
+1500: CORR 0  fired 0  [149s]
+1750: CORR 0  fired 0  [171s]
+2000: CORR 0  fired 0  [193s]
+K8 drift_B: 0/2000 = 0.0000, Wilson [0.0, 0.0019171176005129348], bar passed True
+K12|pair|phi0.5|lam0.0
+   A1_f67r1_radii + A2_f67r2_red_outer              20/23
+   A1_f67r1_radii + A3_f67r2_sectors                10/17
+   A1_f67r1_radii + A4_f67r2_face_labels            18/19
+   A1_f67r1_radii + A5_f67v1_outer                  23/23
+   A1_f67r1_radii + A6_f68v2_radii                  15/16
+   A2_f67r2_red_outer + A5_f67v1_outer              13/14
+   A2_f67r2_red_outer + A6_f68v2_radii              13/17
+   A3_f67r2_sectors + A5_f67v1_outer                10/13
+   A3_f67r2_sectors + A6_f68v2_radii                6/14
+   A4_f67r2_face_labels + A5_f67v1_outer            13/14
+   A4_f67r2_face_labels + A6_f68v2_radii            15/15
+   A5_f67v1_outer + A6_f68v2_radii                  15/15
+K12|pair|phi0.67|lam1.0
+   A1_f67r1_radii + A2_f67r2_red_outer              16/19
+   A1_f67r1_radii + A3_f67r2_sectors                11/18
+   A1_f67r1_radii + A4_f67r2_face_labels            11/13
+   A1_f67r1_radii + A5_f67v1_outer                  14/14
+   A1_f67r1_radii + A6_f68v2_radii                  11/13
+   A2_f67r2_red_outer + A5_f67v1_outer              16/19
+   A2_f67r2_red_outer + A6_f68v2_radii              11/17
+   A3_f67r2_sectors + A5_f67v1_outer                11/17
+   A3_f67r2_sectors + A6_f68v2_radii                9/19
+   A4_f67r2_face_labels + A5_f67v1_outer            12/14
+   A4_f67r2_face_labels + A6_f68v2_radii            13/15
+   A5_f67v1_outer + A6_f68v2_radii                  21/22
+K12|pair|phi1.0|lam1.0
+   A1_f67r1_radii + A2_f67r2_red_outer              15/15
+   A1_f67r1_radii + A3_f67r2_sectors                16/16
+   A1_f67r1_radii + A4_f67r2_face_labels            18/18
+   A1_f67r1_radii + A5_f67v1_outer                  16/16
+   A1_f67r1_radii + A6_f68v2_radii                  16/16
+   A2_f67r2_red_outer + A5_f67v1_outer              14/14
+   A2_f67r2_red_outer + A6_f68v2_radii              17/17
+   A3_f67r2_sectors + A5_f67v1_outer                17/17
+   A3_f67r2_sectors + A6_f68v2_radii                16/17
+   A4_f67r2_face_labels + A5_f67v1_outer            13/13
+   A4_f67r2_face_labels + A6_f68v2_radii            18/19
+   A5_f67v1_outer + A6_f68v2_radii                  22/22

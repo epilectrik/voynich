@@ -1,0 +1,121 @@
+DRY RUN case plant: synthetic sets, real item sizes only. No real label is compared.
+K12: minP 0.00025 (guard 0.00025)  Fisher 0.00775 (guard 0.00900)  best pair ['A3_f67r2_sectors', 'A6_f68v2_radii'] p 0.00050
+   A1_f67r1_radii + A2_f67r2_red_outer: T 1.00 (null mean 0.88, q99 1.50) p 0.72357; To 0.50 p 0.72357; reflection 8; identical 0, one-off 2; order-free 1.50
+   A1_f67r1_radii + A3_f67r2_sectors: T 2.50 (null mean 2.23, q99 3.00) p 0.43389; To 1.50 p 0.45789; reflection 10; identical 2, one-off 1; order-free 5.50
+   A1_f67r1_radii + A4_f67r2_face_labels: T 1.00 (null mean 1.24, q99 2.00) p 1.00000; To 0.00 p 1.00000; rotation 11; identical 1, one-off 0; order-free 2.00
+   A1_f67r1_radii + A5_f67v1_outer: T 0.50 (null mean 0.50, q99 0.50) p 1.00000; To 0.00 p 1.00000; rotation 3; identical 0, one-off 1; order-free 0.50
+   A1_f67r1_radii + A6_f68v2_radii: T 1.50 (null mean 1.59, q99 2.50) p 0.86003; To 0.50 p 0.97701; rotation 6; identical 1, one-off 1; order-free 3.50
+   [same page, descriptive] A2_f67r2_red_outer + A3_f67r2_sectors: T 1.50 (null mean 1.77, q99 2.50) p 0.98500; To 1.00 p 0.91102; rotation 2; identical 0, one-off 3; order-free 4.50
+   [same page, descriptive] A2_f67r2_red_outer + A4_f67r2_face_labels: T 3.00 (null mean 1.81, q99 3.00) p 0.02549; To 2.00 p 0.02549; rotation 11; identical 3, one-off 0; order-free 3.50
+   A2_f67r2_red_outer + A5_f67v1_outer: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+   A2_f67r2_red_outer + A6_f68v2_radii: T 1.50 (null mean 1.96, q99 3.50) p 0.98700; To 0.50 p 0.99950; rotation 1; identical 1, one-off 1; order-free 5.00
+   [same page, descriptive] A3_f67r2_sectors + A4_f67r2_face_labels: T 1.00 (null mean 1.09, q99 2.00) p 0.95176; To 0.50 p 0.95176; rotation 0; identical 0, one-off 2; order-free 3.00
+   A3_f67r2_sectors + A5_f67v1_outer: T 2.50 (null mean 1.87, q99 3.00) p 0.16021; To 1.50 p 0.16021; reflection 7; identical 2, one-off 1; order-free 4.50
+   A3_f67r2_sectors + A6_f68v2_radii: T 6.00 (null mean 2.93, q99 4.50) p 0.00050; To 5.00 p 0.00050; rotation 8; identical 5, one-off 2; order-free 7.00
+   A4_f67r2_face_labels + A5_f67v1_outer: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+   A4_f67r2_face_labels + A6_f68v2_radii: T 1.50 (null mean 1.26, q99 2.00) p 0.46013; To 0.50 p 0.81955; rotation 7; identical 1, one-off 1; order-free 2.50
+   A5_f67v1_outer + A6_f68v2_radii: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 11; identical 1, one-off 0; order-free 1.00
+K12 VERDICT: ORDERED CORRESPONDENCE  fired ['minP']  guarded ['minP']
+K8: minP 0.02424 (guard 0.02499)  Fisher 0.00225 (guard 0.00250)  best pair ['B3_f68v1_radii', 'B5_f68v3_spirals'] p 0.01325
+   B2_f67v2_radii + B3_f68v1_radii: T 3.00 (null mean 1.92, q99 3.00) p 0.04774; To 2.00 p 0.04774; reflection 5; identical 3, one-off 0; order-free 3.50
+   B2_f67v2_radii + B4_f68r3_radii: T 1.50 (null mean 1.92, q99 3.00) p 0.98875; To 0.50 p 0.99675; rotation 0; identical 1, one-off 1; order-free 3.50
+   B2_f67v2_radii + B5_f68v3_spirals: T 2.00 (null mean 1.69, q99 2.50) p 0.37441; To 1.00 p 0.43989; reflection 5; identical 1, one-off 2; order-free 3.00
+   B3_f68v1_radii + B4_f68r3_radii: T 3.00 (null mean 2.12, q99 3.50) p 0.10797; To 2.00 p 0.11072; reflection 5; identical 2, one-off 2; order-free 4.50
+   B3_f68v1_radii + B5_f68v3_spirals: T 3.50 (null mean 2.31, q99 3.50) p 0.01325; To 2.50 p 0.01325; rotation 0; identical 2, one-off 3; order-free 3.50
+   B4_f68r3_radii + B5_f68v3_spirals: T 2.50 (null mean 2.36, q99 3.50) p 0.57111; To 1.50 p 0.91552; reflection 5; identical 1, one-off 3; order-free 4.50
+K8 VERDICT: ORDERED CORRESPONDENCE  fired ['Fisher']  guarded ['Fisher']
+descriptive N0 K12: minP 0.00025  Fisher 0.00150
+descriptive N0 K8: minP 0.12422  Fisher 0.00300
+descriptive N2 K12: minP 0.00500  Fisher 0.05474
+descriptive N2 K8: minP 0.12022  Fisher 0.01550
+DRY RUN case periodic: synthetic sets, real item sizes only. No real label is compared.
+K12: minP 0.27918 (guard 0.28418)  Fisher 0.00750 (guard 0.01425)  best pair ['A1_f67r1_radii', 'A6_f68v2_radii'] p 0.16246
+   A1_f67r1_radii + A2_f67r2_red_outer: T 1.50 (null mean 1.17, q99 2.00) p 0.31667; To 0.50 p 0.43889; reflection 3; identical 1, one-off 1; order-free 2.00
+   A1_f67r1_radii + A3_f67r2_sectors: T 1.50 (null mean 1.59, q99 2.50) p 0.83479; To 0.50 p 0.93752; rotation 5; identical 1, one-off 1; order-free 3.00
+   A1_f67r1_radii + A4_f67r2_face_labels: T 1.50 (null mean 1.08, q99 1.50) p 0.16396; To 0.50 p 0.16396; rotation 4; identical 1, one-off 1; order-free 1.50
+   A1_f67r1_radii + A5_f67v1_outer: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+   A1_f67r1_radii + A6_f68v2_radii: T 1.50 (null mean 1.08, q99 1.50) p 0.16246; To 0.50 p 0.16246; rotation 4; identical 1, one-off 1; order-free 1.50
+   [same page, descriptive] A2_f67r2_red_outer + A3_f67r2_sectors: T 2.00 (null mean 2.11, q99 3.00) p 0.82979; To 1.00 p 0.93927; reflection 10; identical 1, one-off 2; order-free 5.00
+   [same page, descriptive] A2_f67r2_red_outer + A4_f67r2_face_labels: T 0.50 (null mean 0.50, q99 0.50) p 1.00000; To 0.00 p 1.00000; rotation 7; identical 0, one-off 1; order-free 0.50
+   A2_f67r2_red_outer + A5_f67v1_outer: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 6; identical 1, one-off 0; order-free 1.00
+   A2_f67r2_red_outer + A6_f68v2_radii: T 0.50 (null mean 0.50, q99 0.50) p 1.00000; To 0.00 p 1.00000; rotation 10; identical 0, one-off 1; order-free 0.50
+   [same page, descriptive] A3_f67r2_sectors + A4_f67r2_face_labels: T 1.00 (null mean 0.66, q99 1.00) p 0.32492; To 0.50 p 0.32492; reflection 11; identical 0, one-off 2; order-free 1.50
+   A3_f67r2_sectors + A5_f67v1_outer: T 2.00 (null mean 1.49, q99 2.50) p 0.20320; To 1.00 p 0.32942; rotation 0; identical 1, one-off 2; order-free 3.50
+   A3_f67r2_sectors + A6_f68v2_radii: T 2.50 (null mean 2.36, q99 3.50) p 0.56861; To 1.50 p 0.60860; reflection 5; identical 1, one-off 3; order-free 5.50
+   A4_f67r2_face_labels + A5_f67v1_outer: T 1.00 (null mean 0.73, q99 1.50) p 0.44189; To 0.50 p 0.44189; rotation 5; identical 0, one-off 2; order-free 1.50
+   A4_f67r2_face_labels + A6_f68v2_radii: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 1, one-off 0; order-free 1.50
+   A5_f67v1_outer + A6_f68v2_radii: T 1.50 (null mean 1.09, q99 1.50) p 0.17546; To 0.50 p 0.17546; reflection 11; identical 1, one-off 1; order-free 1.50
+K12 VERDICT: NOT DETECTED (bounded)  fired []  guarded []
+K8: minP 0.32667 (guard 0.32667)  Fisher 0.42314 (guard 0.43139)  best pair ['B3_f68v1_radii', 'B4_f68r3_radii'] p 0.23644
+   B2_f67v2_radii + B3_f68v1_radii: T 1.50 (null mean 1.36, q99 2.00) p 0.66433; To 0.50 p 0.77006; rotation 2; identical 1, one-off 1; order-free 2.00
+   B2_f67v2_radii + B4_f68r3_radii: T 0.00 (null mean 0.00, q99 0.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 0, one-off 0; order-free 0.00
+   B2_f67v2_radii + B5_f68v3_spirals: T 1.00 (null mean 1.12, q99 1.50) p 0.98125; To 0.50 p 0.98125; rotation 5; identical 0, one-off 2; order-free 2.00
+   B3_f68v1_radii + B4_f68r3_radii: T 2.50 (null mean 1.98, q99 3.00) p 0.23644; To 1.50 p 0.23644; reflection 2; identical 2, one-off 1; order-free 3.50
+   B3_f68v1_radii + B5_f68v3_spirals: T 1.00 (null mean 1.13, q99 1.50) p 1.00000; To 0.00 p 1.00000; rotation 1; identical 1, one-off 0; order-free 2.00
+   B4_f68r3_radii + B5_f68v3_spirals: T 1.00 (null mean 1.01, q99 1.50) p 0.92802; To 0.50 p 0.92802; reflection 2; identical 0, one-off 2; order-free 1.50
+K8 VERDICT: NOT DETECTED (unpowered)  fired []  guarded []
+descriptive N0 K12: minP 0.25294  Fisher 0.00900
+descriptive N0 K8: minP 0.79880  Fisher 0.59885
+descriptive N2 K12: minP 0.72932  Fisher 0.20395
+descriptive N2 K8: minP 0.65184  Fisher 0.30292
+DRY RUN case start: synthetic sets, real item sizes only. No real label is compared.
+K12: minP 0.63484 (guard 0.68283)  Fisher 0.70407 (guard 0.71982)  best pair ['A4_f67r2_face_labels', 'A5_f67v1_outer'] p 0.22319
+   A1_f67r1_radii + A2_f67r2_red_outer: T 1.00 (null mean 1.17, q99 2.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 1, one-off 0; order-free 2.00
+   A1_f67r1_radii + A3_f67r2_sectors: T 2.00 (null mean 2.23, q99 3.50) p 0.90452; To 1.00 p 0.98225; rotation 0; identical 1, one-off 2; order-free 5.50
+   A1_f67r1_radii + A4_f67r2_face_labels: T 1.00 (null mean 1.16, q99 2.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 1, one-off 0; order-free 2.00
+   A1_f67r1_radii + A5_f67v1_outer: T 1.50 (null mean 1.54, q99 2.50) p 0.77156; To 0.50 p 0.93427; rotation 9; identical 1, one-off 1; order-free 3.50
+   A1_f67r1_radii + A6_f68v2_radii: T 2.00 (null mean 1.64, q99 3.00) p 0.45314; To 1.00 p 0.45314; reflection 0; identical 2, one-off 0; order-free 4.00
+   [same page, descriptive] A2_f67r2_red_outer + A3_f67r2_sectors: T 2.50 (null mean 2.81, q99 4.00) p 0.90752; To 1.50 p 0.95001; rotation 0; identical 2, one-off 1; order-free 6.50
+   [same page, descriptive] A2_f67r2_red_outer + A4_f67r2_face_labels: T 1.50 (null mean 1.57, q99 2.50) p 0.80705; To 0.50 p 0.94576; rotation 0; identical 1, one-off 1; order-free 3.50
+   A2_f67r2_red_outer + A5_f67v1_outer: T 1.50 (null mean 1.53, q99 2.50) p 0.78030; To 0.50 p 0.92127; rotation 11; identical 1, one-off 1; order-free 3.00
+   A2_f67r2_red_outer + A6_f68v2_radii: T 2.00 (null mean 1.57, q99 3.00) p 0.44414; To 1.00 p 0.44414; rotation 10; identical 2, one-off 0; order-free 3.50
+   [same page, descriptive] A3_f67r2_sectors + A4_f67r2_face_labels: T 2.00 (null mean 1.79, q99 2.50) p 0.51887; To 1.00 p 0.78530; rotation 0; identical 1, one-off 2; order-free 5.00
+   A3_f67r2_sectors + A5_f67v1_outer: T 2.00 (null mean 2.19, q99 3.00) p 0.92227; To 1.50 p 0.78855; rotation 0; identical 1, one-off 2; order-free 5.50
+   A3_f67r2_sectors + A6_f68v2_radii: T 3.50 (null mean 3.14, q99 4.50) p 0.36666; To 2.50 p 0.37291; reflection 8; identical 2, one-off 3; order-free 8.00
+   A4_f67r2_face_labels + A5_f67v1_outer: T 2.50 (null mean 2.02, q99 3.50) p 0.22319; To 1.50 p 0.22319; reflection 0; identical 2, one-off 1; order-free 4.50
+   A4_f67r2_face_labels + A6_f68v2_radii: T 1.50 (null mean 1.60, q99 2.50) p 0.85754; To 0.50 p 0.93302; rotation 6; identical 1, one-off 1; order-free 3.00
+   A5_f67v1_outer + A6_f68v2_radii: T 1.50 (null mean 1.71, q99 3.00) p 0.85004; To 0.50 p 0.85004; rotation 0; identical 1, one-off 1; order-free 3.50
+K12 VERDICT: NOT DETECTED (bounded)  fired []  guarded []
+K8: minP 0.09123 (guard 0.10822)  Fisher 0.05399 (guard 0.05549)  best pair ['B3_f68v1_radii', 'B5_f68v3_spirals'] p 0.04474
+   B2_f67v2_radii + B3_f68v1_radii: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 1, one-off 0; order-free 1.00
+   B2_f67v2_radii + B4_f68r3_radii: T 2.00 (null mean 1.97, q99 3.00) p 0.67108; To 1.00 p 0.77581; reflection 0; identical 1, one-off 2; order-free 3.50
+   B2_f67v2_radii + B5_f68v3_spirals: T 2.50 (null mean 2.03, q99 3.00) p 0.27443; To 1.50 p 0.27918; reflection 3; identical 2, one-off 1; order-free 4.00
+   B3_f68v1_radii + B4_f68r3_radii: T 1.00 (null mean 1.00, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 0; identical 1, one-off 0; order-free 1.00
+   B3_f68v1_radii + B5_f68v3_spirals: T 2.00 (null mean 1.25, q99 2.00) p 0.04474; To 1.00 p 0.04474; reflection 0; identical 1, one-off 2; order-free 2.00
+   B4_f68r3_radii + B5_f68v3_spirals: T 1.50 (null mean 1.59, q99 2.50) p 0.90702; To 0.50 p 1.00000; reflection 0; identical 1, one-off 1; order-free 3.00
+K8 VERDICT: NOT DETECTED (unpowered)  fired []  guarded []
+descriptive N0 K12: minP 0.62084  Fisher 0.68783
+descriptive N0 K8: minP 0.21370  Fisher 0.09823
+descriptive N2 K12: minP 0.59185  Fisher 0.87278
+descriptive N2 K8: minP 0.42089  Fisher 0.29768
+DRY RUN case drift_B: synthetic sets, real item sizes only. No real label is compared.
+K12: minP 0.63159 (guard 0.54861)  Fisher 0.78280 (guard 0.74506)  best pair ['A1_f67r1_radii', 'A4_f67r2_face_labels'] p 0.18845
+   A1_f67r1_radii + A2_f67r2_red_outer: T 0.50 (null mean 0.74, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 3; identical 0, one-off 1; order-free 1.00
+   A1_f67r1_radii + A3_f67r2_sectors: T 2.00 (null mean 1.88, q99 3.00) p 0.58960; To 1.00 p 0.79880; rotation 3; identical 1, one-off 2; order-free 4.50
+   A1_f67r1_radii + A4_f67r2_face_labels: T 1.50 (null mean 1.07, q99 1.50) p 0.18845; To 1.00 p 0.18845; rotation 10; identical 0, one-off 3; order-free 2.00
+   A1_f67r1_radii + A5_f67v1_outer: T 0.50 (null mean 0.73, q99 1.50) p 1.00000; To 0.00 p 1.00000; rotation 8; identical 0, one-off 1; order-free 1.50
+   A1_f67r1_radii + A6_f68v2_radii: T 1.00 (null mean 1.19, q99 2.00) p 1.00000; To 0.50 p 0.82254; rotation 0; identical 0, one-off 2; order-free 2.50
+   [same page, descriptive] A2_f67r2_red_outer + A3_f67r2_sectors: T 2.00 (null mean 1.99, q99 3.00) p 0.71632; To 1.00 p 0.91227; rotation 2; identical 2, one-off 0; order-free 5.00
+   [same page, descriptive] A2_f67r2_red_outer + A4_f67r2_face_labels: T 2.00 (null mean 1.86, q99 3.00) p 0.55911; To 1.00 p 0.58685; rotation 11; identical 1, one-off 2; order-free 3.50
+   A2_f67r2_red_outer + A5_f67v1_outer: T 1.00 (null mean 0.79, q99 1.50) p 0.55311; To 0.50 p 0.55311; reflection 6; identical 0, one-off 2; order-free 1.50
+   A2_f67r2_red_outer + A6_f68v2_radii: T 0.50 (null mean 0.58, q99 1.00) p 1.00000; To 0.00 p 1.00000; rotation 4; identical 0, one-off 1; order-free 1.00
+   [same page, descriptive] A3_f67r2_sectors + A4_f67r2_face_labels: T 3.00 (null mean 2.77, q99 4.00) p 0.46338; To 2.00 p 0.56461; rotation 1; identical 2, one-off 2; order-free 7.00
+   A3_f67r2_sectors + A5_f67v1_outer: T 1.00 (null mean 1.41, q99 2.00) p 1.00000; To 0.50 p 0.99875; rotation 0; identical 0, one-off 2; order-free 3.50
+   A3_f67r2_sectors + A6_f68v2_radii: T 2.00 (null mean 2.21, q99 3.00) p 0.92002; To 1.50 p 0.65034; rotation 10; identical 0, one-off 4; order-free 6.00
+   A4_f67r2_face_labels + A5_f67v1_outer: T 1.50 (null mean 1.34, q99 2.00) p 0.61460; To 0.50 p 0.98600; reflection 8; identical 1, one-off 1; order-free 3.00
+   A4_f67r2_face_labels + A6_f68v2_radii: T 1.50 (null mean 1.97, q99 3.00) p 0.99325; To 1.00 p 0.81680; rotation 8; identical 0, one-off 3; order-free 4.50
+   A5_f67v1_outer + A6_f68v2_radii: T 1.50 (null mean 1.64, q99 2.50) p 0.92552; To 0.50 p 1.00000; rotation 1; identical 1, one-off 1; order-free 3.00
+K12 VERDICT: NOT DETECTED (bounded)  fired []  guarded []
+K8: minP 0.62309 (guard 0.97476)  Fisher 0.18195 (guard 0.26043)  best pair ['B2_f67v2_radii', 'B4_f68r3_radii'] p 0.27243
+   B2_f67v2_radii + B3_f68v1_radii: T 1.50 (null mean 1.27, q99 2.00) p 0.49613; To 0.50 p 0.83754; rotation 2; identical 1, one-off 1; order-free 2.00
+   B2_f67v2_radii + B4_f68r3_radii: T 1.50 (null mean 1.14, q99 1.50) p 0.27243; To 0.50 p 0.67708; rotation 7; identical 1, one-off 1; order-free 2.00
+   B2_f67v2_radii + B5_f68v3_spirals: T 2.00 (null mean 1.76, q99 2.50) p 0.50712; To 1.50 p 0.21795; reflection 4; identical 0, one-off 4; order-free 3.50
+   B3_f68v1_radii + B4_f68r3_radii: T 1.00 (null mean 0.74, q99 1.00) p 0.48088; To 0.50 p 0.48088; rotation 5; identical 0, one-off 2; order-free 1.00
+   B3_f68v1_radii + B5_f68v3_spirals: T 2.00 (null mean 2.02, q99 3.00) p 0.72257; To 1.00 p 0.87828; reflection 5; identical 1, one-off 2; order-free 4.00
+   B4_f68r3_radii + B5_f68v3_spirals: T 3.00 (null mean 2.98, q99 4.50) p 0.64759; To 2.00 p 0.66683; reflection 4; identical 2, one-off 2; order-free 5.50
+K8 VERDICT: NOT DETECTED (unpowered)  fired []  guarded []
+descriptive N0 K12: minP 0.28443  Fisher 0.23594
+descriptive N0 K8: minP 0.37716  Fisher 0.10272
+descriptive N2 K12: minP 0.95376  Fisher 0.86778
+descriptive N2 K8: minP 0.86453  Fisher 0.76606
+done [6s]

@@ -1,0 +1,2 @@
+K8 drift_same n=1000: CORR 3 (on the same-page pair 0); minP<.01 6 (same-page pair 1); minP<.01 by gap: <40 words 2/406, >=40 4/594 [103s]
+K12 drift_same n=1000: CORR 5 (on the same-page pair 0); minP<.01 9 (same-page pair 1); minP<.01 by gap: <40 words 4/416, >=40 5/584 [505s]

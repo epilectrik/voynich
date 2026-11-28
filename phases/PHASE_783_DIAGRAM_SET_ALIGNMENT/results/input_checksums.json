@@ -1,0 +1,11 @@
+{
+ "ZL_official.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "PRE_REGISTRATION.md": "375abb1f37e854bcbbb61fc2ce2d23dae36ccd9888a13f73172761300e6a7e73",
+ "scripts/dia783.py": "4f176c47b47afa0c51af8f917c04b5e375b42c39d9b86f379b9970c5dd52ba0d",
+ "scripts/cal783.py": "118f25f4a8c46c1ea571333f67898196011045eac44ba9c13b249e655d887f6d",
+ "scripts/run783.py": "6b1583e0deda61b470ed752657a131316baf81073525d05bffccc04d22b3db8c",
+ "results/cal783.json": "d061ae8488c619ab81ec034aa05f3c1ed2901272ebc425824db6fbb08ee84d02",
+ "scripts/cal783_ext.py": "b96ab7dd356452bdb9d926c1666625ebc7d28b60c7cf8c49f02b56714fa86bdf",
+ "results/cal783_ext.json": "f0ae748a064c354a621a42c47f93c4fa631cdf18d4562900f3b14a177693da2e",
+ "results/cal783_log.txt": "d6004d164f2d4aca485a4e60c93b71cb3ca7aecb699a5f5115d38f40578ccd8a"
+}

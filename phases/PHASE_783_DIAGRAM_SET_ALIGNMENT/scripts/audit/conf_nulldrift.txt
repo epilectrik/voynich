@@ -1,0 +1,8 @@
+K12 null iid (real size order)             base            n=300 SHARED=0.000 famP<.05=0.067 famP<.01=0.007 pairP<.05=0.018 pairP<.01=0.002
+K12 drift null (B text windows)            base            n=200 SHARED=0.000 famP<.05=0.060 famP<.01=0.010 pairP<.05=0.015 pairP<.01=0.002
+K12 drift null (B text windows)            unique          n=200 SHARED=0.005 famP<.05=0.065 famP<.01=0.025 pairP<.05=0.011 pairP<.01=0.002
+[158s]
+K8 null iid (real size order)              base            n=300 SHARED=0.003 famP<.05=0.087 famP<.01=0.007 pairP<.05=0.016 pairP<.01=0.001
+K8 drift null (B text windows)             base            n=200 SHARED=0.005 famP<.05=0.110 famP<.01=0.015 pairP<.05=0.014 pairP<.01=0.004
+K8 drift null (B text windows)             unique          n=200 SHARED=0.000 famP<.05=0.055 famP<.01=0.000 pairP<.05=0.007 pairP<.01=0.001
+[204s]

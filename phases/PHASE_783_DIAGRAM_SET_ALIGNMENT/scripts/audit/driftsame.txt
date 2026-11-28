@@ -1,0 +1,2 @@
+K8 drift_same n=300: CORR 1 fired 1  p<.05 {'minP': 8, 'Fisher': 12}  p<.01 {'minP': 3, 'Fisher': 0}  [28s]
+K12 drift_same n=300: CORR 3 fired 3  p<.05 {'minP': 14, 'Fisher': 15}  p<.01 {'minP': 7, 'Fisher': 3}  [145s]
