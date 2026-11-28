@@ -1,0 +1,18 @@
+1/64 [36s]
+9/64 [71s]
+17/64 [104s]
+25/64 [138s]
+33/64 [173s]
+41/64 [205s]
+49/64 [238s]
+57/64 [275s]
+64/64 [281s]
+nperm 2000; columns: raw | block-centred; omnibus p<0.01 share, p<0.05 share, mean p
+('rulerpal', None, 0, 0)                   n 200   raw 0.005 0.055 0.478   centred 0.010 0.055 0.516
+('sheetpal', None, 0, 0)                   n 200   raw 0.005 0.055 0.454   centred 0.005 0.060 0.466
+('name', 'masc_fem', 0.25, 1.0)            n  40   raw 0.700 0.875 0.026   centred 0.725 0.875 0.023
+('name', 'faces', 0.25, 1.0)               n  40   raw 0.675 0.900 0.043   centred 0.650 0.850 0.040
+('name', 'monomoiria', 0.25, 1.0)          n  40   raw 0.875 0.975 0.008   centred 0.900 0.975 0.007
+('ending', 'terms', 0.5, 0.0)              n  40   raw 1.000 1.000 0.004   centred 1.000 1.000 0.004
+('signname', 'light_dark', 0.5, 1.0)       n  40   raw 0.975 1.000 0.005   centred 1.000 1.000 0.004
+('name', 'light_dark', 0.1, 0.0)           n  40   raw 0.000 0.125 0.387   centred 0.025 0.175 0.372

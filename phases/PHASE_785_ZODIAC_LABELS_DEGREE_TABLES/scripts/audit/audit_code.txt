@@ -1,0 +1,44 @@
+zl785 slots 298 readable 290; zod772 slots 298 readable 290
+  same page/ring/clock/readable in order: True; same readable forms (boolean only): True
+PHASE_773 slots 298
+  same page and ring sequence as PHASE_773: True
+  Pisces       n 29 unreadable 1  rings f70v2:r1=19(u1) f70v2:r2=10(u0)
+  Aries        n 30 unreadable 0  rings f70v1:r1=10(u0) f70v1:r2=5(u0) f71r:r1=10(u0) f71r:r2=5(u0)
+  Taurus       n 30 unreadable 0  rings f71v:r1=10(u0) f71v:r2=5(u0) f72r1:r1=10(u0) f72r1:r2=5(u0)
+  Gemini       n 29 unreadable 0  rings f72r2:r0=5(u0) f72r2:r1=15(u0) f72r2:r2=9(u0)
+  Cancer       n 30 unreadable 2  rings f72r3:r1=12(u1) f72r3:r2=11(u1) f72r3:r3=7(u0)
+  Leo          n 30 unreadable 1  rings f72v3:r1=18(u1) f72v3:r2=12(u0)
+  Virgo        n 30 unreadable 0  rings f72v2:r1=18(u0) f72v2:r2=12(u0)
+  Libra        n 30 unreadable 3  rings f72v1:r1=20(u3) f72v1:r2=10(u0)
+  Scorpio      n 30 unreadable 0  rings f73r:r0=4(u0) f73r:r1=16(u0) f73r:r2=10(u0)
+  Sagittarius  n 30 unreadable 1  rings f73v:r0=4(u0) f73v:r1=16(u0) f73v:r2=10(u1)
+similarity vs plain Levenshtein on 150 random forms: max abs diff 0.00e+00; symmetric True; zero diagonal True
+Design.stats vs brute force (3 keep sets x 4 perms x 8 tests x 3 conventions): max abs diff 1.43e-14
+  f70v2  ring 1 n 19 backward steps 1 at [5]; noon index (argmin) 5, first after wrap 5
+  f70v2  ring 2 n 10 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f70v1  ring 1 n 10 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f70v1  ring 2 n  5 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f71r   ring 1 n 10 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f71r   ring 2 n  5 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f71v   ring 1 n 10 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f71v   ring 2 n  5 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f72r1  ring 1 n 10 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f72r1  ring 2 n  5 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f72r2  ring 0 n  5 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f72r2  ring 1 n 15 backward steps 1 at [3]; noon index (argmin) 3, first after wrap 3
+  f72r2  ring 2 n  9 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f72r3  ring 1 n 12 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f72r3  ring 2 n 11 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f72r3  ring 3 n  7 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f72v3  ring 1 n 18 backward steps 1 at [3]; noon index (argmin) 3, first after wrap 3
+  f72v3  ring 2 n 12 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f72v2  ring 1 n 18 backward steps 1 at [3]; noon index (argmin) 3, first after wrap 3
+  f72v2  ring 2 n 12 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f72v1  ring 1 n 20 backward steps 2 at [6, 7]; noon index (argmin) 7, first after wrap 6  <-- check
+  f72v1  ring 2 n 10 backward steps 1 at [3]; noon index (argmin) 3, first after wrap 3
+  f73r   ring 0 n  4 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f73r   ring 1 n 16 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f73r   ring 2 n 10 backward steps 1 at [1]; noon index (argmin) 1, first after wrap 1
+  f73v   ring 0 n  4 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2
+  f73v   ring 1 n 16 backward steps 1 at [3]; noon index (argmin) 3, first after wrap 3
+  f73v   ring 2 n 10 backward steps 1 at [2]; noon index (argmin) 2, first after wrap 2

@@ -1,0 +1,26 @@
+synthetic R (N1), mean over 30 draws; real labels (C2090): 0.23
+null      None       phi 0     lam 0    R 0.514
+palette   None       phi 0     lam 0    R 0.125
+drift     None       phi 0     lam 0    R 0.439
+name      masc_fem   phi 0.1   lam 0.0  R 0.544
+name      masc_fem   phi 0.1   lam 1.0  R 0.512
+name      masc_fem   phi 0.25  lam 0.0  R 0.586
+name      masc_fem   phi 0.25  lam 1.0  R 0.542
+name      masc_fem   phi 0.5   lam 0.0  R 0.689
+name      masc_fem   phi 0.5   lam 1.0  R 0.632
+ending    masc_fem   phi 0.5   lam 0.0  R 0.412
+name      terms      phi 0.1   lam 0.0  R 0.539
+name      terms      phi 0.1   lam 1.0  R 0.508
+name      terms      phi 0.25  lam 0.0  R 0.582
+name      terms      phi 0.25  lam 1.0  R 0.536
+name      terms      phi 0.5   lam 0.0  R 0.688
+name      terms      phi 0.5   lam 1.0  R 0.605
+ending    terms      phi 0.5   lam 0.0  R 0.323
+name      faces      phi 0.1   lam 0.0  R 0.525
+name      faces      phi 0.1   lam 1.0  R 0.494
+name      faces      phi 0.25  lam 0.0  R 0.593
+name      faces      phi 0.25  lam 1.0  R 0.524
+name      faces      phi 0.5   lam 0.0  R 0.695
+name      faces      phi 0.5   lam 1.0  R 0.576
+ending    faces      phi 0.5   lam 0.0  R 0.297
+signname  masc_fem   phi 0.5   lam 1.0  R 0.285

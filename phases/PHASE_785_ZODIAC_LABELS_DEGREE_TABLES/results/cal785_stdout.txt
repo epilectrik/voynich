@@ -1,0 +1,125 @@
+1/754 jobs  [29s]
+21/754 jobs  [80s]
+41/754 jobs  [150s]
+61/754 jobs  [209s]
+81/754 jobs  [276s]
+101/754 jobs  [343s]
+121/754 jobs  [415s]
+141/754 jobs  [482s]
+161/754 jobs  [555s]
+181/754 jobs  [622s]
+201/754 jobs  [701s]
+221/754 jobs  [765s]
+241/754 jobs  [855s]
+261/754 jobs  [930s]
+281/754 jobs  [1008s]
+301/754 jobs  [1087s]
+321/754 jobs  [1374s]
+341/754 jobs  [1740s]
+361/754 jobs  [2225s]
+381/754 jobs  [2597s]
+401/754 jobs  [2863s]
+421/754 jobs  [3011s]
+441/754 jobs  [3194s]
+461/754 jobs  [3655s]
+481/754 jobs  [4023s]
+501/754 jobs  [4354s]
+521/754 jobs  [4512s]
+541/754 jobs  [4693s]
+561/754 jobs  [5030s]
+581/754 jobs  [5491s]
+601/754 jobs  [5852s]
+621/754 jobs  [6147s]
+641/754 jobs  [6365s]
+661/754 jobs  [6761s]
+681/754 jobs  [7103s]
+701/754 jobs  [7466s]
+721/754 jobs  [7948s]
+741/754 jobs  [8332s]
+754/754 jobs  [8682s]
+null|None|phi0.0|lam0.0                  n  400  omnibus<alpha    4  CORRESPONDENCE    1  right table    0  NOT RESOLVED   3  mean R 0.29
+palette|None|phi0.0|lam0.0               n  400  omnibus<alpha    3  CORRESPONDENCE    0  right table    0  NOT RESOLVED   3  mean R 0.03
+drift|None|phi0.0|lam0.0                 n  400  omnibus<alpha    2  CORRESPONDENCE    1  right table    0  NOT RESOLVED   1  mean R 0.45
+page_palette|None|phi0.0|lam0.0          n  400  omnibus<alpha    4  CORRESPONDENCE    0  right table    0  NOT RESOLVED   4  mean R 0.03
+ruler_palette|None|phi0.0|lam0.0         n  400  omnibus<alpha    3  CORRESPONDENCE    1  right table    0  NOT RESOLVED   2  mean R 0.56
+position|None|phi0.0|lam0.0              n  400  omnibus<alpha    2  CORRESPONDENCE    1  right table    0  NOT RESOLVED   1  mean R 0.79
+position_palette|None|phi0.0|lam0.0      n  400  omnibus<alpha    4  CORRESPONDENCE    1  right table    0  NOT RESOLVED   3  mean R 0.38
+name|masc_fem|phi0.1|lam0.0              n   60  omnibus<alpha    3  CORRESPONDENCE    3  right table    2  NOT RESOLVED   0  mean R 0.34
+signname|masc_fem|phi0.1|lam0.0          n   60  omnibus<alpha    1  CORRESPONDENCE    0  right table    0  NOT RESOLVED   1  mean R 0.25
+name|masc_fem|phi0.1|lam1.0              n   60  omnibus<alpha    1  CORRESPONDENCE    0  right table    0  NOT RESOLVED   1  mean R 0.32
+signname|masc_fem|phi0.1|lam1.0          n   60  omnibus<alpha    1  CORRESPONDENCE    0  right table    0  NOT RESOLVED   1  mean R 0.26
+name|masc_fem|phi0.25|lam0.0             n   60  omnibus<alpha   54  CORRESPONDENCE   50  right table   50  NOT RESOLVED   4  mean R 0.43
+signname|masc_fem|phi0.25|lam0.0         n   60  omnibus<alpha   21  CORRESPONDENCE   12  right table   12  NOT RESOLVED   9  mean R 0.20
+name|masc_fem|phi0.25|lam1.0             n   60  omnibus<alpha   50  CORRESPONDENCE   46  right table   46  NOT RESOLVED   4  mean R 0.39
+signname|masc_fem|phi0.25|lam1.0         n   60  omnibus<alpha   11  CORRESPONDENCE    7  right table    7  NOT RESOLVED   4  mean R 0.20
+name|masc_fem|phi0.5|lam0.0              n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.59
+signname|masc_fem|phi0.5|lam0.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.13
+name|masc_fem|phi0.5|lam1.0              n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.54
+signname|masc_fem|phi0.5|lam1.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.12
+name|masc_fem|phi1.0|lam0.0              n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 1.00
+signname|masc_fem|phi1.0|lam0.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.00
+name|masc_fem|phi1.0|lam1.0              n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.94
+signname|masc_fem|phi1.0|lam1.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.01
+ending|masc_fem|phi0.25|lam0.0           n   60  omnibus<alpha   24  CORRESPONDENCE   16  right table   16  NOT RESOLVED   8  mean R 0.24
+ending|masc_fem|phi0.5|lam0.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.24
+ending|masc_fem|phi1.0|lam0.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.29
+name|light_dark|phi0.1|lam0.0            n   60  omnibus<alpha    3  CORRESPONDENCE    1  right table    1  NOT RESOLVED   2  mean R 0.34
+signname|light_dark|phi0.1|lam0.0        n   60  omnibus<alpha    1  CORRESPONDENCE    1  right table    0  NOT RESOLVED   0  mean R 0.25
+name|light_dark|phi0.1|lam1.0            n   60  omnibus<alpha    4  CORRESPONDENCE    2  right table    1  NOT RESOLVED   2  mean R 0.31
+signname|light_dark|phi0.1|lam1.0        n   60  omnibus<alpha    1  CORRESPONDENCE    1  right table    1  NOT RESOLVED   0  mean R 0.25
+name|light_dark|phi0.25|lam0.0           n   60  omnibus<alpha   45  CORRESPONDENCE   38  right table   38  NOT RESOLVED   7  mean R 0.43
+signname|light_dark|phi0.25|lam0.0       n   60  omnibus<alpha   11  CORRESPONDENCE   10  right table   10  NOT RESOLVED   1  mean R 0.20
+name|light_dark|phi0.25|lam1.0           n   60  omnibus<alpha   37  CORRESPONDENCE   30  right table   30  NOT RESOLVED   7  mean R 0.38
+signname|light_dark|phi0.25|lam1.0       n   60  omnibus<alpha    9  CORRESPONDENCE    6  right table    5  NOT RESOLVED   3  mean R 0.19
+name|light_dark|phi0.5|lam0.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.60
+signname|light_dark|phi0.5|lam0.0        n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.12
+name|light_dark|phi0.5|lam1.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.52
+signname|light_dark|phi0.5|lam1.0        n   60  omnibus<alpha   59  CORRESPONDENCE   59  right table   59  NOT RESOLVED   0  mean R 0.12
+name|light_dark|phi1.0|lam0.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 1.00
+signname|light_dark|phi1.0|lam0.0        n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.00
+name|light_dark|phi1.0|lam1.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.91
+signname|light_dark|phi1.0|lam1.0        n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.01
+ending|light_dark|phi0.25|lam0.0         n   60  omnibus<alpha    4  CORRESPONDENCE    3  right table    3  NOT RESOLVED   1  mean R 0.23
+ending|light_dark|phi0.5|lam0.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.20
+ending|light_dark|phi1.0|lam0.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.22
+name|terms|phi0.1|lam0.0                 n   60  omnibus<alpha    1  CORRESPONDENCE    1  right table    1  NOT RESOLVED   0  mean R 0.33
+signname|terms|phi0.1|lam0.0             n   60  omnibus<alpha    1  CORRESPONDENCE    0  right table    0  NOT RESOLVED   1  mean R 0.25
+name|terms|phi0.1|lam1.0                 n   60  omnibus<alpha    0  CORRESPONDENCE    0  right table    0  NOT RESOLVED   0  mean R 0.30
+signname|terms|phi0.1|lam1.0             n   60  omnibus<alpha    0  CORRESPONDENCE    0  right table    0  NOT RESOLVED   0  mean R 0.25
+name|terms|phi0.25|lam0.0                n   60  omnibus<alpha   57  CORRESPONDENCE   55  right table   55  NOT RESOLVED   2  mean R 0.43
+signname|terms|phi0.25|lam0.0            n   60  omnibus<alpha    3  CORRESPONDENCE    1  right table    1  NOT RESOLVED   2  mean R 0.21
+name|terms|phi0.25|lam1.0                n   60  omnibus<alpha   56  CORRESPONDENCE   49  right table   49  NOT RESOLVED   7  mean R 0.38
+signname|terms|phi0.25|lam1.0            n   60  omnibus<alpha    1  CORRESPONDENCE    0  right table    0  NOT RESOLVED   1  mean R 0.20
+name|terms|phi0.5|lam0.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.59
+signname|terms|phi0.5|lam0.0             n   60  omnibus<alpha   50  CORRESPONDENCE   48  right table   48  NOT RESOLVED   2  mean R 0.12
+name|terms|phi0.5|lam1.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.50
+signname|terms|phi0.5|lam1.0             n   60  omnibus<alpha   49  CORRESPONDENCE   43  right table   43  NOT RESOLVED   6  mean R 0.13
+name|terms|phi1.0|lam0.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 1.00
+signname|terms|phi1.0|lam0.0             n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.00
+name|terms|phi1.0|lam1.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.89
+signname|terms|phi1.0|lam1.0             n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.01
+ending|terms|phi0.25|lam0.0              n   60  omnibus<alpha   31  CORRESPONDENCE   17  right table   17  NOT RESOLVED  14  mean R 0.22
+ending|terms|phi0.5|lam0.0               n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.18
+ending|terms|phi1.0|lam0.0               n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.15
+name|faces|phi0.1|lam0.0                 n   60  omnibus<alpha    2  CORRESPONDENCE    0  right table    0  NOT RESOLVED   2  mean R 0.32
+name|faces|phi0.1|lam1.0                 n   60  omnibus<alpha    2  CORRESPONDENCE    0  right table    0  NOT RESOLVED   2  mean R 0.29
+name|faces|phi0.25|lam0.0                n   60  omnibus<alpha   54  CORRESPONDENCE   49  right table   49  NOT RESOLVED   5  mean R 0.43
+name|faces|phi0.25|lam1.0                n   60  omnibus<alpha   47  CORRESPONDENCE   32  right table   32  NOT RESOLVED  15  mean R 0.36
+name|faces|phi0.5|lam0.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.59
+name|faces|phi0.5|lam1.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.48
+name|faces|phi1.0|lam0.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 1.00
+name|faces|phi1.0|lam1.0                 n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.84
+ending|faces|phi0.25|lam0.0              n   60  omnibus<alpha   25  CORRESPONDENCE    8  right table    8  NOT RESOLVED  17  mean R 0.21
+ending|faces|phi0.5|lam0.0               n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.15
+ending|faces|phi1.0|lam0.0               n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.10
+name|monomoiria|phi0.1|lam0.0            n   60  omnibus<alpha    2  CORRESPONDENCE    1  right table    1  NOT RESOLVED   1  mean R 0.33
+name|monomoiria|phi0.1|lam1.0            n   60  omnibus<alpha    2  CORRESPONDENCE    0  right table    0  NOT RESOLVED   2  mean R 0.30
+name|monomoiria|phi0.25|lam0.0           n   60  omnibus<alpha   58  CORRESPONDENCE   58  right table   58  NOT RESOLVED   0  mean R 0.43
+name|monomoiria|phi0.25|lam1.0           n   60  omnibus<alpha   55  CORRESPONDENCE   50  right table   50  NOT RESOLVED   5  mean R 0.36
+name|monomoiria|phi0.5|lam0.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.59
+name|monomoiria|phi0.5|lam1.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.48
+name|monomoiria|phi1.0|lam0.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 1.00
+name|monomoiria|phi1.0|lam1.0            n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.86
+ending|monomoiria|phi0.25|lam0.0         n   60  omnibus<alpha   27  CORRESPONDENCE   16  right table   16  NOT RESOLVED  11  mean R 0.21
+ending|monomoiria|phi0.5|lam0.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.15
+ending|monomoiria|phi1.0|lam0.0          n   60  omnibus<alpha   60  CORRESPONDENCE   60  right table   60  NOT RESOLVED   0  mean R 0.11

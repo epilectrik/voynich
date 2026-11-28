@@ -1,0 +1,25 @@
+omnibus on sign-level-only similarity (5000 permutations); tests [('masc_fem', 'within'), ('masc_fem', 'cross'), ('light_dark', 'within'), ('light_dark', 'cross'), ('terms', 'within'), ('terms', 'cross'), ('faces', 'cross'), ('monomoiria', 'cross')]
+within_Gemini_to_Sagittarius                 raw           omnibus p 0.9080  tests 0.8012 1.0000 0.4759 1.0000 0.8080 1.0000 1.0000 1.0000
+within_Gemini_to_Sagittarius                 block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+within_Pisces_Aries_Taurus                   raw           omnibus p 0.4537  tests 0.2212 1.0000 0.5171 1.0000 0.1716 1.0000 1.0000 1.0000
+within_Pisces_Aries_Taurus                   block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_same_ruler                             raw           omnibus p 0.0010  tests 1.0000 0.9756 1.0000 0.3435 1.0000 0.3667 0.0886 0.0002
+cross_same_ruler                             block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_same_element                           raw           omnibus p 0.5789  tests 1.0000 0.1528 1.0000 0.8626 1.0000 0.5501 0.8332 0.3667
+cross_same_element                           block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_same_gender(alternate)                 raw           omnibus p 0.4391  tests 1.0000 0.2456 1.0000 0.5525 1.0000 0.1014 0.5635 0.8724
+cross_same_gender(alternate)                 block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_adjacent_in_list                       raw           omnibus p 0.5251  tests 1.0000 0.1314 1.0000 0.7736 1.0000 0.7940 1.0000 0.8480
+cross_adjacent_in_list                       block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+within_random4_Vir+Ari+Sag+Leo               raw           omnibus p 0.3167  tests 0.1178 1.0000 0.6487 1.0000 0.4307 1.0000 1.0000 1.0000
+within_random4_Vir+Ari+Sag+Leo               block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+within_random4_Lib+Gem+Vir+Tau               raw           omnibus p 0.9658  tests 0.9532 1.0000 0.7075 1.0000 0.6073 1.0000 1.0000 1.0000
+within_random4_Lib+Gem+Vir+Tau               block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+within_random4_Ari+Leo+Can+Gem               raw           omnibus p 0.1022  tests 0.0348 1.0000 0.6025 1.0000 0.9948 1.0000 1.0000 1.0000
+within_random4_Ari+Leo+Can+Gem               block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+within_random4_Sag+Tau+Gem+Pis               raw           omnibus p 0.2957  tests 0.9910 1.0000 0.1332 1.0000 0.1084 1.0000 1.0000 1.0000
+within_random4_Sag+Tau+Gem+Pis               block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+within_random4_Sag+Gem+Can+Vir               raw           omnibus p 0.4735  tests 0.9250 1.0000 0.1870 1.0000 0.5169 1.0000 1.0000 1.0000
+within_random4_Sag+Gem+Can+Vir               block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+within_random4_Sag+Leo+Ari+Sco               raw           omnibus p 0.0748  tests 0.0250 1.0000 0.5047 1.0000 0.7157 1.0000 1.0000 1.0000
+within_random4_Sag+Leo+Ari+Sco               block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000

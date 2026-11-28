@@ -1,0 +1,4 @@
+strong same-ruler affinity, n 160, nperm 2000
+raw           omnibus p<0.01 0.006  p<0.05 0.056  mean p 0.446  | per-test p<0.01 0.02 0.00 0.00 0.01 0.01 0.00 0.04 0.01
+block-centred omnibus p<0.01 0.013  p<0.05 0.031  mean p 0.521  | per-test p<0.01 0.03 0.00 0.01 0.02 0.02 0.00 0.01 0.01
+[74s]

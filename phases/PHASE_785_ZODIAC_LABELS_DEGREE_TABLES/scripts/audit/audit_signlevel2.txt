@@ -1,0 +1,10 @@
+cross_f72_sheet_all_pairs                raw           omnibus p 0.0290  tests 1.0000 0.3743 1.0000 0.7339 1.0000 0.5507 0.9190 0.0058
+cross_f72_sheet_all_pairs                block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_back_to_back_r1v3_r2v2_r3v1        raw           omnibus p 0.9536  tests 1.0000 0.5627 1.0000 0.7239 1.0000 0.7379 0.6135 0.4207
+cross_back_to_back_r1v3_r2v2_r3v1        block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_same_side_of_sheet                 raw           omnibus p 0.8864  tests 1.0000 0.5523 1.0000 0.4263 1.0000 0.9058 0.9664 0.3251
+cross_same_side_of_sheet                 block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_Gemini_Virgo_only                  raw           omnibus p 0.6033  tests 1.0000 0.6437 1.0000 0.7317 1.0000 0.4217 0.5555 0.1518
+cross_Gemini_Virgo_only                  block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+cross_Aries_Scorpio_only                 raw           omnibus p 0.0452  tests 1.0000 0.9952 1.0000 0.5925 1.0000 0.2951 0.0092 0.0576
+cross_Aries_Scorpio_only                 block-centred omnibus p 1.0000  tests 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
