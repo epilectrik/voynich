@@ -1,0 +1,20 @@
+lock verified: tag phase785-lock = bb86bf04367ed44432946dd2e38e9553a92adf6b
+slots 298, readable 290
+OMNIBUS p 0.53669   VERDICT: NOT DETECTED (bounded)   best test ['light_dark', 'within']
+   masc_fem    within p 0.47291  z +1.63  D +0.0130 (null mean +0.0033)  convention in/cw/noon/swap
+   masc_fem    cross  p 0.28814  z +2.17  D +0.0033 (null mean -0.0001)  convention out/cw/written/swap
+   light_dark  within p 0.09338  z +2.44  D +0.0214 (null mean +0.0018)  convention in/ccw/noon/swap
+   light_dark  cross  p 0.53869  z +1.54  D +0.0086 (null mean -0.0003)  convention out/ccw/noon/swap
+   terms       within p 0.46371  z +1.62  D +0.0101 (null mean +0.0017)  convention in/cw/written/ms
+   terms       cross  p 0.76285  z +1.16  D +0.0038 (null mean +0.0013)  convention out/cw/noon/swap
+   faces       cross  p 0.78004  z +1.04  D +0.0025 (null mean -0.0005)  convention out/ccw/written/swap
+   monomoiria  cross  p 0.69586  z +1.34  D +0.0023 (null mean -0.0002)  convention in/ccw/written/swap
+descriptive masc_fem@Bonatti: within p 0.3577 (D +0.0140)  cross p 0.2256 (D +0.0034)
+descriptive masc_fem@Lilly: within p 0.4957 (D +0.0130)  cross p 0.2591 (D +0.0033)
+descriptive masc_fem@alBiruni: within p 0.5103 (D +0.0133)  cross p 0.4041 (D +0.0041)
+descriptive light_dark@Bonatti: within p 0.0530 (D +0.0207)  cross p 0.6521 (D +0.0079)
+descriptive light_dark@Lilly: within p 0.1994 (D +0.0236)  cross p 0.2210 (D +0.0092)
+descriptive faces@Lilly: cross p 0.7964 (D +0.0025)
+descriptive pitted@Alcabitius: within p 0.3521 (D +0.0322)  cross p 0.3857 (D +0.0198)
+descriptive azemena@Alcabitius: within p 0.5609 (D +0.0244)  cross p 0.6979 (D +0.0151)
+descriptive fortune@Alcabitius: within p 0.4311 (D +0.0157)  cross p 0.8472 (D +0.0129)
