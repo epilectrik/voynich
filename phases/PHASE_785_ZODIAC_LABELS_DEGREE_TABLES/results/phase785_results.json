@@ -1,0 +1,601 @@
+{
+ "confirmatory": {
+  "p_omnibus": 0.5366926614677064,
+  "tests": [
+   {
+    "table": "masc_fem",
+    "type": "within",
+    "p": 0.47290541891621674,
+    "best_convention": [
+     "in",
+     "cw",
+     "noon",
+     "swap"
+    ],
+    "z_best": 1.6267663699976425,
+    "D_best": 0.013016266681683576,
+    "D_null_mean": 0.003302806443344329
+   },
+   {
+    "table": "masc_fem",
+    "type": "cross",
+    "p": 0.2881423715256949,
+    "best_convention": [
+     "out",
+     "cw",
+     "written",
+     "swap"
+    ],
+    "z_best": 2.169996070926531,
+    "D_best": 0.0033155616471208923,
+    "D_null_mean": -7.521077070728569e-05
+   },
+   {
+    "table": "light_dark",
+    "type": "within",
+    "p": 0.09338132373525294,
+    "best_convention": [
+     "in",
+     "ccw",
+     "noon",
+     "swap"
+    ],
+    "z_best": 2.438813076592166,
+    "D_best": 0.021418930605537755,
+    "D_null_mean": 0.0018315175406952051
+   },
+   {
+    "table": "light_dark",
+    "type": "cross",
+    "p": 0.5386922615476905,
+    "best_convention": [
+     "out",
+     "ccw",
+     "noon",
+     "swap"
+    ],
+    "z_best": 1.5405720829521377,
+    "D_best": 0.008550945977209037,
+    "D_null_mean": -0.00027599247349709073
+   },
+   {
+    "table": "terms",
+    "type": "within",
+    "p": 0.46370725854829037,
+    "best_convention": [
+     "in",
+     "cw",
+     "written",
+     "ms"
+    ],
+    "z_best": 1.6169575389103568,
+    "D_best": 0.010082712740134607,
+    "D_null_mean": 0.0017027351659846801
+   },
+   {
+    "table": "terms",
+    "type": "cross",
+    "p": 0.7628474305138973,
+    "best_convention": [
+     "out",
+     "cw",
+     "noon",
+     "swap"
+    ],
+    "z_best": 1.1569204627052154,
+    "D_best": 0.0037958128211197243,
+    "D_null_mean": 0.0012925614225001855
+   },
+   {
+    "table": "faces",
+    "type": "cross",
+    "p": 0.7800439912017596,
+    "best_convention": [
+     "out",
+     "ccw",
+     "written",
+     "swap"
+    ],
+    "z_best": 1.0435766728226168,
+    "D_best": 0.002544533300085379,
+    "D_null_mean": -0.0004931334548024158
+   },
+   {
+    "table": "monomoiria",
+    "type": "cross",
+    "p": 0.6958608278344331,
+    "best_convention": [
+     "in",
+     "ccw",
+     "written",
+     "swap"
+    ],
+    "z_best": 1.3416989349787853,
+    "D_best": 0.0023390723108307324,
+    "D_null_mean": -0.0002354929614663839
+   }
+  ],
+  "best_test": [
+   "light_dark",
+   "within"
+  ],
+  "guard": {},
+  "guard_best_test": {},
+  "verdict": "NOT DETECTED (bounded)"
+ },
+ "descriptive": {
+  "masc_fem@Bonatti": {
+   "p_omnibus": 0.39732053589282146,
+   "tests": [
+    {
+     "table": "masc_fem@Bonatti",
+     "type": "within",
+     "p": 0.3577284543091382,
+     "best_convention": [
+      "in",
+      "cw",
+      "noon",
+      "swap"
+     ],
+     "z_best": 1.8401103176326312,
+     "D_best": 0.013953076804335612,
+     "D_null_mean": 0.0022216954196431476
+    },
+    {
+     "table": "masc_fem@Bonatti",
+     "type": "cross",
+     "p": 0.22555488902219556,
+     "best_convention": [
+      "out",
+      "cw",
+      "written",
+      "swap"
+     ],
+     "z_best": 2.4002595484454576,
+     "D_best": 0.0033713305911537038,
+     "D_null_mean": -6.127803196104803e-06
+    }
+   ],
+   "best_test": [
+    "masc_fem@Bonatti",
+    "cross"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "masc_fem@Lilly": {
+   "p_omnibus": 0.4443111377724455,
+   "tests": [
+    {
+     "table": "masc_fem@Lilly",
+     "type": "within",
+     "p": 0.4957008598280344,
+     "best_convention": [
+      "in",
+      "cw",
+      "noon",
+      "swap"
+     ],
+     "z_best": 1.5865444813034504,
+     "D_best": 0.013016266681683576,
+     "D_null_mean": 0.003335120618538875
+    },
+    {
+     "table": "masc_fem@Lilly",
+     "type": "cross",
+     "p": 0.2591481703659268,
+     "best_convention": [
+      "out",
+      "cw",
+      "written",
+      "swap"
+     ],
+     "z_best": 2.2356451313820207,
+     "D_best": 0.0033155616471208923,
+     "D_null_mean": -0.00011838799076613163
+    }
+   ],
+   "best_test": [
+    "masc_fem@Lilly",
+    "cross"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "masc_fem@alBiruni": {
+   "p_omnibus": 0.6124775044991002,
+   "tests": [
+    {
+     "table": "masc_fem@alBiruni",
+     "type": "within",
+     "p": 0.5102979404119176,
+     "best_convention": [
+      "in",
+      "cw",
+      "noon",
+      "swap"
+     ],
+     "z_best": 1.6080495194862212,
+     "D_best": 0.013343036618942612,
+     "D_null_mean": 0.0037628773891912903
+    },
+    {
+     "table": "masc_fem@alBiruni",
+     "type": "cross",
+     "p": 0.40411917616476706,
+     "best_convention": [
+      "out",
+      "cw",
+      "written",
+      "swap"
+     ],
+     "z_best": 1.8501549648849542,
+     "D_best": 0.004149891297622449,
+     "D_null_mean": -0.0009983482633350994
+    }
+   ],
+   "best_test": [
+    "masc_fem@alBiruni",
+    "cross"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "light_dark@Bonatti": {
+   "p_omnibus": 0.09978004399120176,
+   "tests": [
+    {
+     "table": "light_dark@Bonatti",
+     "type": "within",
+     "p": 0.05298940211957608,
+     "best_convention": [
+      "in",
+      "ccw",
+      "noon",
+      "ms"
+     ],
+     "z_best": 2.6956258253372196,
+     "D_best": 0.020677640931208992,
+     "D_null_mean": -0.00025348898939122055
+    },
+    {
+     "table": "light_dark@Bonatti",
+     "type": "cross",
+     "p": 0.6520695860827834,
+     "best_convention": [
+      "out",
+      "ccw",
+      "noon",
+      "swap"
+     ],
+     "z_best": 1.3593623879066365,
+     "D_best": 0.007924604518101829,
+     "D_null_mean": 0.00017456215429084013
+    }
+   ],
+   "best_test": [
+    "light_dark@Bonatti",
+    "within"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "light_dark@Lilly": {
+   "p_omnibus": 0.3349330133973205,
+   "tests": [
+    {
+     "table": "light_dark@Lilly",
+     "type": "within",
+     "p": 0.1993601279744051,
+     "best_convention": [
+      "out",
+      "ccw",
+      "written",
+      "ms"
+     ],
+     "z_best": 2.1051709836748835,
+     "D_best": 0.02357184240814752,
+     "D_null_mean": 0.0057111714231538775
+    },
+    {
+     "table": "light_dark@Lilly",
+     "type": "cross",
+     "p": 0.22095580883823235,
+     "best_convention": [
+      "out",
+      "cw",
+      "written",
+      "swap"
+     ],
+     "z_best": 2.1079810072543346,
+     "D_best": 0.009183850870294287,
+     "D_null_mean": -0.0011506767686781433
+    }
+   ],
+   "best_test": [
+    "light_dark@Lilly",
+    "within"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "faces@Lilly": {
+   "p_omnibus": 0.7964407118576284,
+   "tests": [
+    {
+     "table": "faces@Lilly",
+     "type": "cross",
+     "p": 0.7964407118576284,
+     "best_convention": [
+      "out",
+      "ccw",
+      "written",
+      "swap"
+     ],
+     "z_best": 1.0075097263654234,
+     "D_best": 0.002544533300085379,
+     "D_null_mean": -0.0004356184908950905
+    }
+   ],
+   "best_test": [
+    "faces@Lilly",
+    "cross"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "pitted@Alcabitius": {
+   "p_omnibus": 0.5030993801239753,
+   "tests": [
+    {
+     "table": "pitted@Alcabitius",
+     "type": "within",
+     "p": 0.352129574085183,
+     "best_convention": [
+      "in",
+      "cw",
+      "written",
+      "ms"
+     ],
+     "z_best": 1.8390619183263524,
+     "D_best": 0.032234070477538936,
+     "D_null_mean": 0.005911955343401628
+    },
+    {
+     "table": "pitted@Alcabitius",
+     "type": "cross",
+     "p": 0.3857228554289142,
+     "best_convention": [
+      "in",
+      "cw",
+      "written",
+      "ms"
+     ],
+     "z_best": 1.7882833345476308,
+     "D_best": 0.019785252919008917,
+     "D_null_mean": 0.002256084484042857
+    }
+   ],
+   "best_test": [
+    "pitted@Alcabitius",
+    "within"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "azemena@Alcabitius": {
+   "p_omnibus": 0.7236552689462108,
+   "tests": [
+    {
+     "table": "azemena@Alcabitius",
+     "type": "within",
+     "p": 0.5608878224355129,
+     "best_convention": [
+      "in",
+      "ccw",
+      "written",
+      "ms"
+     ],
+     "z_best": 1.477090363019987,
+     "D_best": 0.024442992073722063,
+     "D_null_mean": 0.0018047543625040496
+    },
+    {
+     "table": "azemena@Alcabitius",
+     "type": "cross",
+     "p": 0.6978604279144172,
+     "best_convention": [
+      "in",
+      "ccw",
+      "written",
+      "ms"
+     ],
+     "z_best": 1.277028276119228,
+     "D_best": 0.01510525733971239,
+     "D_null_mean": 0.00036631350121655795
+    }
+   ],
+   "best_test": [
+    "azemena@Alcabitius",
+    "within"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "fortune@Alcabitius": {
+   "p_omnibus": 0.5906818636272746,
+   "tests": [
+    {
+     "table": "fortune@Alcabitius",
+     "type": "within",
+     "p": 0.4311137772445511,
+     "best_convention": [
+      "out",
+      "ccw",
+      "written",
+      "swap"
+     ],
+     "z_best": 1.6897631363955912,
+     "D_best": 0.015678467180624076,
+     "D_null_mean": -0.008911331420310831
+    },
+    {
+     "table": "fortune@Alcabitius",
+     "type": "cross",
+     "p": 0.8472305538892222,
+     "best_convention": [
+      "in",
+      "cw",
+      "noon",
+      "swap"
+     ],
+     "z_best": 0.9890074149129978,
+     "D_best": 0.012935629729157296,
+     "D_null_mean": 0.0012755338600086608
+    }
+   ],
+   "best_test": [
+    "fortune@Alcabitius",
+    "within"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  },
+  "N2": {
+   "p_omnibus": 0.7314537092581483,
+   "tests": [
+    {
+     "table": "masc_fem",
+     "type": "within",
+     "p": 0.6162767446510697,
+     "best_convention": [
+      "in",
+      "cw",
+      "noon",
+      "swap"
+     ],
+     "z_best": 1.385409554332992,
+     "D_best": 0.01109142725504033,
+     "D_null_mean": 0.0023584253258328077
+    },
+    {
+     "table": "masc_fem",
+     "type": "cross",
+     "p": 0.8914217156568687,
+     "best_convention": [
+      "out",
+      "cw",
+      "written",
+      "swap"
+     ],
+     "z_best": 0.8357194851288828,
+     "D_best": 0.0011438772914489207,
+     "D_null_mean": -0.0002530151976439801
+    },
+    {
+     "table": "light_dark",
+     "type": "within",
+     "p": 0.15816836632673464,
+     "best_convention": [
+      "in",
+      "ccw",
+      "noon",
+      "swap"
+     ],
+     "z_best": 2.1735995404902417,
+     "D_best": 0.019158387728072893,
+     "D_null_mean": 0.0007559158821005214
+    },
+    {
+     "table": "light_dark",
+     "type": "cross",
+     "p": 0.20835832833433313,
+     "best_convention": [
+      "out",
+      "cw",
+      "written",
+      "swap"
+     ],
+     "z_best": 2.1784281224420985,
+     "D_best": 0.0120917323159848,
+     "D_null_mean": -0.0015879221826965674
+    },
+    {
+     "table": "terms",
+     "type": "within",
+     "p": 0.3739252149570086,
+     "best_convention": [
+      "in",
+      "cw",
+      "written",
+      "ms"
+     ],
+     "z_best": 1.7820285412972137,
+     "D_best": 0.0111766253912805,
+     "D_null_mean": 0.00173449962957125
+    },
+    {
+     "table": "terms",
+     "type": "cross",
+     "p": 0.55248950209958,
+     "best_convention": [
+      "out",
+      "cw",
+      "written",
+      "ms"
+     ],
+     "z_best": 1.5191057856200114,
+     "D_best": 0.0054753264768129355,
+     "D_null_mean": 0.0015785779278506549
+    },
+    {
+     "table": "faces",
+     "type": "cross",
+     "p": 0.7606478704259149,
+     "best_convention": [
+      "out",
+      "ccw",
+      "written",
+      "swap"
+     ],
+     "z_best": 1.111718235475469,
+     "D_best": 0.0027884246065352867,
+     "D_null_mean": -0.0005975682320678304
+    },
+    {
+     "table": "monomoiria",
+     "type": "cross",
+     "p": 0.8166366726654669,
+     "best_convention": [
+      "in",
+      "ccw",
+      "noon",
+      "ms"
+     ],
+     "z_best": 1.1319539115890767,
+     "D_best": 0.00275838128724174,
+     "D_null_mean": 0.00031122678346222446
+    }
+   ],
+   "best_test": [
+    "light_dark",
+    "within"
+   ],
+   "guard": {},
+   "guard_best_test": {},
+   "verdict": "descriptive (no guard)"
+  }
+ },
+ "seed": 7852,
+ "nperm": 5000,
+ "reproduced_from_log": true
+}

@@ -1,0 +1,2 @@
+confirmatory and descriptive rows reproduce run_log.txt exactly
+descriptive N2 (post-lock script): omnibus p 0.73145; 0.616 0.891 0.158 0.208 0.374 0.552 0.761 0.817
