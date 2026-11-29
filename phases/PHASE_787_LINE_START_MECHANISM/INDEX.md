@@ -32,7 +32,7 @@ confirmation pass (6 edits) and a full calibration after each. ZL confirmatory, 
 - Early break: the share is calibrated against f, the fraction of the avoidance made by early breaks, with the rest
   made by exchanging lines or replacing the first word. The upper bounds above are in those terms.
 - K: a likeness planted on a tenth of the lines is caught at least 36 times in 40. **Unlikeness is not bounded** (on
-  four lines in ten, 28 to 31 of 40), so a K at its null says little against "different first words".
+  four lines in ten, 29 and 27 of 40), so a K at its null says little against "different first words".
 - Prefixed start: caught at least 36 times in 40 when planted on a fifth of the lines; a tenth is not bounded.
 
 ## Reading
