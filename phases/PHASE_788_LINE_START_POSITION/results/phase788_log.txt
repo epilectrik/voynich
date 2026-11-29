@@ -1,0 +1,108 @@
+R  ZL_A: paragraphs 207, pairs 1064, same start 58 expected 147.1 ratio 0.394 z -9.43 p 0.00020
+T  ZL_A: same start 58 against starts permuted within section and position class (four classes, 16 cells) 150.6 +- 11.0; ratio 0.385 z -8.41 p 0.00020
+T8 ZL_A: same start 58 against starts permuted within section and position class (eight classes, 32 cells) 152.3 +- 10.7; ratio 0.381 z -8.77 p 0.00020
+S  ZL_A: interior paragraphs 87, pairs 458, same start 25 expected 60.2 ratio 0.415 (0.270 to 0.597) z -5.57 p 0.00020
+F  ZL_A: start glyph by depth in the interior, smallest p 0.1544; line 4: X 7.8 p 0.2759, line 5: X 7.3 p 0.3309, line 6: X 7.5 p 0.2999, line 7: X 4.2 p 0.1544
+H  ZL_A: same start 58; expected with one marginal 151.0, by position 146.1; deficit 93.0, of which position +4.9; share +0.052 (95% +0.045 to +0.064); resamples without a deficit 0
+   ZL_A pairs by position (observed / expected by position): line2>line3 13/27.4; line3>interior 6/21.5; line3>last 4/6.6; interior>interior 26/68.9; interior>last 9/21.7
+P  ZL_A line2: against shuffles of line order X 45.3 (null mean 6.4) p 0.00020
+      o 41/39.7 d 68/40.2 y 39/33.4 q 12/32.4 sh 6/16.2 s 17/15.3 t 3/10.8 ch 11/11.6 k 4/3.0   (observed / expected under shuffles)
+P  ZL_A line3: against shuffles of line order X 37.4 (null mean 6.3) p 0.00020
+      o 30/39.5 d 35/40.3 y 25/33.4 q 58/32.5 sh 19/16.1 s 7/15.3 t 19/10.8 ch 8/11.6 k 3/2.9   (observed / expected under shuffles)
+P  ZL_A last: against shuffles of line order X 18.1 (null mean 6.4) p 0.00240
+      o 44/39.5 d 40/40.2 y 41/33.4 q 20/32.5 sh 11/16.2 s 24/15.4 t 6/10.8 ch 16/11.5 k 0/3.0   (observed / expected under shuffles)
+G  ZL_A t_k: line 2 against interior lines after the same glyph; strata [line 2, interior] {'t': [45, 55], 'k': [41, 11]}, used 2: X 16.2 p 0.00500
+      after t: line 2 {'s': 6, 'y': 13, 'd': 14, 'o': 11, 'q': 1}
+      after t: interior {'s': 4, 'y': 16, 'd': 7, 'o': 16, 'sh': 5, 'ch': 1, 'q': 2, 't': 1, 'k': 1, 'l': 1, 'p': 1}
+      after k: line 2 {'y': 7, 'd': 21, 'o': 6, 'sh': 1, 'ch': 3, 'q': 2, 'k': 1}
+      after k: interior {'s': 2, 'y': 3, 'd': 2, 'o': 4}
+G  ZL_A all_gallows: line 2 against interior lines after the same glyph; strata [line 2, interior] {'p': [64, 0], 't': [45, 55], 'k': [41, 11], 'f': [16, 2]}, used 2: X 16.2 p 0.00600
+      after p: line 2 {'s': 2, 'y': 12, 'd': 20, 'o': 12, 'sh': 3, 'ch': 4, 'q': 7, 't': 2, 'k': 2}
+      after p: interior {}
+      after t: line 2 {'s': 6, 'y': 13, 'd': 14, 'o': 11, 'q': 1}
+      after t: interior {'s': 4, 'y': 16, 'd': 7, 'o': 16, 'sh': 5, 'ch': 1, 'q': 2, 't': 1, 'k': 1, 'l': 1, 'p': 1}
+      after k: line 2 {'y': 7, 'd': 21, 'o': 6, 'sh': 1, 'ch': 3, 'q': 2, 'k': 1}
+      after k: interior {'s': 2, 'y': 3, 'd': 2, 'o': 4}
+      after f: line 2 {'s': 5, 'y': 1, 'd': 5, 'o': 5}
+      after f: interior {'d': 1, 'q': 1}
+R  ZL_B: paragraphs 286, pairs 1382, same start 139 expected 214.0 ratio 0.649 z -6.96 p 0.00020
+T  ZL_B: same start 139 against starts permuted within section and position class (four classes, 20 cells) 208.1 +- 12.5; ratio 0.668 z -5.53 p 0.00020
+T8 ZL_B: same start 139 against starts permuted within section and position class (eight classes, 39 cells) 212.0 +- 12.7; ratio 0.656 z -5.75 p 0.00020
+S  ZL_B: interior paragraphs 90, pairs 568, same start 55 expected 92.4 ratio 0.595 (0.465 to 0.732) z -4.98 p 0.00020
+F  ZL_B: start glyph by depth in the interior, smallest p 0.2448; line 4: X 5.6 p 0.3081, line 5: X 2.7 p 0.7451, line 6: X 2.4 p 0.8154, line 7: X 3.7 p 0.2448
+H  ZL_B: same start 139; expected with one marginal 185.6, by position 186.9; deficit 46.6, of which position -1.4; share -0.029 (95% -0.062 to -0.009); resamples without a deficit 0
+   ZL_B pairs by position (observed / expected by position): line2>line3 29/38.0; line3>interior 23/26.6; line3>last 8/11.0; interior>interior 63/86.8; interior>last 16/24.6
+P  ZL_B line2: against shuffles of line order X 40.5 (null mean 7.7) p 0.00020
+      d 64/53.4 y 59/56.4 q 25/36.7 s 32/42.2 o 66/36.8 t 15/21.3 sh 4/11.6 l 6/8.5 ch 7/8.0   (observed / expected under shuffles)
+P  ZL_B line3: against shuffles of line order X 17.8 (null mean 7.7) p 0.01160
+      d 55/53.5 y 46/56.2 q 53/36.8 s 36/42.3 o 24/36.5 t 25/21.4 sh 17/11.6 l 9/8.4 ch 8/8.1   (observed / expected under shuffles)
+P  ZL_B last: against shuffles of line order X 18.2 (null mean 7.7) p 0.01060
+      d 45/53.3 y 62/56.2 q 23/36.7 s 51/42.2 o 33/36.9 t 19/21.3 sh 13/11.7 l 13/8.5 ch 9/8.0   (observed / expected under shuffles)
+G  ZL_B t_k: line 2 against interior lines after the same glyph; strata [line 2, interior] {'t': [62, 56], 'k': [22, 1]}, used 1: X 20.1 p 0.00180
+      after t: line 2 {'d': 14, 'o': 16, 'q': 9, 's': 4, 'r': 1, 't': 2, 'sh': 1, 'y': 14, 'k': 1}
+      after t: interior {'d': 12, 'o': 3, 'q': 5, 's': 11, 'r': 1, 't': 7, 'sh': 1, 'p': 5, 'y': 9, 'l': 1, 'a': 1}
+      after k: line 2 {'d': 5, 'o': 8, 't': 3, 'sh': 1, 'y': 4, 'l': 1}
+      after k: interior {'q': 1}
+G  ZL_B all_gallows: line 2 against interior lines after the same glyph; strata [line 2, interior] {'p': [149, 22], 't': [62, 56], 'k': [22, 1]}, used 2: X 28.8 p 0.00120
+      after p: line 2 {'d': 38, 'o': 29, 'q': 10, 's': 20, 't': 7, 'sh': 1, 'p': 2, 'y': 34, 'l': 3, 'ch': 3, 'cth': 2}
+      after p: interior {'d': 4, 'q': 4, 's': 6, 't': 1, 'p': 2, 'y': 5}
+      after t: line 2 {'d': 14, 'o': 16, 'q': 9, 's': 4, 'r': 1, 't': 2, 'sh': 1, 'y': 14, 'k': 1}
+      after t: interior {'d': 12, 'o': 3, 'q': 5, 's': 11, 'r': 1, 't': 7, 'sh': 1, 'p': 5, 'y': 9, 'l': 1, 'a': 1}
+      after k: line 2 {'d': 5, 'o': 8, 't': 3, 'sh': 1, 'y': 4, 'l': 1}
+      after k: interior {'q': 1}
+R  H_A: paragraphs 206, pairs 1027, same start 52 expected 138.6 ratio 0.375 z -9.40 p 0.00020
+T  H_A: same start 52 against starts permuted within section and position class (four classes, 12 cells) 142.5 +- 10.8; ratio 0.365 z -8.41 p 0.00020
+T8 H_A: same start 52 against starts permuted within section and position class (eight classes, 24 cells) 145.5 +- 10.6; ratio 0.357 z -8.85 p 0.00020
+S  H_A: interior paragraphs 80, pairs 421, same start 22 expected 55.3 ratio 0.398 (0.233 to 0.586) z -5.66 p 0.00020
+F  H_A: start glyph by depth in the interior, smallest p 0.0316; line 4: X 6.8 p 0.2723, line 5: X 6.0 p 0.3647, line 6: X 8.2 p 0.1582, line 7: X 5.7 p 0.0316
+H  H_A: same start 52; expected with one marginal 144.2, by position 139.8; deficit 92.2, of which position +4.5; share +0.049 (95% +0.042 to +0.058); resamples without a deficit 0
+   H_A pairs by position (observed / expected by position): line2>line3 12/27.4; line3>interior 6/21.0; line3>last 2/6.7; interior>interior 22/63.6; interior>last 10/21.2
+P  H_A line2: against shuffles of line order X 46.4 (null mean 6.3) p 0.00020
+      o 42/39.9 d 68/39.7 y 37/31.3 q 12/33.4 sh 6/16.4 s 18/14.7 t 4/10.2 ch 11/11.7 k 4/3.4   (observed / expected under shuffles)
+P  H_A line3: against shuffles of line order X 36.2 (null mean 6.4) p 0.00020
+      o 30/40.1 d 36/39.6 y 23/31.1 q 58/33.4 sh 19/16.6 s 6/14.6 t 18/10.3 ch 7/11.7 k 3/3.4   (observed / expected under shuffles)
+P  H_A last: against shuffles of line order X 14.7 (null mean 6.3) p 0.01900
+      o 43/40.0 d 36/39.8 y 40/31.1 q 23/33.3 sh 14/16.4 s 21/14.7 t 5/10.3 ch 17/11.7 k 2/3.4   (observed / expected under shuffles)
+G  H_A t_k: line 2 against interior lines after the same glyph; strata [line 2, interior] {'t': [47, 48], 'k': [43, 10]}, used 2: X 15.0 p 0.00820
+      after t: line 2 {'s': 6, 'o': 12, 'd': 15, 'y': 13, 'q': 1}
+      after t: interior {'s': 4, 'o': 14, 'd': 6, 'sh': 5, 'y': 14, 'q': 2, 't': 1, 'k': 1, 'l': 1}
+      after k: line 2 {'o': 7, 'd': 22, 'sh': 1, 'y': 7, 'ch': 3, 'q': 2, 'k': 1}
+      after k: interior {'s': 2, 'o': 3, 'd': 2, 'y': 3}
+G  H_A all_gallows: line 2 against interior lines after the same glyph; strata [line 2, interior] {'p': [64, 1], 't': [47, 48], 'k': [43, 10], 'f': [17, 1]}, used 2: X 15.0 p 0.01000
+      after p: line 2 {'s': 3, 'o': 12, 'd': 18, 'sh': 3, 'y': 11, 'ch': 5, 'q': 7, 't': 2, 'k': 2, 'r': 1}
+      after p: interior {'d': 1}
+      after t: line 2 {'s': 6, 'o': 12, 'd': 15, 'y': 13, 'q': 1}
+      after t: interior {'s': 4, 'o': 14, 'd': 6, 'sh': 5, 'y': 14, 'q': 2, 't': 1, 'k': 1, 'l': 1}
+      after k: line 2 {'o': 7, 'd': 22, 'sh': 1, 'y': 7, 'ch': 3, 'q': 2, 'k': 1}
+      after k: interior {'s': 2, 'o': 3, 'd': 2, 'y': 3}
+      after f: line 2 {'s': 5, 'o': 5, 'd': 6, 'y': 1}
+      after f: interior {'q': 1}
+R  H_B: paragraphs 270, pairs 1275, same start 125 expected 195.7 ratio 0.639 z -6.70 p 0.00020
+T  H_B: same start 125 against starts permuted within section and position class (four classes, 20 cells) 193.3 +- 12.1; ratio 0.647 z -5.63 p 0.00020
+T8 H_B: same start 125 against starts permuted within section and position class (eight classes, 37 cells) 193.7 +- 12.1; ratio 0.645 z -5.69 p 0.00020
+S  H_B: interior paragraphs 84, pairs 506, same start 47 expected 83.4 ratio 0.564 (0.424 to 0.702) z -5.14 p 0.00020
+F  H_B: start glyph by depth in the interior, smallest p 0.3065; line 4: X 5.2 p 0.3511, line 5: X 3.6 p 0.5939, line 6: X 1.1 p 0.9662, line 7: X 3.4 p 0.3065
+H  H_B: same start 125; expected with one marginal 168.7, by position 169.4; deficit 43.7, of which position -0.7; share -0.015 (95% -0.040 to -0.001); resamples without a deficit 0
+   H_B pairs by position (observed / expected by position): line2>line3 29/35.6; line3>interior 18/24.4; line3>last 9/10.4; interior>interior 53/75.8; interior>last 16/23.2
+P  H_B line2: against shuffles of line order X 38.5 (null mean 7.7) p 0.00020
+      d 60/49.1 y 56/54.1 q 25/35.9 s 26/36.4 o 63/35.3 t 16/20.9 sh 5/11.0 l 6/8.3 ch 7/7.8   (observed / expected under shuffles)
+P  H_B line3: against shuffles of line order X 21.3 (null mean 7.6) p 0.00080
+      d 51/48.9 y 44/53.7 q 54/35.9 s 28/36.3 o 23/35.5 t 22/20.9 sh 16/11.1 l 9/8.5 ch 8/7.8   (observed / expected under shuffles)
+P  H_B last: against shuffles of line order X 18.9 (null mean 7.7) p 0.00560
+      d 40/49.0 y 61/54.0 q 25/35.9 s 49/36.4 o 27/35.3 t 19/20.9 sh 12/10.9 l 12/8.4 ch 9/7.9   (observed / expected under shuffles)
+G  H_B t_k: line 2 against interior lines after the same glyph; strata [line 2, interior] {'t': [63, 49], 'k': [21, 0]}, used 1: X 18.8 p 0.00360
+      after t: line 2 {'d': 14, 'o': 17, 'q': 9, 't': 2, 'sh': 1, 'y': 16, 's': 3, 'k': 1}
+      after t: interior {'d': 9, 'o': 4, 'q': 6, 'r': 1, 't': 5, 'sh': 1, 'y': 8, 's': 10, 'l': 1, 'p': 4}
+      after k: line 2 {'d': 5, 'o': 7, 't': 3, 'sh': 1, 'y': 4, 'l': 1}
+      after k: interior {}
+G  H_B all_gallows: line 2 against interior lines after the same glyph; strata [line 2, interior] {'p': [145, 21], 't': [63, 49], 'k': [21, 0], 'f': [9, 1]}, used 2: X 32.4 p 0.00060
+      after p: line 2 {'d': 37, 'o': 30, 'q': 9, 'r': 1, 't': 8, 'sh': 2, 'y': 30, 's': 20, 'l': 3, 'p': 2, 'ch': 3}
+      after p: interior {'d': 2, 'q': 5, 't': 1, 'y': 4, 's': 7, 'p': 2}
+      after t: line 2 {'d': 14, 'o': 17, 'q': 9, 't': 2, 'sh': 1, 'y': 16, 's': 3, 'k': 1}
+      after t: interior {'d': 9, 'o': 4, 'q': 6, 'r': 1, 't': 5, 'sh': 1, 'y': 8, 's': 10, 'l': 1, 'p': 4}
+      after k: line 2 {'d': 5, 'o': 7, 't': 3, 'sh': 1, 'y': 4, 'l': 1}
+      after k: interior {}
+      after f: line 2 {'d': 2, 'o': 2, 'y': 2, 's': 1, 'l': 2}
+      after f: interior {'d': 1}
+VERDICTS {"T_A": "AVOIDANCE SURVIVES WITH LINE POSITION HELD FIXED (ratio 0.39, z -8.4; eight classes: ratio 0.38, p 0.0002) (not blind)", "S_A": "AVOIDANCE PRESENT IN THE INTERIOR (ratio 0.42, about 90% interval 0.27 to 0.60) (not blind)", "SHARE_A": "POSITION EXPLAINS LITTLE OF THE DEFICIT AGAINST ONE MARGINAL (share +0.05, 95% +0.04 to +0.06) (not blind)", "P_A": "LINE 2 HAS ITS OWN START DISTRIBUTION, AND NOT ONLY BECAUSE IT FOLLOWS A t OR k LINE (lines 2 after t or k heads) (p 0.0002; after t or k, p 0.0050) (not blind)", "T_B": "AVOIDANCE SURVIVES WITH LINE POSITION HELD FIXED (ratio 0.67, z -5.5; eight classes: ratio 0.66, p 0.0002) (not blind)", "S_B": "AVOIDANCE PRESENT IN THE INTERIOR (ratio 0.60, about 90% interval 0.46 to 0.73) (not blind)", "SHARE_B": "POSITION EXPLAINS LITTLE OF THE DEFICIT AGAINST ONE MARGINAL (share -0.03, 95% -0.06 to -0.01) (not blind)", "P_B": "LINE 2 HAS ITS OWN START DISTRIBUTION, AND NOT ONLY BECAUSE IT FOLLOWS A t OR k LINE (lines 2 after t or k heads) (p 0.0002; after t or k, p 0.0018) (not blind)"}
+done in 36 s
