@@ -1,0 +1,16 @@
+{
+ "data/transcriptions/reference/ZL_official.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "data/transcriptions/interlinear_full_words.txt": "13c9441d8cd1f6883b3b8f47aa88df84d8c5a6ef30606734e5665e98a2671915",
+ "sources/brunschwig_1500/brunschwig_1500_corrected.txt": "cc397dc4d6a4d2871f7242597cd0b8af9f498dc0ff3e1993cb5489d47669a410",
+ "sources/aberdeen_bestiary/aberdeen_pages.json": "27400dbd9c3059ed0a70011718461cec8700b5aa9d1c803996f10dcbf42215a4",
+ "external/phase782_seraphinianus/CS_OCR_TRANSLITERATION.txt": "a0df6dc711b5ead2bc44c06b1ae850de65443a55248f2dbdfe08bbc6e452c5a6",
+ "phases/PHASE_779_MINIMAL_DEVICE/results/fidelity779.json": "eb4397bdc3b4eb826eb830df3cf66b2f00beda941878f130b86c9a1d7b64c5fb",
+ "phases/PHASE_778_GRILLE_RIVAL_PANEL/results/fit778.json": "30a33a7a16bb0c41894df2f0799df10865a96ffa4cf2b0a28930bd62275492bb",
+ "phases/PHASE_778_GRILLE_RIVAL_PANEL/results/variant_bands778.json": "41821b3dff861dea2ce325facefe4fdc5fb4737e7369b330d308d3f6f351944f",
+ "phases/SELF_CITATION_HEAD_TO_HEAD/results/p1_generator_fit.json": "e52858994da88349159bfb895f88dff1744d27f425f6cfcbdfcd7f832a91facd",
+ "external/naibbe-cipher/naibbe.py": "9018ee5369e6367ed70dab9876f78b95facbb04ab1917109ceea6bf45c8d1b4d",
+ "external/naibbe-cipher/references/naibbe_tables.csv": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+ "sources/codicillus/codicillus_complete_latin.txt": "89c89a314740668eecd311269b242dab47440e2fb68da68dd38f1eab86d43448",
+ "phases/CLASS_COSURVIVAL_TEST/results/class_token_map.json": "dc856ccd87abe5b5836d3275ec2c42060a1562869f84aaac52fc93ff901747ad",
+ "external/gaskell-bowern/unz/gib/*.txt": "8b15397e1eccbb58e92876111852d1c693f6bb6602c3f949c77939447096a23e"
+}
