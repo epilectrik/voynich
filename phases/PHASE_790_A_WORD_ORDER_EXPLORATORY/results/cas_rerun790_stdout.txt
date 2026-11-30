@@ -1,0 +1,201 @@
+====================================================================================================
+cas_phase1_atomicity 
+ printed (corrected run):
+    -> NO SIGNIFICANT CROSS-LINE DEPENDENCY (lines appear independent)
+    -> NO SIGNIFICANT CROSS-FOLIO DEPENDENCY
+    -> NO CLEAR POSITIONAL STRUCTURE
+    [+] Low cross-line MI -> supports LINE_ATOMIC
+    [+] Low adjacent folio overlap -> supports LINE_ATOMIC
+    Scores: LINE_ATOMIC=2, FOLIO_ATOMIC=0, CROSS_ENTRY=0
+    VERDICT: AMBIGUOUS
+ [line]
+    committed: {"total_lines": 9016, "multi_token_lines": 1318, "mean_length": 1.2660825199645076, "median_length": 1.0, "single_token_pct": 0.8538154392191659}
+    corrected: {"total_lines": 1579, "multi_token_lines": 1556, "mean_length": 7.229259024699177, "median_length": 7.0, "single_token_pct": 0.014566181127295756}
+ [cross_line]
+    committed: {"adjacent_mi_mean": 0.0, "non_adjacent_mi_mean": 0.0, "adjacent_count": 467, "non_adjacent_count": 431}
+    corrected: {"adjacent_mi_mean": 0.03432780209907158, "non_adjacent_mi_mean": 0.029984403874441883, "adjacent_count": 1430, "non_adjacent_count": 1315}
+ [cross_folio]
+    committed: {"adjacent_overlap_mean": 0.0008673026886383347, "distant_overlap_mean": 0.0005788712011577424, "adjacent_count": 3459, "distant_count": 3455}
+    corrected: {"adjacent_overlap_mean": 0.09119949643139147, "distant_overlap_mean": 0.0786348688065379, "adjacent_count": 113, "distant_count": 109}
+ [internal]
+    committed: {"first_vocab_size": 119, "middle_vocab_size": 119, "last_vocab_size": 119, "first_only_pct": 0.0, "last_only_pct": 0.0, "first_concentration": 0.37103174603174605, "middle_concentration": 0.49953746530989823, "last_concentration": 0.37103174603174605}
+    corrected: {"first_vocab_size": 885, "middle_vocab_size": 2426, "last_vocab_size": 840, "first_only_pct": 0.5683615819209039, "last_only_pct": 0.5511904761904762, "first_concentration": 0.08678500986193294, "middle_concentration": 0.12427536231884058, "last_concentration": 0.15187376725838264}
+ [verdict]
+    committed: "LINE_ATOMIC"
+    corrected: "AMBIGUOUS"
+ [interpretation]
+    committed: "Currier A entries are line-bounded. Each line is an atomic unit (record)."
+    corrected: "Atomicity level unclear. May be mixed."
+====================================================================================================
+cas_phase2_fields 
+ printed (corrected run):
+    -> First and middle positions have SIMILAR entropy
+    Chi2 = 122.07, df = 28, p = 0.000000
+    -> STRONG PREFIX-POSITION BINDING (positions are NOT independent)
+    Chi2 = 60.73, df = 30, p = 0.000750
+    -> STRONG SUFFIX-POSITION BINDING (positions are NOT independent)
+    -> STRONG FIELD DIFFERENTIATION (positions have distinct distributions)
+    [-] First position has similar entropy to middle -> POSITION_FREE
+    [+] Strong first-preferring prefix (ys=0.83) -> FIELD_STRUCTURED
+    [+] Strong last-preferring suffix (dom=0.64) -> FIELD_STRUCTURED
+    [+] High JS divergence between positions (0.430) -> FIELD_STRUCTURED
+    Scores: FIELD_STRUCTURED=3, POSITION_FREE=1
+    VERDICT: FIELD_STRUCTURED
+ [entropy]
+    committed: {"entropies": {"first": 6.966335841990232, "second": 5.634554968383308, "middle": 3.890231596382307, "penultimate": 5.634554968383308, "last": 6.966335841990232}, "concentrations": {"first": 0.22154779969650987, "second": 0.37103174603174605, "middle": 0.6029411764705882, "penultimate": 0.37103174603174605, "last": 0.22154779969650987}}
+    corrected: {"entropies": {"first": 9.178042437136622, "second": 8.513255496889812, "middle": 8.460096677844259, "penultimate": 8.601767468920176, "last": 8.800368756919854}, "concentrations": {"first": 0.08611825192802057, "second": 0.14398422090729784, "middle": 0.13380281690140844, "penultimate": 0.14266929651545035, "last": 0.15038560411311053}}
+ [prefix]
+    committed: {"first_preferring": [["ke", 0.5, 6, 12], ["kc", 0.5, 8, 16], ["yk", 0.475, 19, 40], ["yt", 0.4666666666666667, 7, 15], ["to", 0.46153846153846156, 6, 13], ["so", 0.45454545454545453, 5, 11], ["sa", 0.4523809523809524, 19, 42], ["al", 0.42857142857142855, 6, 14], ["ot", 0.4148936170212766, 39, 94], ["dc", 0.4117647058823529, 7, 17]], "last_preferring": [["ke", 0.5, 6, 12], ["kc", 0.5, 8, 16], ["yk", 0.475, 19, 40], ["yt", 0.4666666666666667, 7, 15], ["to", 0.46153846153846156, 6, 13], ["so", 0.45454545454545453, 5, 11], ["sa", 0.4523809523809524, 19, 42], ["al", 0.42857142857142855, 6, 14], ["ot", 0.4148936170212766, 39, 94], ["dc", 0.4117647058823529, 7, 17]]}
+    corrected: {"first_preferring": [["ys", 0.8260869565217391, 19, 23], ["yo", 0.7857142857142857, 11, 14], ["ps", 0.75, 9, 12], ["yc", 0.7326732673267327, 74, 101], ["po", 0.6578947368421053, 25, 38], ["py", 0.6, 6, 10], ["to", 0.5851063829787234, 55, 94], ["oy", 0.5833333333333334, 7, 12], ["pc", 0.5454545454545454, 30, 55], ["ts", 0.5161290322580645, 16, 31]], "last_preferring": [["am", 0.6666666666666666, 12, 18], ["om", 0.5, 5, 10], ["ra", 0.46153846153846156, 6, 13], ["sy", 0.40625, 13, 32], ["dy", 0.35526315789473684, 54, 152], ["yd", 0.3142857142857143, 11, 35], ["et", 0.3076923076923077, 4, 13], ["rc", 0.3076923076923077, 4, 13], ["ka", 0.2894736842105263, 11, 38], ["sa", 0.27692307692307694, 36, 130]]}
+ [suffix]
+    committed: {"first_preferring": [["ldy", 0.5, 7, 14], ["khy", 0.5, 8, 16], ["oky", 0.4883720930232558, 21, 43], ["tor", 0.4666666666666667, 7, 15], ["hom", 0.46153846153846156, 6, 13], ["tol", 0.45454545454545453, 15, 33], ["heo", 0.45454545454545453, 10, 22], ["har", 0.4482758620689655, 13, 29], ["kor", 0.42857142857142855, 6, 14], ["eor", 0.4266666666666667, 32, 75]], "last_preferring": [["ldy", 0.5, 7, 14], ["khy", 0.5, 8, 16], ["oky", 0.4883720930232558, 21, 43], ["tor", 0.4666666666666667, 7, 15], ["hom", 0.46153846153846156, 6, 13], ["tol", 0.45454545454545453, 15, 33], ["heo", 0.45454545454545453, 10, 22], ["har", 0.4482758620689655, 13, 29], ["kor", 0.42857142857142855, 6, 14], ["eor", 0.4266666666666667, 32, 75]]}
+    corrected: {"first_preferring": [["oar", 0.4, 8, 20], ["sor", 0.391304347826087, 9, 23], ["tor", 0.38461538461538464, 25, 65], ["sho", 0.34, 51, 150], ["rar", 0.3125, 5, 16], ["een", 0.2727272727272727, 3, 11], ["sar", 0.2692307692307692, 7, 26], ["tol", 0.26126126126126126, 29, 111], ["lor", 0.25925925925925924, 7, 27], ["cho", 0.25, 32, 128]], "last_preferring": [["dom", 0.6428571428571429, 9, 14], ["tam", 0.55, 11, 20], ["dan", 0.5185185185185185, 14, 27], ["kom", 0.5, 5, 10], ["rdy", 0.5, 5, 10], ["dam", 0.4931506849315068, 36, 73], ["sal", 0.47619047619047616, 10, 21], ["ram", 0.45454545454545453, 5, 11], ["ary", 0.4473684210526316, 17, 38], ["kam", 0.42857142857142855, 9, 21]]}
+ [exclusion]
+    committed: {"exclusion_pairs": [["ch", "qo", 0, 159.71073646850044, 0.0], ["ch", "da", 0, 89.79370008873113, 0.0], ["ch", "sh", 0, 135.6495119787045, 0.0], ["ch", "ok", 0, 85.43478260869564, 0.0], ["ch", "ot", 0, 76.01952085181898, 0.0], ["ch", "ct", 0, 60.327417923691215, 0.0], ["ch", "ol", 0, 39.40461401952086, 0.0], ["ch", "yk", 0, 36.440550133096714, 0.0], ["ch", "do", 0, 30.68677905944987, 0.0], ["qo", "da", 0, 52.32253771073647, 0.0], ["qo", "sh", 0, 79.04259094942326, 0.0], ["qo", "ok", 0, 49.78260869565218, 0.0], ["qo", "ot", 0, 44.296362023070095, 0.0], ["qo", "ct", 0, 35.152617568766644, 0.0], ["qo", "ol", 0, 22.960958296362026, 0.0], ["qo", "yk", 0, 21.233806566104704, 0.0], ["qo", "do", 0, 17.881100266193435, 0.0], ["da", "sh", 0, 44.43988464951198, 0.0], ["da", "ok", 0, 27.989130434782606, 0.0], ["da", "ot", 0, 24.90461401952085, 0.0], ["da", "ct", 0, 19.763753327417923, 0.0], ["da", " ...
+    corrected: {"exclusion_pairs": [], "association_pairs": []}
+ [fields]
+    committed: {"entropy_pos1": 3.37549491775538, "entropy_pos2": 3.37549491775538, "entropy_pos3": 3.37549491775538, "js_12": 0.0, "js_13": 0.0, "js_23": 0.0, "mean_js": 0.0}
+    corrected: {"entropy_pos1": 4.2854198695891395, "entropy_pos2": 3.2872423080901214, "entropy_pos3": 3.982886082295471, "js_12": 0.5011449865838304, "js_13": 0.4482854836645652, "js_23": 0.3414915031214178, "mean_js": 0.43030732445660447}
+ [verdict]
+    committed: "POSITION_FREE"
+    corrected: "FIELD_STRUCTURED"
+ [interpretation]
+    committed: "Currier A does not show clear positional constraints. Tokens appear freely across positions."
+    corrected: "Currier A shows positional constraints. Entries have distinct field slots."
+====================================================================================================
+cas_phase3_markers 
+ printed (corrected run):
+    -> WEAK partition (significant overlap or gaps)
+    -> FLAT structure (markers are peers)
+    VERDICT: UNSTRUCTURED
+ [exclusion]
+    committed: {"freq_prefixes": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk", "yt", "do", "ck", "dc", "so", "kc", "tc", "ko", "sa", "or", "yc", "dy", "ke", "cp", "to", "od", "op", "ai", "oc", "ds", "pc"], "dominant_cluster": [["ch", 29, 1572], ["qo", 29, 916], ["sh", 27, 778], ["da", 21, 515], ["ok", 20, 490], ["ot", 18, 436], ["ct", 13, 346], ["ol", 8, 226], ["yk", 8, 209], ["yt", 7, 191], ["do", 7, 176], ["ck", 7, 145], ["dc", 7, 142], ["so", 7, 140], ["kc", 6, 125], ["tc", 6, 111], ["ko", 6, 109], ["sa", 6, 108], ["or", 6, 106], ["yc", 5, 99], ["dy", 5, 98]], "marker_candidates": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk", "yt"]}
+    corrected: {"freq_prefixes": ["ch", "da", "qo", "sh", "ok", "ot", "ct", "ol", "yk", "do", "yt", "ck", "dc", "so", "dy", "or", "kc", "sa", "tc", "ko", "ai", "yc", "to", "ke", "od", "cp", "op", "oc", "ds", "ar", "pc"], "dominant_cluster": [], "marker_candidates": []}
+ [partition]
+    committed: {"total_entries": 9016, "unclassified": 3337, "multi_classified": 0, "entry_markers": {"yk": 209, "sh": 778, "ct": 346, "ch": 1572, "da": 515, "ot": 436, "ok": 490, "ol": 226, "yt": 191, "qo": 916}, "classified_pct": 0.6298802129547472, "clean_pct": 0.6298802129547472}
+    corrected: {"total_entries": 1579, "unclassified": 1579, "multi_classified": 0, "entry_markers": {}, "classified_pct": 0.0, "clean_pct": 0.0}
+ [hierarchy]
+    committed: {"marker_vocab_sizes": {"yk": 86, "sh": 233, "ct": 91, "ch": 492, "da": 118, "ot": 150, "ok": 154, "ol": 108, "yt": 82, "qo": 329}, "subsumption": [], "is_hierarchical": 0}
+    corrected: {"marker_vocab_sizes": {}, "subsumption": [], "is_hierarchical": false}
+ [section]
+    committed: {"section_markers": {"T": {"yk": 17, "sh": 76, "ct": 13, "ch": 101, "da": 38, "ot": 38, "ok": 44, "ol": 29, "yt": 18, "qo": 62}, "H": {"ch": 1156, "ol": 117, "yt": 155, "ok": 285, "sh": 554, "ct": 295, "da": 371, "ot": 305, "qo": 628, "yk": 140}, "P": {"ot": 93, "ol": 80, "ct": 38, "qo": 226, "sh": 148, "da": 106, "ch": 315, "ok": 161, "yk": 52, "yt": 18}}, "section_totals": {"T": 695, "H": 6348, "P": 1973}}
+    corrected: {"section_markers": {}, "section_totals": {"T": 108, "H": 1224, "P": 247}}
+ [verdict]
+    committed: "WEAK_TAGGING"
+    corrected: "UNSTRUCTURED"
+ [interpretation]
+    committed: "Currier A shows weak categorical tagging with significant overlap."
+    corrected: "Currier A does not show clear marker structure."
+====================================================================================================
+cas_phase4_sections 
+ printed (corrected run):
+    -> LOCAL (section-specific vocabulary)
+    -> LOCAL (section-specific vocabulary)
+    -> LOCAL (section-specific vocabulary)
+    -> LOCAL (section-specific vocabulary)
+    -> LOCAL (section-specific vocabulary)
+    -> LOCAL (section-specific vocabulary)
+    -> GLOBAL_TAXONOMY
+    3. Marker distribution varies by section (Chi2 p < 0.0001)
+    VERDICT: GLOBAL_SCHEMA_LOCAL_EMPHASIS
+ [activation]
+    committed: {"section_markers": {"T": {"yk": 23, "sh": 91, "ct": 17, "ch": 136, "da": 78, "ot": 52, "ok": 68, "ol": 33, "yt": 21, "qo": 100}, "H": {"ch": 1555, "ol": 140, "yt": 160, "ok": 315, "sh": 726, "ct": 386, "da": 758, "ot": 341, "qo": 709, "yk": 150}, "P": {"ot": 98, "ol": 113, "ct": 46, "qo": 282, "sh": 187, "da": 231, "ch": 449, "ok": 232, "yk": 57, "yt": 18}}, "section_totals": {"T": 695, "H": 6348, "P": 1973}, "section_profiles": {"H": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk", "yt"], "P": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk"], "T": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk", "yt"]}}
+    corrected: {"section_markers": {"T": {"yk": 23, "sh": 91, "ct": 17, "ch": 136, "da": 78, "ot": 52, "ok": 68, "ol": 33, "yt": 21, "qo": 100}, "H": {"ch": 1555, "ol": 140, "yt": 160, "ok": 315, "sh": 726, "ct": 386, "da": 758, "ot": 341, "qo": 709, "yk": 150}, "P": {"ot": 98, "ct": 46, "qo": 282, "sh": 187, "da": 231, "ch": 449, "ok": 232, "ol": 113, "yk": 57, "yt": 18}}, "section_totals": {"T": 108, "H": 1224, "P": 247}, "section_profiles": {"H": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk", "yt"], "P": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk", "yt"], "T": ["ch", "qo", "sh", "da", "ok", "ot", "ct", "ol", "yk", "yt"]}}
+ [dominance]
+    committed: {"H": {"top_marker": "ch", "top_pct": 18.210459987397606, "second_marker": "qo", "second_pct": 9.892879647132956, "ratio": 1.8407643312101911}, "P": {"top_marker": "ch", "top_pct": 15.965534718702484, "second_marker": "qo", "second_pct": 11.454637607704004, "ratio": 1.3938053097345133}, "T": {"top_marker": "ch", "top_pct": 14.532374100719425, "second_marker": "sh", "second_pct": 10.93525179856115, "ratio": 1.3289473684210527}}
+    corrected: {"H": {"top_marker": "ch", "top_pct": 68.13725490196079, "second_marker": "da", "second_pct": 44.85294117647059, "ratio": 1.5191256830601092}, "P": {"top_marker": "ch", "top_pct": 70.44534412955466, "second_marker": "qo", "second_pct": 65.9919028340081, "ratio": 1.0674846625766872}, "T": {"top_marker": "ch", "top_pct": 66.66666666666667, "second_marker": "da", "second_pct": 56.48148148148148, "ratio": 1.180327868852459}}
+ [exclusive]
+    committed: {"section_vocab_sizes": {"T": 591, "H": 2462, "P": 1152}, "exclusive_counts": {"T": 296, "H": 1887, "P": 659}}
+    corrected: {"section_vocab_sizes": {"T": 591, "H": 2462, "P": 1152}, "exclusive_counts": {"T": 296, "H": 1887, "P": 659}}
+ [global_local]
+    committed: {"multi_section_markers": [], "single_section_markers": [], "schema_type": "DOMAIN_LOCAL"}
+    corrected: {"multi_section_markers": ["yk", "ch", "sh", "ot", "da", "ol", "ok", "yt", "qo", "ct"], "single_section_markers": [], "schema_type": "GLOBAL_TAXONOMY"}
+ [verdict]
+    committed: "DOMAIN_LOCAL_SCHEMAS"
+    corrected: "GLOBAL_SCHEMA_LOCAL_EMPHASIS"
+ [interpretation]
+    committed: "Currier A uses different schemas per section."
+    corrected: "\nCurrier A uses a GLOBAL CLASSIFICATION SCHEMA with LOCAL EMPHASIS:\n- The SAME 8+ marker categories exist across all sections\n- Each section EMPHASIZES different markers (distribution varies)\n- Markers partition entries WITHIN sections (0 co-occurrence)\n- This is ONE classification system applied differently per domain\n        "
+====================================================================================================
+cas_phase5_normalize 
+ printed (corrected run):
+    -> LOW stereotypy (diverse patterns)
+    -> WEAK key-value pattern
+    -> LOW cross-reference (unique entries)
+    VERDICT: FREE_TEXT
+ [reuse]
+    committed: {"total_tokens": 11415, "unique_tokens": 3446, "ttr": 0.30188348664038545, "hapax_pct": 0.7071967498549042, "top_10_coverage": 0.1568988173455979, "top_50_coverage": 0.3399036355672361}
+    corrected: {"total_tokens": 11415, "unique_tokens": 3446, "ttr": 0.30188348664038545, "hapax_pct": 0.7071967498549042, "top_10_coverage": 0.1568988173455979, "top_50_coverage": 0.3399036355672361}
+ [patterns]
+    committed: {"top_patterns": [["nomarker+1", 3024], ["ch+0", 1572], ["qo+0", 916], ["sh+0", 778], ["da+0", 515], ["ok+0", 490], ["ot+0", 436], ["ct+0", 346], ["ol+0", 226], ["yk+0", 209]], "pattern_concentration": 0.7547692990239574}
+    corrected: {"top_patterns": [["ch+2", 101], ["ch+1", 92], ["da+1", 91], ["da+2", 86], ["ch+3", 75], ["da+3", 73], ["da+0", 46], ["ch+4", 46], ["ch+0", 45], ["da+4", 37]], "pattern_concentration": 0.2818239392020266}
+ [kv]
+    committed: {"structures": {"marker_only": 4674, "marker_payload": 0, "no_marker": 3337, "multi_marker": 1005}, "marker_positions": {"first": 4674}, "kv_pct": 0.5184117125110914}
+    corrected: {"structures": {"marker_only": 9, "marker_payload": 66, "no_marker": 27, "multi_marker": 1477}, "marker_positions": {"first": 19, "middle": 35, "last": 21}, "kv_pct": 0.04749841671944269}
+ [reference]
+    committed: {"unique_sequences": 495, "repeated_sequences": 208, "bigram_reuse_rate": 0.5063291139240507}
+    corrected: {"unique_sequences": 1556, "repeated_sequences": 0, "bigram_reuse_rate": 0.054208114451771545}
+ [verdict]
+    committed: "DATABASE_LIKE"
+    corrected: "FREE_TEXT"
+ [interpretation]
+    committed: "\nCurrier A behaves like a DATABASE or REGISTRY:\n- Low type-token ratio (vocabulary is heavily reused)\n- Clear key-value structure (marker + payload)\n- Formulaic patterns (repeated templates)\n- This is a CATALOG or INDEX, not free text\n        "
+    corrected: "Currier A does not show strong database-like properties."
+====================================================================================================
+cas_phase6_boundary 
+ printed (corrected run):
+    A -> A: 11402 (32.9%)
+    A -> B: 13 (0.0%)
+    B -> A: 12 (0.0%)
+    B -> B: 23213 (67.0%)
+    -> HARD BOUNDARY (A and B never adjacent)
+    -> STRICT separation (A/B boundaries align with folios)
+    -> LOW overlap (some shared functional tokens)
+    [+] Low adjacency -> separation is deliberate
+    [+] Few mixed folios -> boundaries are structural
+    [+] Low vocabulary overlap -> distinct systems
+    VERDICT: DESIGNED_SEPARATION
+ [adjacency]
+    committed: {"transitions": {"('A', 'A')": 11402, "('A', 'B')": 13, "('B', 'B')": 23213, "('B', 'A')": 12}, "cross_pct": 0.0007217090069284065, "same_pct": 0.9992782909930716}
+    corrected: {'transitions': {('A', 'A'): 11402, ('A', 'B'): 13, ('B', 'B'): 23213, ('B', 'A'): 12}, 'cross_pct': 0.0007217090069284065, 'same_pct': 0.9992782909930716}
+ [boundary]
+    committed: {"pure_a": 2316, "pure_b": 3803, "mixed": 1144, "mixed_pct": 0.15751067052182294}
+    corrected: {"pure_a": 114, "pure_b": 82, "mixed": 0, "mixed_pct": 0.0}
+ [vocab]
+    committed: {"vocab_a": 3446, "vocab_b": 4946, "shared": 1145, "jaccard": 0.15799641230854147, "top_shared": ["daiin", "chol", "chor", "s", "dy", "shol", "sho", "chy", "ol", "cthy", "or", "dar", "dain", "dal", "chey", "aiin", "cheol", "shor", "shy", "y"]}
+    corrected: {"vocab_a": 3446, "vocab_b": 4946, "shared": 1145, "jaccard": 0.15799641230854147, "top_shared": ["daiin", "chol", "chor", "s", "dy", "shol", "sho", "chy", "cthy", "ol", "or", "dar", "dain", "dal", "chey", "aiin", "cheol", "shor", "shy", "y"]}
+ [section]
+    committed: {"section_langs": {"T": {"A": 944, "B": 682}, "H": {"A": 7903, "B": 3441}, "B": {"A": 0, "B": 6938}, "C": {"A": 0, "B": 1485}, "P": {"A": 2568, "B": 0}, "S": {"A": 0, "B": 10680}}}
+    corrected: {"section_langs": {"T": {"A": 944, "B": 682}, "H": {"A": 7903, "B": 3441}, "B": {"A": 0, "B": 6938}, "C": {"A": 0, "B": 1485}, "P": {"A": 2568, "B": 0}, "S": {"A": 0, "B": 10680}}}
+ [verdict]
+    committed: "DESIGNED_SEPARATION"
+    corrected: "DESIGNED_SEPARATION"
+ [interpretation]
+    committed: "\nThe A/B separation appears DESIGNED, not accidental:\n- A and B rarely appear adjacent\n- Boundaries align with folio/section structure\n- Vocabularies are largely disjoint\n- This suggests TWO INTENTIONAL SYSTEMS, not author drift\n        "
+    corrected: "\nThe A/B separation appears DESIGNED, not accidental:\n- A and B rarely appear adjacent\n- Boundaries align with folio/section structure\n- Vocabularies are largely disjoint\n- This suggests TWO INTENTIONAL SYSTEMS, not author drift\n        "
+====================================================================================================
+cas_ab_encapsulation_test -- ERROR ZeroDivisionError('division by zero')
+ printed (corrected run):
+====================================================================================================
+cas_deep_structure_tests 
+ printed (corrected run):
+    Chi2 = 102.60, df = 10, p = 0.000000
+    -> STRONG marker-folio type dependence
+    -> Significant length differences between sections
+    -> Significant length differences between markers
+    -> NO significant position effect
+ [within_marker]
+    committed: {"marker_entries": {"yk": 209, "sh": 778, "ct": 346, "ch": 1572, "da": 515, "ot": 436, "ok": 490, "ol": 226, "yt": 191, "qo": 916}}
+    corrected: {"marker_entries": {"yk": 69, "ch": 341, "sh": 267, "ot": 115, "da": 162, "ol": 67, "ok": 127, "yt": 55, "qo": 294, "ct": 55}}
+ [marker_illustration]
+    committed: {"type_markers": {"UNKNOWN": {"yk": 230, "sh": 1004, "ct": 449, "ch": 2140, "da": 1067, "ot": 491, "ok": 615, "ol": 286, "yt": 199, "qo": 1091}}}
+    corrected: {"type_markers": {"HERBAL_A": {"yk": 157, "sh": 724, "ct": 351, "ch": 1569, "da": 794, "ot": 364, "ok": 348, "ol": 148, "yt": 159, "qo": 727}, "ASTRO": {"sh": 115, "ot": 68, "ch": 253, "ct": 56, "yt": 19, "yk": 27, "qo": 143, "da": 90, "ok": 105, "ol": 57}, "OTHER": {"ok": 162, "ol": 81, "ot": 59, "qo": 221, "sh": 165, "ch": 318, "da": 183, "ct": 42, "yk": 46, "yt": 21}}}
+ [vocab_bridge]
+    committed: {"shared_count": 1145, "a_dominant": 101, "b_dominant": 211, "balanced": 833}
+    corrected: {"shared_count": 1145, "a_dominant": 101, "b_dominant": 211, "balanced": 833}
+ [payload]
+    committed: {"payloads_with_data": 4342, "mean_length": 1.3210502072777521, "unique_vocab": 1828}
+    corrected: {"payloads_with_data": 1570, "mean_length": 6.282165605095542, "unique_vocab": 3153}
+ [length]
+    committed: {"section_stats": {"H": {"mean": 1.2449590422180214, "median": 1.0, "std": 0.808751039219754, "n": 6348}, "P": {"mean": 1.3015712113532691, "median": 1.0, "std": 0.9914906912312278, "n": 1973}, "T": {"mean": 1.358273381294964, "median": 1.0, "std": 1.0673640819964145, "n": 695}}, "marker_lengths": {"ch": 1.361323155216285, "qo": 1.1910480349344978, "sh": 1.2904884318766068, "da": 2.071844660194175, "ok": 1.2551020408163265, "ot": 1.1261467889908257, "ct": 1.2976878612716762, "ol": 1.2654867256637168}}
+    corrected: {"section_stats": {"H": {"mean": 6.4566993464052285, "median": 6.0, "std": 2.2596389513931574, "n": 1224}, "P": {"mean": 10.396761133603238, "median": 10.0, "std": 5.268928633312739, "n": 247}, "T": {"mean": 8.74074074074074, "median": 9.0, "std": 2.195830941893576, "n": 108}}, "marker_lengths": {"ch": 7.0175953079178885, "qo": 7.142857142857143, "sh": 7.4456928838951315, "da": 7.296296296296297, "ok": 7.826771653543307, "ot": 7.913043478260869, "ct": 6.672727272727273, "ol": 8.313432835820896}}

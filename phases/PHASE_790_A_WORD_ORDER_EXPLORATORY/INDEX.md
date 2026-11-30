@@ -60,7 +60,36 @@ paragraph (lower lines of 5+ words).
   (several positions looked at; position in paragraph not controlled).
 - Not covered: a word pushed to the next line or after a drawing break; lower lines under 5 words.
 
+## 4. Audit of the eight scripts that share the loader
+
+`scripts/cas_rerun790.py` re-runs each script's own `main()` with the loader replaced by one that reads the real folio
+and line number; the scripts' writes are diverted (the CAS folder is unchanged). Output:
+`results/cas_rerun790_stdout.txt` (committed result beside corrected result, key by key).
+
+| Row | Registry statement | Committed (faulty grouping) | Corrected, the script's own verdict | Reading |
+|---|---|---|---|---|
+| C233 | LINE_ATOMIC, median 3 tokens/line, MI=0 | 9,016 "lines", median 1, MI 0.0 | 1,579 lines, median 7; verdict AMBIGUOUS | falls (and the script's MI function is not an MI) |
+| C234 | POSITION_FREE, zero JS | JS 0.0 | JS 0.43; prefix-position chi² p < 10⁻⁶; verdict FIELD_STRUCTURED | falls |
+| C235 | 8+ mutually exclusive markers | 0 co-occurrences in all pairs | no exclusion pair; 1,477 of 1,579 lines hold more than one marker; verdict UNSTRUCTURED | falls (the committed verdict was already WEAK_TAGGING) |
+| C236 | FLAT, zero vocabulary overlap between markers | definitional under the grouping | no marker set is found, so the test does not run | falls |
+| C237 | DATABASE_LIKE, TTR 0.137, 70.7% bigram reuse | key-value 52%, bigram reuse 51% | key-value 5%, bigram reuse 5%, TTR 0.302; verdict FREE_TEXT | falls |
+| C238 | Global schema, local instantiation | verdict DOMAIN_LOCAL_SCHEMAS | verdict GLOBAL_SCHEMA_LOCAL_EMPHASIS | does not rest on its source either way: the corrected verdict only says the ten commonest word starts occur in every section |
+| C239 | A/B separation designed, 25 of 112,733 cross-transitions | 25 of 34,640; 1,144 "mixed folios" | 25 of 34,640; 0 mixed folios | count unaffected but stale and near-definitional (language is assigned per folio) |
+| C240 | NON_SEQUENTIAL_CATEGORICAL_REGISTRY | composite of C233–C237 | — | falls with its parts |
+
+- `cas_ab_encapsulation_test.py` fails on real lines (division by zero); `cas_deep_structure_tests.py` changes
+  throughout (entry length 1.3 → 7 words). No registry row was traced to either.
+- These are the scripts' own heuristic verdicts (hand-set thresholds), shown to establish that the registered values
+  came from the fault. The corrected verdicts are **not** findings: "FIELD_STRUCTURED" or "FREE_TEXT" would need their
+  own tests.
+- Reach: C233 is cited in 29 files under `context/`, C240 in 28, C234 in 18, C235 in 13, C239 in 10, C236 in 9,
+  C237 in 6, C238 in 4. The CASC contract's guarantees LINE_ATOMIC, POSITION_FREE and FLAT cite them as provenance.
+- Seen in passing, not audited: C256, C259, C263 and C264 are live Tier 2 rows about "blocks" and "repetitions",
+  which C250 invalidated as a transcriber artifact.
+
 ## Open
+- Withdrawal of C233–C237 and C240, restatement of C238/C239, and annotation of the documents that cite them
+  (registry work; waits on bookkeeping).
 - A locked run for "A has word-junction coupling" (with uncertain spaces merged and position bands) before any
   constraint is registered.
 - A's interior shortfall against the line above's first glyph.
