@@ -1,0 +1,15 @@
+A: 647 interiors, 3187 pairs; B: 1825 interiors; units 26
+targets (A, known before the phase): J excess 0.0845 bits; position dependence above shuffle 0.0172 bits
+position world: beta grid values [-0.0004  0.001   0.006   0.0178  0.0683  0.1614  0.285 ] -> beta 3.902
+C world: grid J excess [0.0025 0.0071 0.0134 0.0401 0.0837 0.1316] -> strength 2.036 half 1.162
+R world: grid J excess [0.0005 0.0095 0.0218 0.0688 0.1622 0.3106] -> strength 1.168 half 0.722
+X world: grid J excess [0.0007 0.0043 0.0087 0.0252 0.096  0.2093] -> strength 1.837 half 1.092
+N0_shuffle               n 200  J   1  D   1 (band 3, flip 2)  S   6   mean J excess +0.0000  D -0.0000  S +0.0001   [137s]
+P1_position              n 200  J   2  D   2 (band 4, flip 3)  S   3   mean J excess -0.0002  D +0.0014  S +0.0004   [278s]
+P2_position_x2           n 200  J   3  D   3 (band 6, flip 3)  S   2   mean J excess -0.0001  D +0.0026  S +0.0011   [405s]
+C_symmetric              n 200  J 200  D   3 (band 16, flip 3)  S 200   mean J excess +0.0839  D +0.0018  S +0.0735   [534s]
+R1_rule_B                n  40  J  40  D  40 (band 40, flip 40)  S  40   mean J excess +0.0843  D +0.0876  S +0.0908   [559s]
+Rh_rule_B_half           n  40  J  40  D  40 (band 40, flip 40)  S  40   mean J excess +0.0410  D +0.0436  S +0.0616   [584s]
+X1_rule_scrambled        n 100  J 100  D  97 (band 98, flip 97)  S  24   mean J excess +0.0836  D +0.0813  S +0.0009   [648s]
+Xh_rule_scrambled_half   n  40  J  37  D  37 (band 37, flip 37)  S   5   mean J excess +0.0415  D +0.0408  S -0.0012   [673s]
+done

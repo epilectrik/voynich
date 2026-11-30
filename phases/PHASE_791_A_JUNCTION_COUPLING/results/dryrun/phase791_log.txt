@@ -1,0 +1,72 @@
+--- ZL merged: A 647 lines, 3187 pairs   [CONFIRMATORY]
+  ZL merged                          J      obs +0.0538  null +0.0569 ± 0.0041  excess -0.0032  z  -0.78  p 0.7910
+  ZL merged                          D      obs -0.0036  null -0.0011 ± 0.0064  excess -0.0025  z  -0.38  p 0.6368  p_flip 0.6269
+  ZL merged                          S      obs -0.1229  null -0.1185 ± 0.0055  excess -0.0045  z  -0.80  p 0.7910  p_scr 0.8408
+  ZL merged                          Jrev   obs +0.0573  null +0.0581 ± 0.0042  excess -0.0007  z  -0.17  p 0.6020
+  ZL merged                          Jlag2  obs +0.0688  null +0.0654 ± 0.0047  excess +0.0034  z  +0.73  p 0.2388
+  VERDICTS: {'J': 'NOT DETECTED', 'D': 'NOT SHOWN DIRECTIONAL', 'S': 'NOT DETECTED'}
+  J excess, bootstrap over lines: 95% +0.0079 to +0.0244
+--- Currier B (descriptive): 1825 lines, 11541 pairs
+  B                                  J      obs +0.2306  null +0.0480 ± 0.0025  excess +0.1826  z +73.12  p 0.0050
+  B                                  D      obs +0.2074  null +0.0089 ± 0.0036  excess +0.1985  z +55.26  p 0.0050  p_flip 0.0050
+  B                                  Jrev   obs +0.0232  null +0.0390 ± 0.0020  excess -0.0159  z  -7.88  p 1.0000
+  B                                  Jlag2  obs +0.0242  null +0.0362 ± 0.0020  excess -0.0119  z  -5.97  p 1.0000
+  B, full permutation                J      obs +0.2306  null +0.0255 ± 0.0019  excess +0.2051  z +109.54  p 0.0050
+  B, full permutation                D      obs +0.2074  null -0.0004 ± 0.0027  excess +0.2078  z +78.39  p 0.0050  p_flip 0.0050
+  B, full permutation                Jrev   obs +0.0232  null +0.0259 ± 0.0017  excess -0.0028  z  -1.59  p 0.9403
+  B, full permutation                Jlag2  obs +0.0242  null +0.0278 ± 0.0023  excess -0.0036  z  -1.56  p 0.9652
+  A / B J excess: -0.017  (95% 0.040 to 0.128)
+--- ZL merged, full permutation (descriptive)
+  1 band(s)                          J      obs +0.0538  null +0.0576 ± 0.0054  excess -0.0038  z  -0.70  p 0.8537
+  1 band(s)                          D      obs -0.0036  null -0.0006 ± 0.0083  excess -0.0030  z  -0.36  p 0.7561  p_flip 0.7805
+  1 band(s)                          S      obs -0.1229  null -0.1200 ± 0.0062  excess -0.0029  z  -0.47  p 0.6585  p_scr 0.6341
+  1 band(s)                          Jrev   obs +0.0573  null +0.0581 ± 0.0049  excess -0.0008  z  -0.17  p 0.5610
+  1 band(s)                          Jlag2  obs +0.0688  null +0.0667 ± 0.0055  excess +0.0021  z  +0.38  p 0.3902
+--- ZL merged, two bands (descriptive)
+  2 band(s)                          J      obs +0.0538  null +0.0579 ± 0.0049  excess -0.0041  z  -0.84  p 0.7805
+  2 band(s)                          D      obs -0.0036  null +0.0021 ± 0.0074  excess -0.0057  z  -0.76  p 0.8049  p_flip 0.6341
+  2 band(s)                          S      obs -0.1229  null -0.1201 ± 0.0067  excess -0.0028  z  -0.42  p 0.6585  p_scr 0.7561
+  2 band(s)                          Jrev   obs +0.0573  null +0.0558 ± 0.0053  excess +0.0016  z  +0.29  p 0.4390
+  2 band(s)                          Jlag2  obs +0.0688  null +0.0682 ± 0.0053  excess +0.0006  z  +0.11  p 0.5366
+--- junction tables (descriptive): correlation of log ratios over 63 cells with expected >= 5 in both: r -0.079
+  -y   d  -   A   150 /  140.2 = 1.07   B   362 /  309.4 = 1.17
+  -y   o  -   A   209 /  199.1 = 1.05   B  1150 / 1251.7 = 0.92
+  -y   q  -   A   144 /  154.2 = 0.93   B  2018 / 1531.7 = 1.32
+  -l   d  -   A    74 /   82.6 = 0.90   B   101 /   86.8 = 1.16
+  -n   sh -   A    56 /   49.0 = 1.14   B   268 /  213.5 = 1.26
+  -o   o  -   A    24 /   17.9 = 1.34   B    21 /   31.7 = 0.66
+  -r   o  -   A    96 /  102.8 = 0.93   B   506 /  452.8 = 1.12
+  -l   y  -   A    35 /   29.7 = 1.18   B    34 /   37.3 = 0.91
+  -r   q  -   A    67 /   62.1 = 1.08   B   109 /  227.2 = 0.48
+  -n   y  -   A    16 /   21.8 = 0.73   B    91 /   66.9 = 1.36
+  -y   y  -   A    60 /   55.4 = 1.08   B   115 /  133.9 = 0.86
+  -r   a  -   A    22 /   17.7 = 1.24   B   296 /  155.3 = 1.91
+  -r   d  -   A    54 /   58.9 = 0.92   B    25 /   56.6 = 0.44
+  -n   o  -   A    80 /   84.7 = 0.94   B   722 /  604.6 = 1.19
+  -y   k  -   A    50 /   45.9 = 1.09   B   126 /  125.8 = 1.00
+--- first pair of the line, A (descriptive): n 647  obs 0.1869  null 0.1990 ± 0.0163  excess -0.0120  z -0.74  p 0.7561
+--- first pair of the line, B (descriptive): n 1825  obs 0.3288  null 0.1036 ± 0.0087  excess +0.2251  z +25.97  p 0.0244
+--- last pair of the line, A (descriptive): n 647  obs 0.1712  null 0.1703 ± 0.0149  excess +0.0008  z +0.06  p 0.4390
+--- last pair of the line, B (descriptive): n 1825  obs 0.2962  null 0.1001 ± 0.0099  excess +0.1962  z +19.85  p 0.0244
+--- ZL split at uncertain spaces: A 737 lines, 3840 pairs
+  ZL split at uncertain spaces       J      obs +0.0538  null +0.0584 ± 0.0038  excess -0.0046  z  -1.21  p 0.9024
+  ZL split at uncertain spaces       D      obs -0.0074  null +0.0012 ± 0.0059  excess -0.0087  z  -1.46  p 0.9268  p_flip 0.8780
+  ZL split at uncertain spaces       S      obs -0.1429  null -0.1417 ± 0.0054  excess -0.0012  z  -0.22  p 0.5610  p_scr 0.6098
+  ZL split at uncertain spaces       Jrev   obs +0.0613  null +0.0572 ± 0.0038  excess +0.0041  z  +1.07  p 0.1220
+  ZL split at uncertain spaces       Jlag2  obs +0.0616  null +0.0641 ± 0.0038  excess -0.0024  z  -0.64  p 0.7561
+  (descriptive) labels the rule would give: {'J': 'NOT DETECTED', 'D': 'NOT SHOWN DIRECTIONAL', 'S': 'NOT DETECTED'}
+--- ZL lines without uncertain spaces: A 396 lines, 1858 pairs
+  ZL lines without uncertain spaces  J      obs +0.0717  null +0.0755 ± 0.0052  excess -0.0038  z  -0.73  p 0.7805
+  ZL lines without uncertain spaces  D      obs +0.0046  null +0.0069 ± 0.0081  excess -0.0023  z  -0.28  p 0.6098  p_flip 0.3902
+  ZL lines without uncertain spaces  S      obs -0.1521  null -0.1412 ± 0.0062  excess -0.0109  z  -1.75  p 0.9756  p_scr 0.9268
+  ZL lines without uncertain spaces  Jrev   obs +0.0671  null +0.0686 ± 0.0051  excess -0.0015  z  -0.30  p 0.6341
+  ZL lines without uncertain spaces  Jlag2  obs +0.0924  null +0.0852 ± 0.0079  excess +0.0072  z  +0.90  p 0.1951
+  (descriptive) labels the rule would give: {'J': 'NOT DETECTED', 'D': 'NOT SHOWN DIRECTIONAL', 'S': 'NOT DETECTED'}
+--- H track: A 1048 lines, 5641 pairs
+  H track                            J      obs +0.0386  null +0.0401 ± 0.0026  excess -0.0016  z  -0.61  p 0.7073
+  H track                            D      obs -0.0006  null -0.0038 ± 0.0038  excess +0.0032  z  +0.83  p 0.2439  p_flip 0.5854
+  H track                            S      obs -0.1325  null -0.1286 ± 0.0037  excess -0.0039  z  -1.05  p 0.8537  p_scr 0.6829
+  H track                            Jrev   obs +0.0391  null +0.0439 ± 0.0025  excess -0.0048  z  -1.92  p 1.0000
+  H track                            Jlag2  obs +0.0484  null +0.0471 ± 0.0040  excess +0.0013  z  +0.32  p 0.3902
+  (descriptive) labels the rule would give: {'J': 'NOT DETECTED', 'D': 'NOT SHOWN DIRECTIONAL', 'S': 'NOT DETECTED'}
+done
