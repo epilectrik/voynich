@@ -1,7 +1,8 @@
 # PHASE_785 — Zodiac figure labels against medieval per-degree tables
 
-**Status:** RUN COMPLETE (2026-11-28); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). A results check by the lean-expert has not been run.
+**Status:** COMPLETE (bookkeeping done in v7.47, 2026-11-30). Registered as C2100 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration; where the row and this record
+differ in wording, the row carries the corrected scope.
 
 **Question.** Read one figure label per degree, are labels of degrees in the same category of a medieval degree
 table more alike than labels of degrees in different categories? (A route to an external anchor: the categories

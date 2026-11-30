@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** AZC
 
+> **Flag (PHASE_784, 2026-11-28; exploratory, not re-tested).** This file describes the ring from the H track with its 19 uncertain tokens removed (50 of 69). In the ZL transcription the ring is a 17-glyph sequence written four times (68 glyphs). "p/f 27 positions apart" (two periods, 34 places, in the full ring) and the "1:1 token correspondence with R1" (50 = 50) depend on the removal. The four-fold repeat and the f/p split by halves stand. See `phases/PHASE_784_SINGLE_GLYPH_ORDER/INDEX.md`.
+
 ## Statement
 
 The f57v R2 single-character ring functions as a positional coordinate system unique to the cosmological diagram. The pattern is specific to f57v (no other Zodiac folio has it), uses systematic p/f gallows substitution to mark ring halves, and has 1:1 token correspondence with the content ring R1.

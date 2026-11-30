@@ -90,6 +90,33 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
     numbers) is excluded under the modelled spelling variation.
   - Repeats lean within-sign, but PALETTE was not called.
   - Partial inventories, affixed or running counts, names and descriptions remain.
+- **Consecutive lines avoid the same first glyph** (C2101–C2105, PHASE_786–789; ZL, the same on H).
+  - In a paragraph, adjacent lines begin with the same glyph unit far less often than under shuffled line order:
+    ratio 0.39 in Currier A (z −9.3), 0.65 in Currier B (z −6.9). Only the first glyph shows it (the second unit of
+    the first word weakly, in A only).
+  - Words 3 to n−1 of interior lines carry no detectable trace of the line's first glyph, and nothing is detected two
+    or three lines back (bounded). Text controls (Aberdeen Bestiary, Brunschwig 1500, human gibberish, Codex
+    Seraphinianus) sit at 0.95–1.16, and B lies below every member of seven generator ensembles (descriptive).
+  - It survives with line position held fixed (C2103: 0.39 and 0.67 within section and position class; 0.42 and 0.60
+    among interior lines alone).
+  - It holds among first words the interior uses as they stand (C2105: 0.33 in A, 0.59 in B). Moved line breaks are
+    not detected (at most about 13% of the avoidance in A, 42% in B, relative to the calibration's alternatives); a
+    glyph put in front on a clash is not detected (bounded at 71% in A, a third in B) (C2102, C2105).
+  - In B, first words of neighbouring lines are slightly more alike beneath the first glyph (C2102; p 0.0088,
+    fragile).
+  - The middle of the line shows nothing specific to the word overhead (C2105).
+  - Separately, a paragraph's second line has its own first-glyph distribution (C2104): `d` in A (68 against 40),
+    `o` in B (66 against 37), with `q` held to line 3 (descriptive). Secondary tests, low power, t and k heads only.
+  - These are measurements of how line starts are arranged. Why the starts differ is not identified. The rows that
+    call consecutive lines independent (C1233, C1429) did not test the first glyph and are qualified there only.
+- **Diagram label sets of equal count share no cyclic order** (C2099, PHASE_783; ZL). Among the six 12-part sets of
+  the f67–f68 foldouts no pair aligns under any rotation or reflection (NOT DETECTED, bounded: 6 of 12 identical
+  forms in a pair without the sector texts would have been caught). The 8-part sets are unpowered. Different
+  properties, variable spellings and sharing below the bound remain.
+- **Zodiac labels against medieval degree tables: NOT DETECTED (bounded)** (C2100, PHASE_785; ZL). Labels of
+  degrees in the same category (masculine/feminine, light/dark, terms, faces, monomoiria; Alcabitius, Paulus) are
+  not more alike than others (omnibus p 0.54). Bounded for codes carried by half the labels or more; nothing at a
+  tenth.
 - **Occupancy:** 57.8% of folios end in their dominant macro-state (C074, measurement only).
 - **Class-level sequence reduces to the boundary rules** (C2094, PHASE_776). Fix each word's edges, the previous
   word's two-unit ending and the page's composition, and the class-pair dependence left is +0.004 bits (at most about

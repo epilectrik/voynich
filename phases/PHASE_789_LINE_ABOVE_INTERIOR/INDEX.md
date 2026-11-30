@@ -1,7 +1,8 @@
 # PHASE_789 — Does the middle of a line react to the line above, and is the line-start avoidance made with ordinary words?
 
-**Status:** RUN COMPLETE (2026-11-30); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.47, 2026-11-30). Registered as C2105 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration; where the row and this record
+differ in wording, the row carries the corrected scope.
 
 **Questions.** PHASE_786 to 788: a line's first glyph is chosen against the first glyph of the line above.
 (V) Is the word overhead in the line above more or less often like the word below it than the rest of that line?

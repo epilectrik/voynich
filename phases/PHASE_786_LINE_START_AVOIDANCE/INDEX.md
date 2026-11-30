@@ -1,7 +1,8 @@
 # PHASE_786 — Consecutive lines avoid the same first glyph
 
-**Status:** RUN COMPLETE (2026-11-28); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.47, 2026-11-30). Registered as C2101 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration; where the row and this record
+differ in wording, the row carries the corrected scope.
 
 **Question.** In paragraph text, do consecutive lines begin with the same glyph less often than chance, and if so,
 is that a property of line kinds, of a longer pattern, or of the line's edge alone?

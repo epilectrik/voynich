@@ -1,7 +1,8 @@
 # PHASE_783 — Same-count diagram label sets: cyclic alignment
 
-**Status:** RUN COMPLETE (2026-11-28); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). A results check by the lean-expert has not been run.
+**Status:** COMPLETE (bookkeeping done in v7.47, 2026-11-30). Registered as C2099 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration; where the row and this record
+differ in wording, the row carries the corrected scope.
 
 **Question.** Do the 12-part diagrams (and the 8-part diagrams) of the f67–f68 foldouts carry the same forms in the
 same cyclic order, under some rotation or reflection? (A route to an external anchor: closed sets of known count.)

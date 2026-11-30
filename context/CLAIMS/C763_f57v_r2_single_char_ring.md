@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** AZC
 
+> **Flag (PHASE_784, 2026-11-28; exploratory, not re-tested).** This file describes the ring from the H track with its 19 uncertain tokens removed (50 of 69). In the ZL transcription the ring is a 17-glyph sequence written four times (68 glyphs). The "~27-character" period and the "m, n terminators" depend on the removal. The four-fold repeat and the f/p split by halves stand. See `phases/PHASE_784_SINGLE_GLYPH_ORDER/INDEX.md`.
+
 ## Statement
 
 Folio f57v (cosmological diagram) ring R2 is 100% single characters with no morphological structure, unlike all other AZC text. The sequence shows a repeating ~27-character pattern with systematic single-letter variations (p/f substitution).

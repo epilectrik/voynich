@@ -1,7 +1,8 @@
 # PHASE_787 — What trace does the line-start avoidance leave?
 
-**Status:** RUN COMPLETE (2026-11-29); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.47, 2026-11-30). Registered as C2102 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration; where the row and this record
+differ in wording, the row carries the corrected scope.
 
 **Question.** PHASE_786 found that consecutive lines avoid the same first glyph. By what means do the starts come to
 differ: a line break moved by a word, a glyph prefixed to a word that begins like the line above, like words whose

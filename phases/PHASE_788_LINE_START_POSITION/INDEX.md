@@ -1,7 +1,8 @@
 # PHASE_788 — Does the line-start avoidance survive when line position in the paragraph is held fixed?
 
-**Status:** RUN COMPLETE (2026-11-29); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.47, 2026-11-30). Registered as C2103 and C2104 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration; where the row and this record
+differ in wording, the row carries the corrected scope.
 
 **Question.** PHASE_786 measured the avoidance against shuffles of line order, which do not hold line position
 fixed. A reading of the whole transcription suggested that the lines after a paragraph's head have start preferences

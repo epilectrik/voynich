@@ -1,7 +1,8 @@
 # PHASE_784 — Single-glyph sequences: a shared order?
 
 **Status:** EXPLORATORY CHECK RUN (2026-11-28). Not blind (all four sequences had been read before the statistics
-were fixed), no design audit, no calibration, no constraint. Bookkeeping not done; not committed.
+were fixed), no design audit, no calibration, no constraint. Recorded in v7.47 (2026-11-30): no constraint row; the registry
+flag below is now carried as a note on C763 and C764 (tiers unchanged, claims not re-tested).
 
 **Question.** If the single-glyph columns enumerate lines the way a, b, c would, they follow the script's own glyph
 order, and the f57v ring (one sequence written four times) is the natural candidate for that order. Do the columns

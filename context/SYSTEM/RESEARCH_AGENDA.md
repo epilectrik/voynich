@@ -170,6 +170,10 @@ text made to look meaningful? And, if it carries content, what content?
      - PHASE_773 (the figures against medieval per-degree tables) stopped at design. The blind-coded attributes vary by
        page, not by figure, so no comparison was computed.
      - The degree tables stay unread, ready for a better-coded, figure-level attribute set.
+     - PHASE_785 (C2100) ran the label side instead: labels of degrees in the same table category are not more
+       alike than others (NOT DETECTED, bounded for codes on half the labels or more).
+     - PHASE_783 (C2099): the 12-part diagram sets of f67–f68 share no cyclic order (bounded at 6 of 12 identical
+       forms per pair); the 8-part sets are unpowered. Closed sets of known count have so far given no anchor.
    - **Merged spellings** (PHASE_774, C2091/C2092):
      - no recurring 5-token phrase in B;
      - interchangeable spellings mostly defeat repeat statistics.
@@ -183,6 +187,14 @@ text made to look meaningful? And, if it carries content, what content?
      - the edge index at drawing breaks is unresolved;
      - next, check the post-break aiin and pre-break -m cases on H and the scans;
      - split post-break articulators into C1898's opener and embedded groups.
+   - Line starts (PHASE_786–789, C2101–C2105):
+     - consecutive lines avoid the same first glyph; the mechanism is not identified (moved breaks and a glyph put in
+       front are not detected, within bounds; the avoidance holds among ordinary words);
+     - next, a locked test of word order inside Currier A lines (PHASE_790, exploratory: word-junction coupling
+       against within-line shuffles at z +22 with uncertain spaces merged; no excess of displaced words inside the
+       line), with uncertain spaces merged and position bands, before any constraint;
+     - A's interior shortfall against the first glyph of the line above (PHASE_790 section 3) is a lead only;
+     - the line-2 opening order (C2104) needs a powered test that includes p-headed paragraphs.
    - Pending:
      - the blind scan check of 100 minim groups (PHASE_770 section 14, human-coded), before any minim-dial claim;
      - the floor ("every hand drifts") as its own phase: one hand, known page order, 60 or more pages, 3,000 or more
@@ -205,6 +217,10 @@ text made to look meaningful? And, if it carries content, what content?
   (4-regime clustering: scope-tagged, demotion defensible); C311/C456 (possibly retract like C434/C435); C193–C195;
   the C894 row's numbers are stale (C894 demoted to Tier 3 in v7.26) (its detail file moved the signal to REGIME_2); two LINK definitions coexist
   (C861 class 29 vs C609 'ol'); OPS correlations partly built in (C190, C180, C188).
+- **Rows resting on the Currier A "block" construct** (invalidated with C250): C256, C259, C263, C264 are live
+  Tier 2 and have not been audited (seen during PHASE_790).
+- **C763, C764 (f57v ring):** flagged in v7.47; re-measure on ZL before citing the period or the R1
+  correspondence (PHASE_784).
 - **Residual unannotated citations of non-live constraints:** see `SYSTEM/REGISTRY_INTEGRITY_REPORT.md`, and regenerate
   after every registry change.
 - **Working rules not yet in place:** a test ledger (script hash, null, kill, outcome for every confirmatory test) and

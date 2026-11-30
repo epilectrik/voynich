@@ -1,7 +1,7 @@
 # PHASE_790 — Is word order inside a Currier A line free? (exploratory)
 
 **Status:** EXPLORATORY (2026-11-30). Not pre-registered, not locked. No constraint is registered or changed by this
-phase; **bookkeeping not done**. A lean-expert rigor review was run and its corrections are applied below.
+phase (recorded in v7.47 as exploratory, no constraint row). A lean-expert rigor review was run and its corrections are applied below.
 
 **Why.** PHASE_789 left one reading open for Currier A: that a line avoids starting like the line above because the
 writer brought another word of the same line to the front. That needs word order within a line to be free, which the

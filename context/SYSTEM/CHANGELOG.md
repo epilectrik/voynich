@@ -4,6 +4,43 @@
 
 ---
 
+## Version 7.47 (2026-11-30) — PHASE_783–789 registered: C2099–C2105 (diagram label sets, zodiac labels against degree tables, the line-start avoidance series)
+
+### Summary
+Bookkeeping for seven phases run 2026-11-28 to 2026-11-30 under locks (`phase783-lock`, `phase785-lock` to
+`phase789-lock`) and held as phase records until now. A lean-expert check of the draft rows against the locked result
+and calibration files was run before registration; its corrections are in the rows (one false bound statement in
+C2100, two interval labels in C2103, scope and blinding limits in every row). All seven are measurements or bounded
+non-detections; none asserts a relation to an external referent.
+
+| Row | Phase | Statement | Verdict |
+|---|---|---|---|
+| C2099 | 783 | The 12-part diagram label sets of f67–f68 share no cyclic order under rotation or reflection (minP p 0.30) | K12 NOT DETECTED (bounded: 6 of 12 identical forms per pair without the sector texts); K8 NOT DETECTED (unpowered) |
+| C2100 | 785 | Zodiac figure labels of degrees in the same category of a medieval degree table are not more alike (omnibus p 0.54) | NOT DETECTED (bounded for codes on half the labels or more) |
+| C2101 | 786 | Consecutive lines of a paragraph begin with the same glyph unit less often than chance: A 0.39 (z −9.3), B 0.65 (z −6.9); words 3 to n−1 carry no trace; nothing two or three lines back | measurement; D1, D2 NOT DETECTED (bounded) |
+| C2102 | 787 | Moved line breaks and a prefixed glyph are not detected as the means; in B first words of neighbouring lines are slightly more alike beneath the first glyph (p 0.0088, fragile) | early break ≤ about 13% (A), 42% (B) |
+| C2103 | 788 | The avoidance survives with line position held fixed (0.39 and 0.67); present among interior lines alone (0.42, 0.60) | SURVIVES |
+| C2104 | 788 | A paragraph's second line has its own first-glyph distribution (A `d` 68 against 40.2; B `o` 66 against 36.8), not only after a t or k line | secondary tests, low power |
+| C2105 | 789 | The avoidance holds among first words the interior uses as they stand (A 0.33, B 0.59); a glyph put in front on a clash is not detected; nothing specific to the word overhead in the middle of the line | X2 HOLDS; X3 NOT DETECTED (bounded at 71% in A, a third in B) |
+
+**No constraint row:** PHASE_784 (single-glyph sequences against the f57v ring's order; exploratory, nothing found)
+and PHASE_790 (word order inside Currier A lines; exploratory; the source of the v7.46 retractions).
+
+**Limits.** The line-start rows say how line starts are arranged, not why. The mechanism is not identified: what is
+left in A is that the first words differ as words, which PHASE_787 could not bound. The H-track reproductions are a
+second reading of the same pages, not independent evidence. C2104 rests on secondary tests of low power confined to
+paragraphs headed by t or k.
+
+### Changes
+| Item | Change |
+|---|---|
+| Registry | C2099–C2105 added (Tier 2); scope notes on C1233 and C1429 (neither tested the line's first glyph; qualified at the line start only, measurements not contradicted) |
+| Flags | C763 and C764 (f57v ring) carry a note from PHASE_784: both describe the ring with the 19 uncertain H-track tokens removed; in ZL it is a 17-glyph sequence written four times. Tiers unchanged, not re-tested |
+| Phase records | PHASE_783, 785–789 set to COMPLETE; PHASE_784 and PHASE_790 marked as recorded without a row |
+| Living documents | STATUS_BRIEF §2 (line-start avoidance, diagram sets, degree tables); RESEARCH_AGENDA (zodiac crib, line starts, two new methodological debts) |
+| Not done | audit of C256, C259, C263, C264 (rest on the "block" construct invalidated with C250); a locked test of word order inside Currier A lines; re-measurement of C763/C764 on ZL |
+- Live: 1,906 (T0 2, T1 38, T2 1,695, T3 167, T4 4); 790 phases.
+
 ## Version 7.46 (2026-11-30) — Retraction of the Currier A "registry" rows C233–C237 and C240 (CAS loader fault; PHASE_790)
 
 ### Summary
