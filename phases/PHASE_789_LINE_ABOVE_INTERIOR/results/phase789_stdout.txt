@@ -1,0 +1,78 @@
+verdict branches checked: 5
+--- ZL_A: 207 paragraphs, 1271 lines, interior vocabulary 2154 types; lines with a drawing break 342; word-count correlation of adjacent lines +0.20
+V pairs overhead 3653, elsewhere 13946
+  G (first glyph): overhead 632 (within-pair expectation 605.1; shuffle 545.4); rate overhead 0.1730, elsewhere 0.1583; log ratio +0.044 against +0.016 ± 0.025; z +1.12, p 0.2604; overhead/shuffle 1.060, elsewhere/shuffle 1.032
+  W (word): overhead 41 (within-pair expectation 43.9; shuffle 36.4); rate overhead 0.0112, elsewhere 0.0111; log ratio -0.068 against -0.040 ± 0.110; z -0.26, p 0.7917; overhead/shuffle 1.031, elsewhere/shuffle 0.995
+  U (word beneath another first glyph): overhead 46 (within-pair expectation 55.0; shuffle 43.2); rate overhead 0.0126, elsewhere 0.0126; log ratio -0.177 against -0.100 ± 0.104; z -0.74, p 0.4589; overhead/shuffle 0.974, elsewhere/shuffle 1.018
+X same start 57 of 1064 against 144.6 (ratio 0.39); first words by class {'plain': 734, 'dressed': 287, 'other': 250}
+  lower line plain: 26 against 78.4 ± 7.2 (exact 78.4); ratio 0.33 (95% 0.21 to 0.46); p 0.0001
+  lower line dressed: 17 against 38.0 ± 5.2 (exact 37.9); ratio 0.45 (95% 0.27 to 0.64); p 0.0001
+  lower line other: 14 against 28.2 ± 4.6 (exact 28.3); ratio 0.50 (95% 0.26 to 0.76); p 0.0009
+  dressed against ordinary within first glyph, log ratio +0.16 (95% -0.46 to +0.78); unstratified +0.30
+  nested_dressed: 19 against 26.5 ± 4.2 (orders with the same number of equal starts); excess -7.5; p 0.9722; share of deficit -0.09; plain shuffle 24.1 ± 4.1, p 0.9172
+  nested_all: 145 against 124.6 ± 7.5 (orders with the same number of equal starts); excess +20.4; p 0.0040; share of deficit +0.23; plain shuffle 109.1 ± 7.7, p 0.0001
+  baseline: first words {'plain': 0.5872, 'dressed': 0.2296, 'other': 0.1832}; middle words reweighted {'plain': 0.7342520722416868, 'dressed': 0.09253636079487369, 'other': 0.17321156696343953}
+--- ZL_B: 286 paragraphs, 1668 lines, interior vocabulary 3337 types; lines with a drawing break 146; word-count correlation of adjacent lines +0.07
+V pairs overhead 8380, elsewhere 47457
+  G (first glyph): overhead 1615 (within-pair expectation 1480.3; shuffle 1424.2); rate overhead 0.1927, elsewhere 0.1688; log ratio +0.087 against +0.058 ± 0.017; z +1.65, p 0.0981; overhead/shuffle 1.054, elsewhere/shuffle 1.023
+  W (word): overhead 117 (within-pair expectation 104.5; shuffle 96.8); rate overhead 0.0140, elsewhere 0.0116; log ratio +0.113 against +0.043 ± 0.080; z +0.87, p 0.3863; overhead/shuffle 1.123, elsewhere/shuffle 1.026
+  U (word beneath another first glyph): overhead 81 (within-pair expectation 70.3; shuffle 62.1); rate overhead 0.0097, elsewhere 0.0085; log ratio +0.141 against +0.003 ± 0.096; z +1.43, p 0.1514; overhead/shuffle 1.213, elsewhere/shuffle 1.061
+X same start 136 of 1382 against 211.2 (ratio 0.64); first words by class {'plain': 1106, 'dressed': 334, 'other': 228}
+  lower line plain: 84 against 143.4 ± 9.3 (exact 143.3); ratio 0.59 (95% 0.47 to 0.70); p 0.0001
+  lower line dressed: 36 against 43.5 ± 5.3 (exact 43.6); ratio 0.83 (95% 0.61 to 1.05); p 0.0943
+  lower line other: 16 against 24.4 ± 4.1 (exact 24.4); ratio 0.66 (95% 0.38 to 0.96); p 0.0245
+  dressed against ordinary within first glyph, log ratio +0.11 (95% -0.28 to +0.44); unstratified +0.34
+  nested_dressed: 12 against 13.5 ± 3.2 (orders with the same number of equal starts); excess -1.5; p 0.7327; share of deficit -0.02; plain shuffle 14.5 ± 3.3, p 0.8179
+  nested_all: 70 against 67.7 ± 6.4 (orders with the same number of equal starts); excess +2.3; p 0.3877; share of deficit +0.03; plain shuffle 64.6 ± 6.4, p 0.2157
+  baseline: first words {'plain': 0.6707095209217707, 'dressed': 0.2025469981807156, 'other': 0.12674348089751364}; middle words reweighted {'plain': 0.7894532708040785, 'dressed': 0.10397977775289342, 'other': 0.10656695144302832}
+--- H_A: 206 paragraphs, 1233 lines, interior vocabulary 2268 types; lines with a drawing break 0; word-count correlation of adjacent lines +0.17
+V pairs overhead 4192, elsewhere 16699
+  G (first glyph): overhead 731 (within-pair expectation 689.6; shuffle 646.3); rate overhead 0.1744, elsewhere 0.1605; log ratio +0.058 against +0.042 ± 0.023; z +0.72, p 0.4707; overhead/shuffle 1.031, elsewhere/shuffle 1.034
+  W (word): overhead 50 (within-pair expectation 48.1; shuffle 42.7); rate overhead 0.0119, elsewhere 0.0114; log ratio +0.039 against -0.026 ± 0.103; z +0.63, p 0.5310; overhead/shuffle 1.068, elsewhere/shuffle 1.002
+  U (word beneath another first glyph): overhead 58 (within-pair expectation 65.0; shuffle 51.8); rate overhead 0.0138, elsewhere 0.0150; log ratio -0.113 against -0.144 ± 0.096; z +0.32, p 0.7425; overhead/shuffle 1.021, elsewhere/shuffle 0.973
+X same start 52 of 1027 against 138.5 (ratio 0.38); first words by class {'plain': 710, 'dressed': 277, 'other': 246}
+  lower line plain: 22 against 75.9 ± 7.2 (exact 76.0); ratio 0.29 (95% 0.17 to 0.42); p 0.0001
+  lower line dressed: 14 against 35.1 ± 5.0 (exact 35.2); ratio 0.40 (95% 0.21 to 0.60); p 0.0001
+  lower line other: 16 against 27.5 ± 4.6 (exact 27.5); ratio 0.58 (95% 0.32 to 0.87); p 0.0055
+  dressed against ordinary within first glyph, log ratio +0.19 (95% -0.52 to +0.88); unstratified +0.32
+  nested_dressed: 21 against 25.5 ± 4.1 (orders with the same number of equal starts); excess -4.5; p 0.8914; share of deficit -0.05; plain shuffle 23.5 ± 4.0, p 0.7691
+  nested_all: 147 against 125.7 ± 7.2 (orders with the same number of equal starts); excess +21.3; p 0.0028; share of deficit +0.25; plain shuffle 109.7 ± 7.6, p 0.0001
+  baseline: first words {'plain': 0.580539656582175, 'dressed': 0.22649223221586262, 'other': 0.1929681112019624}; middle words reweighted {'plain': 0.7183439138285733, 'dressed': 0.08858412637492939, 'other': 0.19307195979649708}
+--- H_B: 270 paragraphs, 1545 lines, interior vocabulary 3386 types; lines with a drawing break 0; word-count correlation of adjacent lines +0.10
+V pairs overhead 8172, elsewhere 45295
+  G (first glyph): overhead 1638 (within-pair expectation 1501.4; shuffle 1458.1); rate overhead 0.2004, elsewhere 0.1761; log ratio +0.087 against +0.063 ± 0.017; z +1.42, p 0.1557; overhead/shuffle 1.049, elsewhere/shuffle 1.015
+  W (word): overhead 114 (within-pair expectation 105.7; shuffle 93.9); rate overhead 0.0140, elsewhere 0.0119; log ratio +0.075 against +0.038 ± 0.080; z +0.46, p 0.6389; overhead/shuffle 1.134, elsewhere/shuffle 1.068
+  U (word beneath another first glyph): overhead 78 (within-pair expectation 70.4; shuffle 62.6); rate overhead 0.0095, elsewhere 0.0086; log ratio +0.102 against +0.015 ± 0.097; z +0.90, p 0.3612; overhead/shuffle 1.165, elsewhere/shuffle 1.069
+X same start 125 of 1275 against 195.6 (ratio 0.64); first words by class {'plain': 1011, 'dressed': 324, 'other': 210}
+  lower line plain: 81 against 130.1 ± 8.8 (exact 130.1); ratio 0.62 (95% 0.51 to 0.75); p 0.0001
+  lower line dressed: 32 against 46.6 ± 5.4 (exact 46.6); ratio 0.69 (95% 0.49 to 0.86); p 0.0033
+  lower line other: 12 against 19.0 ± 3.7 (exact 18.9); ratio 0.63 (95% 0.34 to 0.97); p 0.0330
+  dressed against ordinary within first glyph, log ratio -0.15 (95% -0.55 to +0.17); unstratified +0.10
+  nested_dressed: 15 against 13.4 ± 3.1 (orders with the same number of equal starts); excess +1.6; p 0.3523; share of deficit +0.02; plain shuffle 13.6 ± 3.2, p 0.3772
+  nested_all: 75 against 65.7 ± 6.3 (orders with the same number of equal starts); excess +9.3; p 0.0824; share of deficit +0.13; plain shuffle 62.8 ± 6.3, p 0.0318
+  baseline: first words {'plain': 0.6586319218241042, 'dressed': 0.21107491856677524, 'other': 0.13029315960912052}; middle words reweighted {'plain': 0.7655684190871765, 'dressed': 0.12282713747552583, 'other': 0.1116044434372975}
+VERDICT V_A: NOTHING SPECIFIC TO THE WORD OVERHEAD DETECTED [G: z +1.12, p 0.260; W: z -0.26, p 0.792; U: z -0.74, p 0.459]
+VERDICT X2_A: THE AVOIDANCE HOLDS AMONG ORDINARY WORDS, NOT SEPARATED FROM DRESSED STARTS (ordinary words: ratio 0.33, 95% 0.21 to 0.46, p 0.0001; dressed: ratio 0.45, 0.27 to 0.64, p 0.0001; dressed against ordinary within first glyph, log ratio +0.16, -0.46 to +0.78)
+VERDICT X3_A: A GLYPH PUT IN FRONT WHERE THE STARTS WOULD AGREE: NOT DETECTED (19 against 26.5 ± 4.2, p 0.9722; excess -7.5 lines, -0.09 of the deficit of 88)
+VERDICT V_B: NOTHING SPECIFIC TO THE WORD OVERHEAD DETECTED [G: z +1.65, p 0.098; W: z +0.87, p 0.386; U: z +1.43, p 0.151]
+VERDICT X2_B: THE AVOIDANCE HOLDS AMONG ORDINARY WORDS, NOT SEPARATED FROM DRESSED STARTS (ordinary words: ratio 0.59, 95% 0.47 to 0.70, p 0.0001; dressed: ratio 0.83, 0.61 to 1.05, p 0.0943; dressed against ordinary within first glyph, log ratio +0.11, -0.28 to +0.44)
+VERDICT X3_B: A GLYPH PUT IN FRONT WHERE THE STARTS WOULD AGREE: NOT DETECTED (12 against 13.5 ± 3.2, p 0.7327; excess -1.5 lines, -0.02 of the deficit of 75)
+profile A displacement -3: pairs 1239; G 189 / 161.5; W 22 / 15.7; U 14 / 14.8
+profile A displacement -2: pairs 1864; G 290 / 258.0; W 21 / 17.8; U 32 / 22.6
+profile A displacement -1: pairs 2678; G 437 / 382.9; W 34 / 27.3; U 39 / 37.9
+profile A displacement  0: pairs 3653; G 632 / 545.5; W 41 / 36.3; U 46 / 43.3
+profile A displacement  1: pairs 3203; G 514 / 450.1; W 43 / 31.7; U 45 / 42.7
+profile A displacement  2: pairs 2487; G 393 / 334.2; W 31 / 26.2; U 37 / 30.7
+profile A displacement  3: pairs 1835; G 317 / 244.3; W 22 / 16.9; U 22 / 19.9
+profile B displacement -3: pairs 4577; G 770 / 672.8; W 43 / 48.1; U 37 / 35.8
+profile B displacement -2: pairs 5721; G 956 / 867.0; W 75 / 66.3; U 46 / 42.0
+profile B displacement -1: pairs 6998; G 1237 / 1106.7; W 93 / 82.0; U 75 / 55.3
+profile B displacement  0: pairs 8380; G 1615 / 1424.3; W 117 / 97.2; U 81 / 62.1
+profile B displacement  1: pairs 7778; G 1378 / 1284.2; W 99 / 89.5; U 65 / 58.8
+profile B displacement  2: pairs 6829; G 1252 / 1058.7; W 86 / 71.5; U 54 / 50.6
+profile B displacement  3: pairs 5813; G 979 / 845.5; W 74 / 59.4; U 50 / 38.6
+control aberdeen: G z -0.44 p 0.6572 overhead/shuffle 1.08 elsewhere/shuffle 1.10; W z +0.64 p 0.5237 overhead/shuffle 1.59 elsewhere/shuffle 1.46; U z +1.06 p 0.2629 overhead/shuffle 1.42 elsewhere/shuffle 1.04
+control brunschwig1500: G z -5.09 p 0.0005 overhead/shuffle 0.92 elsewhere/shuffle 0.99; W z -5.28 p 0.0005 overhead/shuffle 0.73 elsewhere/shuffle 0.91; U z -0.18 p 0.8546 overhead/shuffle 1.07 elsewhere/shuffle 1.11
+control gibberish: G z -0.22 p 0.8286 overhead/shuffle 1.01 elsewhere/shuffle 1.06; W z -0.20 p 0.8546 overhead/shuffle 0.92 elsewhere/shuffle 0.94; U z +0.05 p 0.9590 overhead/shuffle 1.03 elsewhere/shuffle 1.11
+control seraphinianus: G z -0.16 p 0.8761 overhead/shuffle 1.02 elsewhere/shuffle 1.01; W z -0.73 p 0.4638 overhead/shuffle 0.98 elsewhere/shuffle 1.04; U z -1.84 p 0.0705 overhead/shuffle 0.87 elsewhere/shuffle 1.05
+done 72s
