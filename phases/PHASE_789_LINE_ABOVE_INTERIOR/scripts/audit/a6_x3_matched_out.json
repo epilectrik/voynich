@@ -1,0 +1,120 @@
+{
+ "A|choice|1.5": {
+  "n": 16,
+  "fires_shuffle": 0,
+  "fires_matched": 0,
+  "excess_shuffle": [
+   2.56,
+   3.4
+  ],
+  "excess_matched": [
+   0.08,
+   3.46
+  ],
+  "deficit": 95.4
+ },
+ "A|clash|0.2": {
+  "n": 16,
+  "fires_shuffle": 8,
+  "fires_matched": 6,
+  "excess_shuffle": [
+   10.31,
+   4.31
+  ],
+  "excess_matched": [
+   9.37,
+   4.14
+  ],
+  "deficit": 21.7,
+  "dressing_events": 29.9
+ },
+ "A|clash|0.35": {
+  "n": 16,
+  "fires_shuffle": 14,
+  "fires_matched": 13,
+  "excess_shuffle": [
+   18.17,
+   5.3
+  ],
+  "excess_matched": [
+   16.91,
+   4.95
+  ],
+  "deficit": 34.6,
+  "dressing_events": 49.6
+ },
+ "A|clash|0.6": {
+  "n": 16,
+  "fires_shuffle": 16,
+  "fires_matched": 16,
+  "excess_shuffle": [
+   32.88,
+   4.79
+  ],
+  "excess_matched": [
+   30.28,
+   4.78
+  ],
+  "deficit": 60.8,
+  "dressing_events": 91.6
+ },
+ "B|choice|1.5": {
+  "n": 16,
+  "fires_shuffle": 0,
+  "fires_matched": 0,
+  "excess_shuffle": [
+   -0.43,
+   2.53
+  ],
+  "excess_matched": [
+   -0.98,
+   2.51
+  ],
+  "deficit": 128.4
+ },
+ "B|clash|0.2": {
+  "n": 16,
+  "fires_shuffle": 14,
+  "fires_matched": 15,
+  "excess_shuffle": [
+   20.19,
+   4.46
+  ],
+  "excess_matched": [
+   19.41,
+   4.47
+  ],
+  "deficit": 25.6,
+  "dressing_events": 41.5
+ },
+ "B|clash|0.35": {
+  "n": 16,
+  "fires_shuffle": 16,
+  "fires_matched": 16,
+  "excess_shuffle": [
+   30.48,
+   5.1
+  ],
+  "excess_matched": [
+   29.17,
+   5.12
+  ],
+  "deficit": 52.2,
+  "dressing_events": 70.6
+ },
+ "B|clash|0.6": {
+  "n": 16,
+  "fires_shuffle": 16,
+  "fires_matched": 16,
+  "excess_shuffle": [
+   56.79,
+   4.95
+  ],
+  "excess_matched": [
+   53.66,
+   5.02
+  ],
+  "deficit": 82.9,
+  "dressing_events": 122.3
+ }
+}

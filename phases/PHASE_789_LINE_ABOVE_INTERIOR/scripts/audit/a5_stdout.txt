@@ -1,0 +1,10 @@
+A|null|0 {'n': 60, 'unstrat_mean': -0.007, 'mh_mean': -0.025, 'unstrat_excl0_below_above': [0, 2], 'mh_excl0_below_above': [1, 0]} 3s
+A|choice|1 {'n': 60, 'unstrat_mean': 0.029, 'mh_mean': 0.022, 'unstrat_excl0_below_above': [1, 3], 'mh_excl0_below_above': [1, 2]} 48s
+A|choice|1.5 {'n': 60, 'unstrat_mean': 0.104, 'mh_mean': 0.076, 'unstrat_excl0_below_above': [1, 3], 'mh_excl0_below_above': [2, 1]} 93s
+A|redress|0.5 {'n': 60, 'unstrat_mean': -0.516, 'mh_mean': -0.515, 'unstrat_excl0_below_above': [41, 0], 'mh_excl0_below_above': [37, 0]} 97s
+A|clash|0.35 {'n': 60, 'unstrat_mean': -0.093, 'mh_mean': -0.082, 'unstrat_excl0_below_above': [3, 0], 'mh_excl0_below_above': [2, 1]} 100s
+B|null|0 {'n': 60, 'unstrat_mean': -0.029, 'mh_mean': -0.033, 'unstrat_excl0_below_above': [4, 0], 'mh_excl0_below_above': [4, 1]} 104s
+B|choice|1 {'n': 60, 'unstrat_mean': 0.04, 'mh_mean': -0.017, 'unstrat_excl0_below_above': [0, 5], 'mh_excl0_below_above': [0, 2]} 163s
+B|choice|1.5 {'n': 60, 'unstrat_mean': 0.117, 'mh_mean': 0.041, 'unstrat_excl0_below_above': [0, 1], 'mh_excl0_below_above': [1, 2]} 222s
+B|redress|0.5 {'n': 60, 'unstrat_mean': -0.465, 'mh_mean': -0.479, 'unstrat_excl0_below_above': [51, 0], 'mh_excl0_below_above': [44, 0]} 227s
+B|clash|0.35 {'n': 60, 'unstrat_mean': -0.065, 'mh_mean': -0.072, 'unstrat_excl0_below_above': [3, 1], 'mh_excl0_below_above': [4, 1]} 231s

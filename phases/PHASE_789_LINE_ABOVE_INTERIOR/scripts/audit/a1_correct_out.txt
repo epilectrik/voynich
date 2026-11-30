@@ -1,0 +1,8 @@
+ZL_A: pair_matrices max|fast-slow| = 0.0 over 207 paragraphs; null indexing max diff = 0.0; profile d=0 == S overhead: True (4008.0,634.0,48.0,54.0 vs [4008.  634.   48.   54.])
+   X: x_counts max|fast-slow| = 0.0; x_exact vs full enumeration max diff = 2.22e-16 (161 paragraphs n<=7); summed exact [78.36 37.95 28.27] vs MC(4000) [78.55 38.03 28.21]
+ZL_B: pair_matrices max|fast-slow| = 0.0 over 286 paragraphs; null indexing max diff = 0.0; profile d=0 == S overhead: True (8358.0,1509.0,95.0,66.0 vs [8358. 1509.   95.   66.])
+   X: x_counts max|fast-slow| = 0.0; x_exact vs full enumeration max diff = 2.22e-16 (230 paragraphs n<=7); summed exact [143.34  43.57  24.39] vs MC(4000) [143.07  43.7   24.33]
+H_A: pair_matrices max|fast-slow| = 0.0 over 206 paragraphs; null indexing max diff = 0.0; profile d=0 == S overhead: True (3870.0,648.0,46.0,46.0 vs [3870.  648.   46.   46.])
+   X: x_counts max|fast-slow| = 0.0; x_exact vs full enumeration max diff = 2.22e-16 (164 paragraphs n<=7); summed exact [75.99 35.17 27.47] vs MC(4000) [75.74 35.16 27.5 ]
+H_B: pair_matrices max|fast-slow| = 0.0 over 270 paragraphs; null indexing max diff = 0.0; profile d=0 == S overhead: True (7606.0,1441.0,93.0,54.0 vs [7606. 1441.   93.   54.])
+   X: x_counts max|fast-slow| = 0.0; x_exact vs full enumeration max diff = 2.22e-16 (221 paragraphs n<=7); summed exact [130.07  46.65  18.95] vs MC(4000) [129.98  46.57  19.04]

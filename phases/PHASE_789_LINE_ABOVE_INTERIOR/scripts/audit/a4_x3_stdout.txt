@@ -1,0 +1,16 @@
+A|null|0 {'n': 60, 'fires_shuffle': 1, 'fires_exchange': 0, 'excess_shuffle': [0.18, 4.33], 'excess_exchange': [0.16, 2.87], 'same_obs_eq_exchange': True} 16s
+A|choice|1 {'n': 60, 'fires_shuffle': 2, 'fires_exchange': 0, 'excess_shuffle': [2.99, 3.96], 'excess_exchange': [0.39, 2.96], 'same_obs_eq_exchange': True} 75s
+A|choice|1.5 {'n': 60, 'fires_shuffle': 2, 'fires_exchange': 0, 'excess_shuffle': [3.61, 3.43], 'excess_exchange': [0.62, 2.37], 'same_obs_eq_exchange': True} 135s
+A|succ|1.5 {'n': 60, 'fires_shuffle': 1, 'fires_exchange': 0, 'excess_shuffle': [1.23, 4.76], 'excess_exchange': [-0.59, 2.94], 'same_obs_eq_exchange': True} 199s
+A|succ_strong|1.5 {'n': 60, 'fires_shuffle': 4, 'fires_exchange': 0, 'excess_shuffle': [3.36, 5.02], 'excess_exchange': [0.34, 2.33], 'same_obs_eq_exchange': True} 263s
+A|clash|0.2 {'n': 30, 'fires_shuffle': 16, 'fires_exchange': 1, 'excess_shuffle': [9.87, 5.55], 'excess_exchange': [3.77, 2.52], 'same_obs_eq_exchange': True} 271s
+A|clash|0.35 {'n': 30, 'fires_shuffle': 27, 'fires_exchange': 7, 'excess_shuffle': [19.29, 4.58], 'excess_exchange': [5.72, 3.08], 'same_obs_eq_exchange': True} 279s
+A|clash|0.6 {'n': 30, 'fires_shuffle': 30, 'fires_exchange': 26, 'excess_shuffle': [29.97, 5.74], 'excess_exchange': [10.46, 2.67], 'same_obs_eq_exchange': True} 287s
+B|null|0 {'n': 60, 'fires_shuffle': 0, 'fires_exchange': 1, 'excess_shuffle': [0.51, 3.12], 'excess_exchange': [0.24, 2.12], 'same_obs_eq_exchange': True} 309s
+B|choice|1 {'n': 60, 'fires_shuffle': 1, 'fires_exchange': 0, 'excess_shuffle': [0.76, 3.01], 'excess_exchange': [0.24, 1.99], 'same_obs_eq_exchange': True} 384s
+B|choice|1.5 {'n': 60, 'fires_shuffle': 0, 'fires_exchange': 0, 'excess_shuffle': [0.69, 3.44], 'excess_exchange': [-0.43, 2.04], 'same_obs_eq_exchange': True} 460s
+B|succ|1.5 {'n': 60, 'fires_shuffle': 0, 'fires_exchange': 2, 'excess_shuffle': [0.49, 3.55], 'excess_exchange': [0.31, 2.03], 'same_obs_eq_exchange': True} 540s
+B|succ_strong|1.5 {'n': 60, 'fires_shuffle': 1, 'fires_exchange': 0, 'excess_shuffle': [0.07, 3.7], 'excess_exchange': [-0.28, 1.47], 'same_obs_eq_exchange': True} 620s
+B|clash|0.2 {'n': 30, 'fires_shuffle': 29, 'fires_exchange': 21, 'excess_shuffle': [18.98, 4.61], 'excess_exchange': [7.32, 2.44], 'same_obs_eq_exchange': True} 631s
+B|clash|0.35 {'n': 30, 'fires_shuffle': 30, 'fires_exchange': 28, 'excess_shuffle': [33.25, 4.48], 'excess_exchange': [11.06, 2.85], 'same_obs_eq_exchange': True} 642s
+B|clash|0.6 {'n': 30, 'fires_shuffle': 30, 'fires_exchange': 30, 'excess_shuffle': [57.46, 7.37], 'excess_exchange': [18.77, 3.95], 'same_obs_eq_exchange': True} 653s
