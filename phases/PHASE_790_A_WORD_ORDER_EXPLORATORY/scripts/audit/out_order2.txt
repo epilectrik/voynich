@@ -1,0 +1,31 @@
+header[:4] ['"word"', '"complex_word"', '"folio"', '"section"'] 'folio' in header: False 'line' in header: False unquoted names: ['word', 'complex_word', 'folio', 'section', 'quire', 'panel', 'language', 'hand', 'misc', 'd.hand', 'placement', 'line_number', 'transcriber']
+CAS groups 9016 median len 1.0 groups >1 distinct 0 example [('fachys_f1r', ['fachys']), ('ykal_f1r', ['ykal'])]
+first record {'token': 'fachys', 'folio': 'fachys', 'line': 'f1r', 'section': 'T', 'folio_line': 'fachys_f1r'}
+
+=== A: 1173 lines (as order790); junction types all {'.': 6262, ',': 590}; interior {'.': 4170, ',': 336}; lines with any comma 431
+  as order790 (commas split)   first     n   1173 obs 0.2447 null 0.1398+-0.0113 excess +0.1049 z   +9.3  excess/H(F_next) 0.032
+  as order790 (commas split)   interior  n   4506 obs 0.1906 null 0.0551+-0.0041 excess +0.1355 z  +33.0  excess/H(F_next) 0.040
+  merged lines 1125
+  commas merged                first     n   1125 obs 0.2024 null 0.1311+-0.0111 excess +0.0712 z   +6.4  excess/H(F_next) 0.023
+  commas merged                interior  n   3921 obs 0.1475 null 0.0533+-0.0043 excess +0.0942 z  +21.8  excess/H(F_next) 0.028
+  lines with no comma          first     n    742 obs 0.2391 null 0.1676+-0.0149 excess +0.0715 z   +4.8  excess/H(F_next) 0.023
+  lines with no comma          interior  n   2385 obs 0.1541 null 0.0671+-0.0066 excess +0.0871 z  +13.2  excess/H(F_next) 0.026
+
+=== B: 2136 lines (as order790); junction types all {'.': 16250, ',': 1402}; interior {'.': 12432, ',': 948}; lines with any comma 949
+  as order790 (commas split)   first     n   2136 obs 0.3362 null 0.0668+-0.0065 excess +0.2694 z  +41.6  excess/H(F_next) 0.088
+  as order790 (commas split)   interior  n  13380 obs 0.2739 null 0.0252+-0.0017 excess +0.2487 z +145.7  excess/H(F_next) 0.079
+  merged lines 2108
+  commas merged                first     n   2108 obs 0.3212 null 0.0668+-0.0062 excess +0.2544 z  +41.3  excess/H(F_next) 0.085
+  commas merged                interior  n  11979 obs 0.2257 null 0.0254+-0.0018 excess +0.2003 z +110.7  excess/H(F_next) 0.065
+  lines with no comma          first     n   1187 obs 0.3224 null 0.0885+-0.0095 excess +0.2339 z  +24.5  excess/H(F_next) 0.079
+  lines with no comma          interior  n   6538 obs 0.2401 null 0.0362+-0.0026 excess +0.2039 z  +77.0  excess/H(F_next) 0.067
+
+=== A commas merged, 1125 lines
+  interior, interior permuted within 2 position bands: obs 0.1475 null 0.0605+-0.0041 excess +0.0870 z +21.2
+  interior, interior permuted within 3 position bands: obs 0.1475 null 0.0733+-0.0043 excess +0.0742 z +17.4
+  bootstrap excess first 0.108 [0.07  0.153]  interior 0.113 [0.095 0.135]  first-minus-interior -0.005 [-0.051  0.041]
+
+=== B commas merged, 2108 lines
+  interior, interior permuted within 2 position bands: obs 0.2257 null 0.0355+-0.0022 excess +0.1902 z +85.9
+  interior, interior permuted within 3 position bands: obs 0.2257 null 0.0490+-0.0025 excess +0.1768 z +70.0
+  bootstrap excess first 0.274 [0.242 0.31 ]  interior 0.208 [0.195 0.225]  first-minus-interior +0.066 [0.033 0.099]

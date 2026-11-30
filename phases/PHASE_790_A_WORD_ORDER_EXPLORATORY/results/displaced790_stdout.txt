@@ -1,0 +1,52 @@
+C234 source re-run today: 11415 tokens
+ entropies {'first': np.float64(6.966), 'second': np.float64(5.635), 'middle': np.float64(3.89), 'penultimate': np.float64(5.635), 'last': np.float64(6.966)}
+ 3-token lines: JS {'entropy_pos1': 3.3755, 'entropy_pos2': 3.3755, 'entropy_pos3': 3.3755, 'js_12': 0.0, 'js_13': 0.0, 'js_23': 0.0, 'mean_js': 0.0}
+  6.966      0.222       
+
+Entropy comparison:
+  First/Middle ratio: 1.791
+  -> First position is LESS CONSTRAINED than middle
+  Last/Middle ratio: 1.791
+
+======================================================================
+TEST 5: FIELD STRUCTURE DETECTION
+======================================================================
+
+3-token lines (simplest multi-field): 266
+
+Entropy by position in 3-token lines:
+  Position 1: 3.375 bits
+  Position 2: 3.375 bits
+  Position 3: 3.375 bits
+
+Top 5 prefixes by position:
+  Pos 1: [('ch', 63), ('da', 42), ('sh', 34), ('qo', 21), ('ct', 13)]
+  Pos 2: [('ch', 63), ('da', 42), ('sh', 34), ('qo', 21), ('ct', 13)]
+  Pos 3: [('ch', 63), ('da', 42), ('sh', 34), ('qo', 21), ('ct', 13)]
+
+Jensen-Shannon divergence between positions:
+  Pos1 vs Pos2: 0.0000
+  Pos1 vs Pos3: 0.0000
+  Pos2 vs Pos3: 0.0000
+
+  -> WEAK field differentiation (positions look similar)
+
+
+=== Currier A: 710 adjacent pairs (lower line 5+ words). Lower-line word starts like the line above:
+  word 1             obs     32  shuffle   102.6 ±   8.1  diff   -70.6  z  -8.7
+  word 2             obs     65  shuffle    74.4 ±   7.0  diff    -9.4  z  -1.3
+  word 3             obs     59  shuffle    75.7 ±   7.0  diff   -16.7  z  -2.4
+  word 4             obs     85  shuffle    78.6 ±   7.0  diff    +6.4  z  +0.9
+  word any interior  obs    241  shuffle   272.5 ±  10.6  diff   -31.5  z  -3.0
+  word last          obs     77  shuffle    89.8 ±   7.7  diff   -12.8  z  -1.7
+
+=== Currier B: 1214 adjacent pairs (lower line 5+ words). Lower-line word starts like the line above:
+  word 1             obs    119  shuffle   188.2 ±  10.2  diff   -69.2  z  -6.8
+  word 2             obs    131  shuffle   119.1 ±   8.7  diff   +11.9  z  +1.4
+  word 3             obs    116  shuffle   125.7 ±   8.7  diff    -9.7  z  -1.1
+  word 4             obs    118  shuffle   133.0 ±   9.0  diff   -15.0  z  -1.7
+  word any interior  obs    487  shuffle   493.9 ±  12.5  diff    -6.9  z  -0.6
+  word last          obs    116  shuffle   107.9 ±   8.4  diff    +8.1  z  +1.0
+
+C234/C233 source grouping: 9016 'lines'; groups holding more than one distinct word: 0; first keys ['fachys_f1r', 'ykal_f1r', 'ar_f1r']
+real Currier A paragraph lines (ZL): 1557, median words 7

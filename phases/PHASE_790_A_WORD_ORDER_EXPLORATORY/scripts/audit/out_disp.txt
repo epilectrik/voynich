@@ -1,0 +1,14 @@
+
+=== A
+  real       word 1                     obs     32  plain   102.0+-  8.1 (diff  -70.0)  matched    36.9+-  2.1 (diff   -4.9, z -2.4)
+  real       any interior (bool)        obs    241  plain   272.6+- 10.4 (diff  -31.6)  matched   268.7+-  9.6 (diff  -27.7, z -2.9)
+  real       interior g-words (count)   obs    362  plain   423.2+- 18.9 (diff  -61.2)  matched   411.9+- 17.4 (diff  -49.9, z -2.9)
+  real       last                       obs     77  plain    90.0+-  7.6 (diff  -13.0)  matched    90.2+-  7.2 (diff  -13.2, z -1.8)
+  plant q 0.75 (30 worlds): exchanges 72; vs plain: word1 -52.0, any-int +34.0, int-count +62.5; vs matched: word1 -10.1, any-int +34.7 (sd 10.4), int-count +65.6 (sd 19.3)
+
+=== B
+  real       word 1                     obs    119  plain   187.3+- 10.4 (diff  -68.3)  matched   120.1+-  2.1 (diff   -1.1, z -0.5)
+  real       any interior (bool)        obs    487  plain   494.1+- 12.3 (diff   -7.1)  matched   488.2+- 11.9 (diff   -1.2, z -0.1)
+  real       interior g-words (count)   obs    888  plain   902.9+- 26.2 (diff  -14.9)  matched   900.5+- 25.7 (diff  -12.5, z -0.5)
+  real       last                       obs    116  plain   108.1+-  8.4 (diff   +7.9)  matched   106.3+-  8.2 (diff   +9.7, z +1.2)
+  plant q 0.75 (30 worlds): exchanges 134; vs plain: word1 -93.0, any-int +56.6, int-count +102.7; vs matched: word1 -5.8, any-int +56.5 (sd 12.4), int-count +97.2 (sd 27.5)
