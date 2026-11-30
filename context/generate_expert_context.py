@@ -1137,7 +1137,13 @@ LEGACY_FILE = CONTEXT_DIR / "EXPERT_CONTEXT.md"
 # Feedback-type notes are auto-included into expert agents; project-type and
 # other types are NOT included (those are individual findings derivable from
 # the constraint system, and including all of them would blow the token budget).
-MEMORY_DIR = Path.home() / ".claude" / "projects" / "C--git-voynich" / "memory"
+# The directory name follows the repository's path; the repository moved from C:\git\voynich to
+# C:\git\epilectrik\voynich, and a regeneration under the old name silently dropped the whole section (2026-11-30).
+_PROJECTS = Path.home() / ".claude" / "projects"
+_REPO_KEY = re.sub(r'[^A-Za-z0-9]', '-', str(CONTEXT_DIR.parent.resolve()))
+MEMORY_DIR = next((d for d in (_PROJECTS / _REPO_KEY / "memory", _PROJECTS / "C--git-epilectrik-voynich" / "memory",
+                               _PROJECTS / "C--git-voynich" / "memory") if d.exists() and any(d.glob("*.md"))),
+                  _PROJECTS / "C--git-voynich" / "memory")
 
 # Core documents (always included)
 CORE_DOCS = [
