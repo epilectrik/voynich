@@ -24,8 +24,8 @@ Currier A is a **non-sequential categorical registry** that supports discriminat
 | Finding | Constraint | Confidence |
 |---------|------------|------------|
 | A is DISJOINT from B grammar | C229 | Tier 2 (this page formerly said FROZEN) |
-| A = non-sequential categorical registry | C240 | Tier 2 (this page formerly said FROZEN) |
-| 8 PREFIX marker families | C240 (marker count is C235) | Tier 2 (this page formerly said FROZEN) |
+| A = non-sequential categorical registry | C240 [retracted v7.46] | Tier 2 (this page formerly said FROZEN) |
+| 8 PREFIX marker families | C240 [retracted v7.46] (marker count is C235 [retracted v7.46]) | Tier 2 (this page formerly said FROZEN) |
 | Tokens are compositional (PREFIX+MIDDLE+SUFFIX) | C267 | Tier 2 (this page formerly said FROZEN) |
 | Sister pairs are equivalence classes | C408 | Tier 2 (this page formerly said FROZEN) |
 | PREFIX encodes control-flow participation | C466/C467 | Tier 2 |

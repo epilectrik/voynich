@@ -88,8 +88,8 @@ and line number; the scripts' writes are diverted (the CAS folder is unchanged).
   which C250 invalidated as a transcriber artifact.
 
 ## Open
-- Withdrawal of C233–C237 and C240, restatement of C238/C239, and annotation of the documents that cite them
-  (registry work; waits on bookkeeping).
+- Done in v7.46 (2026-11-30): C233–C237 and C240 retracted, C238 demoted to Tier 3, C239 rescoped; the CASC
+  contract and the citing documents annotated; tables and agents regenerated (1,899 live).
 - A locked run for "A has word-junction coupling" (with uncertain spaces merged and position bands) before any
   constraint is registered.
 - A's interior shortfall against the line above's first glyph.

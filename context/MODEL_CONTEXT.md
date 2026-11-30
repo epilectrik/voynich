@@ -749,8 +749,8 @@ See [ARCHITECTURE/currier_A_summary.md](ARCHITECTURE/currier_A_summary.md) for c
 
 | Property | Evidence | Constraint |
 |----------|----------|------------|
-| LINE_ATOMIC | Each line is independent record | C233 |
-| POSITION_FREE | Zero JS divergence between positions | C234 |
+| LINE_ATOMIC | Each line is independent record | C233 [retracted v7.46] |
+| POSITION_FREE | Zero JS divergence between positions | C234 [retracted v7.46] |
 | Bigram reuse | 9.1% (clean H-only data) | C389 |
 | Sequential coherence | 1.20x MIDDLE overlap in adjacent entries | C346 |
 | DA articulation | 75.1% internal boundary marker | C422 |

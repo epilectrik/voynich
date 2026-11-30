@@ -63,7 +63,7 @@ Look up constraint number to find source phase.
 | Constraint | Phase |
 |------------|-------|
 | C224-C232 | CAud |
-| C233-C240 | CAS |
+| C233-C240 [C233–C237 and C240 retracted v7.46; C238 Tier 3] | CAS |
 | C241-C249 | SP |
 | C250-C266 | CAS-MULT, CAS-DEEP |
 | C267-C272 | CAS-MORPH, CAS-PHYS |

@@ -141,7 +141,7 @@ This interpretation is consistent with (not derived from):
 | Constraint | Relevance |
 |------------|-----------|
 | C232 | Section-conditioned but class-uniform (sections differ in content, not structure) |
-| C238 | Global schema, local instantiation (one registry design, many applications) |
+| C238 [demoted to Tier 3, v7.46] | Global schema, local instantiation (one registry design, many applications) |
 | C253 | All blocks unique (no reuse = each entry is a distinct reference point) |
 | C281 | Components SHARED (universal vocabulary is available) |
 | C293 | MIDDLE is discriminator (selection happens at MIDDLE level) |

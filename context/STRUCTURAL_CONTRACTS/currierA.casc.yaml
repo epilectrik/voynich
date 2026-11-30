@@ -40,19 +40,22 @@ scope:
 guarantees:
   - id: "LINE_ATOMIC"
     statement: "Each line is an independent unit"
-    provenance: "C233"
+    status: "WITHDRAWN v7.46 — C233 retracted (PHASE_790: its source grouped rows by word and folio, not by line). Historical."
+    provenance: "C233 [retracted v7.46]"
 
   - id: "POSITION_FREE"
     statement: "No token-to-token positional grammar within lines (but HEAD-type positional tendencies exist: o-HEAD leads, headless trails)"
-    provenance: "C234, C1395"
+    status: "WITHDRAWN v7.46 — the position-free half rested on C234, retracted (PHASE_790 loader fault). The HEAD-type positional tendencies (C1395) and C898 stand."
+    provenance: "C234 [retracted v7.46], C1395"
 
   - id: "NON_SEQUENTIAL"
     statement: "No generative grammar exists"
-    provenance: "C225, C230, C231, C240"
+    provenance: "C225, C230, C231, C2025 (class level); C240 [retracted v7.46]"
 
   - id: "FLAT_REGISTRY"
     statement: "Not hierarchical between tokens (no sequential grammar); tokens are internally structured via HEAD+MOD*+TERM"
-    provenance: "C236, C1395"
+    status: "SUSPENDED v7.46 — the between-token half rested on C236, retracted (PHASE_790 loader fault). The internal HEAD+MOD*+TERM structure (C1395) stands."
+    provenance: "C236 [retracted v7.46], C1395"
 
   - id: "MIDDLE_INSTRUCTION_ENCODING"
     statement: "A MIDDLEs follow the same HEAD+MOD*+TERM instruction encoding as B (modifier ordering Fisher p=0.90, pair-lock 84.2%)"
@@ -95,10 +98,10 @@ morphology:
     families: ["ch", "sh", "ok", "ot", "da", "qo", "ol", "ct"]
     count: 8
     function: "Control-flow participation / functional type marker"
-    mutual_exclusion: true
+    mutual_exclusion: true  # WITHDRAWN v7.46 as a line-level property: C235 retracted (PHASE_790); real lines mix marker prefixes
     semantic_meaning: false  # Markers, not categories
     category_orthogonal: true  # C1268: ch/sh context categories identical (JSD=0.0002, p=0.480)
-    provenance: "C235, C466-C467, C1268"
+    provenance: "C235 [retracted v7.46], C466-C467, C1268"
 
   sister:
     pairs:
@@ -421,9 +424,10 @@ morphology:
 line_structure:
   atomicity:
     statement: "Each line is independent unit"
+    status: "WITHDRAWN v7.46 — C233 retracted (PHASE_790). Real A lines have a median of 7 words; the MI figure held by construction. Historical."
     median_tokens: 3
     mutual_information_across_lines: 0
-    provenance: "C233"
+    provenance: "C233 [retracted v7.46]"
 
   minimum_size:
     control_operators: 1
@@ -452,14 +456,14 @@ line_structure:
 
 # ============================================================
 # NOTE ON "FLAT" STRUCTURE:
-# A records are flat BETWEEN tokens — no sequential grammar (C240, transition validity 2.1%).
+# A records are flat BETWEEN tokens — no sequential grammar (C240 [retracted v7.46]; class level: C225, C2025; transition validity 2.1%).
 # But individual tokens are internally structured via HEAD+MOD*+TERM (C1393/C1394/C1395).
-# The "flat registry" guarantee (C236) applies to inter-token ordering, not intra-token encoding.
+# The "flat registry" guarantee (C236 [retracted v7.46]) applies to inter-token ordering, not intra-token encoding.
 
 record_internal_grammar:
   # Within-record positional grammar discovered in C1395 T3 and T7 (P10)
   # NOTE: This is token-TYPE positional grammar (HEAD-type → position), NOT sequential grammar.
-  # C240 (no sequential grammar) remains valid — there is no token-to-token transition rule.
+  # C240 is retracted (v7.46); the class-level statement (C225, C2025: no class-to-class transition rule) remains.
 
   positional_structure:
     statement: "Records exhibit internal positional grammar by HEAD-type"
@@ -780,7 +784,7 @@ participation:
 # ============================================================
 positional:
   within_line:
-    grammar: "position-free"
+    grammar: "position-free"  # WITHDRAWN v7.46: C234 retracted (PHASE_790); see C898, C1395, C832 for measured positional structure
     folio_initial_exception:
       failure_rate_pos1: "75%"
       failure_rate_pos2_3: "31%"
@@ -889,10 +893,10 @@ provenance:
     - "C225"  # Transition validity
     - "C230"  # Silhouette
     - "C231"  # Regular not grammatical
-    - "C233"  # Line atomic
-    - "C234"  # Position free
-    - "C236"  # Flat (between tokens)
-    - "C240"  # Non-sequential registry
+    - "C233"  # Line atomic [retracted v7.46]
+    - "C234"  # Position free [retracted v7.46]
+    - "C236"  # Flat (between tokens) [retracted v7.46]
+    - "C240"  # Non-sequential registry [retracted v7.46]
     - "C1393"  # Compound MIDDLE composition grammar (HEAD+MOD*+TERM)
     - "C1394"  # Instruction encoding architecture
     - "C1395"  # Cross-system instruction encoding (A follows same slot grammar as B)
@@ -902,7 +906,7 @@ provenance:
     - "C484"  # Channel bifurcation
 
   morphology:
-    - "C235"  # 8 markers
+    - "C235"  # 8 markers [retracted v7.46]
     - "C267"  # Compositional
     - "C268"  # 897 combinations
     - "C269"  # 7 universal suffixes
@@ -1029,7 +1033,7 @@ provenance:
   disallowed:
     - "C225"  # No grammar
     - "C231"  # Not grammatical
-    - "C235"  # Markers not categories
+    - "C235"  # Markers not categories [retracted v7.46]
     - "C287"  # No ratio encoding
     - "C288"  # No ratio encoding
     - "C289"  # No ratio encoding

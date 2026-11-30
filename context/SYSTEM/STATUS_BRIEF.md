@@ -119,6 +119,7 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
 | EVA-letter statistics inside ch/sh, benched gallows, minim groups | Transliteration identities | C1440, C1209, C1207, C1484, C521 (partly orthographic) |
 | e-run class claim C1225 | Parser artifact | PHASE_758 |
 | R-series ordering, S/R division | Transcription artifact (retracted) | C434, C435 |
+| Currier A as a "registry" or "database" of line-atomic, position-free, flat, marker-tagged entries | Retracted v7.46: the CAS source scripts grouped rows by word and folio, not by line, so every value held by construction (PHASE_790). Real A lines have a median of 7 words, mix marker prefixes and differ by position. The opposite claims are not established | C233–C237, C240 retracted; C238 Tier 3; C239 rescoped |
 | REGIME as 4 crisp classes; REGIME = fire degree | Retired (the fire-degree gloss absorbed a sign flip; C1872 records the sign convention and stays live) | C1712, C2070 |
 | C2031/C2032 section alternation contrast | Length-confounded | PHASE_755 |
 | Mensural-notation hypothesis | Falsified | project memory; C2032 axis |

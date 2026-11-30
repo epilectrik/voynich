@@ -617,7 +617,7 @@ Universal Boundaries apply. Additionally:
 
 | Constraint | Finding |
 |------------|---------|
-| C233 | LINE_ATOMIC (base for closure model) |
+| C233 [retracted v7.46] | LINE_ATOMIC (base for closure model) |
 | C346 | Sequential coherence 1.20x |
 | C424 | Clustered adjacency |
 | C422 | DA articulation |
@@ -715,7 +715,7 @@ Universal Boundaries apply. Additionally:
 
 | Constraint | Finding |
 |------------|---------|
-| C240 | A = Registry - now explains the indexing mechanism |
+| C240 [retracted v7.46] | A = Registry - now explains the indexing mechanism |
 | C913 | RI Derivational Morphology |
 | C914 | RI Label Enrichment (3.7x) |
 | C915 | Section P Pure-RI Entries |
@@ -6964,7 +6964,7 @@ Across both systems, the documentation practice is the same: **tell them what to
 
 A paragraph types are NOT organized within folios. Consecutive paragraphs are no more categorically similar than random pairs (JSD 0.104 vs 0.096, p=0.850). The first paragraph has no distinct category profile (JSD=0.004 from rest).
 
-This confirms C240 (NON_SEQUENTIAL_CATEGORICAL_REGISTRY) extends to paragraph category organization. The contrast with B is sharp: B blocks ARE sequenced (C1326 adjacent similarity) and block 0 IS special (C1332 marking enrichment). A paragraphs within a folio are a catalog — unordered, independently accessible.
+This confirms C240 [retracted v7.46] (NON_SEQUENTIAL_CATEGORICAL_REGISTRY) extends to paragraph category organization. The contrast with B is sharp: B blocks ARE sequenced (C1326 adjacent similarity) and block 0 IS special (C1332 marking enrichment). A paragraphs within a folio are a catalog — unordered, independently accessible.
 
 ### Interpretation: A as the Reference Manual (Tier 3)
 

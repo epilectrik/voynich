@@ -28,9 +28,9 @@ The system is:
 ### 1.1 Atomic Units
 | Constraint | Description |
 |------------|-------------|
-| C233 | LINE_ATOMIC - each line is a complete, independent record |
-| C236 | No inter-line dependencies (MI=0 across lines) |
-| C240 | Line boundaries are hard record boundaries |
+| C233 [retracted v7.46] | LINE_ATOMIC - each line is a complete, independent record |
+| C236 [retracted v7.46] | No inter-line dependencies (MI=0 across lines) |
+| C240 [retracted v7.46] | Line boundaries are hard record boundaries |
 
 ### 1.2 Entry Grammar
 ```
@@ -40,7 +40,7 @@ The system is:
 | Component | Description | Evidence |
 |-----------|-------------|----------|
 | Opener | 57.5% have no standard PREFIX | CAR-6.4 |
-| Content | Prefixed tokens (ch, sh, qo, da, ok, ot, ol, ct) | C235 |
+| Content | Prefixed tokens (ch, sh, qo, da, ok, ot, ol, ct) | C235 [retracted v7.46] |
 | Closer | DA-family tokens 1.92x enriched at final position | CAR-6.4 |
 
 ### 1.3 Closure Mechanism
@@ -131,7 +131,7 @@ Singleton entries (not clustered) show distinct properties:
 
 **Interpretation:** Currier A enumerates a *potential discrimination space*; Currier B traverses only a *submanifold* of that space. Most of A's MIDDLEs (61.8%) never appear in B, supporting the registry model where A catalogues entities beyond B's operational scope.
 
-### 4.2 Marker Classes (C235)
+### 4.2 Marker Classes (C235 [retracted v7.46])
 Eight mutually exclusive PREFIX families:
 - ch, sh (sister pair)
 - qo, da
@@ -253,9 +253,9 @@ Currier A entries can operate in **two postures** while following identical rule
 ### Tier 2 (Binding)
 | ID | Description |
 |----|-------------|
-| C233 | LINE_ATOMIC |
-| C235 | 8 marker classes |
-| C236/C240 | Line independence |
+| C233 [retracted v7.46] | LINE_ATOMIC |
+| C235 [retracted v7.46] | 8 marker classes |
+| C236 [retracted v7.46]/C240 [retracted v7.46] | Line independence |
 | C346 | Sequential coherence 1.20x |
 | C384 | No A-B entry coupling |
 | C389 | Adjacency structure exists |

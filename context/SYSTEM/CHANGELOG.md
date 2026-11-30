@@ -4,6 +4,43 @@
 
 ---
 
+## Version 7.46 (2026-11-30) — Retraction of the Currier A "registry" rows C233–C237 and C240 (CAS loader fault; PHASE_790)
+
+### Summary
+**Finding.** The eight scripts of the early CAS phase (`phases/CAS_currier_a_schema/`) look up the columns `folio` and
+`line` with `header.index(...)`. The header names in the data file are quoted and no column is called `line`, so both
+lookups fall back to columns 1 and 2 (`complex_word`, `folio`). The scripts' "lines" are one word repeated on one
+folio: 9,016 groups, none with more than one distinct word. The registered values held by construction.
+
+**Check.** `phases/PHASE_790_A_WORD_ORDER_EXPLORATORY/scripts/cas_rerun790.py` re-runs each script's own `main()` with
+only the loader replaced (writes diverted; the CAS folder is unchanged). A lean-expert review confirmed the fault and
+that the committed JSONs match it.
+
+| Row | Registered | With real lines (the script's own output) | Action |
+|---|---|---|---|
+| C233 | LINE_ATOMIC, median 3 tokens/line, MI=0 | median 7 words; verdict AMBIGUOUS | retracted |
+| C234 | POSITION_FREE, zero JS | JS 0.43; verdict FIELD_STRUCTURED | retracted |
+| C235 | 8+ mutually exclusive markers | no exclusive pair; 1,477 of 1,579 lines mix marker prefixes | retracted |
+| C236 | FLAT, zero vocabulary overlap | definitional under the grouping | retracted |
+| C237 | DATABASE_LIKE, 70.7% bigram reuse | bigram reuse 5%; verdict FREE_TEXT | retracted |
+| C240 | NON_SEQUENTIAL_CATEGORICAL_REGISTRY | composite of C233–C237 | retracted |
+| C238 | Global schema, local instantiation | committed result said the opposite | Tier 2 → 3 |
+| C239 | A/B separation = DESIGNED, 25/112,733 | 25 of 34,640 (H track); near-definitional | rescoped, Tier 2 |
+
+**Limits.** The corrected verdicts come from the old scripts' hand-set scoring and are **not** findings. The opposite
+claims (A lines are position-structured; word order in A is constrained) need their own locked tests; PHASE_790's
+exploratory figures (word-junction coupling in A at z +22 with uncertain spaces merged) are a lead, not a constraint.
+The absence of a class-level sequential grammar in A stays with C225 and C2025.
+
+### Changes
+| Item | Change |
+|---|---|
+| Registry | C233, C234, C235, C240 struck in INDEX.md (STATUS:RETRACTED); C236, C237 marked RETRACTED and C238 demoted in currier_a.md; C239 rescoped |
+| Contract | CASC guarantees LINE_ATOMIC and POSITION_FREE marked WITHDRAWN, FLAT_REGISTRY SUSPENDED; atomicity and position-free passages marked |
+| Living documents | inline status notes in 14 ARCHITECTURE / SPECULATIVE / MODEL documents and both phase maps; STATUS_BRIEF §3 row |
+| Not done | constraint rows for PHASE_783–789 (bookkeeping pending); audit of C256, C259, C263, C264 (rest on the "block" construct invalidated with C250) |
+- Live: 1,899 (T0 2, T1 38, T2 1,688, T3 167, T4 4); 782 phases registered.
+
 ## Version 7.45 (2026-10-04) — PHASE_782: Currier B against a book-length pseudo-script, line position (UNRESOLVED; no constraint)
 
 ### Summary

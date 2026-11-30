@@ -12,7 +12,7 @@ Michael Puff's "Büchlein von den ausgebrannten Wässern" (83 chapters, ~1455) a
 - Puff = WHAT to distill (public material registry)
 - Voynich = HOW to distill (encoded method manual)
 
-**Critical distinction:** We test whether both documents share the same **curricular design**, NOT whether specific chapters map to specific folios (which would violate C384, C240).
+**Critical distinction:** We test whether both documents share the same **curricular design**, NOT whether specific chapters map to specific folios (which would violate C384, C240 [retracted v7.46]).
 
 ---
 
@@ -185,7 +185,7 @@ If Puff and Voynich are NOT related, we would need to explain:
 The **simplest explanation**: Puff and Voynich instantiate the same instructional architecture, split across a secrecy boundary.
 
 ### What This Does NOT Claim
-- Specific chapter-folio mapping (forbidden by C384, C240)
+- Specific chapter-folio mapping (forbidden by C384, C240 [retracted v7.46])
 - Material identity in Voynich tokens
 - Provenance proof (no physical evidence)
 - Certainty - this is Tier 3 speculative, not Tier 0 proven

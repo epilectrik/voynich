@@ -165,7 +165,7 @@ Each layer handles what others cannot:
 | C109-C114 (hazards; class layer withdrawn — C109 scoped, C2060; C113–C114 not in the current registry) | ECR-1, ECR-2 | Material classes + apparatus roles map to hazards |
 | C085-C108 (kernel; C089 superseded by C2082, C085 and C103–C105 demoted to Tier 3) | ECR-2 | Apparatus roles map to kernel operators |
 | C171 (circulatory; demoted to Tier 3) | ECR-2 | Circulation Path role required |
-| C232, C235 (sections) | ECR-1 | Material classes are section-invariant |
+| C232, C235 [retracted v7.46] (sections) | ECR-1 | Material classes are section-invariant |
 | C384 (no A↔B coupling) | ECR-3 | A handles what B ignores |
 | C404-405 (HT non-op) | ECR-3 | HT handles attention only |
 | C459 (HT anticipatory) | ECR-3 | HT precedes stress |

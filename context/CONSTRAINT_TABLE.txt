@@ -1,4 +1,4 @@
-CONSTRAINT_REFERENCE v2.7 | 1905 live constraints (T0=2 T1=38 T2=1695 T3=166 T4=4) | 2026-10-04
+CONSTRAINT_REFERENCE v2.7 | 1899 live constraints (T0=2 T1=38 T2=1688 T3=167 T4=4) | 2026-11-30
 TIER: 0=frozen 1=falsified 2=established 3=speculative 4=exploratory
 SCOPE: A=CurrierA B=CurrierB AZC=diagrams HT=HumanTrack GLOBAL=cross-system
 LOCATION: ->=individual_file in:=grouped_registry
@@ -109,14 +109,8 @@ C229	A = DISJOINT	2	A	-> C229_currier_a_disjoint.md
 C230	A Silhouette = 0.049	2	A	in: currier_a
 C231	A is REGULAR but NOT GRAMMATICAL	2	A	in: currier_a
 C232	A Section-Conditioned but Class-Uniform	2	A	in: currier_a
-C233	A = LINE_ATOMIC	2	A	in: currier_a
-C234	A = POSITION_FREE	2	A	in: currier_a
-C235	8+ mutually exclusive markers	2	A	in: currier_a
-C236	A = FLAT	2	A	in: currier_a
-C237	A = DATABASE_LIKE	2	A	in: currier_a
-C238	Global Schema, Local Instantiation	2	A	in: currier_a
-C239	A/B separation = DESIGNED (0.0% cross)	2	A↔B	in: currier_a
-C240	A = NON_SEQUENTIAL_CATEGORICAL_REGISTRY	2	A	-> C240_currier_a_registry.md
+C238	Global Schema, Local Instantiation	3	A	in: currier_a
+C239	A/B separation (0.07% cross) **[RESCOPED v7.46, PHASE_790: 25 of 34,640 adjacent-token transitions cross languages on the H track (112,733 was the all-transcriber count); no folio is mixed. Language is assigned per folio, so the count is near-definitional; "DESIGNED" is an interpretation, not a measurement.]**	2	A↔B	in: currier_a
 C241	daiin A-enriched (1.62x), ol B-enriched (0.24x)	2	A	in: currier_a
 C242	daiin neighborhood flip (content in A, grammar in B)	2	A	in: currier_a
 C243	daiin-ol adjacent: 16 in B, 10 in A	2	A	in: currier_a

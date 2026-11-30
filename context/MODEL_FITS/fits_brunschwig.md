@@ -237,7 +237,7 @@ Following C498 (Two-Track Vocabulary Structure), re-analyzed type-specificity by
 **Tier:** F3 (Characterization)
 **Scope:** A
 **Result:** SUCCESS
-**Supports:** C233, C422 (closure/DA structure)
+**Supports:** C233 [retracted v7.46], C422 (closure/DA structure)
 **Added:** 2026-01-16 (BRU-AUDIT Track 4)
 
 ### Method

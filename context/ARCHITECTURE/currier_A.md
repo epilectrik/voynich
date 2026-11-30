@@ -30,11 +30,11 @@ Currier A is **DISJOINT** from B in grammar but **UNIFIED** in type system. It f
 
 | Property | Evidence | Constraint |
 |----------|----------|------------|
-| LINE_ATOMIC | Median 3 tokens/line, MI=0 across lines | C233 |
-| POSITION_FREE | Zero JS divergence between positions | C234 |
-| CATEGORICAL TAGGING | 8+ mutually exclusive marker prefixes | C235 |
-| FLAT (not hierarchical) | Zero vocabulary overlap between markers | C236 |
-| DATABASE_LIKE | TTR=0.137, 70.7% bigram reuse (all-transcriber figure; H-only 9.1%, see metrics above) | C237 |
+| LINE_ATOMIC | Median 3 tokens/line, MI=0 across lines | C233 [retracted v7.46] |
+| POSITION_FREE | Zero JS divergence between positions | C234 [retracted v7.46] |
+| CATEGORICAL TAGGING | 8+ mutually exclusive marker prefixes | C235 [retracted v7.46] |
+| FLAT (not hierarchical) | Zero vocabulary overlap between markers | C236 [retracted v7.46] |
+| DATABASE_LIKE | TTR=0.137, 70.7% bigram reuse (all-transcriber figure; H-only 9.1%, see metrics above) | C237 [retracted v7.46] |
 | DESIGNED SEPARATION | 25/112,733 cross-transitions (0.0%) | C239 |
 | SHARED TYPE SYSTEM | Same kernel dichotomy as B (C383 Tier 2; "kernel" reading superseded, C089 → C2082 — kernel contact counts EVA letters k/h/e) | C383 |
 

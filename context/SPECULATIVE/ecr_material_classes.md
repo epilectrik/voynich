@@ -38,7 +38,7 @@ Infer the minimal set of **material behavior classes** required to satisfy all f
 | Universality bands | Exclusive 3%, Shared 48%, Universal 45% | 3-band classification visible |
 | Spatial clustering | Similar bands cluster (p < 0.001) | Comparable classes grouped |
 
-### From Registry Structure (C235, C408)
+### From Registry Structure (C235 [retracted v7.46], C408)
 
 | Structure | Finding | Implication |
 |-----------|---------|-------------|
@@ -151,7 +151,7 @@ The 2-dimensional classification structure (ch/sh × ok/ot) suggests 4 fundament
 |------------|---------------|
 | C109 (5 hazard classes; taxonomy struck, C2060; C109 scoped) | Material classes map to hazard exposure |
 | C232 (section-conditioned) | Classes instantiated differently per section |
-| C235 (8 markers) | 2 equivalence pairs = 2 dimensions |
+| C235 [retracted v7.46] (8 markers) | 2 equivalence pairs = 2 dimensions |
 | F-A-007 (universal preference) | Cross-domain classes dominate |
 | F-A-009 (clustering) | Similar classes grouped spatially |
 

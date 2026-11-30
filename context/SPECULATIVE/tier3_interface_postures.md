@@ -148,7 +148,7 @@ This investigation is fully consistent with:
 ## Provenance
 
 - **Prior Work:** PHARMA_LABEL_DECODING (label discovery), TRANSCRIPT_ARCHITECTURE_AUDIT (placement column)
-- **Constraints Touched:** C171, C240, C343, C384, C441-C444, C475-C478 [C171 and C475 demoted to Tier 3; C476 retracted]
+- **Constraints Touched:** C171, C240 [retracted v7.46], C343, C384, C441-C444, C475-C478 [C171 and C475 demoted to Tier 3; C476 retracted]
 - **Expert Validation:** 2026-01-16
 - **Status:** CLOSED with explanatory saturation [retired closure language (strategic review §5); historical status]
 

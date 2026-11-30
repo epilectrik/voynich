@@ -23,10 +23,10 @@ These constraints define Currier A's organizational fingerprint:
 | Constraint | Statement | Source |
 |------------|-----------|--------|
 | C231 | A is regular but not grammatical | Tier 2 |
-| C233 | A is LINE_ATOMIC | Tier 2 |
-| C234 | A is POSITION_FREE | Tier 2 |
-| C236 | A is FLAT (non-hierarchical) | Tier 2 |
-| C240 | A is NON_SEQUENTIAL_CATEGORICAL_REGISTRY | Tier 2 |
+| C233 [retracted v7.46] | A is LINE_ATOMIC | Tier 2 |
+| C234 [retracted v7.46] | A is POSITION_FREE | Tier 2 |
+| C236 [retracted v7.46] | A is FLAT (non-hierarchical) | Tier 2 |
+| C240 [retracted v7.46] | A is NON_SEQUENTIAL_CATEGORICAL_REGISTRY | Tier 2 |
 | C345 | A lacks thematic coherence | Tier 2 |
 | C251-255 | Multiplicity via literal repetition | Tier 2 |
 | C384 | No entry-level A-B coupling | Tier 2 |
@@ -52,8 +52,8 @@ From these constraints, Currier A exhibits:
 **Examples:** Circa instans, Tractatus de herbis, Antidotarium Nicolai
 
 **Violated Constraints:**
-- C240 (non-sequential) - Alphabetical order is inherently sequential
-- C234 (position-free) - Position in alphabet determines placement
+- C240 [retracted v7.46] (non-sequential) - Alphabetical order is inherently sequential
+- C234 [retracted v7.46] (position-free) - Position in alphabet determines placement
 
 **Verdict:** ELIMINATED
 
@@ -64,7 +64,7 @@ From these constraints, Currier A exhibits:
 **Examples:** Many medieval medical texts, Bald's Leechbook tradition
 
 **Violated Constraints:**
-- C240 (non-sequential) - Anatomical ordering is sequential (head → feet)
+- C240 [retracted v7.46] (non-sequential) - Anatomical ordering is sequential (head → feet)
 - C345 (no thematic coherence) - Body regions provide thematic organization
 
 **Verdict:** ELIMINATED
@@ -77,7 +77,7 @@ From these constraints, Currier A exhibits:
 
 **Violated Constraints:**
 - C345 (no thematic coherence) - Disease/treatment categories impose themes
-- C236 (flat) - Therapeutic grouping creates implicit hierarchy
+- C236 [retracted v7.46] (flat) - Therapeutic grouping creates implicit hierarchy
 
 **Verdict:** ELIMINATED
 
@@ -88,7 +88,7 @@ From these constraints, Currier A exhibits:
 **Examples:** Medieval encyclopedias, systematic compilations
 
 **Violated Constraints:**
-- C236 (flat) - Encyclopedias have hierarchical structure
+- C236 [retracted v7.46] (flat) - Encyclopedias have hierarchical structure
 - C231 (not grammatical) - Encyclopedias follow explicit organizational grammar
 - C345 (no thematic coherence) - Encyclopedias organize by subject matter
 
@@ -101,8 +101,8 @@ From these constraints, Currier A exhibits:
 **Examples:** Sequential instruction manuals, procedural guides
 
 **Violated Constraints:**
-- C240 (non-sequential) - Narrative implies temporal/logical sequence
-- C233 (line-atomic) - Narrative entries depend on context
+- C240 [retracted v7.46] (non-sequential) - Narrative implies temporal/logical sequence
+- C233 [retracted v7.46] (line-atomic) - Narrative entries depend on context
 - C384 (no A-B coupling) - Procedural manuals link description to instruction
 
 **Verdict:** ELIMINATED
@@ -114,7 +114,7 @@ From these constraints, Currier A exhibits:
 **Examples:** Species-based herbals, Theophrastian botanical organization
 
 **Violated Constraints:**
-- C236 (flat) - Taxonomic classification implies hierarchy (kingdom → species)
+- C236 [retracted v7.46] (flat) - Taxonomic classification implies hierarchy (kingdom → species)
 - C345 (no thematic coherence) - Taxonomy groups by kind
 
 **Verdict:** ELIMINATED
@@ -243,7 +243,7 @@ This explains why it:
 This conclusion aligns with:
 - C203 (Voynich structurally exceptional)
 - C201 (guild-restricted ecosystem)
-- C237 (database-like, not didactic)
+- C237 [retracted v7.46] (database-like, not didactic)
 
 ---
 

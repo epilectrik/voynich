@@ -31,7 +31,7 @@ Look up phase to find constraints it produced.
 | Phase | Constraints Produced |
 |-------|---------------------|
 | CAud | C224-C232 |
-| CAS | C233-C240 |
+| CAS | C233-C240 [C233–C237 and C240 retracted v7.46; C238 Tier 3] |
 | SP | C241-C249 |
 | CAS-MULT | C250-C254 |
 | CAS-DEEP | C255-C264 |

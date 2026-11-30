@@ -1,6 +1,6 @@
 # FIT_TABLE.txt - Programmatic Fit Index
 # WARNING: No entry in this file constrains the model.
-# Generated: 2026-10-04
+# Generated: 2026-11-30
 # Total: 75 fits
 # Format: ID	FIT	TIER	SCOPE	RESULT	SUPPORTS	FILE
 
@@ -50,7 +50,7 @@ F-BRU-002	Degree-REGIME Boundary Asymmetry	F3	B	SUCCESS	C179-C185, C458 [status 
 F-BRU-003	Property-Based Generator Rejection	F2	A	NEGATIVE	C475, C476 [status v7.25: C475 demoted to Tier 3 (sparsity denominator); C476 retracted (broken baseline, dead)]	in: fits_brunschwig
 F-BRU-004	A-Register Cluster Stability	F2	A	SUCCESS	C481 [status: C481 retracted 2026-05-19 (Tier 1 — value does not reproduce, direction wrong); this fit's only support is retracted]	in: fits_brunschwig
 F-BRU-005	MIDDLE Hierarchical Structure	F2	A	SUCCESS	C383, C475 [status v7.25: C475 demoted to Tier 3 (sparsity denominator)]	in: fits_brunschwig
-F-BRU-006	Closure × Product Affordance Correlation	F3	A	SUCCESS	C233, C422 (closure/DA structure)	in: fits_brunschwig
+F-BRU-006	Closure × Product Affordance Correlation	F3	A	SUCCESS	C233 [retracted v7.46], C422 (closure/DA structure)	in: fits_brunschwig
 F-BRU-007	SLI-Constraint Substitution Model	F2	B	SUCCESS	C458, C477 [status v7.25: C458 demoted to Tier 3 (frequency shadow); SLI is built from hazard and LINK densities, both withdrawn constructs (C2081, C1174)]	in: fits_brunschwig
 F-BRU-008	Zone Affinity Differentiation	F2	B	SUCCESS	C443 (Positional Escape Gradient)	in: fits_brunschwig
 F-BRU-009	Zone-Modality Addressing (Two-Stage Model)	F3	B	CONFIRMED	C477 (HT), C443 (Escape Gradient), C458 (Execution Design Clamp) [status v7.25: C458 demoted to Tier 3 (frequency shadow); REGIME as crisp classes retired (C1712, C2070)]	in: fits_brunschwig

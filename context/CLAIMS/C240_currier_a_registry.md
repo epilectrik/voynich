@@ -1,6 +1,8 @@
 # C240: A = NON_SEQUENTIAL_CATEGORICAL_REGISTRY
 
-**Tier:** 2 | **Status:** CLOSED | **Phase:** CAS
+**[RETRACTED v7.46 — historical. All five defining properties below (C233-C237) were produced by a loader fault in the CAS scripts, which grouped rows by (word, folio), not by line; see phases/PHASE_790_A_WORD_ORDER_EXPLORATORY/INDEX.md §4. The absence of a class-level sequential grammar in A is carried by C225 and C2025.]**
+
+**Tier:** 2 | **Status:** RETRACTED (v7.46, PHASE_790) | **Phase:** CAS
 
 ---
 

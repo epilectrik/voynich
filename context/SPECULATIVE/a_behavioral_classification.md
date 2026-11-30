@@ -202,7 +202,7 @@ The distillation/thermal-chemical hypothesis was subjected to rigorous direction
 
 | Constraint | How Satisfied |
 |------------|---------------|
-| C240 (8 marker families) | All 8 prefixes mapped to domains |
+| C240 [retracted v7.46] (8 marker families) | All 8 prefixes mapped to domains |
 | C282 (enrichment patterns) | ct 7x A-enriched; ol 5x B-enriched |
 | C408/C409 (sister equivalence) | Sister pairs as mode selectors |
 | C466/C467 (PREFIX = control-flow) | Direct structural grounding |

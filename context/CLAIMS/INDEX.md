@@ -177,11 +177,11 @@ Every new constraint MUST specify system scope:
 |---|------------|------|-------|--------|
 | 224 | A coverage = 13.6% (threshold 70%) | 2 | A | ⊂ currier_a |
 | 229 | A = DISJOINT | 2 | A | → [C229_currier_a_disjoint.md](C229_currier_a_disjoint.md) |
-| 233 | A = LINE_ATOMIC | 2 | A | ⊂ currier_a |
-| 234 | A = POSITION_FREE | 2 | A | ⊂ currier_a |
-| 235 | 8+ mutually exclusive markers | 2 | A | ⊂ currier_a |
-| 239 | A/B separation = DESIGNED (0.0% cross) | 2 | A↔B | ⊂ currier_a |
-| 240 | A = NON_SEQUENTIAL_CATEGORICAL_REGISTRY | 2 | A | → [C240_currier_a_registry.md](C240_currier_a_registry.md) |
+| ~~**233**~~ | ~~A = LINE_ATOMIC~~ — **STATUS:RETRACTED (v7.46, PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns; 9,016 "lines", none with more than one distinct word. "Median 3 tokens/line" and "MI=0 across lines" held by construction; real A lines have a median of 7 words; the script's MI function is not an MI estimator. The opposite claim is not established.)** | ~~2~~ | A | ⊂ currier_a |
+| ~~**234**~~ | ~~A = POSITION_FREE~~ — **STATUS:RETRACTED (v7.46, PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns; "zero JS divergence between positions" held by construction (identical counts at every position). With real lines the same script gives JS 0.43 and a prefix-position chi-square p < 1e-6. Positional structure in A is carried by C898, C1395, C832; a word-order claim needs its own locked test.)** | ~~2~~ | A | ⊂ currier_a |
+| ~~**235**~~ | ~~8+ mutually exclusive markers~~ — **STATUS:RETRACTED (v7.46, PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns; zero co-occurrence of marker prefixes held by construction (each "line" was one word). With real lines no exclusive pair exists and 1,477 of 1,579 lines hold more than one marker prefix. The prefix families themselves are carried by C267 and C466-C467.)** | ~~2~~ | A | ⊂ currier_a |
+| 239 | A/B separation (0.07% cross) **[RESCOPED v7.46, PHASE_790: 25 of 34,640 adjacent-token transitions cross languages on the H track (112,733 was the all-transcriber count); no folio is mixed. Language is assigned per folio, so the count is near-definitional; "DESIGNED" is an interpretation, not a measurement.]** | 2 | A↔B | ⊂ currier_a |
+| ~~**240**~~ | ~~A = NON_SEQUENTIAL_CATEGORICAL_REGISTRY~~ — **STATUS:RETRACTED (v7.46, PHASE_790: composite of C233-C237, all retracted for the CAS loader fault. The absence of a class-level sequential grammar in A is carried separately by C225 and C2025.)** | ~~2~~ | A | → [C240_currier_a_registry.md](C240_currier_a_registry.md) |
 
 ---
 

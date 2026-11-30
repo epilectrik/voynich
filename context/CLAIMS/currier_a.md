@@ -55,38 +55,45 @@ Section affects A vocabulary but not grammatical class distribution.
 ## Schema Properties (C233-C240)
 
 ### C233 - A = LINE_ATOMIC
-**Tier:** 2 | **Status:** CLOSED
+**Tier:** 2 | **Status:** RETRACTED (v7.46, PHASE_790)
 Median 3 tokens/line, MI=0 across lines. Each line is independent unit.
+**[RETRACTED v7.46 — PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns. Historical; see phases/PHASE_790_A_WORD_ORDER_EXPLORATORY/INDEX.md §4.]** Real A lines: median 7 words.
 **Source:** CAS
 
 ### C234 - A = POSITION_FREE
-**Tier:** 2 | **Status:** CLOSED
+**Tier:** 2 | **Status:** RETRACTED (v7.46, PHASE_790)
 Zero JS divergence between positions. No positional grammar.
+**[RETRACTED v7.46 — PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns. Historical; see phases/PHASE_790_A_WORD_ORDER_EXPLORATORY/INDEX.md §4.]** With real lines the same script gives JS 0.43.
 **Source:** CAS
 
 ### C235 - 8+ Mutually Exclusive Markers
-**Tier:** 2 | **Status:** CLOSED
+**Tier:** 2 | **Status:** RETRACTED (v7.46, PHASE_790)
 8 marker prefix families (ch, sh, ok, ot, da, qo, ol, ct) are mutually exclusive categorical tags.
+**[RETRACTED v7.46 — PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns. Historical; see phases/PHASE_790_A_WORD_ORDER_EXPLORATORY/INDEX.md §4.]** With real lines 1,477 of 1,579 lines hold more than one marker prefix.
 **Source:** CAS
 
 ### C236 - A = FLAT
-**Tier:** 2 | **Status:** CLOSED
+**Tier:** 2 | **Status:** RETRACTED (v7.46, PHASE_790)
 Zero vocabulary overlap between markers. Not hierarchical.
+**[RETRACTED v7.46 — PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns. Historical; see phases/PHASE_790_A_WORD_ORDER_EXPLORATORY/INDEX.md §4.]** Zero overlap was definitional under the grouping.
 **Source:** CAS
 
 ### C237 - A = DATABASE_LIKE
-**Tier:** 2 | **Status:** CLOSED
+**Tier:** 2 | **Status:** RETRACTED (v7.46, PHASE_790)
 TTR=0.137, 70.7% bigram reuse indicates registry/database structure.
+**[RETRACTED v7.46 — PHASE_790: the CAS source scripts grouped rows by (word, folio), not by line -- quoted header names made header.index('folio') / header.index('line') fall back to the wrong columns. Historical; see phases/PHASE_790_A_WORD_ORDER_EXPLORATORY/INDEX.md §4.]** With real lines: bigram reuse 5%, key-value share 5%, TTR 0.302 (H track).
 **Source:** CAS
 
 ### C238 - Global Schema, Local Instantiation
-**Tier:** 2 | **Status:** CLOSED
+**Tier:** 3 | **Status:** DEMOTED (v7.46, PHASE_790)
 Single schema applies globally with section-specific instantiation.
+**[Demoted v7.46: the committed source result said DOMAIN_LOCAL_SCHEMAS, the opposite of this row, and was produced under the CAS loader fault. With real lines the measurable part is only that the ten commonest word starts occur in every A section.]**
 **Source:** CAS
 
 ### C239 - A/B Separation = DESIGNED
 **Tier:** 2 | **Status:** CLOSED
 Only 25/112,733 cross-transitions (0.0%). Deliberate separation.
+**[Rescoped v7.46, PHASE_790: 25 of 34,640 on the H track; no mixed folio. Language is assigned per folio, so the count is near-definitional; "deliberate" is an interpretation.]**
 **Source:** CAS
 
 ### C240 - A = NON_SEQUENTIAL_CATEGORICAL_REGISTRY
@@ -1103,7 +1110,7 @@ A subset of registry-internal MIDDLEs functions as **record-terminal closure dis
 - Core kernel: ho (10x), hod (4x), hol (3x), mo (3x), oro (3x), tod (3x) — all -o/-od/-ol morphology
 - Average closer uses: 1.24 per MIDDLE
 
-**Relationship to C234 (POSITION_FREE):**
+**Relationship to C234 (POSITION_FREE):** [C234 retracted v7.46 — the sentence below is historical; the line-final preference stands as measured]
 This is **ergonomic bias**, not grammar. RI closers prefer line-final position but can appear elsewhere and do not constrain what can follow. C234 remains intact.
 
 **Relationship to C422 (DA Articulation):**
@@ -1151,7 +1158,7 @@ RI-RICH segments are "closure units" that can involve any PREFIX family. The reg
 **Relationship to C422 (DA Articulation):**
 C422 describes the mechanism — DA separates PREFIX family runs. This characterization describes what happens within that structure. Both are valid; they operate at different descriptive levels.
 
-**Relationship to C234 (POSITION_FREE):**
+**Relationship to C234 (POSITION_FREE):** [C234 retracted v7.46 — historical]
 This remains **distributional characterization**, not grammar. RI tokens CAN appear anywhere; they exhibit statistical preferences for closure positions without imposing grammatical constraints.
 
 **Source:** A_RECORD_STRUCTURE_ANALYSIS phase, DA segmentation sub-phases 1-3 (2026-01-20)
