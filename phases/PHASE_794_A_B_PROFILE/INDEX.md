@@ -73,7 +73,9 @@ difference, none follows only the language/scribe and none only the subject.
     within one scribe barely moves them. On the only same-scribe pages in two languages they again follow the
     language. That is the pattern expected if A and B are two settings of these rules.
   - **Vocabulary-like properties** (word length, variety of word endings, formulaicity). They move with both the
-    language and the subject, as word choice does in any writing system that writes about different things.
+    language and the subject (the illustration type of the page). That fits topic-dependent word choice in a
+    meaningful text, and it fits equally a generator, table or writing habit that changes by section, quire or
+    sitting. "Subject" here is only the page label, and the result does not separate these.
 - This matches the split named in the pre-registration as "one spelling system per scribe used for different kinds
   of text" only partly: the rule-like part follows the language, but the spelling-like part follows both. It is
   descriptive, and the rule did not certify it.
