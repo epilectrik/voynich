@@ -1,0 +1,72 @@
+  A_all  pages 113  lines  1353  words   7887
+  B_all  pages  83  lines  2241  words  18638
+  A_H1   pages  95  lines  1088  words   5623
+  A_P1   pages  15  lines   176  words   1538
+  A_S3   pages   2  lines    69  words    592
+  B_H    pages  32  lines   335  words   2386
+  B_H2   pages  20  lines   219  words   1583
+  B_H3   pages   6  lines    58  words    433
+  B_H5   pages   6  lines    58  words    370
+  B_B2   pages  19  lines   693  words   5181
+  B_S3   pages  22  lines   924  words   8516
+common sample size W = 750 words (0.5 x the smallest classification group, rounded down to 50)
+480 jobs of 50 replicates
+  10/480 jobs  [13s]
+  20/480 jobs  [22s]
+  30/480 jobs  [34s]
+  40/480 jobs  [43s]
+  50/480 jobs  [56s]
+  60/480 jobs  [65s]
+  70/480 jobs  [77s]
+  80/480 jobs  [87s]
+  90/480 jobs  [98s]
+  100/480 jobs  [108s]
+  110/480 jobs  [119s]
+  120/480 jobs  [129s]
+  130/480 jobs  [137s]
+  140/480 jobs  [144s]
+  150/480 jobs  [152s]
+  160/480 jobs  [160s]
+  170/480 jobs  [168s]
+  180/480 jobs  [176s]
+  190/480 jobs  [183s]
+  200/480 jobs  [190s]
+  210/480 jobs  [198s]
+  220/480 jobs  [206s]
+  230/480 jobs  [214s]
+  240/480 jobs  [221s]
+  250/480 jobs  [230s]
+  260/480 jobs  [238s]
+  270/480 jobs  [247s]
+  280/480 jobs  [255s]
+  290/480 jobs  [264s]
+  300/480 jobs  [272s]
+  310/480 jobs  [281s]
+  320/480 jobs  [289s]
+  330/480 jobs  [298s]
+  340/480 jobs  [306s]
+  350/480 jobs  [315s]
+  360/480 jobs  [324s]
+  370/480 jobs  [330s]
+  380/480 jobs  [338s]
+  390/480 jobs  [344s]
+  400/480 jobs  [351s]
+  410/480 jobs  [358s]
+  420/480 jobs  [365s]
+  430/480 jobs  [372s]
+  440/480 jobs  [379s]
+  450/480 jobs  [386s]
+  460/480 jobs  [393s]
+  470/480 jobs  [401s]
+  480/480 jobs  [409s]
+null splits (random page halves of the same group): 99% intervals clear of zero
+  WLEN    0 of 80   median interval width 0.7872
+  TOP20   0 of 80   median interval width 0.1772
+  HF      0 of 80   median interval width 0.5337
+  HL      0 of 80   median interval width 0.5964
+  J       0 of 80   median interval width 0.2921
+  JT2     0 of 80   median interval width 0.4185
+  START   0 of 80   median interval width 0.2221
+  END     1 of 80   median interval width 0.1060
+  REP     0 of 80   median interval width 2.7096
+done

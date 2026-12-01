@@ -1,0 +1,163 @@
+  A_all  pages 113  lines  1995  words  14283  words/line 7.2  lines cut at a drawing 300
+  B_all  pages  83  lines  1599  words  12242  words/line 7.7  lines cut at a drawing 236
+  A_H1   pages  95  lines  1674  words  11791  words/line 7.0  lines cut at a drawing 269
+  A_P1   pages  15  lines   259  words   1981  words/line 7.6  lines cut at a drawing 31
+  A_S3   pages   2  lines    55  words    445  words/line 8.1  lines cut at a drawing 0
+  B_H    pages  32  lines   585  words   4323  words/line 7.4  lines cut at a drawing 82
+  B_H2   pages  20  lines   364  words   2669  words/line 7.3  lines cut at a drawing 60
+  B_H3   pages   6  lines    73  words    465  words/line 6.4  lines cut at a drawing 15
+  B_H5   pages   6  lines   148  words   1189  words/line 8.0  lines cut at a drawing 7
+  B_B2   pages  19  lines   265  words   1798  words/line 6.8  lines cut at a drawing 65
+  B_S3   pages  22  lines   521  words   4306  words/line 8.3  lines cut at a drawing 69
+each contrast at W = 0.5 x its smaller group (rounded down to 50); TOP20, HF, HL, REP on the first 750 words of each sample
+20 jobs of 50 replicates
+  10/20 jobs  [52s]
+  20/20 jobs  [60s]
+--- all: A_all -> B_all  (everything (existence and sign of the A-B difference); W 6100)
+  WLEN     +4.8328 ->   +4.8337   delta +0.0009   95% -0.1242 to +0.1339   99% -0.1502 to +0.1810
+  TOP20    +0.2332 ->   +0.2349   delta +0.0016   95% -0.0315 to +0.0258   99% -0.0402 to +0.0290
+  HF       +3.3234 ->   +3.2749   delta -0.0485   95% -0.1158 to +0.0226   99% -0.1210 to +0.0304
+  HL       +2.3510 ->   +2.3270   delta -0.0240   95% -0.1408 to +0.0777   99% -0.1654 to +0.1313
+  J        +0.1564 ->   +0.1648   delta +0.0084   95% -0.0242 to +0.0426   99% -0.0257 to +0.0544
+  JT2      +0.1195 ->   +0.1092   delta -0.0103   95% -0.0442 to +0.0268   99% -0.0475 to +0.0351
+  START    +0.2093 ->   +0.2038   delta -0.0055   95% -0.0466 to +0.0510   99% -0.0563 to +0.0622
+  END      +0.0781 ->   +0.0741   delta -0.0040   95% -0.0285 to +0.0244   99% -0.0303 to +0.0292
+  REP      +0.0285 ->   -0.0316   delta -0.0601   95% -0.2485 to +0.1509   99% -0.3808 to +0.2178
+  LLEN     +7.1681 ->   +7.6465   delta +0.4784   95% -0.2097 to +1.3171   99% -0.3266 to +1.5059
+  J6       +0.1660 ->   +0.1719   delta +0.0059   95% -0.0267 to +0.0418   99% -0.0307 to +0.0536
+--- all_HH: A_all -> B_all  (everything, at HH's W (size reference for HH); W 2150)
+  WLEN     +4.7903 ->   +4.8371   delta +0.0468   95% -0.0774 to +0.1577   99% -0.0965 to +0.1651
+  TOP20    +0.2277 ->   +0.2342   delta +0.0065   95% -0.0154 to +0.0252   99% -0.0262 to +0.0277
+  HF       +3.3229 ->   +3.2822   delta -0.0407   95% -0.1088 to +0.0249   99% -0.1174 to +0.0363
+  HL       +2.3794 ->   +2.3137   delta -0.0657   95% -0.1468 to +0.0413   99% -0.1832 to +0.0564
+  J        +0.1490 ->   +0.1672   delta +0.0182   95% -0.0124 to +0.0532   99% -0.0206 to +0.0656
+  JT2      +0.1042 ->   +0.1109   delta +0.0068   95% -0.0263 to +0.0393   99% -0.0332 to +0.0557
+  START    +0.2049 ->   +0.2086   delta +0.0037   95% -0.0308 to +0.0487   99% -0.0554 to +0.0561
+  END      +0.0778 ->   +0.0776   delta -0.0002   95% -0.0270 to +0.0249   99% -0.0309 to +0.0300
+  REP      +0.0373 ->   -0.0169   delta -0.0542   95% -0.2973 to +0.1607   99% -0.3687 to +0.2361
+  LLEN     +7.1162 ->   +7.6815   delta +0.5653   95% -0.0681 to +1.2236   99% -0.2421 to +1.4519
+  J6       +0.1567 ->   +0.1749   delta +0.0183   95% -0.0164 to +0.0523   99% -0.0223 to +0.0723
+--- all_s: A_all -> B_all  (everything, at s1/s2's W (size reference for s1, s2); W 850)
+  WLEN     +4.8262 ->   +4.8327   delta +0.0065   95% -0.0938 to +0.1208   99% -0.1125 to +0.1232
+  TOP20    +0.2234 ->   +0.2337   delta +0.0103   95% -0.0119 to +0.0313   99% -0.0189 to +0.0375
+  HF       +3.3149 ->   +3.2642   delta -0.0507   95% -0.1116 to +0.0016   99% -0.1414 to +0.0079
+  HL       +2.3499 ->   +2.3495   delta -0.0004   95% -0.1039 to +0.0925   99% -0.1298 to +0.1132
+  J        +0.1538 ->   +0.1743   delta +0.0205   95% -0.0111 to +0.0530   99% -0.0130 to +0.0677
+  JT2      +0.1044 ->   +0.1209   delta +0.0164   95% -0.0162 to +0.0490   99% -0.0214 to +0.0579
+  START    +0.2156 ->   +0.1985   delta -0.0171   95% -0.0598 to +0.0237   99% -0.0697 to +0.0329
+  END      +0.0805 ->   +0.0791   delta -0.0015   95% -0.0268 to +0.0218   99% -0.0326 to +0.0279
+  REP      +0.0270 ->   -0.0841   delta -0.1112   95% -0.3525 to +0.1449   99% -0.4159 to +0.2019
+  LLEN     +7.2940 ->   +7.7590   delta +0.4650   95% -0.1868 to +1.2149   99% -0.2508 to +1.3889
+  J6       +0.1595 ->   +0.1825   delta +0.0230   95% -0.0042 to +0.0586   99% -0.0098 to +0.0743
+--- HH: A_H1 -> B_H  (language + scribe (subject fixed: herbal); W 2150)
+  WLEN     +4.8374 ->   +4.8212   delta -0.0163   95% -0.2517 to +0.1923   99% -0.2652 to +0.2257
+  TOP20    +0.2277 ->   +0.2337   delta +0.0059   95% -0.0311 to +0.0354   99% -0.0340 to +0.0394
+  HF       +3.3091 ->   +3.2730   delta -0.0360   95% -0.1334 to +0.0647   99% -0.1783 to +0.0802
+  HL       +2.3692 ->   +2.3316   delta -0.0376   95% -0.1759 to +0.1078   99% -0.2154 to +0.1536
+  J        +0.1517 ->   +0.1427   delta -0.0091   95% -0.0401 to +0.0245   99% -0.0461 to +0.0349
+  JT2      +0.1135 ->   +0.0981   delta -0.0154   95% -0.0632 to +0.0350   99% -0.0665 to +0.0402
+  START    +0.2090 ->   +0.1772   delta -0.0318   95% -0.0809 to +0.0170   99% -0.0842 to +0.0294
+  END      +0.0711 ->   +0.0536   delta -0.0175   95% -0.0539 to +0.0138   99% -0.0581 to +0.0209
+  REP      +0.0118 ->   +0.0253   delta +0.0135   95% -0.2679 to +0.3104   99% -0.3592 to +0.3639
+  LLEN     +7.0250 ->   +7.4300   delta +0.4050   95% -0.3818 to +1.6672   99% -0.7133 to +1.8606
+  J6       +0.1595 ->   +0.1498   delta -0.0097   95% -0.0436 to +0.0282   99% -0.0451 to +0.0383
+--- s1: A_H1 -> A_P1  (subject (hand 1, language A); W 950)
+  WLEN     +4.8296 ->   +4.7196   delta -0.1101   95% -0.3666 to +0.1293   99% -0.4049 to +0.1568
+  TOP20    +0.2256 ->   +0.2450   delta +0.0194   95% -0.0278 to +0.0744   99% -0.0353 to +0.0794
+  HF       +3.3145 ->   +3.3978   delta +0.0833   95% -0.0307 to +0.2178   99% -0.0531 to +0.2308
+  HL       +2.3727 ->   +2.3561   delta -0.0166   95% -0.2576 to +0.1970   99% -0.2774 to +0.2120
+  J        +0.1469 ->   +0.1487   delta +0.0018   95% -0.0746 to +0.0819   99% -0.0829 to +0.0923
+  JT2      +0.1036 ->   +0.0792   delta -0.0244   95% -0.0931 to +0.0507   99% -0.1122 to +0.0692
+  START    +0.2103 ->   +0.2011   delta -0.0093   95% -0.0884 to +0.0738   99% -0.0967 to +0.0988
+  END      +0.0758 ->   +0.1106   delta +0.0348   95% -0.0105 to +0.0878   99% -0.0148 to +0.0992
+  REP      +0.0207 ->   +0.0363   delta +0.0156   95% -0.3511 to +0.3714   99% -0.5532 to +0.4312
+  LLEN     +7.1593 ->   +7.6266   delta +0.4674   95% -0.7749 to +2.0852   99% -1.1384 to +2.1254
+  J6       +0.1525 ->   +0.1526   delta +0.0001   95% -0.0829 to +0.0839   99% -0.0877 to +0.0937
+--- s2: B_H2 -> B_B2  (subject (hand 2, language B); W 850)
+  WLEN     +4.8503 ->   +4.7804   delta -0.0699   95% -0.3628 to +0.2235   99% -0.4294 to +0.2595
+  TOP20    +0.2210 ->   +0.2108   delta -0.0101   95% -0.0669 to +0.0434   99% -0.0875 to +0.0463
+  HF       +3.2887 ->   +3.4549   delta +0.1662   95% -0.0136 to +0.3312   99% -0.0359 to +0.3702
+  HL       +2.2935 ->   +2.4784   delta +0.1850   95% -0.0100 to +0.3748   99% -0.0309 to +0.4070
+  J        +0.1225 ->   +0.1298   delta +0.0073   95% -0.0690 to +0.0885   99% -0.0729 to +0.1055
+  JT2      +0.0914 ->   +0.0707   delta -0.0207   95% -0.1107 to +0.0741   99% -0.1308 to +0.0860
+  START    +0.1930 ->   +0.1983   delta +0.0053   95% -0.1038 to +0.1373   99% -0.1566 to +0.1535
+  END      +0.0481 ->   +0.0833   delta +0.0352   95% -0.0176 to +0.0822   99% -0.0419 to +0.1023
+  REP      +0.1623 ->   +0.1549   delta -0.0074   95% -0.4289 to +0.4525   99% -0.5380 to +0.5187
+  LLEN     +7.4255 ->   +6.8009   delta -0.6246   95% -2.1928 to +1.1336   99% -2.3543 to +1.4899
+  J6       +0.1320 ->   +0.1277   delta -0.0043   95% -0.0949 to +0.0805   99% -0.1118 to +0.1016
+--- s3: B_H3 -> B_S3  (subject (hand 3, language B; herbal side 433 words); W 200)
+  WLEN     +4.2834 ->   +4.8529   delta +0.5695   95% +0.3969 to +0.8036   99% +0.3929 to +0.8634  *
+  TOP20    +0.3121 ->   +0.3134   delta +0.0013   95% -0.0481 to +0.0411   99% -0.0505 to +0.0539
+  HF       +3.2377 ->   +3.0947   delta -0.1431   95% -0.2857 to -0.0148   99% -0.2898 to +0.0197
+  HL       +2.5290 ->   +2.3210   delta -0.2080   95% -0.3476 to -0.0581   99% -0.3830 to +0.0078
+  J        +0.1065 ->   +0.1746   delta +0.0681   95% -0.0609 to +0.1573   99% -0.0829 to +0.1630
+  JT2      +0.0215 ->   +0.1017   delta +0.0802   95% -0.1063 to +0.2082   99% -0.1198 to +0.2892
+  START    +0.1440 ->   +0.2602   delta +0.1162   95% +0.0082 to +0.2256   99% -0.0067 to +0.2393  *
+  END      +0.0746 ->   +0.1257   delta +0.0511   95% -0.0083 to +0.1312   99% -0.0348 to +0.1351
+  REP      -0.0855 ->   -0.2940   delta -0.2086   95% -0.5715 to +0.2330   99% -0.6665 to +0.4300
+  LLEN     +6.7024 ->   +8.2424   delta +1.5400   95% -2.3825 to +4.0022   99% -3.1739 to +4.2047
+  J6       +0.0946 ->   +0.1867   delta +0.0921   95% -0.0830 to +0.1796   99% -0.1039 to +0.1878
+--- h3: B_H2 -> B_H3  (scribe (herbal B; hand-3 side 433 words); W 200)
+  WLEN     +4.8091 ->   +4.2920   delta -0.5172   95% -0.7614 to -0.2781   99% -0.7695 to -0.2558  *
+  TOP20    +0.2975 ->   +0.3123   delta +0.0148   95% -0.0312 to +0.0720   99% -0.0536 to +0.0769
+  HF       +3.1658 ->   +3.2319   delta +0.0661   95% -0.0950 to +0.1870   99% -0.1340 to +0.2324
+  HL       +2.2617 ->   +2.5185   delta +0.2569   95% +0.0370 to +0.4848   99% +0.0042 to +0.5085  *
+  J        +0.1067 ->   +0.1174   delta +0.0107   95% -0.0829 to +0.1441   99% -0.0918 to +0.1687
+  JT2      +0.1003 ->   +0.0114   delta -0.0889   95% -0.2146 to +0.0880   99% -0.2274 to +0.1164
+  START    +0.1957 ->   +0.1469   delta -0.0488   95% -0.1801 to +0.0532   99% -0.1933 to +0.0802
+  END      +0.0343 ->   +0.0805   delta +0.0461   95% -0.0309 to +0.1501   99% -0.0357 to +0.1572
+  REP      -0.0185 ->   -0.1110   delta -0.0925   95% -0.4687 to +0.3001   99% -0.7324 to +0.3698
+  LLEN     +7.0809 ->   +6.8731   delta -0.2078   95% -2.8531 to +4.3220   99% -3.1400 to +5.1447
+  J6       +0.1044 ->   +0.0960   delta -0.0084   95% -0.1136 to +0.1488   99% -0.1485 to +0.1562
+--- h5: B_H2 -> B_H5  (scribe (herbal B; hand-5 side 370 words); W 550)
+  WLEN     +4.8197 ->   +4.9752   delta +0.1555   95% -0.1691 to +0.4289   99% -0.2068 to +0.5789
+  TOP20    +0.2357 ->   +0.2944   delta +0.0587   95% -0.0147 to +0.1469   99% -0.0200 to +0.1533
+  HF       +3.2745 ->   +3.0695   delta -0.2050   95% -0.4441 to -0.0282   99% -0.4924 to -0.0118  *
+  HL       +2.3000 ->   +2.2113   delta -0.0886   95% -0.4891 to +0.2047   99% -0.5916 to +0.2734
+  J        +0.1206 ->   +0.2175   delta +0.0968   95% +0.0448 to +0.1570   99% +0.0405 to +0.1709  *
+  JT2      +0.0926 ->   +0.1821   delta +0.0895   95% -0.0044 to +0.1735   99% -0.0268 to +0.2129
+  START    +0.1916 ->   +0.1705   delta -0.0211   95% -0.1360 to +0.0720   99% -0.1544 to +0.0992
+  END      +0.0478 ->   +0.0830   delta +0.0352   95% -0.0212 to +0.1022   99% -0.0378 to +0.1170
+  REP      +0.1015 ->   -0.1064   delta -0.2079   95% -0.6469 to +0.1529   99% -0.7679 to +0.2434
+  LLEN     +7.4580 ->   +8.1422   delta +0.6842   95% -1.2545 to +2.3420   99% -1.7403 to +2.5498
+  J6       +0.1324 ->   +0.2202   delta +0.0878   95% +0.0250 to +0.1540   99% +0.0166 to +0.1751  *
+--- L3: A_S3 -> B_S3  (language (hand 3, stars-type text; A side 592 words); W 200)
+  WLEN     +5.3309 ->   +4.7979   delta -0.5330   95% -0.8203 to -0.2423   99% -0.8248 to -0.2357  *
+  TOP20    +0.2890 ->   +0.3162   delta +0.0272   95% -0.0066 to +0.0716   99% -0.0077 to +0.0719
+  HF       +3.1258 ->   +3.1165   delta -0.0093   95% -0.1341 to +0.1226   99% -0.1415 to +0.1250
+  HL       +2.2648 ->   +2.3267   delta +0.0619   95% -0.0317 to +0.1448   99% -0.0423 to +0.1659
+  J        +0.1022 ->   +0.1543   delta +0.0520   95% -0.0080 to +0.0986   99% -0.0143 to +0.1037
+  JT2      +0.0097 ->   +0.0927   delta +0.0830   95% +0.0000 to +0.1625   99% -0.0128 to +0.1908  *
+  START    +0.2335 ->   +0.2470   delta +0.0135   95% -0.0802 to +0.1184   99% -0.0900 to +0.1507
+  END      +0.0539 ->   +0.1117   delta +0.0579   95% +0.0210 to +0.1032   99% +0.0094 to +0.1043  *
+  REP      -0.6712 ->   -0.1840   delta +0.4872   95% -0.4753 to +1.4353   99% -0.4774 to +1.4432
+  LLEN     +7.8661 ->   +7.7257   delta -0.1404   95% -1.0753 to +1.0399   99% -1.1672 to +1.1588
+  J6       +0.0937 ->   +0.1704   delta +0.0767   95% +0.0320 to +0.1220   99% +0.0144 to +0.1314  *
+--- classification (pre-registered rule)
+  WLEN   NO A-B DIFFERENCE
+  TOP20  NO A-B DIFFERENCE
+  HF     DESCRIPTIVE ONLY (failed calibration)
+  HL     NO A-B DIFFERENCE
+  J      NO A-B DIFFERENCE
+  JT2    NO A-B DIFFERENCE
+  START  NO A-B DIFFERENCE
+  END    NO A-B DIFFERENCE
+  REP    NO A-B DIFFERENCE
+--- families
+  word length   NO A-B DIFFERENCE
+  formulaicity  NO A-B DIFFERENCE
+  first unit    NO A-B DIFFERENCE
+  last unit     NO A-B DIFFERENCE
+  junction      NO A-B DIFFERENCE
+  repetition    NO A-B DIFFERENCE
+  OVERALL: NO A-B DIFFERENCE IN ANY FAMILY  (0 language/scribe, 0 subject, of 0 families with an A-B difference)
+--- whole groups (descriptive): edge-unit JS divergence (bits), vocabulary overlap
+  all  JS first 0.0019  JS last 0.0009  tokens of g2 whose type is in g1 0.798  of g1 in g2 0.767
+  HH   JS first 0.0030  JS last 0.0025  tokens of g2 whose type is in g1 0.786  of g1 in g2 0.678
+  s1   JS first 0.0117  JS last 0.0045  tokens of g2 whose type is in g1 0.769  of g1 in g2 0.588
+  s2   JS first 0.0076  JS last 0.0097  tokens of g2 whose type is in g1 0.619  of g1 in g2 0.595
+  s3   JS first 0.0943  JS last 0.0253  tokens of g2 whose type is in g1 0.278  of g1 in g2 0.647
+  h3   JS first 0.0628  JS last 0.0296  tokens of g2 whose type is in g1 0.602  of g1 in g2 0.291
+  h5   JS first 0.0280  JS last 0.0144  tokens of g2 whose type is in g1 0.672  of g1 in g2 0.519
+  L3   JS first 0.0226  JS last 0.0241  tokens of g2 whose type is in g1 0.418  of g1 in g2 0.690
+done

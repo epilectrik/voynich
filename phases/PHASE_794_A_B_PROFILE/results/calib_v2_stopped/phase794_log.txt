@@ -1,0 +1,35 @@
+  A_all  pages 113  lines  1353  words   7887
+  B_all  pages  83  lines  2241  words  18638
+  A_H1   pages  95  lines  1088  words   5623
+  A_P1   pages  15  lines   176  words   1538
+  A_S3   pages   2  lines    69  words    592
+  B_H    pages  32  lines   335  words   2386
+  B_H2   pages  20  lines   219  words   1583
+  B_H3   pages   6  lines    58  words    433
+  B_H5   pages   6  lines    58  words    370
+  B_B2   pages  19  lines   693  words   5181
+  B_S3   pages  22  lines   924  words   8516
+each contrast at W = 0.5 x its smaller group (rounded down to 50); TOP20, HF, HL at the first 750 words
+480 jobs of 50 replicates
+  10/480 jobs  [24s]
+  20/480 jobs  [41s]
+  30/480 jobs  [64s]
+  40/480 jobs  [78s]
+  50/480 jobs  [100s]
+  60/480 jobs  [114s]
+  70/480 jobs  [138s]
+  80/480 jobs  [153s]
+  90/480 jobs  [176s]
+  100/480 jobs  [191s]
+  110/480 jobs  [212s]
+  120/480 jobs  [227s]
+  130/480 jobs  [249s]
+  140/480 jobs  [264s]
+  150/480 jobs  [286s]
+  160/480 jobs  [303s]
+  170/480 jobs  [325s]
+  180/480 jobs  [341s]
+  190/480 jobs  [363s]
+  200/480 jobs  [379s]
+  210/480 jobs  [402s]
+  220/480 jobs  [419s]
