@@ -1,0 +1,212 @@
+Currier A skeleton: 647 lines, 5128 words; B skeleton 1825 lines, 17016 words; frequent-word share 0.2939
+A                                                              K  25 cut  30  J -0.0026 (z  -0.6)  T2 -0.0024 (z  -0.3, N 1615/1619->1431)  norm -0.0010 -0.0010  coarse -0.0012 -0.0011  H z  +1.2  D -0.0036
+  A: T2 as in PHASE_792 (unequal counts) -0.0014; T1 equal counts -0.0013; J without junctions whose joined form is an attested word -0.0029 (3031 junctions)
+A_eva_characters                                               K  21 cut  30  J -0.0047 (z  -1.3)  T2 +0.0042 (z  +0.6, N 1626/1627->1437)  norm -0.0019 +0.0017  coarse -0.0010 +0.0028  H z  -0.4  D -0.0084
+A_split_uncertain_spaces                                       K  25 cut  26  J -0.0037 (z  -1.0)  T2 +0.0035 (z  +0.5, N 1906/1910->1684)  norm -0.0014 +0.0014  coarse -0.0013 -0.0017  H z  -0.6  D -0.0065
+primary language texts 37 (19 languages); descriptive 14; too short 22; 233 jobs
+  Historical - Arabic - Literary - Quran                                     words   78245  dropped 0.455  len median 4 max  11  descriptive
+  Historical - Sanskrit - Technical - Charaka Samhita                        words   20745  dropped 0.427  len median 4 max 106  descriptive
+  Historical - Sanskrit - Literary - Mahabharata                             words   69074  dropped 0.400  len median 4 max  47  descriptive
+  Historical - Mayan (Kaqchikel) - Literary - Annals of the Cakchiquels      words   14684  dropped 0.043  len median 4 max  33  PRIMARY
+  Historical - Russian - Literary - NT - Codex Marianus                      words   58602  dropped 0.020  len median 4 max  22  PRIMARY
+  Historical - Middle Dutch - Technical - Antidotarium Nicolai (project sour words   18240  dropped 0.020  len median 5 max  16  descriptive
+  Modern - English - Technical - Voynich Wiki                                words    7819  dropped 0.017  len median 4 max  18  PRIMARY
+  Modern - Tagalog - Technical - Tuberculosis Wiki                           words    6148  dropped 0.013  len median 4 max  20  PRIMARY
+  Conlangs - Interlingua - Technical - EU Wiki                               words   10907  dropped 0.013  len median 5 max  21  descriptive
+  Modern - German - Technical - Voynich Wiki                                 words    5644  dropped 0.013  len median 5 max  30  PRIMARY
+  Modern - Russian - Technical - Voynich Wiki                                words    5826  dropped 0.012  len median 6 max  21  PRIMARY
+  Modern - French - Technical - Voynich Wiki                                 words    7835  dropped 0.011  len median 5 max  18  PRIMARY
+  Modern - Spanish - Technical - Voynich Wiki                                words    6979  dropped 0.011  len median 5 max  19  PRIMARY
+  Historical - Arabic - Technical - Avicenna                                 words  510565  dropped 0.008  len median 4 max  17  PRIMARY
+  Historical - Latin - Technical - Antidotarium Nicolai (project source)     words   17455  dropped 0.008  len median 5 max  16  descriptive
+  Modern - Turkish - Literary - NT                                           words  113942  dropped 0.004  len median 6 max  23  PRIMARY
+  Modern - Arabic - Literary - NT                                            words  109265  dropped 0.003  len median 4 max  13  PRIMARY
+  Historical - Latin (Abbreviated) - Literary - NT (Vulgate)                 words  204893  dropped 0.002  len median 3 max  22  PRIMARY
+  Historical - Italian - Technical - Della Pittura                           words   16431  dropped 0.001  len median 5 max  17  PRIMARY
+  Historical - Flemish - Literary - NT                                       words   23770  dropped 0.001  len median 4 max  18  PRIMARY
+  Conlangs - Lojban - Literary - Alice in Wonderland                         words   33220  dropped 0.001  len median 3 max  15  descriptive
+  Historical - Flemish - Technical - Cruydeboeck                             words   10727  dropped 0.001  len median 5 max  18  PRIMARY
+  Historical - Latin (Abbreviated) - Technical - Pliny's Natural History     words  407547  dropped 0.001  len median 5 max  19  PRIMARY
+  Historical - Latin - Literary - NT (Vulgate)                               words  204921  dropped 0.001  len median 5 max  22  PRIMARY
+  Historical - English - Literary - NT (KJV)                                 words  180585  dropped 0.001  len median 4 max  16  PRIMARY
+  Historical - Greek - Literary - NT - Textus Receptus                       words  141374  dropped 0.001  len median 4 max  20  PRIMARY
+  Historical - Latin - Technical - Pliny's Natural History                   words  407560  dropped 0.000  len median 6 max  19  PRIMARY
+  Historical - Portuguese - Technical - Coloquios dos simples                words    5262  dropped 0.000  len median 4 max  15  PRIMARY
+  Historical - Greek - Technical - De odoribus                               words    5498  dropped 0.000  len median 4 max  17  PRIMARY
+  Modern - Hebrew - Literary - NT                                            words  109641  dropped 0.000  len median 4 max  13  PRIMARY
+  Historical - Italian - Literary - NT - Diodati                             words  167878  dropped 0.000  len median 4 max  22  PRIMARY
+  Historical - English - Technical - Secreta Alberti                         words   20738  dropped 0.000  len median 4 max  15  PRIMARY
+  Historical - German - Technical - German Herbarium                         words   13020  dropped 0.000  len median 4 max  16  PRIMARY
+  Modern - English - Literary - NT                                           words  182323  dropped 0.000  len median 4 max  16  PRIMARY
+  Conlangs - Volapuk - Literary - NT                                         words  132300  dropped 0.000  len median 4 max  18  descriptive
+  Conlangs - Interlingua - Literary - NT                                     words   21435  dropped 0.000  len median 4 max  16  descriptive
+  Modern - Italian - Literary - NT                                           words  163680  dropped 0.000  len median 4 max  21  PRIMARY
+  Modern - German - Literary - NT                                            words  169817  dropped 0.000  len median 4 max  28  PRIMARY
+  Modern - Swahili - Literary - NT                                           words  139028  dropped 0.000  len median 5 max  21  PRIMARY
+  Historical - Anglo-Saxon - Literary - NT - Hatton Gospels                  words   66755  dropped 0.000  len median 4 max  16  PRIMARY
+  Historical - German - Literary - NT - Luther                               words  169033  dropped 0.000  len median 4 max  28  PRIMARY
+  Conlangs - Esperanto - Literary - NT                                       words  156277  dropped 0.000  len median 4 max  22  descriptive
+  Conlangs - Klingon - Literary - NT - Mark                                  words    8268  dropped 0.000  len median 5 max  16  descriptive
+  Conlangs - LOLCat - Literary - NT - Matthew                                words   18651  dropped 0.000  len median 3 max  22  descriptive
+  Conlangs - Neo-Quenya - Literary - NT                                      words  136192  dropped 0.000  len median 4 max  18  descriptive
+  Historical - French - Literary - NT - Martin                               words  183551  dropped 0.000  len median 4 max  18  PRIMARY
+  Historical - Spanish - Literary - NT - Sagradas Escrituras                 words  166461  dropped 0.000  len median 4 max  18  PRIMARY
+  Modern - Chinese (Pinyin) - Literary - NT - Matthew                        words   28372  dropped 0.000  len median 3 max   6  descriptive
+  Modern - French - Literary - NT                                            words  177579  dropped 0.000  len median 4 max  18  PRIMARY
+  Modern - Maori - Literary - NT                                             words  233151  dropped 0.000  len median 3 max  21  PRIMARY
+  Modern - Tagalog - Literary - NT - Ang Dating Biblia                       words  189321  dropped 0.000  len median 4 max  22  PRIMARY
+  20/233 jobs  [16s]
+  40/233 jobs  [35s]
+  60/233 jobs  [51s]
+  80/233 jobs  [67s]
+  100/233 jobs  [86s]
+  120/233 jobs  [103s]
+  140/233 jobs  [119s]
+  160/233 jobs  [134s]
+  180/233 jobs  [149s]
+  200/233 jobs  [162s]
+  220/233 jobs  [176s]
+  233/233 jobs  [185s]
+--- primary language texts (mean over segments), by J excess
+  Historical - Portuguese - Technical - Coloquios dos simples        s1 K  24 cut  12  J +0.0079 (z  +1.9)  T2 +0.0172  norm +0.0029 +0.0063  coarse +0.0086 +0.0192  T2pl +0.0167  H z  -0.4  D +0.0046  chunked +0.444
+  Historical - Arabic - Technical - Avicenna                         s4 K  31 cut  72  J +0.0065 (z  +1.0)  T2 +0.0028  norm +0.0019 +0.0008  coarse +0.0009 -0.0035  T2pl +0.0037  H z  +0.6  D +0.0140  chunked +0.270
+  Historical - Russian - Literary - NT - Codex Marianus              s4 K  38 cut  21  J +0.0054 (z  +0.9)  T2 -0.0007  norm +0.0016 -0.0002  coarse +0.0035 +0.0022  T2pl +0.0003  H z  +0.3  D +0.0112  chunked +0.656
+  Modern - French - Literary - NT                                    s4 K  25 cut  14  J +0.0045 (z  +0.9)  T2 +0.0038  norm +0.0015 +0.0013  coarse +0.0021 +0.0012  T2pl +0.0037  H z  +0.1  D +0.0081  chunked +0.461
+  Modern - English - Technical - Voynich Wiki                        s1 K  28 cut  13  J +0.0037 (z  +0.6)  T2 +0.0049  norm +0.0010 +0.0014  coarse +0.0067 -0.0034  T2pl +0.0068  H z  +0.1  D +0.0078  chunked +0.398
+  Historical - Mayan (Kaqchikel) - Literary - Annals of the Cakchiqu s2 K  24 cut  23  J +0.0036 (z  +0.7)  T2 +0.0065  norm +0.0010 +0.0017  coarse +0.0018 +0.0027  T2pl +0.0060  H z  -0.4  D +0.0071  chunked +0.512
+  Historical - German - Literary - NT - Luther                       s4 K  25 cut  18  J +0.0032 (z  +0.6)  T2 +0.0036  norm +0.0009 +0.0010  coarse +0.0013 -0.0009  T2pl +0.0044  H z  +0.3  D +0.0071  chunked +0.564
+  Historical - German - Technical - German Herbarium                 s2 K  28 cut  16  J +0.0031 (z  +0.5)  T2 +0.0029  norm +0.0009 +0.0008  coarse +0.0033 +0.0014  T2pl +0.0016  H z  -0.5  D +0.0036  chunked +0.588
+  Modern - English - Literary - NT                                   s4 K  26 cut  14  J +0.0026 (z  +0.5)  T2 -0.0074  norm +0.0007 -0.0020  coarse -0.0009 -0.0051  T2pl -0.0067  H z  +0.3  D -0.0004  chunked +0.478
+  Modern - German - Technical - Voynich Wiki                         s1 K  27 cut  27  J +0.0024 (z  +0.4)  T2 -0.0029  norm +0.0007 -0.0008  coarse +0.0006 -0.0110  T2pl -0.0034  H z  +0.1  D -0.0001  chunked +0.522
+  Modern - Tagalog - Literary - NT - Ang Dating Biblia               s4 K  22 cut   6  J +0.0017 (z  +0.4)  T2 +0.0042  norm +0.0006 +0.0014  coarse +0.0036 +0.0025  T2pl +0.0027  H z  +0.6  D +0.0025  chunked +0.543
+  Historical - French - Literary - NT - Martin                       s4 K  25 cut  15  J +0.0012 (z  +0.3)  T2 +0.0002  norm +0.0004 +0.0001  coarse -0.0007 -0.0028  T2pl +0.0011  H z  +0.3  D +0.0015  chunked +0.469
+  Historical - Italian - Literary - NT - Diodati                     s4 K  21 cut  18  J +0.0005 (z  +0.1)  T2 +0.0032  norm +0.0002 +0.0012  coarse +0.0016 +0.0023  T2pl +0.0036  H z  +0.4  D +0.0017  chunked +0.476
+  Historical - English - Literary - NT (KJV)                         s4 K  26 cut  13  J +0.0003 (z  +0.1)  T2 -0.0000  norm +0.0001 -0.0000  coarse -0.0000 -0.0028  T2pl +0.0006  H z  -0.2  D +0.0023  chunked +0.515
+  Modern - German - Literary - NT                                    s4 K  25 cut  17  J +0.0003 (z  +0.0)  T2 -0.0051  norm +0.0001 -0.0015  coarse +0.0007 -0.0025  T2pl -0.0051  H z  -0.1  D +0.0025  chunked +0.546
+  Historical - Flemish - Literary - NT                               s4 K  25 cut  16  J +0.0003 (z  +0.1)  T2 -0.0035  norm +0.0001 -0.0011  coarse +0.0016 -0.0017  T2pl -0.0040  H z  +0.1  D -0.0005  chunked +0.543
+  Modern - Maori - Literary - NT                                     s4 K  13 cut   6  J -0.0001 (z  -0.0)  T2 -0.0013  norm -0.0001 -0.0006  coarse +0.0000 -0.0008  T2pl -0.0008  H z  -0.0  D -0.0020  chunked +0.560
+  Modern - Hebrew - Literary - NT                                    s4 K  27 cut  49  J -0.0002 (z  -0.0)  T2 +0.0025  norm -0.0001 +0.0007  coarse -0.0007 -0.0007  T2pl +0.0020  H z  -1.0  D -0.0017  chunked +0.223
+  Modern - Turkish - Literary - NT                                   s4 K  23 cut  84  J -0.0002 (z  -0.0)  T2 +0.0008  norm -0.0001 +0.0002  coarse -0.0009 -0.0004  T2pl -0.0011  H z  -0.9  D +0.0022  chunked +0.530
+  Historical - Latin - Literary - NT (Vulgate)                       s4 K  22 cut  26  J -0.0003 (z  -0.0)  T2 +0.0028  norm -0.0001 +0.0009  coarse +0.0001 +0.0012  T2pl +0.0023  H z  +0.9  D +0.0001  chunked +0.379
+  Historical - Italian - Technical - Della Pittura                   s3 K  21 cut  26  J -0.0004 (z  -0.2)  T2 +0.0029  norm -0.0002 +0.0012  coarse -0.0014 +0.0001  T2pl +0.0029  H z  +0.4  D -0.0004  chunked +0.548
+  Historical - Latin (Abbreviated) - Literary - NT (Vulgate)         s4 K  23 cut   9  J -0.0004 (z  -0.1)  T2 +0.0057  norm -0.0001 +0.0015  coarse -0.0003 +0.0039  T2pl +0.0049  H z  +0.3  D +0.0008  chunked +0.252
+  Historical - English - Technical - Secreta Alberti                 s4 K  25 cut   8  J -0.0005 (z  -0.1)  T2 -0.0001  norm -0.0001 -0.0000  coarse -0.0003 +0.0000  T2pl -0.0008  H z  +0.2  D -0.0041  chunked +0.515
+  Historical - Flemish - Technical - Cruydeboeck                     s2 K  27 cut  16  J -0.0005 (z  -0.1)  T2 +0.0067  norm -0.0002 +0.0023  coarse -0.0022 +0.0038  T2pl +0.0092  H z  +0.3  D +0.0014  chunked +0.623
+  Modern - Spanish - Technical - Voynich Wiki                        s1 K  26 cut  12  J -0.0006 (z  -0.1)  T2 +0.0082  norm -0.0002 +0.0027  coarse -0.0019 -0.0051  T2pl +0.0080  H z  -0.5  D +0.0022  chunked +0.492
+  Modern - Italian - Literary - NT                                   s4 K  21 cut  20  J -0.0007 (z  -0.2)  T2 -0.0038  norm -0.0003 -0.0015  coarse +0.0005 +0.0012  T2pl -0.0028  H z  -0.2  D -0.0040  chunked +0.487
+  Modern - Swahili - Literary - NT                                   s4 K  24 cut  32  J -0.0009 (z  -0.3)  T2 +0.0043  norm -0.0005 +0.0021  coarse -0.0011 +0.0031  T2pl +0.0041  H z  -0.3  D -0.0036  chunked +0.637
+  Historical - Anglo-Saxon - Literary - NT - Hatton Gospels          s4 K  27 cut  19  J -0.0010 (z  -0.1)  T2 -0.0015  norm -0.0003 -0.0004  coarse -0.0017 -0.0041  T2pl -0.0004  H z  +0.2  D -0.0024  chunked +0.511
+  Historical - Spanish - Literary - NT - Sagradas Escrituras         s4 K  23 cut   9  J -0.0010 (z  -0.2)  T2 -0.0018  norm -0.0003 -0.0006  coarse +0.0001 +0.0000  T2pl -0.0013  H z  -0.1  D -0.0007  chunked +0.510
+  Modern - Arabic - Literary - NT                                    s4 K  31 cut  53  J -0.0010 (z  -0.2)  T2 +0.0021  norm -0.0003 +0.0006  coarse +0.0006 +0.0024  T2pl +0.0016  H z  -0.2  D +0.0009  chunked +0.239
+  Modern - French - Technical - Voynich Wiki                         s1 K  26 cut  16  J -0.0011 (z  -0.2)  T2 +0.0031  norm -0.0004 +0.0011  coarse +0.0009 -0.0013  T2pl +0.0033  H z  -1.5  D -0.0018  chunked +0.473
+  Historical - Latin - Technical - Pliny's Natural History           s4 K  26 cut 106  J -0.0011 (z  -0.2)  T2 +0.0003  norm -0.0003 +0.0001  coarse -0.0032 +0.0026  T2pl -0.0003  H z  +0.0  D -0.0010  chunked +0.376
+  Historical - Greek - Literary - NT - Textus Receptus               s4 K  27 cut  21  J -0.0023 (z  -0.5)  T2 +0.0014  norm -0.0007 +0.0005  coarse +0.0004 +0.0052  T2pl +0.0015  H z  +0.1  D -0.0017  chunked +0.514
+  Historical - Latin (Abbreviated) - Technical - Pliny's Natural His s4 K  24 cut  50  J -0.0023 (z  -0.4)  T2 -0.0045  norm -0.0006 -0.0012  coarse -0.0014 -0.0033  T2pl -0.0036  H z  -0.5  D -0.0036  chunked +0.313
+  Modern - Tagalog - Technical - Tuberculosis Wiki                   s1 K  27 cut   5  J -0.0061 (z  -1.4)  T2 -0.0203  norm -0.0019 -0.0065  coarse +0.0003 -0.0031  T2pl -0.0174  H z  -0.5  D -0.0149  chunked +0.483
+  Modern - Russian - Technical - Voynich Wiki                        s1 K  49 cut  49  J -0.0070 (z  -1.1)  T2 +0.0155  norm -0.0017 +0.0038  coarse -0.0024 +0.0008  T2pl +0.0146  H z  +2.4  D -0.0236  chunked +0.481
+  Historical - Greek - Technical - De odoribus                       s1 K  26 cut  10  J -0.0083 (z  -1.6)  T2 -0.0146  norm -0.0027 -0.0047  coarse -0.0039 -0.0076  T2pl -0.0133  H z  -1.7  D -0.0128  chunked +0.548
+between-segment SD (pooled over the 25 four-segment texts): J 0.0044  J_norm 0.0014  J_coarse 0.0030  T2 0.0089  T2_norm 0.0027  T2_coarse 0.0058
+--- Q1 (size, J)
+  A                 J          A -0.0026  rank 35 of 38  texts median -0.0002, range -0.0083 to +0.0079, margin 0.0134: AT THE TOP EDGE OF THE RANGE
+  A                 J_norm     A -0.0010  rank 35 of 38  texts median -0.0001, range -0.0027 to +0.0029, margin 0.0042: AT THE TOP EDGE OF THE RANGE
+  A                 J_coarse   A -0.0012  rank 30 of 38  texts median +0.0001, range -0.0039 to +0.0086, margin 0.0094: AT THE BOTTOM EDGE OF THE RANGE
+  A_eva_characters  J          A -0.0047  rank 35 of 38  texts median -0.0002, range -0.0083 to +0.0079, margin 0.0134: AT THE TOP EDGE OF THE RANGE
+  A_eva_characters  J_norm     A -0.0019  rank 36 of 38  texts median -0.0001, range -0.0027 to +0.0029, margin 0.0042: AT THE BOTTOM EDGE OF THE RANGE
+  A_eva_characters  J_coarse   A -0.0010  rank 29 of 38  texts median +0.0001, range -0.0039 to +0.0086, margin 0.0094: AT THE BOTTOM EDGE OF THE RANGE
+  VERDICT Q1: DEPENDS ON SCALE
+--- Q2 (beyond the frequent words, T2 at equal junction counts)
+  A                 T2         A -0.0024  rank 30 of 38  texts median +0.0021, range -0.0203 to +0.0172, margin 0.0261: AT THE TOP EDGE OF THE RANGE
+  A                 T2_norm    A -0.0010  rank 31 of 38  texts median +0.0006, range -0.0065 to +0.0063, margin 0.0080: AT THE TOP EDGE OF THE RANGE
+  A                 T2_coarse  A -0.0011  rank 24 of 38  texts median +0.0000, range -0.0110 to +0.0192, margin 0.0173: AT THE BOTTOM EDGE OF THE RANGE
+  A_eva_characters  T2         A +0.0042  rank  9 of 38  texts median +0.0021, range -0.0203 to +0.0172, margin 0.0261: AT THE TOP EDGE OF THE RANGE
+  A_eva_characters  T2_norm    A +0.0017  rank  7 of 38  texts median +0.0006, range -0.0065 to +0.0063, margin 0.0080: AT THE TOP EDGE OF THE RANGE
+  A_eva_characters  T2_coarse  A +0.0028  rank  6 of 38  texts median +0.0000, range -0.0110 to +0.0192, margin 0.0173: AT THE TOP EDGE OF THE RANGE
+  VERDICT Q2: DEPENDS ON SCALE
+--- per language, largest J excess (descriptive; 19 languages): Portuguese +0.008, Arabic +0.007, Russian +0.005, French +0.004, English +0.004, Mayan (Kaqchikel) +0.004, German +0.003, Tagalog +0.002, Italian +0.001, Flemish +0.000, Maori -0.000, Hebrew -0.000, Turkish -0.000, Latin -0.000, Latin (Abbreviated) -0.000, Spanish -0.001, Swahili -0.001, Anglo-Saxon -0.001, Greek -0.002
+--- descriptive texts (excluded by the inclusion rule, project sources, conlangs)
+  Historical - Latin - Technical - Antidotarium Nicolai (project sou K  27  J +0.0073 (z  +1.4)  T2 +0.0082  norm +0.0022 +0.0024  coarse +0.0002 +0.0027  H z  +0.1
+  Conlangs - Klingon - Literary - NT - Mark                          K  23  J +0.0044 (z  +0.8)  T2 +0.0086  norm +0.0012 +0.0023  coarse +0.0039 +0.0074  H z  -0.3
+  Conlangs - Neo-Quenya - Literary - NT                              K  18  J +0.0020 (z  +0.6)  T2 -0.0015  norm +0.0007 -0.0005  coarse +0.0016 -0.0025  H z  +0.4
+  Modern - Chinese (Pinyin) - Literary - NT - Matthew                K  25  J +0.0016 (z  +0.4)  T2 +0.0031  norm +0.0006 +0.0012  coarse +0.0009 +0.0006  H z  -0.3
+  Historical - Sanskrit - Literary - Mahabharata                     K  40  J +0.0011 (z  +0.2)  T2 +0.0055  norm +0.0003 +0.0014  coarse +0.0012 +0.0014  H z  +0.5
+  Historical - Sanskrit - Technical - Charaka Samhita                K  40  J +0.0008 (z  +0.1)  T2 +0.0035  norm +0.0002 +0.0009  coarse +0.0002 +0.0009  H z  +1.0
+  Historical - Arabic - Literary - Quran                             K  31  J +0.0007 (z  +0.1)  T2 -0.0090  norm +0.0002 -0.0025  coarse -0.0005 -0.0029  H z  +0.6
+  Conlangs - Esperanto - Literary - NT                               K  23  J +0.0005 (z  +0.1)  T2 -0.0025  norm +0.0001 -0.0007  coarse +0.0004 +0.0015  H z  +0.1
+  Conlangs - Volapuk - Literary - NT                                 K  24  J +0.0001 (z  +0.0)  T2 +0.0015  norm +0.0000 +0.0004  coarse +0.0018 +0.0066  H z  +0.7
+  Conlangs - Interlingua - Technical - EU Wiki                       K  26  J -0.0003 (z  -0.1)  T2 -0.0010  norm -0.0001 -0.0004  coarse +0.0016 +0.0015  H z  +0.1
+  Historical - Middle Dutch - Technical - Antidotarium Nicolai (proj K  28  J -0.0004 (z  -0.0)  T2 -0.0064  norm -0.0001 -0.0020  coarse +0.0006 +0.0018  H z  -0.6
+  Conlangs - Lojban - Literary - Alice in Wonderland                 K  23  J -0.0007 (z  -0.2)  T2 -0.0035  norm -0.0003 -0.0014  coarse +0.0000 -0.0029  H z  +0.4
+  Conlangs - Interlingua - Literary - NT                             K  24  J -0.0020 (z  -0.5)  T2 -0.0036  norm -0.0008 -0.0014  coarse -0.0013 +0.0009  H z  -1.1
+  Conlangs - LOLCat - Literary - NT - Matthew                        K  26  J -0.0045 (z  -0.7)  T2 +0.0024  norm -0.0011 +0.0006  coarse +0.0019 +0.0028  H z  -0.1
+--- language texts, marks and digits kept (one segment)
+  Modern - Chinese (Pinyin) - Literary - NT - Matthew                K  47  J +0.0248 (z  +3.9)  T2 +0.0278  norm +0.0060 +0.0067  coarse +0.0046 +0.0067  H z  +3.5
+  Historical - Sanskrit - Literary - Mahabharata                     K  50  J +0.0133 (z  +1.9)  T2 +0.0062  norm +0.0032 +0.0015  coarse +0.0047 +0.0002  H z  +2.2
+  Historical - Greek - Technical - De odoribus                       K  92  J +0.0109 (z  +1.4)  T2 +0.0136  norm +0.0028 +0.0034  coarse -0.0040 -0.0058  H z  -2.9
+  Historical - Latin - Technical - Antidotarium Nicolai (project sou K  39  J +0.0092 (z  +1.6)  T2 +0.0237  norm +0.0026 +0.0068  coarse +0.0003 +0.0066  H z  -0.4
+  Historical - Portuguese - Technical - Coloquios dos simples        K  32  J +0.0073 (z  +1.7)  T2 +0.0136  norm +0.0026 +0.0048  coarse +0.0081 +0.0211  H z  +1.6
+  Historical - German - Literary - NT - Luther                       K  27  J +0.0070 (z  +1.3)  T2 +0.0101  norm +0.0020 +0.0030  coarse +0.0004 -0.0053  H z  +1.1
+  Historical - Latin - Literary - NT (Vulgate)                       K  23  J +0.0061 (z  +1.6)  T2 +0.0042  norm +0.0019 +0.0013  coarse +0.0035 +0.0028  H z  +1.0
+  Historical - Russian - Literary - NT - Codex Marianus              K  42  J +0.0061 (z  +1.1)  T2 +0.0157  norm +0.0017 +0.0045  coarse +0.0086 +0.0100  H z  -0.8
+  Modern - Tagalog - Literary - NT - Ang Dating Biblia               K  22  J +0.0059 (z  +1.2)  T2 +0.0083  norm +0.0020 +0.0027  coarse +0.0073 +0.0025  H z  +1.0
+  Modern - French - Literary - NT                                    K  32  J +0.0055 (z  +1.0)  T2 +0.0179  norm +0.0017 +0.0056  coarse +0.0026 +0.0045  H z  +0.3
+  Historical - German - Technical - German Herbarium                 K  33  J +0.0046 (z  +0.8)  T2 +0.0016  norm +0.0013 +0.0005  coarse +0.0031 +0.0007  H z  -1.1
+  Modern - English - Technical - Voynich Wiki                        K  31  J +0.0040 (z  +0.7)  T2 +0.0036  norm +0.0011 +0.0010  coarse +0.0065 -0.0026  H z  +1.4
+  Modern - German - Technical - Voynich Wiki                         K  39  J +0.0039 (z  +0.6)  T2 -0.0008  norm +0.0011 -0.0002  coarse +0.0007 -0.0100  H z  +1.1
+  Historical - Mayan (Kaqchikel) - Literary - Annals of the Cakchiqu K  27  J +0.0032 (z  +0.5)  T2 +0.0041  norm +0.0008 +0.0011  coarse +0.0003 -0.0036  H z  -0.1
+  Historical - English - Technical - Secreta Alberti                 K  25  J +0.0028 (z  +0.5)  T2 -0.0043  norm +0.0008 -0.0013  coarse -0.0001 -0.0019  H z  +1.0
+  Historical - Flemish - Technical - Cruydeboeck                     K  27  J +0.0028 (z  +0.6)  T2 +0.0137  norm +0.0010 +0.0047  coarse +0.0029 +0.0108  H z  -0.0
+  Modern - Maori - Literary - NT                                     K  13  J +0.0019 (z  +1.1)  T2 +0.0011  norm +0.0009 +0.0005  coarse +0.0017 -0.0001  H z  +0.0
+  Historical - Anglo-Saxon - Literary - NT - Hatton Gospels          K  31  J +0.0010 (z  +0.2)  T2 +0.0066  norm +0.0003 +0.0019  coarse +0.0008 +0.0020  H z  -1.3
+  Historical - Latin - Technical - Pliny's Natural History           K  29  J +0.0007 (z  +0.1)  T2 -0.0001  norm +0.0002 -0.0000  coarse -0.0042 +0.0007  H z  -0.6
+  Modern - Spanish - Technical - Voynich Wiki                        K  32  J +0.0006 (z  +0.1)  T2 +0.0095  norm +0.0002 +0.0030  coarse +0.0002 -0.0010  H z  -0.4
+  Modern - English - Literary - NT                                   K  26  J +0.0005 (z  +0.1)  T2 -0.0120  norm +0.0001 -0.0032  coarse -0.0010 -0.0049  H z  +1.5
+  Historical - Sanskrit - Technical - Charaka Samhita                K  47  J -0.0002 (z  -0.0)  T2 +0.0017  norm -0.0000 +0.0005  coarse +0.0020 +0.0124  H z  +2.0
+  Modern - Hebrew - Literary - NT                                    K  27  J -0.0008 (z  -0.1)  T2 -0.0076  norm -0.0002 -0.0021  coarse -0.0046 -0.0025  H z  -1.2
+  Historical - Latin (Abbreviated) - Technical - Pliny's Natural His K  28  J -0.0012 (z  -0.2)  T2 -0.0108  norm -0.0003 -0.0029  coarse +0.0014 -0.0077  H z  +0.1
+  Historical - English - Literary - NT (KJV)                         K  25  J -0.0017 (z  -0.3)  T2 -0.0151  norm -0.0005 -0.0041  coarse -0.0016 -0.0133  H z  -1.0
+  Historical - French - Literary - NT - Martin                       K  32  J -0.0019 (z  -0.3)  T2 -0.0063  norm -0.0006 -0.0020  coarse -0.0007 -0.0033  H z  -0.2
+  Historical - Italian - Technical - Della Pittura                   K  27  J -0.0019 (z  -0.5)  T2 +0.0014  norm -0.0007 +0.0005  coarse +0.0004 -0.0021  H z  -0.3
+  Historical - Latin (Abbreviated) - Literary - NT (Vulgate)         K  27  J -0.0023 (z  -0.4)  T2 -0.0023  norm -0.0006 -0.0006  coarse +0.0011 -0.0025  H z  +0.3
+  Historical - Flemish - Literary - NT                               K  25  J -0.0028 (z  -0.6)  T2 -0.0015  norm -0.0009 -0.0005  coarse -0.0019 -0.0034  H z  -0.8
+  Historical - Middle Dutch - Technical - Antidotarium Nicolai (proj K  42  J -0.0034 (z  -0.6)  T2 -0.0146  norm -0.0010 -0.0044  coarse +0.0028 +0.0007  H z  -0.6
+  Modern - German - Literary - NT                                    K  28  J -0.0035 (z  -0.6)  T2 -0.0098  norm -0.0010 -0.0029  coarse -0.0021 +0.0009  H z  -1.0
+  Historical - Arabic - Technical - Avicenna                         K  40  J -0.0037 (z  -0.5)  T2 -0.0024  norm -0.0010 -0.0006  coarse -0.0040 +0.0025  H z  -0.3
+  Modern - Swahili - Literary - NT                                   K  25  J -0.0038 (z  -1.3)  T2 +0.0040  norm -0.0019 +0.0020  coarse -0.0016 +0.0080  H z  -0.8
+  Historical - Arabic - Literary - Quran                             K  40  J -0.0038 (z  -0.8)  T2 +0.0036  norm -0.0013 +0.0012  coarse -0.0027 +0.0037  H z  -0.3
+  Modern - French - Technical - Voynich Wiki                         K  42  J -0.0038 (z  -0.7)  T2 +0.0054  norm -0.0012 +0.0017  coarse -0.0015 -0.0009  H z  -1.0
+  Historical - Greek - Literary - NT - Textus Receptus               K  28  J -0.0045 (z  -1.1)  T2 +0.0045  norm -0.0015 +0.0015  coarse -0.0009 +0.0060  H z  -1.5
+  Modern - Arabic - Literary - NT                                    K  37  J -0.0046 (z  -0.7)  T2 -0.0033  norm -0.0012 -0.0009  coarse -0.0034 -0.0089  H z  +0.5
+  Historical - Italian - Literary - NT - Diodati                     K  26  J -0.0053 (z  -1.2)  T2 -0.0064  norm -0.0018 -0.0021  coarse -0.0044 -0.0108  H z  -0.9
+  Historical - Spanish - Literary - NT - Sagradas Escrituras         K  28  J -0.0055 (z  -1.1)  T2 +0.0171  norm -0.0017 +0.0053  coarse +0.0019 +0.0197  H z  +1.9
+  Modern - Turkish - Literary - NT                                   K  28  J -0.0071 (z  -1.4)  T2 -0.0159  norm -0.0020 -0.0044  coarse -0.0026 -0.0084  H z  -2.1
+  Modern - Tagalog - Technical - Tuberculosis Wiki                   K  30  J -0.0075 (z  -1.6)  T2 -0.0230  norm -0.0024 -0.0073  coarse +0.0002 -0.0040  H z  -0.6
+  Modern - Italian - Literary - NT                                   K  27  J -0.0082 (z  -1.7)  T2 -0.0031  norm -0.0028 -0.0011  coarse -0.0024 +0.0027  H z  -0.6
+  Modern - Russian - Technical - Voynich Wiki                        K  52  J -0.0093 (z  -1.3)  T2 +0.0052  norm -0.0022 +0.0012  coarse -0.0034 -0.0008  H z  +1.3
+--- primary texts on Currier B's skeleton (one segment)
+  Historical - German - Literary - NT - Luther                       K  26  J +0.0026 (z  +1.5)  T2 -0.0002  norm +0.0007 -0.0001  coarse +0.0004 -0.0021  H z  +0.4
+  Historical - Russian - Literary - NT - Codex Marianus              K  41  J +0.0023 (z  +1.0)  T2 +0.0045  norm +0.0007 +0.0013  coarse -0.0008 -0.0003  H z  -0.3
+  Modern - English - Literary - NT                                   K  26  J +0.0012 (z  +0.7)  T2 -0.0006  norm +0.0003 -0.0002  coarse +0.0004 -0.0009  H z  +1.2
+  Modern - German - Literary - NT                                    K  26  J +0.0009 (z  +0.7)  T2 -0.0010  norm +0.0003 -0.0003  coarse +0.0004 +0.0014  H z  +0.5
+  Modern - Hebrew - Literary - NT                                    K  29  J +0.0007 (z  +0.5)  T2 +0.0016  norm +0.0002 +0.0004  coarse -0.0003 +0.0011  H z  -1.3
+  Modern - Turkish - Literary - NT                                   K  23  J +0.0004 (z  +0.2)  T2 -0.0021  norm +0.0001 -0.0006  coarse +0.0003 -0.0017  H z  +1.3
+  Historical - Greek - Literary - NT - Textus Receptus               K  27  J +0.0001 (z  +0.1)  T2 -0.0024  norm +0.0000 -0.0008  coarse -0.0001 -0.0026  H z  +0.7
+  Historical - English - Technical - Secreta Alberti                 K  25  J +0.0001 (z  +0.0)  T2 +0.0005  norm +0.0000 +0.0001  coarse -0.0004 +0.0006  H z  +0.7
+  Historical - Latin (Abbreviated) - Technical - Pliny's Natural His K  24  J +0.0000 (z  +0.0)  T2 +0.0050  norm +0.0000 +0.0014  coarse +0.0007 -0.0003  H z  +0.5
+  Modern - Tagalog - Literary - NT - Ang Dating Biblia               K  25  J -0.0001 (z  -0.1)  T2 -0.0018  norm -0.0000 -0.0006  coarse -0.0010 -0.0029  H z  -0.6
+  Historical - Anglo-Saxon - Literary - NT - Hatton Gospels          K  28  J -0.0002 (z  -0.1)  T2 +0.0040  norm -0.0000 +0.0012  coarse -0.0004 -0.0028  H z  -0.4
+  Historical - Arabic - Technical - Avicenna                         K  31  J -0.0002 (z  -0.1)  T2 +0.0022  norm -0.0001 +0.0006  coarse +0.0010 +0.0032  H z  -0.2
+  Modern - Maori - Literary - NT                                     K  14  J -0.0003 (z  -0.4)  T2 -0.0019  norm -0.0001 -0.0009  coarse -0.0004 -0.0018  H z  -0.0
+  Modern - Italian - Literary - NT                                   K  21  J -0.0003 (z  -0.3)  T2 +0.0000  norm -0.0001 +0.0000  coarse +0.0009 +0.0027  H z  +0.1
+  Historical - Flemish - Literary - NT                               K  26  J -0.0008 (z  -0.5)  T2 +0.0025  norm -0.0003 +0.0008  coarse +0.0002 +0.0015  H z  +0.4
+  Historical - Latin - Technical - Pliny's Natural History           K  30  J -0.0008 (z  -0.5)  T2 +0.0001  norm -0.0002 +0.0000  coarse -0.0012 +0.0016  H z  -0.5
+  Modern - Swahili - Literary - NT                                   K  24  J -0.0010 (z  -1.3)  T2 +0.0010  norm -0.0005 +0.0005  coarse -0.0006 +0.0001  H z  -0.0
+  Historical - Spanish - Literary - NT - Sagradas Escrituras         K  24  J -0.0010 (z  -0.8)  T2 -0.0039  norm -0.0003 -0.0013  coarse -0.0002 -0.0024  H z  +1.5
+  Historical - Italian - Literary - NT - Diodati                     K  21  J -0.0012 (z  -1.0)  T2 -0.0022  norm -0.0004 -0.0008  coarse +0.0005 -0.0016  H z  -0.1
+  Historical - English - Literary - NT (KJV)                         K  26  J -0.0015 (z  -0.9)  T2 -0.0028  norm -0.0004 -0.0008  coarse +0.0007 +0.0018  H z  -2.0
+  Historical - Latin - Literary - NT (Vulgate)                       K  22  J -0.0016 (z  -1.3)  T2 +0.0002  norm -0.0005 +0.0001  coarse -0.0009 +0.0010  H z  +0.8
+  Historical - Latin (Abbreviated) - Literary - NT (Vulgate)         K  25  J -0.0018 (z  -1.0)  T2 -0.0051  norm -0.0005 -0.0014  coarse -0.0008 -0.0010  H z  -1.8
+  Historical - French - Literary - NT - Martin                       K  25  J -0.0019 (z  -1.4)  T2 -0.0054  norm -0.0006 -0.0018  coarse -0.0008 -0.0031  H z  -0.5
+  Modern - French - Literary - NT                                    K  25  J -0.0028 (z  -1.7)  T2 -0.0031  norm -0.0009 -0.0010  coarse -0.0019 -0.0017  H z  -0.4
+  Modern - Arabic - Literary - NT                                    K  31  J -0.0037 (z  -1.6)  T2 +0.0077  norm -0.0010 +0.0021  coarse -0.0011 -0.0004  H z  -1.2
+Currier B (descriptive; its own skeleton)                      K  25 cut  28  J +0.0015 (z  +0.9)  T2 +0.0039 (z  +1.4, N 5806/5837->5213)  norm +0.0007 +0.0018  coarse +0.0001 +0.0015  H z  +0.1  D +0.0003
+done
