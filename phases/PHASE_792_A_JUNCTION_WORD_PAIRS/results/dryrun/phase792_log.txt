@@ -1,0 +1,85 @@
+--- ZL merged: 647 lines, 3187 pairs, 1424 word types; 1613 junctions with neither word among the 30 most frequent   [CONFIRMATORY]
+  J     obs    +0.0538  null    +0.0572 ±   0.0041  excess    -0.0034  z  -0.83  p 0.7612
+  T1    obs    +0.0561  null    +0.0588 ±   0.0041  excess    -0.0027  z  -0.64  p 0.6866
+  T2    obs    +0.0940  null    +0.0992 ±   0.0073  excess    -0.0053  z  -0.72  p 0.7711
+  Tnid  obs    +0.0540  null    +0.0576 ±   0.0042  excess    -0.0036  z  -0.86  p 0.7711
+  R     obs  +208.0000  null  +230.9450 ±  11.7436  excess   -22.9450  z  -1.95  p 0.9900
+  H     obs    -1.4761  null    -0.0381 ±   1.6236  excess    -1.4380  z  -0.89  p 0.7811
+  H2    obs    +0.6824  null    +0.0952 ±   1.5179  excess    +0.5872  z  +0.39  p 0.3234
+  VERDICTS: {'T1': 'NOT DETECTED', 'T2': 'NOT DETECTED', 'H': 'NOT DETECTED'}
+--- ordered word pairs occurring most often (descriptive): 85 pair types recur, 208 junctions; 39 junctions repeat the same word
+  chol       chol         7  expected  5.71
+  daiin      daiin        6  expected  6.49
+  chol       daiin        5  expected  6.58
+  s          ol           5  expected  1.67
+  daiin      chol         5  expected  4.07
+  chor       cthy         4  expected  2.56
+  chor       daiin        4  expected  5.07
+  chy        chor         4  expected  3.02
+  aiin       chol         4  expected  2.61
+  shol       chor         3  expected  1.60
+  shol       chol         3  expected  2.71
+  shol       chy          3  expected  2.00
+  or         or           3  expected  2.29
+  okaiin     chol         3  expected  1.83
+  chor       chol         3  expected  2.61
+  dair       daiin        3  expected  0.69
+  daiin      chor         3  expected  4.69
+  daiin      cheol        3  expected  1.69
+  daiin      qokar        3  expected  1.22
+  cheey      daiin        3  expected  1.99
+--- ZL merged, 10 most frequent words removed in T2: 647 lines, 3187 pairs, 1424 word types; 2238 junctions with neither word among the 10 most frequent
+  J     obs    +0.0538  null    +0.0560 ±   0.0037  excess    -0.0022  z  -0.60  p 0.7561
+  T1    obs    +0.0561  null    +0.0576 ±   0.0039  excess    -0.0015  z  -0.37  p 0.6341
+  T2    obs    +0.0754  null    +0.0741 ±   0.0053  excess    +0.0013  z  +0.25  p 0.4390
+  Tnid  obs    +0.0540  null    +0.0564 ±   0.0035  excess    -0.0024  z  -0.67  p 0.7561
+  R     obs  +208.0000  null  +230.0500 ±  13.9552  excess   -22.0500  z  -1.58  p 0.9268
+  H     obs    -2.0432  null    -0.0567 ±   1.5183  excess    -1.9865  z  -1.31  p 0.9024
+  H2    obs    +1.3563  null    +0.0764 ±   1.4248  excess    +1.2799  z  +0.90  p 0.1951
+  (descriptive) labels the rule would give: {'T1': 'NOT DETECTED', 'T2': 'NOT DETECTED', 'H': 'NOT DETECTED'}
+--- ZL merged, 100 most frequent words removed in T2: 647 lines, 3187 pairs, 1424 word types; 824 junctions with neither word among the 100 most frequent
+  J     obs    +0.0538  null    +0.0572 ±   0.0041  excess    -0.0034  z  -0.82  p 0.7561
+  T1    obs    +0.0561  null    +0.0588 ±   0.0043  excess    -0.0026  z  -0.61  p 0.7561
+  T2    obs    +0.1366  null    +0.1606 ±   0.0154  excess    -0.0240  z  -1.56  p 0.9268
+  Tnid  obs    +0.0540  null    +0.0576 ±   0.0042  excess    -0.0036  z  -0.85  p 0.7561
+  R     obs  +208.0000  null  +226.9250 ±  14.7095  excess   -18.9250  z  -1.29  p 0.8780
+  H     obs    -1.7381  null    -0.0836 ±   1.4389  excess    -1.6545  z  -1.15  p 0.8780
+  H2    obs    -0.3238  null    -0.3686 ±   1.0446  excess    +0.0448  z  +0.04  p 0.4390
+  (descriptive) labels the rule would give: {'T1': 'NOT DETECTED', 'T2': 'NOT DETECTED', 'H': 'NOT DETECTED'}
+--- ZL merged, 300 most frequent words removed in T2: 647 lines, 3187 pairs, 1424 word types; 362 junctions with neither word among the 300 most frequent
+  J     obs    +0.0538  null    +0.0580 ±   0.0045  excess    -0.0043  z  -0.95  p 0.7805
+  T1    obs    +0.0561  null    +0.0595 ±   0.0047  excess    -0.0034  z  -0.73  p 0.7805
+  T2    obs    +0.3176  null    +0.3300 ±   0.0343  excess    -0.0124  z  -0.36  p 0.5854
+  Tnid  obs    +0.0540  null    +0.0585 ±   0.0046  excess    -0.0045  z  -0.98  p 0.7805
+  R     obs  +208.0000  null  +231.4000 ±  11.8571  excess   -23.4000  z  -1.97  p 1.0000
+  H     obs    -1.4360  null    -0.4278 ±   1.5820  excess    -1.0082  z  -0.64  p 0.6829
+  H2    obs    +2.6299  null    +0.0837 ±   0.8241  excess    +2.5462  z  +3.09  p 0.0244
+  (descriptive) labels the rule would give: {'T1': 'NOT DETECTED', 'T2': 'NOT DETECTED', 'H': 'NOT DETECTED'}
+--- ZL lines without uncertain spaces: 396 lines, 1858 pairs, 914 word types; 898 junctions with neither word among the 30 most frequent
+  J     obs    +0.0717  null    +0.0746 ±   0.0068  excess    -0.0029  z  -0.43  p 0.6098
+  T1    obs    +0.0736  null    +0.0757 ±   0.0068  excess    -0.0022  z  -0.32  p 0.5854
+  T2    obs    +0.1414  null    +0.1354 ±   0.0109  excess    +0.0061  z  +0.56  p 0.3171
+  Tnid  obs    +0.0733  null    +0.0753 ±   0.0068  excess    -0.0020  z  -0.30  p 0.6098
+  R     obs   +92.0000  null  +105.5000 ±   7.7492  excess   -13.5000  z  -1.74  p 1.0000
+  H     obs    -1.1672  null    +0.0246 ±   1.3313  excess    -1.1917  z  -0.90  p 0.8537
+  H2    obs    -0.2070  null    +0.2107 ±   1.2738  excess    -0.4177  z  -0.33  p 0.6829
+  (descriptive) labels the rule would give: {'T1': 'NOT DETECTED', 'T2': 'NOT DETECTED', 'H': 'NOT DETECTED'}
+--- H track: 1048 lines, 5641 pairs, 2013 word types; 2752 junctions with neither word among the 30 most frequent
+  J     obs    +0.0386  null    +0.0399 ±   0.0023  excess    -0.0014  z  -0.59  p 0.7073
+  T1    obs    +0.0407  null    +0.0420 ±   0.0025  excess    -0.0013  z  -0.53  p 0.6585
+  T2    obs    +0.0692  null    +0.0772 ±   0.0044  excess    -0.0080  z  -1.83  p 0.9756
+  Tnid  obs    +0.0389  null    +0.0403 ±   0.0023  excess    -0.0014  z  -0.61  p 0.6585
+  R     obs  +600.0000  null  +620.0500 ±  18.9248  excess   -20.0500  z  -1.06  p 0.8780
+  H     obs    -0.3801  null    +0.6910 ±   2.1327  excess    -1.0711  z  -0.50  p 0.7317
+  H2    obs    -3.7475  null    +0.4404 ±   1.7928  excess    -4.1880  z  -2.34  p 1.0000
+  (descriptive) labels the rule would give: {'T1': 'NOT DETECTED', 'T2': 'NOT DETECTED', 'H': 'NOT DETECTED'}
+--- Currier B (ZL merged): 1825 lines, 11541 pairs, 3099 word types; 5658 junctions with neither word among the 30 most frequent
+  J     obs    +0.0234  null    +0.0249 ±   0.0017  excess    -0.0015  z  -0.85  p 0.8293
+  T1    obs    +0.0225  null    +0.0243 ±   0.0016  excess    -0.0017  z  -1.10  p 0.8537
+  T2    obs    +0.0373  null    +0.0388 ±   0.0022  excess    -0.0015  z  -0.67  p 0.7317
+  Tnid  obs    +0.0235  null    +0.0249 ±   0.0017  excess    -0.0013  z  -0.76  p 0.7561
+  R     obs +1936.0000  null +1907.4750 ±  34.5080  excess   +28.5250  z  +0.83  p 0.2439
+  H     obs    -2.2712  null    +0.3741 ±   2.4871  excess    -2.6453  z  -1.06  p 0.8780
+  H2    obs    -2.5336  null    +0.2772 ±   2.5741  excess    -2.8107  z  -1.09  p 0.8537
+  (descriptive) labels the rule would give: {'T1': 'NOT DETECTED', 'T2': 'NOT DETECTED', 'H': 'NOT DETECTED'}
+done

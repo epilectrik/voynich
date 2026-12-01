@@ -1,0 +1,12 @@
+A: 647 interiors, 3187 pairs, 1424 word types, 3834 words; units 26
+  the 30 most frequent words hold 0.294 of the words: daiin(161) chol(114) chor(73) s(60) shol(46) chy(42) chey(37) or(36) cheol(36) ol(35) sho(31) shey(30) cthy(30) aiin(29) dar(28) dal(27) shor(27) cheor(26) qokol(25) sheol(25) okeol(24) qokeey(23) dy(22) cheey(22) dor(21) qokeol(21) chody(20) ar(19) qoky(19) sheey(18)
+  in a full shuffle: junctions with neither word among them 1602; junctions inside one half of a split, mean 1557
+position world: grid [-0.0004 -0.0004  0.0031  0.0201  0.0635  0.16    0.2838] -> beta 3.657
+R1_rule_B: grid [0, 0.25, 0.5, 1, 2, 4] J excess [0.0011 0.0049 0.0255 0.0683 0.1675 0.3186] -> strength 1.164 
+RF_rule_top_both: grid [0, 1, 2, 4, 8, 16] J excess [0.0014 0.0026 0.0021 0.0057 0.0192 0.0185] -> strength 16.0   [cannot reach A's J excess; largest grid value used, J excess 0.0185]
+RT_rule_top_any: grid [0, 0.5, 1, 2, 4, 8] J excess [-0.0008  0.0091  0.028   0.0508  0.1006  0.1349] -> strength 3.354 
+WPf_glue_frequent: grid [0, 1, 2, 4, 8, 16] J excess [-0.0008  0.0023 -0.0006  0.0018  0.0023  0.0031] -> strength 16.0   [cannot reach A's J excess; largest grid value used, J excess 0.0031]
+WL_lexical: grid [0, 0.5, 1, 2, 4, 8] J excess [-0.0021  0.0025 -0.0019 -0.0007  0.0036 -0.0033] -> strength 8.0   [cannot reach A's J excess; largest grid value used, J excess -0.0033]
+WU_word_habits: grid [0, 0.25, 0.5, 1, 2, 4, 8] J excess [0.0002 0.0044 0.0028 0.0072 0.0082 0.0133 0.0104] -> strength 8.0   [cannot reach A's J excess; largest grid value used, J excess 0.0104]
+N0_shuffle           n 200  T1   1  T2   1  H   2  (R 2, Tnid 1)  mean excess J +0.0005  T1 +0.0004  T2 +0.0008  R -0.5  mean z T1 +0.1  T2 +0.1  H -0.0  R -0.0   [302s]
+P0_slot              n 200  T1   1  T2   0  H   0  (R 0, Tnid 1)  mean excess J +0.0006  T1 +0.0006  T2 +0.0004  R -2.2  mean z T1 +0.2  T2 +0.1  H +0.1  R -0.2   [622s]
