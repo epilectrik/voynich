@@ -1,0 +1,85 @@
+--- ZL merged: 647 lines, 3187 pairs, 1424 word types; 1656 junctions with neither word among the 30 most frequent   [CONFIRMATORY]
+  J     obs    +0.1564  null    +0.0717 ±   0.0050  excess    +0.0848  z +16.85  p 0.0002
+  T1    obs    +0.1460  null    +0.0712 ±   0.0050  excess    +0.0748  z +15.06  p 0.0002
+  T2    obs    +0.1979  null    +0.1184 ±   0.0089  excess    +0.0794  z  +8.89  p 0.0002
+  Tnid  obs    +0.1582  null    +0.0725 ±   0.0051  excess    +0.0857  z +16.87  p 0.0002
+  R     obs  +290.0000  null  +250.6568 ±  13.8553  excess   +39.3432  z  +2.84  p 0.0030
+  H     obs   +26.0973  null    +0.0428 ±   1.6791  excess   +26.0545  z +15.52  p 0.0002
+  H2    obs   +11.6091  null    +0.0105 ±   1.4871  excess   +11.5987  z  +7.80  p 0.0002
+  VERDICTS: {'T1': 'PRESENT', 'T2': 'PRESENT', 'H': 'GENERALISES ACROSS WORDS'}
+--- ordered word pairs occurring most often (descriptive): 115 pair types recur, 290 junctions; 33 junctions repeat the same word
+  chol       daiin       13  expected  7.21
+  chol       chol         8  expected  7.04
+  s          aiin         7  expected  2.51
+  chor       chol         5  expected  3.66
+  chor       daiin        5  expected  4.43
+  s          or           5  expected  2.62
+  or         aiin         4  expected  1.62
+  s          chol         4  expected  3.75
+  chy        daiin        4  expected  2.61
+  daiin      chy          4  expected  2.28
+  daiin      daiin        4  expected  4.54
+  ol         daiin        4  expected  2.02
+  sho        shol         3  expected  2.13
+  chol       shol         3  expected  2.60
+  chol       chor         3  expected  2.14
+  chol       chy          3  expected  1.91
+  s          ar           3  expected  1.10
+  shor       daiin        3  expected  0.84
+  cheol      chol         3  expected  1.95
+  qokol      cheol        3  expected  1.19
+--- ZL merged, 10 most frequent words removed in T2: 647 lines, 3187 pairs, 1424 word types; 2265 junctions with neither word among the 10 most frequent
+  J     obs    +0.1564  null    +0.0716 ±   0.0051  excess    +0.0849  z +16.70  p 0.0010
+  T1    obs    +0.1460  null    +0.0711 ±   0.0050  excess    +0.0748  z +14.84  p 0.0010
+  T2    obs    +0.1757  null    +0.0929 ±   0.0066  excess    +0.0828  z +12.53  p 0.0010
+  Tnid  obs    +0.1582  null    +0.0724 ±   0.0051  excess    +0.0858  z +16.68  p 0.0010
+  R     obs  +290.0000  null  +251.1890 ±  13.5390  excess   +38.8110  z  +2.87  p 0.0040
+  H     obs   +26.0128  null    +0.1203 ±   1.6208  excess   +25.8925  z +15.98  p 0.0010
+  H2    obs   +20.2433  null    +0.0721 ±   1.5337  excess   +20.1712  z +13.15  p 0.0010
+  (descriptive) labels the rule would give: {'T1': 'PRESENT', 'T2': 'PRESENT', 'H': 'GENERALISES ACROSS WORDS'}
+--- ZL merged, 100 most frequent words removed in T2: 647 lines, 3187 pairs, 1424 word types; 861 junctions with neither word among the 100 most frequent
+  J     obs    +0.1564  null    +0.0717 ±   0.0051  excess    +0.0848  z +16.59  p 0.0010
+  T1    obs    +0.1460  null    +0.0712 ±   0.0050  excess    +0.0747  z +14.83  p 0.0010
+  T2    obs    +0.2325  null    +0.1749 ±   0.0148  excess    +0.0576  z  +3.88  p 0.0010
+  Tnid  obs    +0.1582  null    +0.0725 ±   0.0052  excess    +0.0856  z +16.58  p 0.0010
+  R     obs  +290.0000  null  +250.7960 ±  13.8643  excess   +39.2040  z  +2.83  p 0.0030
+  H     obs   +26.0480  null    +0.0199 ±   1.5934  excess   +26.0281  z +16.33  p 0.0010
+  H2    obs    +3.8024  null    -0.0331 ±   1.3468  excess    +3.8355  z  +2.85  p 0.0050
+  (descriptive) labels the rule would give: {'T1': 'PRESENT', 'T2': 'PRESENT', 'H': 'GENERALISES ACROSS WORDS'}
+--- ZL merged, 300 most frequent words removed in T2: 647 lines, 3187 pairs, 1424 word types; 380 junctions with neither word among the 300 most frequent
+  J     obs    +0.1564  null    +0.0718 ±   0.0050  excess    +0.0847  z +16.92  p 0.0010
+  T1    obs    +0.1460  null    +0.0714 ±   0.0049  excess    +0.0746  z +15.20  p 0.0010
+  T2    obs    +0.3744  null    +0.3285 ±   0.0300  excess    +0.0459  z  +1.53  p 0.0679
+  Tnid  obs    +0.1582  null    +0.0726 ±   0.0051  excess    +0.0855  z +16.85  p 0.0010
+  R     obs  +290.0000  null  +250.6060 ±  14.1985  excess   +39.3940  z  +2.77  p 0.0020
+  H     obs   +26.3255  null    +0.0902 ±   1.6773  excess   +26.2353  z +15.64  p 0.0010
+  H2    obs    +1.1965  null    +0.0286 ±   0.9192  excess    +1.1678  z  +1.27  p 0.1069
+  (descriptive) labels the rule would give: {'T1': 'PRESENT', 'T2': 'NOT DETECTED', 'H': 'GENERALISES ACROSS WORDS'}
+--- ZL lines without uncertain spaces: 396 lines, 1858 pairs, 914 word types; 922 junctions with neither word among the 30 most frequent
+  J     obs    +0.1611  null    +0.0859 ±   0.0068  excess    +0.0752  z +11.07  p 0.0010
+  T1    obs    +0.1551  null    +0.0859 ±   0.0068  excess    +0.0691  z +10.24  p 0.0010
+  T2    obs    +0.2182  null    +0.1554 ±   0.0132  excess    +0.0628  z  +4.76  p 0.0010
+  Tnid  obs    +0.1637  null    +0.0875 ±   0.0069  excess    +0.0763  z +11.05  p 0.0010
+  R     obs  +155.0000  null  +125.1430 ±   9.9801  excess   +29.8570  z  +2.99  p 0.0030
+  H     obs   +12.8279  null    -0.0197 ±   1.3533  excess   +12.8476  z  +9.49  p 0.0010
+  H2    obs    +6.1381  null    -0.0174 ±   1.1971  excess    +6.1555  z  +5.14  p 0.0010
+  (descriptive) labels the rule would give: {'T1': 'PRESENT', 'T2': 'PRESENT', 'H': 'GENERALISES ACROSS WORDS'}
+--- H track: 1048 lines, 5641 pairs, 2013 word types; 2794 junctions with neither word among the 30 most frequent
+  J     obs    +0.1417  null    +0.0509 ±   0.0033  excess    +0.0908  z +27.37  p 0.0010
+  T1    obs    +0.1300  null    +0.0513 ±   0.0032  excess    +0.0788  z +24.31  p 0.0010
+  T2    obs    +0.1503  null    +0.0800 ±   0.0057  excess    +0.0703  z +12.31  p 0.0010
+  Tnid  obs    +0.1431  null    +0.0517 ±   0.0034  excess    +0.0914  z +27.14  p 0.0010
+  R     obs  +710.0000  null  +650.8200 ±  21.0636  excess   +59.1800  z  +2.81  p 0.0030
+  H     obs   +55.5316  null    -0.0962 ±   2.0695  excess   +55.6279  z +26.88  p 0.0010
+  H2    obs   +21.5789  null    -0.0469 ±   1.8999  excess   +21.6258  z +11.38  p 0.0010
+  (descriptive) labels the rule would give: {'T1': 'PRESENT', 'T2': 'PRESENT', 'H': 'GENERALISES ACROSS WORDS'}
+--- Currier B (ZL merged): 1825 lines, 11541 pairs, 3099 word types; 5691 junctions with neither word among the 30 most frequent
+  J     obs    +0.2306  null    +0.0479 ±   0.0026  excess    +0.1827  z +69.70  p 0.0010
+  T1    obs    +0.1940  null    +0.0417 ±   0.0024  excess    +0.1523  z +63.77  p 0.0010
+  T2    obs    +0.1921  null    +0.0542 ±   0.0037  excess    +0.1378  z +37.59  p 0.0010
+  Tnid  obs    +0.2315  null    +0.0477 ±   0.0026  excess    +0.1838  z +69.86  p 0.0010
+  R     obs +2239.0000  null +1988.8880 ±  33.5229  excess  +250.1120  z  +7.46  p 0.0010
+  H     obs  +282.4335  null    +0.0646 ±   2.2500  excess  +282.3689  z +125.50  p 0.0010
+  H2    obs  +111.6119  null    +0.1082 ±   2.1748  excess  +111.5037  z +51.27  p 0.0010
+  (descriptive) labels the rule would give: {'T1': 'PRESENT', 'T2': 'PRESENT', 'H': 'GENERALISES ACROSS WORDS'}
+done
