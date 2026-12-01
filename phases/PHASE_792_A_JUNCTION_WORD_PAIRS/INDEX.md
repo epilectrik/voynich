@@ -60,6 +60,10 @@ adjacent pairs, 1,424 word types.
   size is not known. A's z (+15.5) sits inside the glyph-rule world's range and far from the habit worlds'.
 - Not tested: which feature of the left word carries the coupling (its last unit, or something that goes with it);
   which word adapts to which; the rarest words alone.
+- **T2 and T1 compare plug-in MI at slightly different junction counts** in the real order and in the null draws
+  (found in PHASE_793's design audit). Plug-in bias falls as the count rises. For T2 the real order kept more
+  junctions than the null (1,656 against about 1,620), so the observed bias is smaller and the excess, if anything,
+  understated (by roughly 0.002–0.003 bits). PHASE_793 re-measures A's T2 at equal counts.
 - PHASE_791's limits carry over (band null's slight lenience, definite spaces inside words, line-first and
   line-last words, short lines, words after a drawing break).
 - Nothing here is a statement about meaning.
