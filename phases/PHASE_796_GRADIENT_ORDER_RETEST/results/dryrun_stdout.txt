@@ -1,0 +1,7 @@
+loaded registered_text
+loaded registered
+loaded current
+[current] 100/100 replicates, 68s
+[registered] 100/100 replicates, 68s
+[registered_text] 100/100 replicates, 69s
+done in 72s

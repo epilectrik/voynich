@@ -1,0 +1,11 @@
+{
+ "phase": "PHASE_796",
+ "mode": "dry",
+ "R": 100,
+ "runtime_s": 71.9,
+ "n_tests": 258,
+ "share_p_le_005_excl_F_G": 0.050387596899224806,
+ "share_p_le_001_excl_F_G": 0.0,
+ "min_R": 100,
+ "dispositions_computed": true
+}
