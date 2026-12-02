@@ -1,0 +1,210 @@
+mode locked; free memory 12.9 GB
+replication check passed
+== Part 1 registered
+  registered p1 N0: 200/1000  93s
+  registered p1 N0: 400/1000  180s
+  registered p1 N0: 600/1000  267s
+  registered p1 N0: 800/1000  353s
+  registered p1 N0: 1000/1000  440s
+  registered p1 N0f: 200/1000  90s
+  registered p1 N0f: 400/1000  178s
+  registered p1 N0f: 600/1000  263s
+  registered p1 N0f: 800/1000  348s
+  registered p1 N0f: 1000/1000  434s
+  registered two@0.05: 200/200  47s
+  registered two@0.1: 200/200  49s
+  registered two@0.125: 200/200  47s
+  registered two@0.15: 200/200  48s
+  registered two@0.175: 200/200  48s
+  registered two@0.2: 200/200  48s
+  registered two@0.275: 200/200  48s
+  registered two@g_reg: 200/200  47s
+  registered two@g_reg/pos: 200/200  49s
+  registered cont@g_reg: 200/200  51s
+== Part 1 current
+  current p1 N0: 200/1000  87s
+  current p1 N0: 400/1000  174s
+  current p1 N0: 600/1000  257s
+  current p1 N0: 800/1000  338s
+  current p1 N0: 1000/1000  427s
+  current p1 N0f: 200/1000  87s
+  current p1 N0f: 400/1000  173s
+  current p1 N0f: 600/1000  257s
+  current p1 N0f: 800/1000  350s
+  current p1 N0f: 1000/1000  440s
+  current two@0.05: 200/200  46s
+  current two@0.1: 200/200  50s
+  current two@0.125: 200/200  48s
+  current two@0.15: 200/200  46s
+  current two@0.175: 200/200  46s
+  current two@0.2: 200/200  45s
+  current two@0.275: 200/200  44s
+  current two@g_reg: 200/200  45s
+  current two@g_reg/pos: 200/200  45s
+  current cont@g_reg: 200/200  46s
+== Part 2 registered_textsort
+  registered_textsort p2 N0: 200/1000  49s
+  registered_textsort p2 N0: 400/1000  96s
+  registered_textsort p2 N0: 600/1000  141s
+  registered_textsort p2 N0: 800/1000  187s
+  registered_textsort p2 N0: 1000/1000  234s
+  registered_textsort p2 N1c: 200/1000  45s
+  registered_textsort p2 N1c: 400/1000  89s
+  registered_textsort p2 N1c: 600/1000  137s
+  registered_textsort p2 N1c: 800/1000  184s
+  registered_textsort p2 N1c: 1000/1000  230s
+  registered_textsort p2 N1: 200/1000  46s
+  registered_textsort p2 N1: 400/1000  91s
+  registered_textsort p2 N1: 600/1000  136s
+  registered_textsort p2 N1: 800/1000  180s
+  registered_textsort p2 N1: 1000/1000  224s
+== Part 2 registered
+  registered p2 N0: 200/1000  43s
+  registered p2 N0: 400/1000  85s
+  registered p2 N0: 600/1000  128s
+  registered p2 N0: 800/1000  171s
+  registered p2 N0: 1000/1000  214s
+  registered p2 N1c: 200/1000  44s
+  registered p2 N1c: 400/1000  87s
+  registered p2 N1c: 600/1000  132s
+  registered p2 N1c: 800/1000  177s
+  registered p2 N1c: 1000/1000  222s
+  registered p2 N1: 200/1000  48s
+  registered p2 N1: 400/1000  91s
+  registered p2 N1: 600/1000  135s
+  registered p2 N1: 800/1000  180s
+  registered p2 N1: 1000/1000  222s
+== Part 2 current
+  current p2 N0: 200/1000  43s
+  current p2 N0: 400/1000  86s
+  current p2 N0: 600/1000  129s
+  current p2 N0: 800/1000  171s
+  current p2 N0: 1000/1000  214s
+  current p2 N1c: 200/1000  43s
+  current p2 N1c: 400/1000  86s
+  current p2 N1c: 600/1000  129s
+  current p2 N1c: 800/1000  173s
+  current p2 N1c: 1000/1000  216s
+  current p2 N1: 200/1000  46s
+  current p2 N1: 400/1000  98s
+  current p2 N1: 600/1000  145s
+  current p2 N1: 800/1000  192s
+  current p2 N1: 1000/1000  239s
+
+===== Part 1 registered
+  S1229_sil    real 0.4586  N0 0.4613 p 0.6054 WITHIN    N0f 0.4630 p 0.6474 WITHIN
+  S1229_win    real 0.9649  N0 0.9674 p 0.7133 WITHIN    N0f 0.9680 p 0.7293 WITHIN
+  S1231_refit  real 0.4281  N0 0.4066 p 0.0170 MARGINAL  N0f 0.4089 p 0.0440 MARGINAL
+  S1231_gsil   real 0.2925  N0 0.2615 p 0.1359 WITHIN    N0f 0.2671 p 0.1738 WITHIN
+  S1231_F      real 4.5598  N0 3.8680 p 0.1818 WITHIN    N0f 4.0858 p 0.2488 WITHIN
+  S1231_gap    real 0.2749  N0 0.2412 p 0.0090 EXCEEDS   N0f 0.2440 p 0.0040 EXCEEDS
+  D            real 1.2212  N0 1.0134 p 0.0010 EXCEEDS   N0f 1.0317 p 0.0020 EXCEEDS
+  V            real 0.0267  N0 0.0210 p 0.0010 EXCEEDS   N0f 0.0214 p 0.0010 EXCEEDS
+  KURT         real 0.2233  N0 -0.1019 p 0.0739 WITHIN    N0f -0.1005 p 0.0789 WITHIN
+  D_int        real 1.1732  N0 1.0160 p 0.0150 MARGINAL  N0f 1.0285 p 0.0160 MARGINAL
+  refit_int    real 0.4217  N0 0.4081 p 0.1229 WITHIN    N0f 0.4110 p 0.1878 WITHIN
+  gap_int      real 0.2668  N0 0.2333 p 0.0040 EXCEEDS   N0f 0.2372 p 0.0160 MARGINAL
+  sil_int      real 0.4570  N0 0.4569 p 0.5045 WITHIN    N0f 0.4598 p 0.5804 WITHIN
+  plant two@0.05       gap 0.049  D 1.039 (p5 0.946)  frac D<=real 1.000  clustering power 0.01
+  plant two@0.1        gap 0.102  D 1.114 (p5 1.013)  frac D<=real 0.950  clustering power 0.01
+  plant two@0.125      gap 0.126  D 1.178 (p5 1.076)  frac D<=real 0.765  clustering power 0.07
+  plant two@0.15       gap 0.152  D 1.241 (p5 1.123)  frac D<=real 0.375  clustering power 0.20
+  plant two@0.175      gap 0.176  D 1.318 (p5 1.196)  frac D<=real 0.105  clustering power 0.33
+  plant two@0.2        gap 0.200  D 1.419 (p5 1.304)  frac D<=real 0.015  clustering power 0.66
+  plant two@0.275      gap 0.278  D 1.786 (p5 1.633)  frac D<=real 0.000  clustering power 1.00
+  plant two@g_reg      gap 0.158  D 1.264 (p5 1.148)  frac D<=real 0.270  clustering power 0.20
+  plant two@g_reg/pos  gap 0.146  D 1.220 (p5 1.102)  frac D<=real 0.525  clustering power 0.14
+  plant cont@g_reg     gap nan  D 1.276 (p5 1.169)  frac D<=real 0.270  clustering power 0.20
+  clustering: MARGINAL | C1229 own: REPRODUCED BY RANDOM LINES | C1231 own: REPRODUCED BY RANDOM LINES
+  heterogeneity: EDGE LINES ONLY | prefix: {'D': 'NOT EXPLAINED BY PREFIX FAMILY', 'D_int': 'MARGINAL', 'S1231_refit': 'MARGINAL', 'S1231_gap': 'NOT EXPLAINED BY PREFIX FAMILY'}
+  size: TWO-TYPE GAP g_reg NOT EXCLUDED (g_reg 0.155) | clustering power at g_reg 0.20 | g_equiv 0.142
+  shape: DISCRETE AND CONTINUOUS NOT DISTINGUISHABLE {'S1229_sil': 0.4827, 'S1231_refit': 0.4731, 'S1231_gap': 0.4713, 'KURT': 0.455025, 'D': 0.467425}
+
+===== Part 1 current
+  S1229_sil    real 0.4661  N0 0.4644 p 0.4406 WITHIN    N0f 0.4641 p 0.4256 WITHIN
+  S1229_win    real 0.9474  N0 0.9720 p 0.9331 WITHIN    N0f 0.9719 p 0.9131 WITHIN
+  S1231_refit  real 0.4317  N0 0.4266 p 0.2977 WITHIN    N0f 0.4260 p 0.2557 WITHIN
+  S1231_gsil   real 0.2766  N0 0.2352 p 0.0639 WITHIN    N0f 0.2347 p 0.0709 WITHIN
+  S1231_F      real 4.0096  N0 3.3563 p 0.1079 WITHIN    N0f 3.3237 p 0.0999 WITHIN
+  S1231_gap    real 0.2972  N0 0.2760 p 0.0529 WITHIN    N0f 0.2700 p 0.0200 MARGINAL
+  D            real 1.1458  N0 1.0107 p 0.0180 MARGINAL  N0f 0.9921 p 0.0050 EXCEEDS
+  V            real 0.0290  N0 0.0256 p 0.0200 MARGINAL  N0f 0.0250 p 0.0060 EXCEEDS
+  KURT         real -0.1193  N0 -0.1815 p 0.3237 WITHIN    N0f -0.1981 p 0.2787 WITHIN
+  D_int        real 1.1128  N0 1.0168 p 0.1039 WITHIN    N0f 0.9937 p 0.0410 MARGINAL
+  refit_int    real 0.4362  N0 0.4310 p 0.3237 WITHIN    N0f 0.4290 p 0.2408 WITHIN
+  gap_int      real 0.2863  N0 0.2656 p 0.0619 WITHIN    N0f 0.2620 p 0.0240 MARGINAL
+  sil_int      real 0.4498  N0 0.4581 p 0.7433 WITHIN    N0f 0.4590 p 0.7652 WITHIN
+  plant two@0.05       gap 0.054  D 1.032 (p5 0.928)  frac D<=real 0.960  clustering power 0.00
+  plant two@0.1        gap 0.101  D 1.094 (p5 0.981)  frac D<=real 0.790  clustering power 0.03
+  plant two@0.125      gap 0.125  D 1.140 (p5 1.037)  frac D<=real 0.550  clustering power 0.07
+  plant two@0.15       gap 0.150  D 1.199 (p5 1.094)  frac D<=real 0.245  clustering power 0.10
+  plant two@0.175      gap 0.178  D 1.277 (p5 1.181)  frac D<=real 0.020  clustering power 0.19
+  plant two@0.2        gap 0.197  D 1.327 (p5 1.216)  frac D<=real 0.005  clustering power 0.29
+  plant two@0.275      gap 0.275  D 1.639 (p5 1.498)  frac D<=real 0.000  clustering power 0.90
+  plant two@g_reg      gap 0.136  D 1.170 (p5 1.064)  frac D<=real 0.395  clustering power 0.07
+  plant two@g_reg/pos  gap 0.127  D 1.141 (p5 1.030)  frac D<=real 0.580  clustering power 0.03
+  plant cont@g_reg     gap nan  D 1.160 (p5 1.050)  frac D<=real 0.415  clustering power 0.07
+  clustering: TWO MODES NOT DISTINGUISHED FROM RANDOM LINES | C1229 own: REPRODUCED BY RANDOM LINES | C1231 own: REPRODUCED BY RANDOM LINES
+  heterogeneity: MARGINAL | prefix: {'D': 'NOT EXPLAINED BY PREFIX FAMILY', 'D_int': 'NO EXCESS OVER N0', 'S1231_refit': 'NO EXCESS OVER N0', 'S1231_gap': 'NO EXCESS OVER N0'}
+  size: TWO-TYPE GAP g_reg NOT EXCLUDED (g_reg 0.134) | clustering power at g_reg 0.07 | g_equiv 0.128
+  shape: DISCRETE AND CONTINUOUS NOT DISTINGUISHABLE {'S1229_sil': 0.49925, 'S1231_refit': 0.542425, 'S1231_gap': 0.49725, 'KURT': 0.462475, 'D': 0.5362}
+
+===== Part 2 registered_textsort (primary T6)
+  T1A    real -0.0016  N0 -0.0037 p 0.330 WITHIN    N1c -0.0075 p 0.095 WITHIN    N1 -0.0059 p 0.167 WITHIN  
+  T1B    real +0.0177  N0 +0.0095 p 0.006 EXCEEDS   N1c +0.0167 p 0.372 WITHIN    N1 +0.0165 p 0.354 WITHIN  
+  T2A    real +0.0138  N0 +0.0157 p 0.605 WITHIN    N1c +0.0143 p 0.515 WITHIN    N1 +0.0132 p 0.481 WITHIN  
+  T2B    real +0.0232  N0 +0.0059 p 0.001 EXCEEDS   N1c +0.0142 p 0.077 WITHIN    N1 +0.0168 p 0.128 WITHIN  
+  T3A    real -0.0429  N0 -0.0295 p 0.740 WITHIN    N1c -0.0450 p 0.456 WITHIN    N1 -0.0458 p 0.437 WITHIN  
+  T3B    real +0.0314  N0 +0.0180 p 0.111 WITHIN    N1c +0.0271 p 0.361 WITHIN    N1 +0.0257 p 0.306 WITHIN  
+  T4AB   real +0.1888  N0 +0.1640 p 0.249 WITHIN    N1c +0.1794 p 0.409 WITHIN    N1 +0.1658 p 0.226 WITHIN  
+  T4BA   real +0.2077  N0 +0.1653 p 0.144 WITHIN    N1c +0.1605 p 0.086 WITHIN    N1 +0.1712 p 0.133 WITHIN  
+  T5     real +0.0243  N0 +0.0146 p 0.031 MARGINAL  N1c +0.0166 p 0.064 WITHIN    N1 +0.0188 p 0.128 WITHIN  
+  T6     real +0.0279  N0 +0.0157 p 0.024 MARGINAL  N1c +0.0156 p 0.018 MARGINAL  N1 +0.0186 p 0.044 MARGINAL
+  T6A    real +0.0177  N0 +0.0069 p 0.126 WITHIN    N1c -0.0014 p 0.012 MARGINAL  N1 +0.0018 p 0.021 MARGINAL
+  T6B    real +0.0332  N0 +0.0194 p 0.017 MARGINAL  N1c +0.0243 p 0.086 WITHIN    N1 +0.0273 p 0.175 WITHIN  
+  T6s    real +0.0288  N0 +0.0079 p 0.003 EXCEEDS   N1c +0.0096 p 0.004 EXCEEDS   N1 +0.0158 p 0.023 MARGINAL
+  T6h    real +0.0019  N0 -0.0001 p 0.358 WITHIN    N1c +0.0008 p 0.399 WITHIN    N1 +0.0024 p 0.540 WITHIN  
+  T7     real +0.0207  N0 +0.0135 p 0.239 WITHIN    N1c +0.0191 p 0.429 WITHIN    N1 +0.0213 p 0.540 WITHIN  
+  T4SAME real +0.2721  N0 +0.2546 p 0.215 WITHIN    N1c +0.2729 p 0.516 WITHIN    N1 +0.2858 p 0.744 WITHIN  
+  ADJ    real +0.1797  N0 +0.1735 p 0.021 MARGINAL  N1c +0.1725 p 0.006 EXCEEDS   N1 +0.1734 p 0.013 MARGINAL
+  tracks: MIXED | cross-mode: {'T4AB': 'REFLECTS PARAGRAPH MAKE-UP', 'T4BA': 'REFLECTS PARAGRAPH MAKE-UP'}
+
+===== Part 2 registered (primary T6)
+  T1A    real -0.0003  N0 -0.0048 p 0.175 WITHIN    N1c -0.0096 p 0.023 MARGINAL  N1 -0.0084 p 0.026 MARGINAL
+  T1B    real +0.0140  N0 +0.0105 p 0.139 WITHIN    N1c +0.0166 p 0.778 WITHIN    N1 +0.0167 p 0.797 WITHIN  
+  T2A    real +0.0193  N0 +0.0149 p 0.268 WITHIN    N1c +0.0110 p 0.125 WITHIN    N1 +0.0111 p 0.086 WITHIN  
+  T2B    real +0.0188  N0 +0.0054 p 0.015 MARGINAL  N1c +0.0101 p 0.076 WITHIN    N1 +0.0096 p 0.041 MARGINAL
+  T3A    real -0.0619  N0 -0.0274 p 0.952 WITHIN    N1c -0.0447 p 0.809 WITHIN    N1 -0.0434 p 0.817 WITHIN  
+  T3B    real +0.0413  N0 +0.0176 p 0.015 MARGINAL  N1c +0.0265 p 0.098 WITHIN    N1 +0.0269 p 0.091 WITHIN  
+  T4AB   real +0.1709  N0 +0.1756 p 0.560 WITHIN    N1c +0.1931 p 0.729 WITHIN    N1 +0.1959 p 0.790 WITHIN  
+  T4BA   real +0.2012  N0 +0.1762 p 0.274 WITHIN    N1c +0.1659 p 0.174 WITHIN    N1 +0.1865 p 0.343 WITHIN  
+  T5     real +0.0207  N0 +0.0151 p 0.157 WITHIN    N1c +0.0146 p 0.137 WITHIN    N1 +0.0165 p 0.216 WITHIN  
+  T6     real +0.0218  N0 +0.0157 p 0.192 WITHIN    N1c +0.0126 p 0.080 WITHIN    N1 +0.0161 p 0.169 WITHIN  
+  T6A    real +0.0178  N0 +0.0099 p 0.206 WITHIN    N1c +0.0011 p 0.028 MARGINAL  N1 +0.0057 p 0.065 WITHIN  
+  T6B    real +0.0240  N0 +0.0185 p 0.240 WITHIN    N1c +0.0190 p 0.249 WITHIN    N1 +0.0219 p 0.382 WITHIN  
+  T6s    real +0.0247  N0 +0.0079 p 0.013 MARGINAL  N1c +0.0059 p 0.006 EXCEEDS   N1 +0.0128 p 0.041 MARGINAL
+  T6h    real +0.0020  N0 -0.0006 p 0.323 WITHIN    N1c -0.0001 p 0.356 WITHIN    N1 +0.0039 p 0.653 WITHIN  
+  T7     real +0.0239  N0 +0.0119 p 0.127 WITHIN    N1c +0.0175 p 0.234 WITHIN    N1 +0.0186 p 0.259 WITHIN  
+  T4SAME real +0.2837  N0 +0.2647 p 0.207 WITHIN    N1c +0.2775 p 0.384 WITHIN    N1 +0.2931 p 0.682 WITHIN  
+  ADJ    real +0.1858  N0 +0.1811 p 0.060 WITHIN    N1c +0.1798 p 0.020 MARGINAL  N1 +0.1818 p 0.070 WITHIN  
+  tracks: TWO TRACKS NOT SUPPORTED | cross-mode: {'T4AB': 'REFLECTS PARAGRAPH MAKE-UP', 'T4BA': 'REFLECTS PARAGRAPH MAKE-UP'}
+
+===== Part 2 current (primary T6)
+  T1A    real +0.0069  N0 +0.0068 p 0.500 WITHIN    N1c +0.0055 p 0.386 WITHIN    N1 +0.0058 p 0.397 WITHIN  
+  T1B    real +0.0050  N0 +0.0035 p 0.302 WITHIN    N1c +0.0043 p 0.412 WITHIN    N1 +0.0039 p 0.325 WITHIN  
+  T2A    real +0.0148  N0 +0.0177 p 0.714 WITHIN    N1c +0.0144 p 0.453 WITHIN    N1 +0.0129 p 0.322 WITHIN  
+  T2B    real -0.0111  N0 -0.0110 p 0.524 WITHIN    N1c -0.0119 p 0.434 WITHIN    N1 -0.0112 p 0.507 WITHIN  
+  T3A    real -0.0603  N0 -0.0417 p 0.806 WITHIN    N1c -0.0475 p 0.726 WITHIN    N1 -0.0406 p 0.836 WITHIN  
+  T3B    real +0.0291  N0 +0.0252 p 0.335 WITHIN    N1c +0.0309 p 0.569 WITHIN    N1 +0.0302 p 0.546 WITHIN  
+  T4AB   real +0.2085  N0 +0.1656 p 0.157 WITHIN    N1c +0.1840 p 0.252 WITHIN    N1 +0.1929 p 0.330 WITHIN  
+  T4BA   real +0.2436  N0 +0.1670 p 0.031 MARGINAL  N1c +0.1985 p 0.144 WITHIN    N1 +0.1993 p 0.117 WITHIN  
+  T5     real +0.0109  N0 +0.0113 p 0.525 WITHIN    N1c +0.0087 p 0.352 WITHIN    N1 +0.0098 p 0.400 WITHIN  
+  T6     real +0.0089  N0 +0.0104 p 0.594 WITHIN    N1c +0.0053 p 0.302 WITHIN    N1 +0.0073 p 0.390 WITHIN  
+  T6A    real +0.0200  N0 +0.0285 p 0.823 WITHIN    N1c +0.0201 p 0.515 WITHIN    N1 +0.0222 p 0.595 WITHIN  
+  T6B    real +0.0023  N0 +0.0012 p 0.450 WITHIN    N1c -0.0034 p 0.196 WITHIN    N1 -0.0014 p 0.296 WITHIN  
+  T6s    real +0.0019  N0 +0.0014 p 0.491 WITHIN    N1c +0.0004 p 0.418 WITHIN    N1 +0.0026 p 0.544 WITHIN  
+  T6h    real -0.0140  N0 -0.0054 p 0.920 WITHIN    N1c -0.0068 p 0.914 WITHIN    N1 -0.0069 p 0.925 WITHIN  
+  T7     real +0.0325  N0 +0.0136 p 0.052 WITHIN    N1c +0.0210 p 0.139 WITHIN    N1 +0.0221 p 0.146 WITHIN  
+  T4SAME real +0.3243  N0 +0.3105 p 0.249 WITHIN    N1c +0.3136 p 0.278 WITHIN    N1 +0.3185 p 0.369 WITHIN  
+  ADJ    real +0.1965  N0 +0.1908 p 0.025 MARGINAL  N1c +0.1923 p 0.086 WITHIN    N1 +0.1941 p 0.192 WITHIN  
+  tracks: TWO TRACKS NOT SUPPORTED | cross-mode: {'T4AB': 'REFLECTS PARAGRAPH MAKE-UP', 'T4BA': 'MARGINAL'}
