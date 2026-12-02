@@ -1,0 +1,35 @@
+mode calib; free memory 15.0 GB
+replication check passed
+  registered weights {0.05: 1.144, 0.1: 1.317, 0.125: 1.407, 0.15: 1.512, 0.175: 1.608, 0.2: 1.717, 0.275: 2.16}
+  registered calib N0: 200/1000  88s
+  registered calib N0: 400/1000  176s
+  registered calib N0: 600/1000  264s
+  registered calib N0: 800/1000  351s
+  registered calib N0: 1000/1000  441s
+  registered plant 0.05: 200/200  48s
+  registered plant 0.1: 200/200  49s
+  registered plant 0.125: 200/200  48s
+  registered plant 0.15: 200/200  47s
+  registered plant 0.175: 200/200  47s
+  registered plant 0.2: 200/200  48s
+  registered plant 0.275: 200/200  46s
+  registered two@g_reg: 200/200  45s
+  registered: g_reg 0.1552  w_reg 1.531  cont mu -0.085 sigma 0.446
+  current weights {0.05: 1.13, 0.1: 1.25, 0.125: 1.321, 0.15: 1.397, 0.175: 1.491, 0.2: 1.562, 0.275: 1.885}
+  current calib N0: 200/1000  82s
+  current calib N0: 400/1000  167s
+  current calib N0: 600/1000  254s
+  current calib N0: 800/1000  338s
+  current calib N0: 1000/1000  423s
+  current plant 0.05: 200/200  48s
+  current plant 0.1: 200/200  46s
+  current plant 0.125: 200/200  46s
+  current plant 0.15: 200/200  46s
+  current plant 0.175: 200/200  46s
+  current plant 0.2: 200/200  45s
+  current plant 0.275: 200/200  44s
+  current two@g_reg: 200/200  46s
+  current: g_reg 0.1342  w_reg 1.348  cont mu -0.060 sigma 0.298
+  registered N0 ADJ: 200/200  7s
+  registered cert 0.014: 200/200  1350s
+  registered cert target 0.014: c 0.0317  false rates {'T6': 0.01, 'T6s': 0.005, 'T6h': 0.01, 'achieved_ADJ_excess': 0.013675580624525452}
