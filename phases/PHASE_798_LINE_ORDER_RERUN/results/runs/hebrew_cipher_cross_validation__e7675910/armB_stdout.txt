@@ -1,0 +1,106 @@
+======================================================================
+Phase 488: HEBREW CIPHER CROSS-VALIDATION
+Cross-validation against Gatta (voynich-toolkit) Hebrew hypothesis
+======================================================================
+Loading data...
+  23096 tokens, 2420 lines
+  480 token types in class map
+  17 forbidden MIDDLE pairs
+
+Gatta transform verification:
+  chedy -> Srpt
+  qokaiin -> bEyt
+  daiin -> bEyr
+  okeedy -> Srpptw
+  shedy -> SrpEn
+  otchol -> mwtJw
+
+T1: Morphological Boundary Survival
+  Consistency: 0.552 (PARTIAL)
+  Edit dist ratio within/between: 0.579
+  Favors: ambiguous
+
+T2: 49-Class Grammar Preservation
+  Ratio within/between: 0.796 (null: 0.972)
+  Z-score: -14.915
+  Homophone collisions: 65 (16.9%)
+  Favors: cipher
+
+T3: Forbidden Transition Preservation
+  Forbidden with Hebrew pattern: 4/17
+  Same-initial: forbidden=4, control=0
+  Adjacent-identical: forbidden=1, control=0
+  Favors: ambiguous
+
+T4: Category Coherence in Hebrew Space
+  Ratio within/between: 0.991
+  Favors: control_program
+    THERMAL: t, p, Spp, pt, mwp
+    FLOW: h, hy, J, my, hw
+    CONTAINMENT: Sr, EtA, tAp, tw, tpp
+
+T5: Information-Theoretic Preservation
+  EVA bigram H: 2.0094, Decoded: 2.2277 (delta: +0.2182)
+  EVA token MI: 5.675394, Decoded: 4.920655 (delta: -0.754739)
+  PREFIX-MIDDLE MI: before=1.5367, after=1.7614
+  Favors: control_program
+
+T6: PREFIX Role Coherence
+  Hebrew morpheme matches: 1/35 (2.9%)
+  Modifier-base overlap: 0
+    al -> my
+    ar -> hy
+    ch -> k <-- MORPHEME
+    ct -> JA
+    da -> yr
+    dch -> kr
+    de -> pr
+    do -> wr
+  Favors: control_program
+
+T7: Directionality Reconciliation
+  Token MI: fwd=5.675101, rev=5.672518 -> SYMMETRIC
+  Decoded char H: LTR=2.2277, RTL=2.2277 -> RTL_lower_entropy
+  Gallows: first=0.240, last=0.044
+  Favors: ambiguous
+
+T8: Lexicon Signal Under Slot-Preserving Shuffle
+  Real decoded (len>=3): 20865 tokens, 4118 types
+  Real TTR: 0.1974
+  Real decoded bigram H: 2.2277
+  Real type frequency H: 9.4749
+  Running 100 slot-preserving shuffles...
+
+  Slot-preserving shuffle results (100 iterations):
+    Unique types: real=4118, shuf=7395±25, z=-130.99
+    TTR:          real=0.1974, shuf=0.3546±0.0012, z=-131.73
+    Bigram H:     real=2.2277, shuf=2.7462±0.0014, z=-363.23
+    Freq entropy: real=9.4749, shuf=11.2982±0.0059, z=-307.12
+
+  Random bijective mapping control (20 mappings x 20 shuffles)...
+    Random mapping z_types: mean=-157.6 (Gatta=-131.0)
+    Random mapping z_ttr:   mean=-157.6 (Gatta=-131.7)
+    Gatta mapping is NOT special vs random bijective
+
+  Verdict: GRAMMAR_STRUCTURE
+  Favors: control_program
+
+======================================================================
+SCORECARD
+======================================================================
+  T1: PARTIAL                        -> ambiguous
+  T2: STRONG_CLUSTERING              -> cipher
+  T3: WEAK_PATTERN                   -> ambiguous
+  T4: NO_COHERENCE                   -> control_program
+  T5: INCREASES_MI_DECREASES         -> control_program
+  T6: NO_ALIGNMENT                   -> control_program
+  T7: INCONCLUSIVE                   -> ambiguous
+  T8: GRAMMAR_STRUCTURE              -> control_program
+
+  Control program: 4/8
+  Cipher: 1/8
+  Ambiguous: 3/8
+
+  OVERALL VERDICT: STRONG_FALSIFICATION
+
+Results: C:\Users\EPILEC~1\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\e7675910\phases\HEBREW_CIPHER_CROSS_VALIDATION\results\hebrew_cipher_cross_validation.json

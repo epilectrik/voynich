@@ -1,0 +1,23 @@
+transform checks [{'arm': 'B', 'changed_other_fields': 0, 'folios': 227, 'folios_failing_order_target': 0}, {'arm': 'C', 'changed_other_fields': 0, 'folios': 227, 'folios_failing_order_target': 0}]
+['C963'] 08_paragraph_line_progression.py 58a13b4c arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 11.1, 'patched_abs_path': ['phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py']}] 1 outputs
+['C963'] 01_vocabulary_entropy_collapse.py 2600640b arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 5.2, 'patched_abs_path': ['phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py']}] 1 outputs
+['C963'] 03_suffix_entropy_collapse.py 2600640b arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 6.4, 'patched_abs_path': ['phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py']}] 1 outputs
+['C1393'] terminal_head_carryover.py 0b87a4ed arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 2.7, 'patched_abs_path': []}] 1 outputs
+['C1387'] p_r10_cycling_correlation.py 0b87a4ed arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 8.8, 'patched_abs_path': []}] 0 outputs
+['C1396'] prep_prefix_profiling.py 8d6fff2c arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 2.0, 'patched_abs_path': []}] 1 outputs
+['C1375'] hebrew_cipher_cross_validation.py e7675910 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 59.0, 'patched_abs_path': []}] 1 outputs
+['C1031'] fl_cross_line.py 47b1a719 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 22.7, 'patched_abs_path': []}] 1 outputs
+['C1206'] i_atom_test.py 7632de67 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 65.1, 'patched_abs_path': []}] 1 outputs
+['C1342', 'C1343', 'C1344', 'C1345', 'C1346'] suffix_mode_context.py 21d488dc arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 9.7, 'patched_abs_path': []}] 1 outputs
+['C1338', 'C1339', 'C1340', 'C1341'] suffix_mode_assignment.py 21d488dc arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 15.2, 'patched_abs_path': []}] 1 outputs
+['C1402', 'C1403'] state_c_revisit.py 11a2a3e0 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 3.2, 'patched_abs_path': []}] 1 outputs
+['C1212'] chaining_test.py 4ee639d5 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 73.5, 'patched_abs_path': []}] 1 outputs
+['C1120', 'C1121'] lifecycle_domain_test.py fe940d58 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 9.9, 'patched_abs_path': []}] 1 outputs
+['C1398'] paragraph_program_typing.py 402c5df9 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 10.4, 'patched_abs_path': []}] 1 outputs
+['C1200'] order_carryover_test.py 6c7f043b arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 11.1, 'patched_abs_path': []}] 1 outputs
+['C690', 'C691'] instance_trace_analysis.py d51d6942 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 5.1, 'patched_abs_path': []}] 1 outputs
+['C833'] t13_ri_position.py d51d6942 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 2.5, 'patched_abs_path': []}] 1 outputs
+['C1400'] state_dependent_ordering.py 639a025f arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 8.6, 'patched_abs_path': []}] 2 outputs
+['C1400'] thermal_disambiguation.py 639a025f arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 3.4, 'patched_abs_path': []}] 2 outputs
+['C894'] c894_reverification.py 76eaf155 arm B rc 0 valid True [{'cwd': '.', 'rc': 0, 'seconds': 2.4, 'patched_abs_path': []}] 1 outputs
+done

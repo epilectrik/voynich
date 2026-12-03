@@ -1,0 +1,124 @@
+{
+  "diagnostics": {
+    "n_tokens": 12291,
+    "mean": 0.0438,
+    "median": 0.0,
+    "n_positive": 5301,
+    "n_negative": 4804,
+    "n_zero": 2186,
+    "component_distribution": {
+      "0": 2121,
+      "1": 4935,
+      "2": 3818,
+      "3": 1417
+    },
+    "range": [
+      -1.0,
+      1.0
+    ]
+  },
+  "t1": {
+    "verdict": "LIFECYCLE_FALSIFIED_PRIMARY",
+    "n_paragraphs": 187,
+    "mean_rho": -0.01,
+    "median_rho": -0.0286,
+    "n_positive": 88,
+    "n_negative": 94,
+    "n_zero": 5,
+    "wilcoxon_W": 8053.0,
+    "wilcoxon_z": -0.384,
+    "wilcoxon_p": 0.63178,
+    "n_nonzero": 182,
+    "rho_distribution": {
+      "q25": -0.3714,
+      "q75": 0.3143,
+      "min": -0.9429,
+      "max": 1.0
+    }
+  },
+  "t2": {
+    "verdict": "LIFECYCLE_FALSIFIED_CONTROLLED",
+    "n_paragraphs": 187,
+    "regression_slope": 0.0145,
+    "regression_intercept": -0.0415,
+    "regression_r_squared": 0.0013,
+    "mean_residual_rho": -0.0052,
+    "median_residual_rho": 0.0,
+    "wilcoxon_W": 8019.0,
+    "wilcoxon_z": -0.18,
+    "wilcoxon_p": 0.812125,
+    "n_nonzero": 180
+  },
+  "t3": {
+    "verdict": "STABLE_DOMAIN_WITHIN_PARAGRAPH",
+    "n_paragraphs": 187,
+    "real_mean_delta": 0.1034,
+    "perm_mean_delta": 0.1081,
+    "perm_95th": 0.1185,
+    "p_value": 0.766,
+    "n_permutations": 1000
+  },
+  "t4": {
+    "verdict": "FOLIO_DETERMINES_DOMAIN",
+    "n_folios_multi": 59,
+    "n_paragraphs": 167,
+    "grand_mean_bio": 0.0459,
+    "f_ratio": 3.49,
+    "df_between": 58,
+    "df_within": 108,
+    "icc": 0.468,
+    "folio_bio_score_range": {
+      "min": -0.3358,
+      "max": 0.2763,
+      "mean": 0.0008
+    }
+  },
+  "t5": {
+    "verdict": "SECTION_PARAMETERIZATION_CONFIRMED_LIFECYCLE_FALSIFIED_CROSS_SECTION",
+    "section_verdict": "SECTION_PARAMETERIZATION_CONFIRMED",
+    "lifecycle_verdict": "LIFECYCLE_FALSIFIED_CROSS_SECTION",
+    "regime_1_section_counts": {
+      "S": 24,
+      "H": 4,
+      "B": 71
+    },
+    "section_bio_means": {
+      "S": -0.0416,
+      "H": 0.1188,
+      "B": 0.1341
+    },
+    "bio_stars_diff": 0.1757,
+    "section_within_paragraph_rhos": {
+      "S": {
+        "n_paragraphs": 24,
+        "mean_rho": 0.0685,
+        "wilcoxon_z": -0.684,
+        "wilcoxon_p": 0.421044
+      },
+      "H": {
+        "n_paragraphs": 4,
+        "mean_rho": -0.0635,
+        "wilcoxon_z": 0.0,
+        "wilcoxon_p": 1.0
+      },
+      "B": {
+        "n_paragraphs": 71,
+        "mean_rho": -0.0931,
+        "wilcoxon_z": -2.066,
+        "wilcoxon_p": 0.029425
+      }
+    }
+  },
+  "combined": {
+    "overall": "LIFECYCLE_FALSIFIED",
+    "reasoning": "T1 (primary test) shows no significant within-paragraph Bio-score trend. Lifecycle hypothesis falsified.",
+    "per_test_verdicts": {
+      "t1": "LIFECYCLE_FALSIFIED_PRIMARY",
+      "t2": "LIFECYCLE_FALSIFIED_CONTROLLED",
+      "t3": "STABLE_DOMAIN_WITHIN_PARAGRAPH",
+      "t4": "FOLIO_DETERMINES_DOMAIN",
+      "t5_section": "SECTION_PARAMETERIZATION_CONFIRMED",
+      "t5_lifecycle": "LIFECYCLE_FALSIFIED_CROSS_SECTION"
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "broad": {
+    "n_pairs": 1448,
+    "cross_line_gap": {
+      "mean": -0.42679558011049723,
+      "std": 1.7970664269144019,
+      "null_mean": -0.42679558011049723
+    },
+    "endpoint_correlation": {
+      "rho": 0.011867054830132916,
+      "p_parametric": 0.65184674920828,
+      "p_permutation": 0.6491
+    },
+    "mean_stage_correlation": {
+      "rho": 0.07827525798679692,
+      "p_parametric": 0.002877046203397934,
+      "p_permutation": 0.0032
+    },
+    "transition_proportions": {
+      "forward": 398,
+      "same": 408,
+      "backward": 642,
+      "forward_pct": 27.486187845303867,
+      "same_pct": 28.176795580110497,
+      "backward_pct": 44.33701657458563
+    },
+    "within_line_comparison_c786": {
+      "within_forward_pct": 27.3,
+      "within_same_pct": 68.2,
+      "within_backward_pct": 4.5
+    },
+    "chi2_independence": {
+      "chi2": 55.726751561106,
+      "df": 25,
+      "p": 0.00039483049257726943
+    },
+    "marginal_distributions": {
+      "last_stage": {
+        "INITIAL": 35,
+        "EARLY": 45,
+        "MEDIAL": 310,
+        "LATE": 481,
+        "FINAL": 193,
+        "TERMINAL": 384
+      },
+      "first_stage": {
+        "INITIAL": 62,
+        "EARLY": 102,
+        "MEDIAL": 365,
+        "LATE": 553,
+        "FINAL": 139,
+        "TERMINAL": 227
+      }
+    },
+    "transition_matrix_top": [
+      {
+        "from": "LATE",
+        "to": "LATE",
+        "count": 208
+      },
+      {
+        "from": "TERMINAL",
+        "to": "LATE",
+        "count": 144
+      },
+      {
+        "from": "LATE",
+        "to": "MEDIAL",
+        "count": 117
+      },
+      {
+        "from": "MEDIAL",
+        "to": "LATE",
+        "count": 114
+      },
+      {
+        "from": "TERMINAL",
+        "to": "MEDIAL",
+        "count": 89
+      },
+      {
+        "from": "MEDIAL",
+        "to": "MEDIAL",
+        "count": 88
+      },
+      {
+        "from": "TERMINAL",
+        "to": "TERMINAL",
+        "count": 69
+      },
+      {
+        "from": "LATE",
+        "to": "TERMINAL",
+        "count": 69
+      },
+      {
+        "from": "FINAL",
+        "to": "LATE",
+        "count": 60
+      },
+      {
+        "from": "FINAL",
+        "to": "MEDIAL",
+        "count": 53
+      },
+      {
+        "from": "MEDIAL",
+        "to": "TERMINAL",
+        "count": 52
+      },
+      {
+        "from": "LATE",
+        "to": "FINAL",
+        "count": 48
+      },
+      {
+        "from": "TERMINAL",
+        "to": "FINAL",
+        "count": 31
+      },
+      {
+        "from": "TERMINAL",
+        "to": "EARLY",
+        "count": 31
+      },
+      {
+        "from": "FINAL",
+        "to": "FINAL",
+        "count": 30
+      },
+      {
+        "from": "LATE",
+        "to": "EARLY",
+        "count": 28
+      },
+      {
+        "from": "MEDIAL",
+        "to": "FINAL",
+        "count": 25
+      },
+      {
+        "from": "FINAL",
+        "to": "TERMINAL",
+        "count": 24
+      },
+      {
+        "from": "MEDIAL",
+        "to": "EARLY",
+        "count": 20
+      },
+      {
+        "from": "TERMINAL",
+        "to": "INITIAL",
+        "count": 20
+      }
+    ]
+  },
+  "narrow": {
+    "n_pairs": 244,
+    "cross_line_gap": {
+      "mean": -0.11475409836065574,
+      "std": 1.6580490278868856,
+      "null_mean": -0.11475409836065574
+    },
+    "endpoint_correlation": {
+      "rho": 0.04015016975453613,
+      "p_parametric": 0.5324982692731685,
+      "p_permutation": 0.53
+    },
+    "mean_stage_correlation": {
+      "rho": 0.12913460876021854,
+      "p_parametric": 0.04388009482981686,
+      "p_permutation": 0.0404
+    },
+    "transition_proportions": {
+      "forward": 77,
+      "same": 83,
+      "backward": 84,
+      "forward_pct": 31.557377049180328,
+      "same_pct": 34.01639344262295,
+      "backward_pct": 34.42622950819672
+    },
+    "within_line_comparison_c786": {
+      "within_forward_pct": 27.3,
+      "within_same_pct": 68.2,
+      "within_backward_pct": 4.5
+    },
+    "chi2_independence": {
+      "chi2": 23.829287496291837,
+      "df": 25,
+      "p": 0.5292543767709947
+    },
+    "marginal_distributions": {
+      "last_stage": {
+        "INITIAL": 16,
+        "EARLY": 26,
+        "MEDIAL": 92,
+        "LATE": 75,
+        "FINAL": 10,
+        "TERMINAL": 25
+      },
+      "first_stage": {
+        "INITIAL": 17,
+        "EARLY": 23,
+        "MEDIAL": 107,
+        "LATE": 73,
+        "FINAL": 4,
+        "TERMINAL": 20
+      }
+    },
+    "transition_matrix_top": [
+      {
+        "from": "MEDIAL",
+        "to": "MEDIAL",
+        "count": 46
+      },
+      {
+        "from": "LATE",
+        "to": "MEDIAL",
+        "count": 32
+      },
+      {
+        "from": "MEDIAL",
+        "to": "LATE",
+        "count": 27
+      },
+      {
+        "from": "LATE",
+        "to": "LATE",
+        "count": 25
+      },
+      {
+        "from": "EARLY",
+        "to": "MEDIAL",
+        "count": 12
+      },
+      {
+        "from": "TERMINAL",
+        "to": "MEDIAL",
+        "count": 9
+      },
+      {
+        "from": "EARLY",
+        "to": "LATE",
+        "count": 8
+      },
+      {
+        "from": "MEDIAL",
+        "to": "EARLY",
+        "count": 7
+      },
+      {
+        "from": "MEDIAL",
+        "to": "TERMINAL",
+        "count": 6
+      },
+      {
+        "from": "LATE",
+        "to": "INITIAL",
+        "count": 6
+      },
+      {
+        "from": "TERMINAL",
+        "to": "LATE",
+        "count": 6
+      },
+      {
+        "from": "LATE",
+        "to": "EARLY",
+        "count": 6
+      },
+      {
+        "from": "LATE",
+        "to": "TERMINAL",
+        "count": 5
+      },
+      {
+        "from": "FINAL",
+        "to": "MEDIAL",
+        "count": 4
+      },
+      {
+        "from": "INITIAL",
+        "to": "MEDIAL",
+        "count": 4
+      },
+      {
+        "from": "INITIAL",
+        "to": "LATE",
+        "count": 4
+      },
+      {
+        "from": "TERMINAL",
+        "to": "TERMINAL",
+        "count": 4
+      },
+      {
+        "from": "MEDIAL",
+        "to": "INITIAL",
+        "count": 4
+      },
+      {
+        "from": "INITIAL",
+        "to": "INITIAL",
+        "count": 4
+      },
+      {
+        "from": "EARLY",
+        "to": "EARLY",
+        "count": 4
+      }
+    ]
+  },
+  "verdict": "FL_CROSS_LINE_WEAK",
+  "explanation": "Weak cross-line FL correlation, likely folio-mediated (C681). No evidence of paragraph-level state tracking beyond shared folio context."
+}

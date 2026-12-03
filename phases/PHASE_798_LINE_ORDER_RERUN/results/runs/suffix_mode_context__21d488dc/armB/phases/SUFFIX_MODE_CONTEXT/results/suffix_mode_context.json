@@ -1,0 +1,611 @@
+{
+  "T1": {
+    "test": "T1_prefix_modulation",
+    "verdict": "PASS",
+    "n_tokens": 5614,
+    "chi2": 914.18,
+    "cramers_v": 0.233,
+    "chi2_p": 0.0,
+    "conditional_mi_bits": 0.09841,
+    "null_mean_mi": 0.034345,
+    "perm_p": 0.001,
+    "n_middles_used": 28,
+    "group_profiles": {
+      "BARE": {
+        "terminal": 0.1567,
+        "connector": 0.0373,
+        "iterate": 0.403,
+        "bare": 0.403
+      },
+      "OTHER": {
+        "terminal": 0.3177,
+        "connector": 0.0271,
+        "iterate": 0.1478,
+        "bare": 0.5074
+      },
+      "ch": {
+        "terminal": 0.3313,
+        "connector": 0.0456,
+        "iterate": 0.2927,
+        "bare": 0.3304
+      },
+      "da": {
+        "terminal": 0.0123,
+        "connector": 0.0062,
+        "iterate": 0.0494,
+        "bare": 0.9321
+      },
+      "ok_group": {
+        "terminal": 0.5221,
+        "connector": 0.0309,
+        "iterate": 0.2054,
+        "bare": 0.2416
+      },
+      "qo": {
+        "terminal": 0.4061,
+        "connector": 0.012,
+        "iterate": 0.4106,
+        "bare": 0.1713
+      },
+      "sh": {
+        "terminal": 0.4182,
+        "connector": 0.06,
+        "iterate": 0.1925,
+        "bare": 0.3292
+      }
+    },
+    "group_deviation_rates": {
+      "BARE": {
+        "deviation_rate": 0.5896,
+        "n": 402,
+        "terminal_frac": 0.1567,
+        "bare_frac": 0.403
+      },
+      "OTHER": {
+        "deviation_rate": 0.3313,
+        "n": 812,
+        "terminal_frac": 0.3177,
+        "bare_frac": 0.5074
+      },
+      "ch": {
+        "deviation_rate": 0.4762,
+        "n": 1008,
+        "terminal_frac": 0.3313,
+        "bare_frac": 0.3304
+      },
+      "da": {
+        "deviation_rate": 0.0679,
+        "n": 162,
+        "terminal_frac": 0.0123,
+        "bare_frac": 0.9321
+      },
+      "ok_group": {
+        "deviation_rate": 0.4067,
+        "n": 745,
+        "terminal_frac": 0.5221,
+        "bare_frac": 0.2416
+      },
+      "qo": {
+        "deviation_rate": 0.5435,
+        "n": 2002,
+        "terminal_frac": 0.4061,
+        "bare_frac": 0.1713
+      },
+      "sh": {
+        "deviation_rate": 0.4161,
+        "n": 483,
+        "terminal_frac": 0.4182,
+        "bare_frac": 0.3292
+      }
+    },
+    "top_mi_middles": [
+      {
+        "middle": "ot",
+        "mi": 0.504717,
+        "n": 37
+      },
+      {
+        "middle": "a",
+        "mi": 0.323549,
+        "n": 47
+      },
+      {
+        "middle": "r",
+        "mi": 0.255414,
+        "n": 585
+      },
+      {
+        "middle": "ee",
+        "mi": 0.240675,
+        "n": 120
+      },
+      {
+        "middle": "eek",
+        "mi": 0.237334,
+        "n": 48
+      },
+      {
+        "middle": "d",
+        "mi": 0.20698,
+        "n": 220
+      },
+      {
+        "middle": "et",
+        "mi": 0.1981,
+        "n": 50
+      },
+      {
+        "middle": "ok",
+        "mi": 0.189604,
+        "n": 55
+      },
+      {
+        "middle": "lk",
+        "mi": 0.168108,
+        "n": 38
+      },
+      {
+        "middle": "e",
+        "mi": 0.158115,
+        "n": 706
+      }
+    ]
+  },
+  "T2": {
+    "test": "T2_category_environment",
+    "verdict": "PASS",
+    "n_tokens": 5614,
+    "terminal_mean_thermal_frac": 0.2652,
+    "bare_mean_thermal_frac": 0.2328,
+    "mann_whitney_z": 5.72,
+    "mann_whitney_p": 0.0,
+    "quintile_spearman_rho": 0.8,
+    "quintile_spearman_p": 0.0839,
+    "quintile_data": [
+      {
+        "quintile": 0,
+        "n": 1140,
+        "terminal_frac": 0.3518,
+        "mean_thermal_frac": 0.0376
+      },
+      {
+        "quintile": 1,
+        "n": 1386,
+        "terminal_frac": 0.3355,
+        "mean_thermal_frac": 0.1603
+      },
+      {
+        "quintile": 2,
+        "n": 975,
+        "terminal_frac": 0.3692,
+        "mean_thermal_frac": 0.2517
+      },
+      {
+        "quintile": 3,
+        "n": 1135,
+        "terminal_frac": 0.3604,
+        "mean_thermal_frac": 0.3478
+      },
+      {
+        "quintile": 4,
+        "n": 978,
+        "terminal_frac": 0.4356,
+        "mean_thermal_frac": 0.5274
+      }
+    ],
+    "conditional_mi_bits": 0.056307,
+    "n_middles_used": 28,
+    "top_mi_middles": [
+      {
+        "middle": "keed",
+        "mi": 0.451649,
+        "n": 26
+      },
+      {
+        "middle": "ked",
+        "mi": 0.381078,
+        "n": 23
+      },
+      {
+        "middle": "ot",
+        "mi": 0.372371,
+        "n": 37
+      },
+      {
+        "middle": "eok",
+        "mi": 0.291346,
+        "n": 25
+      },
+      {
+        "middle": "kee",
+        "mi": 0.27985,
+        "n": 27
+      },
+      {
+        "middle": "et",
+        "mi": 0.257781,
+        "n": 50
+      },
+      {
+        "middle": "eek",
+        "mi": 0.230963,
+        "n": 48
+      },
+      {
+        "middle": "lo",
+        "mi": 0.208303,
+        "n": 23
+      },
+      {
+        "middle": "eod",
+        "mi": 0.198406,
+        "n": 55
+      },
+      {
+        "middle": "h",
+        "mi": 0.190581,
+        "n": 45
+      }
+    ]
+  },
+  "T3": {
+    "test": "T3_position",
+    "verdict": "PASS",
+    "n_tokens": 5614,
+    "chi2": 37.27,
+    "cramers_v": 0.0576,
+    "chi2_p": 1.960069854978208e-06,
+    "spearman_rho": 0.0952,
+    "spearman_p": 0.0,
+    "conditional_mi_bits": 0.023681,
+    "n_middles_used": 28,
+    "zone_profiles": {
+      "EARLY": {
+        "terminal": 0.3437,
+        "connector": 0.0311,
+        "iterate": 0.2748,
+        "bare": 0.3504
+      },
+      "MID": {
+        "terminal": 0.4047,
+        "connector": 0.0311,
+        "iterate": 0.2974,
+        "bare": 0.2669
+      },
+      "LATE": {
+        "terminal": 0.3576,
+        "connector": 0.0237,
+        "iterate": 0.3111,
+        "bare": 0.3076
+      }
+    },
+    "per_middle_position_rho": {
+      "n_middles": 28,
+      "mean_abs_rho": 0.181,
+      "top_5": [
+        {
+          "middle": "r",
+          "rho": 0.3779,
+          "p": 0.0,
+          "n": 585
+        },
+        {
+          "middle": "keeo",
+          "rho": 0.3603,
+          "p": 0.0361,
+          "n": 32
+        },
+        {
+          "middle": "kee",
+          "rho": 0.3442,
+          "p": 0.0646,
+          "n": 27
+        },
+        {
+          "middle": "eeo",
+          "rho": 0.3204,
+          "p": 0.0008,
+          "n": 106
+        },
+        {
+          "middle": "ked",
+          "rho": 0.3132,
+          "p": 0.1172,
+          "n": 23
+        }
+      ]
+    },
+    "top_mi_middles": [
+      {
+        "middle": "kee",
+        "mi": 0.24413,
+        "n": 27
+      },
+      {
+        "middle": "ok",
+        "mi": 0.216952,
+        "n": 55
+      },
+      {
+        "middle": "ot",
+        "mi": 0.11886,
+        "n": 37
+      },
+      {
+        "middle": "ked",
+        "mi": 0.113222,
+        "n": 23
+      },
+      {
+        "middle": "ka",
+        "mi": 0.107094,
+        "n": 20
+      },
+      {
+        "middle": "h",
+        "mi": 0.099921,
+        "n": 45
+      },
+      {
+        "middle": "keeo",
+        "mi": 0.079736,
+        "n": 32
+      },
+      {
+        "middle": "ee",
+        "mi": 0.069123,
+        "n": 120
+      },
+      {
+        "middle": "lo",
+        "mi": 0.064883,
+        "n": 23
+      },
+      {
+        "middle": "o",
+        "mi": 0.054717,
+        "n": 298
+      }
+    ]
+  },
+  "T4": {
+    "test": "T4_paragraph_opener",
+    "verdict": "MIXED",
+    "n_tokens": 4057,
+    "chi2": 7.23,
+    "cramers_v": 0.0422,
+    "chi2_p": 0.049699604260797114,
+    "conditional_mi_bits": 0.016548,
+    "n_middles_used": 28,
+    "opener_profiles": {
+      "A": {
+        "n": 1832,
+        "deviation_rate": 0.4798,
+        "profile": {
+          "terminal": 0.3739,
+          "connector": 0.0186,
+          "iterate": 0.3008,
+          "bare": 0.3068
+        }
+      },
+      "B": {
+        "n": 2225,
+        "deviation_rate": 0.4467,
+        "profile": {
+          "terminal": 0.3694,
+          "connector": 0.0319,
+          "iterate": 0.3007,
+          "bare": 0.298
+        }
+      }
+    },
+    "section_stratification": [
+      {
+        "section": "B",
+        "n": 1501,
+        "chi2": 4.03,
+        "v": 0.0518,
+        "p": 0.22064357855219852
+      },
+      {
+        "section": "C",
+        "n": 296,
+        "chi2": 8.07,
+        "v": 0.1651,
+        "p": 0.03386662182838385
+      },
+      {
+        "section": "H",
+        "n": 631,
+        "chi2": 5.6,
+        "v": 0.0942,
+        "p": 0.10547471926103147
+      },
+      {
+        "section": "S",
+        "n": 1518,
+        "chi2": 4.64,
+        "v": 0.0553,
+        "p": 0.16560901262942407
+      },
+      {
+        "section": "T",
+        "n": 111,
+        "chi2": 0.36,
+        "v": 0.0566,
+        "p": 0.9571682710502172
+      }
+    ],
+    "fisher_combined_p": 0.042775,
+    "top_mi_middles": [
+      {
+        "middle": "kee",
+        "mi": 0.157543,
+        "n": 17
+      },
+      {
+        "middle": "keed",
+        "mi": 0.124256,
+        "n": 16
+      },
+      {
+        "middle": "a",
+        "mi": 0.114956,
+        "n": 33
+      },
+      {
+        "middle": "eok",
+        "mi": 0.108388,
+        "n": 15
+      },
+      {
+        "middle": "et",
+        "mi": 0.081436,
+        "n": 38
+      },
+      {
+        "middle": "h",
+        "mi": 0.063838,
+        "n": 34
+      },
+      {
+        "middle": "lo",
+        "mi": 0.059204,
+        "n": 17
+      },
+      {
+        "middle": "od",
+        "mi": 0.058777,
+        "n": 89
+      },
+      {
+        "middle": "eeo",
+        "mi": 0.057881,
+        "n": 64
+      },
+      {
+        "middle": "ked",
+        "mi": 0.053329,
+        "n": 17
+      }
+    ]
+  },
+  "T5": {
+    "test": "T5_variance_decomposition",
+    "verdict": "INCONCLUSIVE",
+    "verdict_detail": "combined=5.0%",
+    "n_records": 5614,
+    "overall_deviation_rate": 0.4612,
+    "single_factors": {
+      "prefix_group": {
+        "variance_explained": 0.0044,
+        "mi_bits": 0.035297,
+        "groups": {
+          "BARE": {
+            "n": 402,
+            "deviation_rate": 0.5896
+          },
+          "ok_group": {
+            "n": 745,
+            "deviation_rate": 0.4067
+          },
+          "OTHER": {
+            "n": 812,
+            "deviation_rate": 0.3313
+          },
+          "qo": {
+            "n": 2002,
+            "deviation_rate": 0.5435
+          },
+          "ch": {
+            "n": 1008,
+            "deviation_rate": 0.4762
+          },
+          "sh": {
+            "n": 483,
+            "deviation_rate": 0.4161
+          },
+          "da": {
+            "n": 162,
+            "deviation_rate": 0.0679
+          }
+        }
+      },
+      "position_zone": {
+        "variance_explained": 0.0002,
+        "mi_bits": 0.000696,
+        "groups": {
+          "EARLY": {
+            "n": 1929,
+            "deviation_rate": 0.4422
+          },
+          "MID": {
+            "n": 1705,
+            "deviation_rate": 0.4616
+          },
+          "LATE": {
+            "n": 1980,
+            "deviation_rate": 0.4793
+          }
+        }
+      },
+      "opener_mode": {
+        "variance_explained": 0.0,
+        "mi_bits": 4e-06,
+        "groups": {
+          "A": {
+            "n": 2474,
+            "deviation_rate": 0.4624
+          },
+          "B": {
+            "n": 3140,
+            "deviation_rate": 0.4602
+          }
+        }
+      },
+      "thermal_bin": {
+        "variance_explained": 0.0001,
+        "mi_bits": 0.000263,
+        "groups": {
+          "MED": {
+            "n": 2464,
+            "deviation_rate": 0.4651
+          },
+          "LOW": {
+            "n": 1693,
+            "deviation_rate": 0.4471
+          },
+          "HIGH": {
+            "n": 1457,
+            "deviation_rate": 0.4708
+          }
+        }
+      }
+    },
+    "combined_variance_explained": 0.0498,
+    "n_combo_groups": 42,
+    "dominant_factor": "prefix_group",
+    "max_single_var_explained": 0.0044,
+    "redundancy_prefix_opener_mi": 0.004561,
+    "redundancy_prefix_thermal_mi": 0.005687
+  },
+  "meta": {
+    "phase": 470,
+    "name": "SUFFIX_MODE_CONTEXT",
+    "n_classified_lines": 1926,
+    "n_all_tokens": 17818,
+    "n_flexible_tokens": 5614,
+    "flex_threshold": 0.8,
+    "min_freq": 20,
+    "n_perm": 1000,
+    "seed": 42,
+    "runtime_s": 9.2,
+    "verdicts": {
+      "T1": "PASS",
+      "T2": "PASS",
+      "T3": "PASS",
+      "T4": "MIXED",
+      "T5": "INCONCLUSIVE"
+    }
+  }
+}

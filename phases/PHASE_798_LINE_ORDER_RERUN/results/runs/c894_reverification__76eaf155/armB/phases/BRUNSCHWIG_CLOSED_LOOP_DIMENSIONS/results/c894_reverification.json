@@ -1,0 +1,88 @@
+{
+  "test": "C894_reverification",
+  "regime_mapping": "data/regime_folio_mapping.json (v2, GMM k=4)",
+  "n_paragraphs": 533,
+  "n_folios_analyzed": 70,
+  "regime_specialization": {
+    "REGIME_1": {
+      "recovery": 2,
+      "distill": 0,
+      "mixed": 26,
+      "total": 28,
+      "pct_recovery": 7.1,
+      "mean_kh_ratio": 0.197
+    },
+    "REGIME_2": {
+      "recovery": 5,
+      "distill": 1,
+      "mixed": 6,
+      "total": 12,
+      "pct_recovery": 41.7,
+      "mean_kh_ratio": 0.688
+    },
+    "REGIME_3": {
+      "recovery": 0,
+      "distill": 7,
+      "mixed": 11,
+      "total": 18,
+      "pct_recovery": 0.0,
+      "mean_kh_ratio": 0.068
+    },
+    "REGIME_4": {
+      "recovery": 0,
+      "distill": 4,
+      "mixed": 8,
+      "total": 12,
+      "pct_recovery": 0.0,
+      "mean_kh_ratio": 0.0
+    }
+  },
+  "recovery_folios": {
+    "f39v": {
+      "section": "H",
+      "regime": "REGIME_2",
+      "regime_probability": 1.0
+    },
+    "f40r": {
+      "section": "H",
+      "regime": "REGIME_2",
+      "regime_probability": 0.9905
+    },
+    "f50r": {
+      "section": "H",
+      "regime": "REGIME_2",
+      "regime_probability": 1.0
+    },
+    "f50v": {
+      "section": "H",
+      "regime": "REGIME_2",
+      "regime_probability": 0.9921
+    },
+    "f94r": {
+      "section": "H",
+      "regime": "REGIME_2",
+      "regime_probability": 0.9953
+    },
+    "f95r1": {
+      "section": "H",
+      "regime": "REGIME_1",
+      "regime_probability": 0.9735
+    },
+    "f107v": {
+      "section": "S",
+      "regime": "REGIME_1",
+      "regime_probability": 0.9923
+    }
+  },
+  "chi_square": {
+    "chi2": 30.21,
+    "df": 6,
+    "p": 3.6e-05
+  },
+  "old_c894": {
+    "regime4_recovery_pct": 33,
+    "chi2": 28.41,
+    "p": 0.0001
+  },
+  "verdict": "SURVIVES_MODIFIED"
+}

@@ -1,0 +1,41 @@
+Total paragraphs: 537
+Paragraphs with 5+ lines: 187
+Total body lines analyzed: 1315
+
+--- Raw Spearman correlations ---
+  EN_fraction              : rho=-0.0636  p=2.10e-02
+  FL_fraction              : rho=-0.0404  p=1.43e-01
+  CC_fraction              : rho=-0.0505  p=6.72e-02
+  mean_middle_length       : rho=+0.0384  p=1.64e-01
+  line_length              : rho=-0.3325  p=2.54e-35
+  TTR                      : rho=+0.0944  p=6.12e-04
+  qo_prefix_fraction       : rho=-0.1111  p=5.39e-05
+
+--- Length-controlled partial Spearman ---
+  EN_fraction              : rho=-0.0835  p=2.44e-03
+  FL_fraction              : rho=+0.0301  p=2.76e-01
+  CC_fraction              : rho=+0.0042  p=8.80e-01
+  qo_prefix_fraction       : rho=-0.1593  p=6.28e-09
+
+--- Shuffle p-values (raw) | Bonferroni threshold=0.0014 ---
+  EN_fraction              : p=0.0050
+  FL_fraction              : p=0.1489
+  CC_fraction              : p=0.0559
+  mean_middle_length       : p=0.1399
+  line_length              : p=0.0010 ***
+  TTR                      : p=0.0020
+  qo_prefix_fraction       : p=0.0010 ***
+
+--- Shuffle p-values (length-controlled) | Bonferroni threshold=0.0014 ---
+  EN_fraction              : p=0.0010 ***
+  FL_fraction              : p=0.2787
+  CC_fraction              : p=0.8871
+  qo_prefix_fraction       : p=0.0010 ***
+
+============================================================
+VERDICT: PASS
+Significant features (3): ['EN_fraction', 'line_length', 'qo_prefix_fraction']
+3 features show significant progression after Bonferroni correction (threshold p<0.0014): body lines are progressive.
+============================================================
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\58a13b4c\phases\LINE_CONTROL_BLOCK_GRAMMAR\results\08_paragraph_line_progression.json

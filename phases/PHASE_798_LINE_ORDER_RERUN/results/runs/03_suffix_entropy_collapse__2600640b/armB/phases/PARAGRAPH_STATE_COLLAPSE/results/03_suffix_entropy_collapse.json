@@ -1,0 +1,38 @@
+{
+  "test": "03_suffix_entropy_collapse",
+  "phase": "PARAGRAPH_STATE_COLLAPSE",
+  "verdict": "FAIL",
+  "counts": {
+    "total_paragraphs": 537,
+    "big_paragraphs": 187,
+    "body_lines": 1315
+  },
+  "suffix_entropy": {
+    "raw_rho": -0.099056,
+    "partial_rho": -0.046916,
+    "shuffle_p_raw": 0.000999,
+    "shuffle_p_partial": 0.057942,
+    "quintile_means": {
+      "Q0": 1.7283,
+      "Q1": 1.7002,
+      "Q2": 1.7329,
+      "Q3": 1.7097,
+      "Q4": 1.5435
+    }
+  },
+  "n_distinct_suffixes": {
+    "raw_rho": -0.180276,
+    "partial_rho": -0.030817,
+    "shuffle_p_raw": 0.000999,
+    "shuffle_p_partial": 0.238761,
+    "quintile_means": {
+      "Q0": 4.6156,
+      "Q1": 4.5059,
+      "Q2": 4.5477,
+      "Q3": 4.5099,
+      "Q4": 3.8703
+    }
+  },
+  "bonferroni_alpha": 0.005,
+  "significant_metrics": []
+}

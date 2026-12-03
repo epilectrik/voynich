@@ -1,0 +1,286 @@
+{
+  "S1": {
+    "verdict": "PASS",
+    "n_frequent_middles": 70,
+    "n_tokens": 16041,
+    "mi_middle_suffix": 0.6967,
+    "mi_mode_suffix": 0.0605,
+    "mi_ratio": 11.513,
+    "mean_selectivity": 0.7997,
+    "median_selectivity": 0.8913,
+    "selectivity_bands": {
+      "bare_locked": 26,
+      "terminal_locked": 16,
+      "high_sel": 0,
+      "moderate": 11,
+      "low": 17
+    },
+    "top10_selective": [
+      {
+        "middle": "eck",
+        "selectivity": 1.0,
+        "dominant_suffix": "terminal",
+        "freq": 79
+      },
+      {
+        "middle": "ect",
+        "selectivity": 1.0,
+        "dominant_suffix": "terminal",
+        "freq": 41
+      },
+      {
+        "middle": "eey",
+        "selectivity": 1.0,
+        "dominant_suffix": "bare",
+        "freq": 566
+      },
+      {
+        "middle": "in",
+        "selectivity": 1.0,
+        "dominant_suffix": "bare",
+        "freq": 228
+      },
+      {
+        "middle": "kc",
+        "selectivity": 1.0,
+        "dominant_suffix": "terminal",
+        "freq": 24
+      },
+      {
+        "middle": "ly",
+        "selectivity": 1.0,
+        "dominant_suffix": "bare",
+        "freq": 34
+      },
+      {
+        "middle": "om",
+        "selectivity": 1.0,
+        "dominant_suffix": "bare",
+        "freq": 22
+      },
+      {
+        "middle": "ry",
+        "selectivity": 1.0,
+        "dominant_suffix": "bare",
+        "freq": 21
+      },
+      {
+        "middle": "ey",
+        "selectivity": 0.999,
+        "dominant_suffix": "bare",
+        "freq": 730
+      },
+      {
+        "middle": "edy",
+        "selectivity": 0.998,
+        "dominant_suffix": "bare",
+        "freq": 1537
+      }
+    ]
+  },
+  "S2": {
+    "verdict": "FAIL",
+    "n_middles": 104,
+    "locked_a": 1,
+    "locked_b": 8,
+    "leaning_a": 16,
+    "leaning_b": 43,
+    "flexible": 36,
+    "mode_locked_fraction": 0.0865,
+    "category_mode_preference": {
+      "CONTAINMENT": {
+        "mean_mode_a_frac": 0.3958,
+        "n_middles": 8
+      },
+      "FLOW": {
+        "mean_mode_a_frac": 0.4787,
+        "n_middles": 18
+      },
+      "MARKING": {
+        "mean_mode_a_frac": 0.456,
+        "n_middles": 13
+      },
+      "MONITORING": {
+        "mean_mode_a_frac": 0.581,
+        "n_middles": 8
+      },
+      "OPERATION": {
+        "mean_mode_a_frac": 0.4543,
+        "n_middles": 11
+      },
+      "STAGING": {
+        "mean_mode_a_frac": 0.392,
+        "n_middles": 12
+      },
+      "THERMAL": {
+        "mean_mode_a_frac": 0.4059,
+        "n_middles": 17
+      },
+      "TRANSITION": {
+        "mean_mode_a_frac": 0.3301,
+        "n_middles": 14
+      }
+    },
+    "section_breakdown": {
+      "B": {
+        "n_middles": 66,
+        "locked_frac": 0.1061,
+        "mean_pref": 0.5017
+      },
+      "C": {
+        "n_middles": 37,
+        "locked_frac": 0.5135,
+        "mean_pref": 0.2683
+      },
+      "H": {
+        "n_middles": 55,
+        "locked_frac": 0.2182,
+        "mean_pref": 0.4039
+      },
+      "S": {
+        "n_middles": 92,
+        "locked_frac": 0.1196,
+        "mean_pref": 0.3844
+      },
+      "T": {
+        "n_middles": 26,
+        "locked_frac": 0.3462,
+        "mean_pref": 0.3958
+      }
+    },
+    "top_locked_a": [
+      {
+        "middle": "yt",
+        "mode_a_frac": 0.8,
+        "freq": 10
+      }
+    ],
+    "top_locked_b": [
+      {
+        "middle": "an",
+        "mode_a_frac": 0.0,
+        "freq": 16
+      },
+      {
+        "middle": "eee",
+        "mode_a_frac": 0.0,
+        "freq": 10
+      },
+      {
+        "middle": "op",
+        "mode_a_frac": 0.1,
+        "freq": 10
+      },
+      {
+        "middle": "eeod",
+        "mode_a_frac": 0.154,
+        "freq": 13
+      },
+      {
+        "middle": "aiin",
+        "mode_a_frac": 0.173,
+        "freq": 705
+      }
+    ]
+  },
+  "S3": {
+    "verdict": "MIXED",
+    "n_dual_mode_middles": 89,
+    "mean_jsd": 0.0343,
+    "median_jsd": 0.0181,
+    "significant_shift_count": 12,
+    "significant_shift_fraction": 0.1348,
+    "null_mean_jsd": 0.025,
+    "perm_p": 0.003,
+    "top_shifters": [
+      {
+        "middle": "ka",
+        "jsd": 0.3183,
+        "n_A": 11,
+        "n_B": 9
+      },
+      {
+        "middle": "cph",
+        "jsd": 0.1639,
+        "n_A": 6,
+        "n_B": 5
+      },
+      {
+        "middle": "lke",
+        "jsd": 0.1639,
+        "n_A": 13,
+        "n_B": 5
+      },
+      {
+        "middle": "eet",
+        "jsd": 0.162,
+        "n_A": 9,
+        "n_B": 9
+      },
+      {
+        "middle": "lk",
+        "jsd": 0.1614,
+        "n_A": 20,
+        "n_B": 18
+      }
+    ],
+    "top_stable": [
+      {
+        "middle": "ec",
+        "jsd": 0.0,
+        "n_A": 7,
+        "n_B": 6
+      },
+      {
+        "middle": "eck",
+        "jsd": 0.0,
+        "n_A": 47,
+        "n_B": 32
+      },
+      {
+        "middle": "ect",
+        "jsd": 0.0,
+        "n_A": 30,
+        "n_B": 11
+      },
+      {
+        "middle": "eey",
+        "jsd": 0.0,
+        "n_A": 174,
+        "n_B": 392
+      },
+      {
+        "middle": "es",
+        "jsd": 0.0,
+        "n_A": 7,
+        "n_B": 5
+      }
+    ]
+  },
+  "S4": {
+    "verdict": "PASS_IDENTITY",
+    "n_lines": 1926,
+    "accuracy": 0.8063,
+    "baseline_accuracy": 0.5987,
+    "lift": 1.347,
+    "mode_a_precision": 0.7137,
+    "mode_a_recall": 0.8642,
+    "mode_b_precision": 0.8939,
+    "mode_b_recall": 0.7676,
+    "confusion": {
+      "tp_a": 668,
+      "fn_a": 105,
+      "fp_a": 268,
+      "tp_b": 885
+    }
+  },
+  "meta": {
+    "phase": "SUFFIX_MODE_ASSIGNMENT",
+    "phase_number": 469,
+    "n_classified_lines": 1926,
+    "n_tokens": 17818,
+    "n_perm": 1000,
+    "seed": 42,
+    "runtime_s": 14.8
+  }
+}

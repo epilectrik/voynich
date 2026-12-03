@@ -1,0 +1,36 @@
+Loading Currier B tokens...
+Total paragraphs: 537
+Paragraphs with 5+ lines: 187
+Total body lines analyzed: 1315
+
+--- Raw Spearman (entropy vs position) ---
+  rho = -0.247585  p = 8.10e-20
+
+--- Partial Spearman (length-controlled) ---
+  rho = -0.001585  p = 9.54e-01
+
+--- Line length vs entropy confound ---
+  rho = +0.734076  p = 6.00e-223
+
+--- Quintile mean entropy ---
+  Q0: entropy=2.9104  n_unique=8.26
+  Q1: entropy=2.8525  n_unique=8.03
+  Q2: entropy=2.8169  n_unique=7.77
+  Q3: entropy=2.8654  n_unique=7.99
+  Q4: entropy=2.5434  n_unique=6.49
+  Quintile rho: -0.7000  p=0.1881
+
+Running 1000 shuffle iterations...
+
+--- Shuffle test results ---
+  Raw:     observed rho=-0.247585  shuffle_p=0.0010
+  Partial: observed rho=-0.001585  shuffle_p=0.9540
+  Null raw distribution:     mean=+0.000327  std=0.022562
+  Null partial distribution: mean=-0.000067  std=0.025987
+
+============================================================
+VERDICT: FAIL
+No entropy collapse detected: partial shuffle p=0.9540 (>= 0.01) and |quintile_rho|=0.7000 (<= 0.80). MIDDLE vocabulary diversity does not systematically change through paragraph body.
+============================================================
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\2600640b\phases\PARAGRAPH_STATE_COLLAPSE\results\01_vocabulary_entropy_collapse.json

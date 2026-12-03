@@ -1,0 +1,131 @@
+======================================================================
+Phase 512 Supplement: THERMAL DISAMBIGUATION
+======================================================================
+
+Question: Does the T5 thermal continuity signal (rho=+0.230)
+reflect PHYSICAL CONTINUITY or SHARED ENVIRONMENT?
+
+Phase 510 paragraph labels loaded: 276 paragraphs
+Total Currier B tokens: 23096
+Total paragraphs built: 585
+Matched with Phase 510 zones: 276
+
+Computing terminal and initial kernel features...
+Folios with 2+ paragraphs: 70
+Total paragraphs in analysis: 266
+
+======================================================================
+T1: ADJACENT vs NON-ADJACENT WITHIN-FOLIO CORRELATION
+======================================================================
+
+If physical continuity: adjacent >> non-adjacent
+If shared environment: adjacent ~ non-adjacent
+
+  Adjacent pairs: 196
+  Non-adjacent pairs: 275
+
+  e_frac terminal(N) -> initial(N+k):
+    Adjacent (lag=1):     rho=+0.3089, p=1.0562e-05
+    Non-adjacent (lag>1): rho=+0.1856, p=2.0000e-03
+    Difference:           +0.1233
+
+  k_frac terminal(N) -> initial(N+k):
+    Adjacent (lag=1):     rho=+0.1340, p=6.1166e-02
+    Non-adjacent (lag>1): rho=+0.1674, p=5.3871e-03
+    Difference:           -0.0334
+
+  Fisher z-test (adjacent vs non-adjacent):
+    e_frac: z=+1.398, p=0.1620
+    k_frac: z=-0.363, p=0.7164
+
+  Verdict: SHARED_ENVIRONMENT
+  Interpretation: Adjacent and non-adjacent correlations are similar
+
+======================================================================
+T2: FOLIO-CONTROLLED CORRELATION
+======================================================================
+
+Residualize by folio mean. If correlation vanishes,
+the signal is shared environment (folio-level thermal state).
+
+  Adjacent pairs: 196
+
+  Raw (no folio control):
+    e_frac: rho=+0.3089, p=1.0562e-05
+    k_frac: rho=+0.1340, p=6.1166e-02
+
+  Folio-residualized:
+    e_frac: rho=-0.1962, p=5.8478e-03
+    k_frac: rho=-0.1703, p=1.7044e-02
+
+  Folio-level fraction of e_frac correlation: 36.5%
+  Folio-level fraction of k_frac correlation: -27.1%
+
+  Verdict: PHYSICAL_CONTINUITY
+  Interpretation: Significant residual correlation survives folio control
+
+======================================================================
+T3: LAG GRADIENT
+======================================================================
+
+If physical continuity: correlation decays with lag (like ACF)
+If shared environment: correlation flat across lags
+
+   Lag      N    rho(e)        p(e)    rho(k)        p(k)
+  ----  -----  --------  ----------  --------  ----------
+     1    196   +0.3089  1.0562e-05   +0.1340  6.1166e-02
+     2    126   +0.2590  3.4006e-03   +0.1272  1.5594e-01
+     3     80   +0.1534  1.7437e-01   +0.0340  7.6439e-01
+     4     45   +0.1989  1.9034e-01   +0.3895  8.1818e-03
+     5     19   -0.1337  5.8516e-01   +0.1630  5.0492e-01
+
+  e_frac lag-1 to lag-3 range: 0.1555
+  Monotonic decay (first 3 lags): True
+  Flat (range < 0.05): False
+
+  Verdict: PHYSICAL_CONTINUITY
+  Interpretation: Correlation decays monotonically with lag
+
+======================================================================
+T4: RANDOM SHUFFLE CONTROL (1000 shuffles)
+======================================================================
+
+Shuffle paragraph order within each folio, recompute adjacent
+terminal->initial correlation. If observed is not significantly
+stronger than shuffled, signal is folio-level.
+
+  Observed adjacent rho(e): +0.3089
+  Shuffle mean rho(e):      +0.2496
+  Shuffle std rho(e):       0.0506
+  Shuffle 95th pctile:      +0.3346
+  Permutation p-value (e):  0.1220
+
+  Observed adjacent rho(k): +0.1340
+  Shuffle mean rho(k):      +0.1485
+  Shuffle std rho(k):       0.0527
+  Shuffle 95th pctile:      +0.2388
+  Permutation p-value (k):  0.5950
+
+  z-score vs shuffle (e): +1.171
+  z-score vs shuffle (k): -0.275
+
+  Verdict: SHARED_ENVIRONMENT
+  Interpretation: Observed adjacent correlation NOT significantly better than shuffled (folio-level signal only)
+
+======================================================================
+SYNTHESIS
+======================================================================
+
+  PHYSICAL_CONTINUITY: 2/4
+  SHARED_ENVIRONMENT:  2/4
+  MIXED:               0/4
+  AMBIGUOUS:           0/4
+    T1_adjacent_vs_nonadjacent              : SHARED_ENVIRONMENT
+    T2_folio_controlled                     : PHYSICAL_CONTINUITY
+    T3_lag_gradient                         : PHYSICAL_CONTINUITY
+    T4_shuffle_control                      : SHARED_ENVIRONMENT
+
+  OVERALL: MIXED
+  The T5 signal is mixed: 2/4 physical, 2/4 shared, 0/4 mixed, 0/4 ambiguous. Both folio-level and sequential components contribute.
+
+Results saved to C:\Users\EPILEC~1\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\639a025f\phases\PARAGRAPH_STATE_DEPENDENT_ORDERING\scripts\..\results\thermal_disambiguation.json

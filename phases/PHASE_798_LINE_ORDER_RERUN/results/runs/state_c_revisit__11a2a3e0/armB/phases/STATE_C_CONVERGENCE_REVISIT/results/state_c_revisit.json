@@ -1,0 +1,204 @@
+{
+  "phase": "Phase 513: STATE-C CONVERGENCE REVISIT",
+  "n_tokens": 23096,
+  "n_folios": 82,
+  "n_paragraphs": 276,
+  "AXM_STATE": 4,
+  "T1_section_confound": {
+    "raw_rho": 0.22591177719006106,
+    "raw_p": 0.04127304758937509,
+    "section_position_rho": 0.390938131578222,
+    "section_position_p": 0.0002818921905253601,
+    "within_section": {
+      "B": {
+        "n": 20,
+        "rho": -0.012030075187969924,
+        "p": 0.9598534442846784,
+        "mean_axm": 0.744729372104335,
+        "verdict": "NOT_SIGNIFICANT"
+      },
+      "C": {
+        "n": 5,
+        "rho": 0.6,
+        "p": 0.28475697986529375,
+        "mean_axm": 0.58198616835717,
+        "verdict": "NOT_SIGNIFICANT"
+      },
+      "H": {
+        "n": 32,
+        "rho": 0.08394428152492668,
+        "p": 0.6478324222371902,
+        "mean_axm": 0.5892753550148754,
+        "verdict": "NOT_SIGNIFICANT"
+      },
+      "S": {
+        "n": 23,
+        "rho": -0.007905138339920948,
+        "p": 0.9714434970216934,
+        "mean_axm": 0.6683422495696347,
+        "verdict": "NOT_SIGNIFICANT"
+      },
+      "T": {
+        "n": 2,
+        "rho": null,
+        "p": null,
+        "verdict": "INSUFFICIENT"
+      }
+    },
+    "section_means": {
+      "B": 0.744729372104335,
+      "C": 0.58198616835717,
+      "H": 0.5892753550148754,
+      "S": 0.6683422495696347,
+      "T": 0.5816831683168318
+    },
+    "verdict": "SECTION_CONFOUND"
+  },
+  "T2_paragraph_terminal": {
+    "n_valid": 276,
+    "mean_terminal_axm": 0.6642512077294686,
+    "mean_overall_axm": 0.6642768442418726,
+    "terminal_distribution": {
+      "<0.5": 79,
+      ">=0.9": 87,
+      "0.5-0.9": 110
+    },
+    "section_terminal": {
+      "B": {
+        "n": 81,
+        "mean": 0.7530864197530863,
+        "std": 0.276057774999974
+      },
+      "C": {
+        "n": 16,
+        "mean": 0.6041666666666666,
+        "std": 0.24206145913796356
+      },
+      "H": {
+        "n": 56,
+        "mean": 0.5892857142857143,
+        "std": 0.2886137600571585
+      },
+      "S": {
+        "n": 119,
+        "mean": 0.6470588235294119,
+        "std": 0.27088442361314463
+      },
+      "T": {
+        "n": 4,
+        "mean": 0.6666666666666666,
+        "std": 0.23570226039551584
+      }
+    },
+    "folio_icc_approx": 0.3700959531423519,
+    "verdict": "FOLIO_DOMINATED"
+  },
+  "T3_sequential_convergence": {
+    "n_folios_tested": 46,
+    "verdict_distribution": {
+      "INCREASING": 10,
+      "FLAT": 21,
+      "DECREASING": 15
+    },
+    "mean_within_folio_rho": -0.0828823746131603,
+    "global_rho": -0.05535371211443039,
+    "global_p": 0.4160960681803315,
+    "verdict": "NO_SEQUENTIAL_CONVERGENCE"
+  },
+  "T4_independence": {
+    "n_adjacent_pairs": 172,
+    "adjacent_rho": 0.027366513019589606,
+    "adjacent_p": 0.7215724010657838,
+    "shuffle_mean_rho": 0.0634076317986761,
+    "permutation_p": 0.789,
+    "verdict": "INDEPENDENT_NEGLIGIBLE_EFFECT",
+    "note": "rho=0.0274 is negligible; permutation p=0.7890 may reflect distributional artifacts"
+  },
+  "T5_folio_sufficiency": {
+    "mse_folio_baseline": 0.090815800666172,
+    "mse_position_model": 0.17389507464579765,
+    "position_improvement": -0.9148107859007388,
+    "verdict": "FOLIO_SUFFICIENT"
+  },
+  "T6_within_paragraph": {
+    "n_paragraphs": 275,
+    "mean_rho": 0.005771835089755047,
+    "median_rho": -0.0061354311913984876,
+    "pct_positive": 0.48,
+    "pct_negative": 0.5018181818181818,
+    "wilcoxon_p": 0.8814491092019441,
+    "first_half_mean_axm": 0.6693894720890615,
+    "second_half_mean_axm": 0.6724764486856571,
+    "mannwhitney_p": 0.6023635714757909,
+    "section_within_stats": {
+      "B": {
+        "n": 81,
+        "mean_rho": 0.0684381910771421,
+        "pct_positive": 0.5802469135802469
+      },
+      "C": {
+        "n": 15,
+        "mean_rho": -0.06349429310569218,
+        "pct_positive": 0.3333333333333333
+      },
+      "H": {
+        "n": 56,
+        "mean_rho": -0.02510415388694735,
+        "pct_positive": 0.4642857142857143
+      },
+      "S": {
+        "n": 119,
+        "mean_rho": -0.02016291384260391,
+        "pct_positive": 0.42857142857142855
+      },
+      "T": {
+        "n": 4,
+        "mean_rho": 0.20034873348960677,
+        "pct_positive": 0.75
+      }
+    },
+    "verdict": "NO_WITHIN_PARAGRAPH_CONVERGENCE"
+  },
+  "T7_synthesis": {
+    "verdicts": {
+      "T1": "SECTION_CONFOUND",
+      "T2": "FOLIO_DOMINATED",
+      "T3": "NO_SEQUENTIAL_CONVERGENCE",
+      "T4": "INDEPENDENT_NEGLIGIBLE_EFFECT",
+      "T5": "FOLIO_SUFFICIENT",
+      "T6": "NO_WITHIN_PARAGRAPH_CONVERGENCE"
+    },
+    "Q1_thematic_envelope": "YES - AXM dominance is a folio-level thematic property, not sequential convergence",
+    "Q2_section_confound": "YES - gradient collapses within sections",
+    "Q3_sequential_any_scale": "NO_AT_ANY_SCALE",
+    "Q4_reframe_monostate": "REFRAME: MONOSTATE describes folio-level AXM thematic dominance, not sequential convergence to a terminal state",
+    "overall_assessment": "FULL_REFRAME: C074/C084 convergence to STATE-C is better understood as AXM dominance within each folio program. The folio-position gradient (C325) is a section confound. Paragraphs within folios are independently composed at this level. Sequential convergence is not detected at any scale."
+  },
+  "diagnostic_quintiles": {
+    "Q0": {
+      "n": 61,
+      "mean": 0.6830601092896176,
+      "std": 0.2858294389206999
+    },
+    "Q1": {
+      "n": 47,
+      "mean": 0.6666666666666667,
+      "std": 0.2663118206456538
+    },
+    "Q2": {
+      "n": 37,
+      "mean": 0.7477477477477477,
+      "std": 0.2617268296636748
+    },
+    "Q3": {
+      "n": 47,
+      "mean": 0.6595744680851063,
+      "std": 0.2706210500473605
+    },
+    "Q4": {
+      "n": 26,
+      "mean": 0.6282051282051282,
+      "std": 0.2823425069941698
+    }
+  }
+}

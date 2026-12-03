@@ -1,0 +1,133 @@
+{
+  "test": "08_paragraph_line_progression",
+  "phase": "LINE_CONTROL_BLOCK_GRAMMAR",
+  "verdict": "PASS",
+  "verdict_detail": "3 features show significant progression after Bonferroni correction (threshold p<0.0014): body lines are progressive.",
+  "parameters": {
+    "min_paragraph_lines": 5,
+    "n_shuffles": 1000,
+    "random_seed": 42,
+    "alpha": 0.01,
+    "bonferroni_alpha": 0.001429,
+    "n_tests": 7
+  },
+  "counts": {
+    "total_paragraphs": 537,
+    "paragraphs_5plus_lines": 187,
+    "total_body_lines": 1315,
+    "unique_paragraphs_analyzed": 187
+  },
+  "raw_spearman": {
+    "EN_fraction": {
+      "rho": -0.063618,
+      "analytic_p": 0.021047219205329093,
+      "shuffle_p": 0.004995,
+      "significant_bonferroni": false
+    },
+    "FL_fraction": {
+      "rho": -0.040431,
+      "analytic_p": 0.14282841129025453,
+      "shuffle_p": 0.148851,
+      "significant_bonferroni": false
+    },
+    "CC_fraction": {
+      "rho": -0.05049,
+      "analytic_p": 0.06720016273122612,
+      "shuffle_p": 0.055944,
+      "significant_bonferroni": false
+    },
+    "mean_middle_length": {
+      "rho": 0.038397,
+      "analytic_p": 0.16405294064128897,
+      "shuffle_p": 0.13986,
+      "significant_bonferroni": false
+    },
+    "line_length": {
+      "rho": -0.332545,
+      "analytic_p": 2.541221116589213e-35,
+      "shuffle_p": 0.000999,
+      "significant_bonferroni": true
+    },
+    "TTR": {
+      "rho": 0.094356,
+      "analytic_p": 0.0006124783944595559,
+      "shuffle_p": 0.001998,
+      "significant_bonferroni": false
+    },
+    "qo_prefix_fraction": {
+      "rho": -0.111118,
+      "analytic_p": 5.387707323339437e-05,
+      "shuffle_p": 0.000999,
+      "significant_bonferroni": true
+    }
+  },
+  "length_controlled_partial_spearman": {
+    "EN_fraction": {
+      "partial_rho": -0.083525,
+      "partial_analytic_p": 0.0024350913972895276,
+      "shuffle_p": 0.000999,
+      "significant_bonferroni": true
+    },
+    "FL_fraction": {
+      "partial_rho": 0.030053,
+      "partial_analytic_p": 0.27614879874327103,
+      "shuffle_p": 0.278721,
+      "significant_bonferroni": false
+    },
+    "CC_fraction": {
+      "partial_rho": 0.004168,
+      "partial_analytic_p": 0.8799730800342322,
+      "shuffle_p": 0.887113,
+      "significant_bonferroni": false
+    },
+    "qo_prefix_fraction": {
+      "partial_rho": -0.159325,
+      "partial_analytic_p": 6.275043037105462e-09,
+      "shuffle_p": 0.000999,
+      "significant_bonferroni": true
+    }
+  },
+  "significant_features_after_length_control": [
+    "EN_fraction",
+    "line_length",
+    "qo_prefix_fraction"
+  ],
+  "n_significant": 3,
+  "shuffle_distributions": {
+    "EN_fraction": {
+      "mean": -0.000755,
+      "std": 0.022879,
+      "observed_rho": -0.063618
+    },
+    "FL_fraction": {
+      "mean": 0.000524,
+      "std": 0.027051,
+      "observed_rho": -0.040431
+    },
+    "CC_fraction": {
+      "mean": 0.001693,
+      "std": 0.026444,
+      "observed_rho": -0.05049
+    },
+    "mean_middle_length": {
+      "mean": -0.00172,
+      "std": 0.025655,
+      "observed_rho": 0.038397
+    },
+    "line_length": {
+      "mean": 0.000214,
+      "std": 0.021166,
+      "observed_rho": -0.332545
+    },
+    "TTR": {
+      "mean": -0.001064,
+      "std": 0.027253,
+      "observed_rho": 0.094356
+    },
+    "qo_prefix_fraction": {
+      "mean": 6.6e-05,
+      "std": 0.023337,
+      "observed_rho": -0.111118
+    }
+  }
+}

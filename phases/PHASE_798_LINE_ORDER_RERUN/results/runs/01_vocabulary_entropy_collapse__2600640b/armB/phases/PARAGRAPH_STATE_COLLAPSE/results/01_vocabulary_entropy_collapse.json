@@ -1,0 +1,60 @@
+{
+  "test": "01_vocabulary_entropy_collapse",
+  "phase": "PARAGRAPH_STATE_COLLAPSE",
+  "verdict": "FAIL",
+  "verdict_detail": "No entropy collapse detected: partial shuffle p=0.9540 (>= 0.01) and |quintile_rho|=0.7000 (<= 0.80). MIDDLE vocabulary diversity does not systematically change through paragraph body.",
+  "counts": {
+    "total_paragraphs": 537,
+    "big_paragraphs": 187,
+    "body_lines": 1315,
+    "unique_paragraphs_analyzed": 187
+  },
+  "raw_spearman": {
+    "rho": -0.247585,
+    "analytic_p": 8.098362645128377e-20,
+    "shuffle_p": 0.000999
+  },
+  "partial_spearman": {
+    "rho": -0.001585,
+    "analytic_p": 0.9542226002011078,
+    "shuffle_p": 0.954046
+  },
+  "quintile_means": {
+    "Q0": 2.910413,
+    "Q1": 2.852482,
+    "Q2": 2.816936,
+    "Q3": 2.865424,
+    "Q4": 2.543389
+  },
+  "quintile_rho": -0.7,
+  "quintile_n_unique_means": {
+    "Q0": 8.2619,
+    "Q1": 8.0316,
+    "Q2": 7.7688,
+    "Q3": 7.9921,
+    "Q4": 6.4905
+  },
+  "shuffle_distribution": {
+    "raw": {
+      "mean": 0.000327,
+      "std": 0.022562,
+      "observed_rho": -0.247585
+    },
+    "partial": {
+      "mean": -6.7e-05,
+      "std": 0.025987,
+      "observed_rho": -0.001585
+    }
+  },
+  "line_length_confound": {
+    "rho_with_entropy": 0.734076,
+    "p": 6.002989581222878e-223
+  },
+  "parameters": {
+    "min_paragraph_lines": 5,
+    "n_shuffles": 1000,
+    "random_seed": 42,
+    "pass_threshold_shuffle_p": 0.01,
+    "pass_threshold_quintile_rho": 0.8
+  }
+}

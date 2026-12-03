@@ -1,0 +1,283 @@
+I-ATOM CHARACTERIZATION -- Phase 427
+======================================================================
+
+Loading data...
+Loaded 23096 tokens across 2420 lines
+======================================================================
+T1: I-EXTENSION GRADIENT (parallel to C901)
+======================================================================
+
+  Total tokens: 23096
+  Tokens with i in MIDDLE: 2875 (12.4%)
+
+  Max consecutive i    Count      % of i-tokens  
+  ---------------------------------------------
+  1                    1321       45.9%
+  2                    1544       53.7%
+  3                    10         0.3%
+
+  Comparison: i-gradient vs e-gradient
+  Run length   i-count    i-%        e-count    e-%       
+  ----------------------------------------------------
+  1            1321       45.9%      6678       81.1%     
+  2            1544       53.7%      1490       18.1%     
+  3            10         0.3%       64         0.8%      
+  4            0          0.0%       1          0.0%      
+
+  I-Ratio Families (top 15 by base frequency):
+  Skeleton        i=1      i=2      i=3      i=4+     Total   
+  -------------------------------------------------------
+  aIn             420      834      0        0        1254    
+  In              264      560      1        0        825     
+  aI              174      32       0        0        206     
+  I               137      23       1        0        161     
+  oIn             6        32       1        0        39      
+  kaI             24       4        1        0        29      
+  daI             23       0        0        0        23      
+  Ir              19       3        0        0        22      
+  oI              13       4        0        0        17      
+  raI             12       2        0        0        14      
+  edaI            11       1        0        0        12      
+  taI             8        3        0        0        11      
+  odaI            8        1        0        0        9       
+  Im              8        0        0        0        8       
+  aIro            7        1        0        0        8       
+
+  i-extension by section:
+  Section          i=1      i=2      i=3+     Total    ii+ %   
+  --------------------------------------------------------
+  BIO              302      264      1        567      46.7%
+  COSMO            86       151      1        238      63.9%
+  HERBAL           134      279      1        414      67.6%
+  STARS_RECIPE     769      807      7        1583     51.4%
+  TEXT             30       43       0        73       58.9%
+
+======================================================================
+T2: I-STATE CARRYOVER
+======================================================================
+
+  WITHIN-LINE pairs:
+    P(i in B | i in A)    = 294/2627 = 0.112
+    P(i in B | no i in A) = 2158/18049 = 0.120
+    Delta (carryover):      -0.008
+
+  CROSS-LINE pairs (same folio):
+    P(i in B | i in A)    = 47/237 = 0.198
+    P(i in B | no i in A) = 370/2101 = 0.176
+    Delta (carryover):      +0.022
+
+  Within-line vs cross-line: -0.008 vs +0.022
+
+  Running 1000 within-line shuffle permutations...
+  Shuffle p-value: 1.0000
+  Permutation mean delta: +0.0314, std: 0.0064
+  Z-score: -6.14
+
+  Verdict: NO CARRYOVER
+
+======================================================================
+T3: I x K/E INDEPENDENCE
+======================================================================
+
+  Token-level atom fractions:
+  Atom     i-tokens        non-i tokens    Delta     
+  ------------------------------------------------
+  k        0.009           0.104           -0.095
+  e        0.005           0.236           -0.232
+  h        0.004           0.039           -0.034
+
+  i-tokens: 2875 (12.4%)
+  non-i tokens: 20221 (87.6%)
+
+  Line-level (split at median i-fraction):
+    Low-i lines (1203):  k=0.103, e=0.220
+    High-i lines (1203): k=0.072, e=0.173
+    Delta k: -0.031, Delta e: -0.048
+
+  Folio-level correlations (82 folios with 20+ tokens):
+    r(i, k) = -0.437
+    r(i, e) = -0.412
+    r(k, e) = +0.079 (reference)
+
+  Token-level chi2 (i-presence x k/e dominance):
+    i+k-dom: 68, i+e-dom: 31, i+neither: 2776
+    no-i+k-dom: 3062, no-i+e-dom: 7175, no-i+neither: 9984
+    Chi2 = 2272.4 (df=2)
+
+======================================================================
+T4: I DISTRIBUTION BY SECTION/FOLIO
+======================================================================
+
+  By section:
+  Section          Tokens   i-tokens   i-frac   k-frac   e-frac   i-char% 
+  ------------------------------------------------------------------
+  BIO              6850     567        0.083   0.119   0.198   0.060
+  COSMO            1480     238        0.161   0.059   0.137   0.118
+  HERBAL           3433     414        0.121   0.077   0.157   0.092
+  STARS_RECIPE     10671    1583       0.148   0.077   0.214   0.098
+  TEXT             662      73         0.110   0.066   0.180   0.078
+
+  Top 10 i-heavy folios:
+  Folio      Section  i-frac     Tokens  
+  ------------------------------------
+  f105v      S        0.318     390     
+  f114r      S        0.244     447     
+  f55v       H        0.240     104     
+  f107r      S        0.225     488     
+  f33r       H        0.222     72      
+  f95v2      H        0.219     64      
+  f107v      S        0.213     455     
+  f86v5      C        0.202     381     
+  f40v       H        0.179     106     
+  f113v      S        0.177     479     
+
+  Bottom 10 i-depleted folios:
+  Folio      Section  i-frac     Tokens  
+  ------------------------------------
+  f43v       H        0.065     153     
+  f83v       B        0.065     263     
+  f84r       B        0.064     361     
+  f48v       H        0.063     126     
+  f77v       B        0.063     331     
+  f66v       H        0.062     113     
+  f75v       B        0.059     339     
+  f75r       B        0.058     412     
+  f78v       B        0.051     292     
+  f41r       H        0.021     97      
+
+  Variance decomposition:
+    Global variance:         0.002777
+    Mean within-section var: 0.001796
+    Between-section var:     0.000982
+    Within/Between ratio:    1.83
+    PROGRAM-SPECIFIC
+
+  Per-section CV (coefficient of variation):
+    BIO: CV=0.25 (mean=0.082)
+    COSMO: CV=0.21 (mean=0.153)
+    HERBAL: CV=0.42 (mean=0.124)
+    STARS_RECIPE: CV=0.37 (mean=0.151)
+
+======================================================================
+T5a: I-STATE CARRYOVER (excluding aiin)
+======================================================================
+
+  WITHIN-LINE pairs:
+    P(i in B | i in A)    = 140/1837 = 0.076
+    P(i in B | no i in A) = 1506/18001 = 0.084
+    Delta (carryover):      -0.007
+
+  CROSS-LINE pairs (same folio):
+    P(i in B | i in A)    = 36/191 = 0.188
+    P(i in B | no i in A) = 349/2147 = 0.163
+    Delta (carryover):      +0.026
+
+  Within-line vs cross-line: -0.007 vs +0.026
+
+  Running 1000 within-line shuffle permutations...
+  Shuffle p-value: 1.0000
+  Permutation mean delta: +0.0190, std: 0.0067
+  Z-score: -3.97
+
+  Verdict: NO CARRYOVER
+
+======================================================================
+T5b: I x K/E INDEPENDENCE (excluding aiin)
+======================================================================
+
+  Token-level atom fractions:
+  Atom     i-tokens        non-i tokens    Delta     
+  ------------------------------------------------
+  k        0.014           0.104           -0.090
+  e        0.008           0.236           -0.229
+  h        0.006           0.039           -0.032
+
+  i-tokens: 2037 (9.2%)
+  non-i tokens: 20221 (90.8%)
+
+  Line-level (split at median i-fraction):
+    Low-i lines (1199):  k=0.104, e=0.231
+    High-i lines (1200): k=0.083, e=0.188
+    Delta k: -0.021, Delta e: -0.043
+
+  Folio-level correlations (82 folios with 20+ tokens):
+    r(i, k) = -0.275
+    r(i, e) = -0.272
+    r(k, e) = -0.033 (reference)
+
+  Token-level chi2 (i-presence x k/e dominance):
+    i+k-dom: 68, i+e-dom: 31, i+neither: 1938
+    no-i+k-dom: 3062, no-i+e-dom: 7175, no-i+neither: 9984
+    Chi2 = 1566.3 (df=2)
+
+======================================================================
+T6a: I AS CARRYOVER INTERRUPTER
+======================================================================
+  Does an i-token between k-terminal and next token break k/e carryover?
+
+  After k-terminal token A, through mediator B to token C:
+    B has i:    P(C starts e) = 71/222 = 0.320
+    B no i:     P(C starts e) = 614/2248 = 0.273
+    Delta: +0.047
+    -> i-mediator INCREASES k->e carryover
+
+  After e-terminal token A, through mediator B to token C:
+    B has i:    P(C starts e) = 61/176 = 0.347
+    B no i:     P(C starts e) = 427/1337 = 0.319
+    Delta: +0.027
+
+  Baseline P(starts e) = 0.303, P(starts k) = 0.134
+
+  Deviation from baseline:
+    With i-mediator:    |0.320 - 0.303| = 0.017
+    Without i-mediator: |0.273 - 0.303| = 0.030
+    -> i-mediator moves rate TOWARD baseline (INTERRUPTION)
+
+======================================================================
+T6b: LINE-POSITION K/E/H DRIFT IN PARAGRAPHS (extends C965)
+======================================================================
+  C965 baseline: h +0.10, e -0.086 through body. Does k shift?
+
+  Quintile   Lines    Tokens   k-frac   e-frac   h-frac   i-frac   tok/line
+  ------------------------------------------------------------------
+  Q0         519      5391     0.0835  0.2012  0.0354  0.0727  10.4
+  Q1         480      4700     0.0875  0.1894  0.0343  0.0855  9.8
+  Q2         488      4610     0.0906  0.1895  0.0357  0.0899  9.4
+  Q3         480      4471     0.0873  0.1998  0.0307  0.0923  9.3
+  Q4         453      3924     0.0872  0.1959  0.0241  0.1001  8.7
+
+  Gradients (Q4 - Q0):
+    k: +0.0037
+    e: -0.0053
+    h: -0.0113 (C965 reports +0.10)
+    i: +0.0274
+
+  Correlation with quintile position:
+    r(k, position) = +0.452
+    r(e, position) = -0.006
+    r(h, position) = -0.852
+    r(i, position) = +0.963
+
+======================================================================
+T6c: I-COUNT PREDICTS ENERGY PROFILE
+======================================================================
+
+  Category     Lines    Tokens   k-frac   e-frac   h-frac   tok/line
+  ------------------------------------------------------------
+  no_i         825      7242     0.1147  0.2305  0.0385  8.8
+  single_i     514      4995     0.0916  0.1969  0.0367  9.7
+  double_i     1067     10837    0.0689  0.1736  0.0270  10.2
+
+  double_i vs single_i:
+    Delta k: -0.0227
+    Delta e: -0.0233
+    Delta h: -0.0097
+
+  any-i lines vs no-i lines:
+    Delta k: -0.0390
+    Delta e: -0.0500
+    Delta h: -0.0086
+
+======================================================================
+Results saved to phases\I_ATOM_CHARACTERIZATION\results\i_atom_results.json
+======================================================================

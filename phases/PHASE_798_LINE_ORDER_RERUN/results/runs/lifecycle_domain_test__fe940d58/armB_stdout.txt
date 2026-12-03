@@ -1,0 +1,73 @@
+Phase 400: Lifecycle Domain Test
+==================================================
+Loaded 537 B paragraphs across 82 folios
+Built 187 qualifying paragraph profiles (>= 4 body lines)
+
+=== Bio-Score Diagnostics ===
+  Total tokens scored: 12291
+  Mean Bio-score: 0.0438
+  Positive/Negative/Zero: 5301/4804/2186
+  Component counts: {0: 2121, 1: 4935, 2: 3818, 3: 1417}
+  Range: [-1.000, 1.000]
+  Q25=-0.250, Median=0.000, Q75=0.750
+
+=== T1: Within-Paragraph Bio-Score Trend ===
+  N paragraphs: 187
+  Mean rho: -0.0100
+  Median rho: -0.0286
+  Positive/Negative/Zero: 88/94/5
+  Wilcoxon W=8053, z=-0.38, p=0.6318 (n_nonzero=182)
+  Verdict: LIFECYCLE_FALSIFIED_PRIMARY
+
+=== T2: C932-Controlled Bio-Score Trend ===
+  Regression: bio_score = 0.0145 * log_freq + -0.0415
+  R² (frequency explains bio-score): 0.0013
+  N paragraphs: 187
+  Mean residual rho: -0.0052
+  Median residual rho: 0.0000
+  Wilcoxon W=8019, z=-0.18, p=0.8121
+  Verdict: LIFECYCLE_FALSIFIED_CONTROLLED
+
+=== T3: Within-Paragraph Domain Mixing Stability ===
+  N paragraphs: 187
+  Real mean |delta|: 0.1034
+  Permutation mean |delta|: 0.1081
+  Permutation 95th percentile: 0.1185
+  p-value (real >= perm): 0.7660
+  Verdict: STABLE_DOMAIN_WITHIN_PARAGRAPH
+
+=== T4: Folio Domain Purity vs Paragraph Variance ===
+  Total folios with paragraphs: 79
+  Folios with 2+ paragraphs: 59
+  Grand mean Bio-score: 0.0459
+  ANOVA F(58,108) = 3.49
+  ICC(1) = 0.468
+  Mean folio-level Bio-score: 0.0008
+  Verdict: FOLIO_DETERMINES_DOMAIN
+
+=== T5: REGIME-Controlled Section Effect ===
+  REGIME_1 paragraphs by section: {'S': 24, 'H': 4, 'B': 71}
+  Section mean Bio-scores: B=0.1341, H=0.1188, S=-0.0416
+  Bio - Stars mean difference: 0.1757
+  Section S: mean_rho=0.0685, z=-0.68, p=0.4210 (n=24)
+  Section H: mean_rho=-0.0635, z=0.00, p=1.0000 (n=4)
+  Section B: mean_rho=-0.0931, z=-2.07, p=0.0294 (n=71)
+  Section verdict: SECTION_PARAMETERIZATION_CONFIRMED
+  Lifecycle verdict: LIFECYCLE_FALSIFIED_CROSS_SECTION
+
+============================================================
+COMBINED VERDICT
+============================================================
+
+  Per-test verdicts:
+    t1: LIFECYCLE_FALSIFIED_PRIMARY
+    t2: LIFECYCLE_FALSIFIED_CONTROLLED
+    t3: STABLE_DOMAIN_WITHIN_PARAGRAPH
+    t4: FOLIO_DETERMINES_DOMAIN
+    t5_section: SECTION_PARAMETERIZATION_CONFIRMED
+    t5_lifecycle: LIFECYCLE_FALSIFIED_CROSS_SECTION
+
+  OVERALL: LIFECYCLE_FALSIFIED
+  Reasoning: T1 (primary test) shows no significant within-paragraph Bio-score trend. Lifecycle hypothesis falsified.
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\fe940d58\phases\LIFECYCLE_DOMAIN_TEST\results\lifecycle_domain_results.json

@@ -1,0 +1,133 @@
+======================================================================
+Phase 513: STATE-C CONVERGENCE REVISIT
+======================================================================
+
+[LOAD] Loading data...
+  Total Currier B tokens: 23096
+  Token-to-class map: 480 entries
+  6-state automaton: 6 states
+  AXM state ID: 4 (AX_EN)
+  Folios in order: 82
+  Total paragraphs: 585
+  Paragraphs with 3+ body lines: 276
+
+======================================================================
+T1: Section Confound Test for C325 (Completion Gradient)
+======================================================================
+  Raw: folio_position vs AXM_rate: rho=0.2259, p=0.0413
+  Section vs folio_position: rho=0.3909, p=0.0003
+  Within B (n=20): rho=-0.0120, p=0.9599 mean_AXM=0.745
+  Within C (n=5): rho=0.6000, p=0.2848 mean_AXM=0.582
+  Within H (n=32): rho=0.0839, p=0.6478 mean_AXM=0.589
+  Within S (n=23): rho=-0.0079, p=0.9714 mean_AXM=0.668
+  Section AXM means: {'B': 0.744729372104335, 'C': 0.58198616835717, 'H': 0.5892753550148754, 'S': 0.6683422495696347, 'T': 0.5816831683168318}
+
+  T1 VERDICT: SECTION_CONFOUND
+    Raw gradient rho=0.2259 collapses within sections
+
+======================================================================
+T2: Paragraph-Level AXM Terminal Analysis
+======================================================================
+  Valid paragraphs: 276
+  Mean terminal AXM rate (last 3 tokens): 0.6643
+  Mean overall AXM rate: 0.6643
+  Terminal distribution: {'<0.5': 79, '>=0.9': 87, '0.5-0.9': 110}
+
+  Terminal AXM by section:
+    B: n=81, mean=0.7531, std=0.2761
+    C: n=16, mean=0.6042, std=0.2421
+    H: n=56, mean=0.5893, std=0.2886
+    S: n=119, mean=0.6471, std=0.2709
+    T: n=4, mean=0.6667, std=0.2357
+
+  ICC-like (folio predicting terminal AXM): 0.3701
+    Overall variance: 0.078899
+    Mean within-folio variance: 0.049699
+    Between-folio variance: 0.029200
+
+======================================================================
+T3: Sequential Convergence Within Folios
+======================================================================
+  Folios with 3+ paragraphs: 46
+  Verdict distribution: {'INCREASING': 10, 'FLAT': 21, 'DECREASING': 15}
+  Mean within-folio rho: -0.0829
+  Global (pooled) paragraph_position vs terminal_AXM: rho=-0.0554, p=0.4161
+
+  T3 VERDICT: NO_SEQUENTIAL_CONVERGENCE
+
+======================================================================
+T4: Paragraph Independence Replication for AXM
+======================================================================
+  Adjacent pairs: 172
+  Adjacent paragraph AXM correlation: rho=0.0274, p=0.7216
+  Shuffle control: mean_rho=0.0634, std=0.0564
+  Permutation p-value (two-sided): 0.7890
+  Permutation p-value (one-sided): 0.7350
+
+  T4 VERDICT: INDEPENDENT_NEGLIGIBLE_EFFECT
+    Note: rho=0.0274 is negligible; permutation p=0.7890 may reflect distributional artifacts
+
+======================================================================
+T5: Folio Theme Sufficiency
+======================================================================
+  MSE (folio-mean baseline): 0.090816
+  MSE (position-aware model): 0.173895
+  Position improvement: -0.9148 (-91.5%)
+
+  T5 VERDICT: FOLIO_SUFFICIENT
+
+======================================================================
+T6: Within-Paragraph Sequential Analysis
+======================================================================
+  Paragraphs analyzed: 275
+  Mean within-paragraph rho (line_pos vs AXM): 0.0058
+  Median: -0.0061
+  Fraction positive: 0.480
+  Fraction negative: 0.502
+  Wilcoxon test: stat=18101.0, p=0.8814
+
+  First half mean AXM: 0.6694
+  Second half mean AXM: 0.6725
+  Mann-Whitney (first < second): U=38296, p=0.6024
+
+  Within-paragraph rho by section:
+    B: n=81, mean_rho=0.0684, pct_positive=0.580
+    C: n=15, mean_rho=-0.0635, pct_positive=0.333
+    H: n=56, mean_rho=-0.0251, pct_positive=0.464
+    S: n=119, mean_rho=-0.0202, pct_positive=0.429
+    T: n=4, mean_rho=0.2003, pct_positive=0.750
+
+  T6 VERDICT: NO_WITHIN_PARAGRAPH_CONVERGENCE
+
+======================================================================
+T7: Synthesis and Reframing Assessment
+======================================================================
+
+  Summary of Verdicts:
+    T1: SECTION_CONFOUND
+    T2: FOLIO_DOMINATED
+    T3: NO_SEQUENTIAL_CONVERGENCE
+    T4: INDEPENDENT_NEGLIGIBLE_EFFECT
+    T5: FOLIO_SUFFICIENT
+    T6: NO_WITHIN_PARAGRAPH_CONVERGENCE
+
+  Q1 (C074 as thematic envelope?): YES - AXM dominance is a folio-level thematic property, not sequential convergence
+  Q2 (C325 section confound?): YES - gradient collapses within sections
+  Q3 (Sequential convergence at any scale?): NO_AT_ANY_SCALE
+  Q4 (Reframe MONOSTATE?): REFRAME: MONOSTATE describes folio-level AXM thematic dominance, not sequential convergence to a terminal state
+
+  OVERALL: FULL_REFRAME: C074/C084 convergence to STATE-C is better understood as AXM dominance within each folio program. The folio-position gradient (C325) is a section confound. Paragraphs within folios are independently composed at this level. Sequential convergence is not detected at any scale.
+
+======================================================================
+Diagnostic: AXM by Paragraph Position Quintile
+======================================================================
+  Quintile | n    | Mean Terminal AXM | Std
+  --------------------------------------------------
+  Q0       |   61 | 0.6831            | 0.2858
+  Q1       |   47 | 0.6667            | 0.2663
+  Q2       |   37 | 0.7477            | 0.2617
+  Q3       |   47 | 0.6596            | 0.2706
+  Q4       |   26 | 0.6282            | 0.2823
+
+[SAVED] Results to C:\Users\EPILEC~1\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\11a2a3e0\phases\STATE_C_CONVERGENCE_REVISIT\results\state_c_revisit.json
+Done.

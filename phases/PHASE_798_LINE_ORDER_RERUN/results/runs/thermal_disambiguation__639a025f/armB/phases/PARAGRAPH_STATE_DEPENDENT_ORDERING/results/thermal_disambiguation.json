@@ -1,0 +1,147 @@
+{
+  "metadata": {
+    "phase": "Phase 512 Supplement: THERMAL DISAMBIGUATION",
+    "question": "Does T5 thermal continuity (rho=+0.230) reflect physical continuity or shared environment?",
+    "n_folios": 70,
+    "n_paragraphs": 266,
+    "random_seed": 42
+  },
+  "T1_adjacent_vs_nonadjacent": {
+    "n_adjacent": 196,
+    "n_nonadjacent": 275,
+    "adjacent_e": {
+      "rho": 0.30891200997701557,
+      "p": 1.0562149458851072e-05
+    },
+    "nonadjacent_e": {
+      "rho": 0.18557174200425708,
+      "p": 0.002000037424004158
+    },
+    "adjacent_k": {
+      "rho": 0.13398849655605036,
+      "p": 0.06116625138792618
+    },
+    "nonadjacent_k": {
+      "rho": 0.16739359025356124,
+      "p": 0.0053870924978902945
+    },
+    "fisher_z_e": {
+      "z": 1.3982233091821838,
+      "p": 0.16204601925076134
+    },
+    "fisher_z_k": {
+      "z": -0.36322025518391254,
+      "p": 0.7164403579416578
+    },
+    "verdict": "SHARED_ENVIRONMENT",
+    "interpretation": "Adjacent and non-adjacent correlations are similar"
+  },
+  "T2_folio_controlled": {
+    "n_pairs": 196,
+    "raw_e": {
+      "rho": 0.30891200997701557,
+      "p": 1.0562149458851072e-05
+    },
+    "raw_k": {
+      "rho": 0.13398849655605036,
+      "p": 0.06116625138792618
+    },
+    "residualized_e": {
+      "rho": -0.19620866714467136,
+      "p": 0.005847837005901781
+    },
+    "residualized_k": {
+      "rho": -0.17025371228945727,
+      "p": 0.017044313414861796
+    },
+    "e_folio_fraction": 0.3648396280893379,
+    "k_folio_fraction": -0.2706591734778989,
+    "verdict": "PHYSICAL_CONTINUITY",
+    "interpretation": "Significant residual correlation survives folio control"
+  },
+  "T3_lag_gradient": {
+    "lags": {
+      "1": {
+        "n": 196,
+        "e_rho": 0.30891200997701557,
+        "e_p": 1.0562149458851072e-05,
+        "k_rho": 0.13398849655605036,
+        "k_p": 0.06116625138792618
+      },
+      "2": {
+        "n": 126,
+        "e_rho": 0.2590481796729317,
+        "e_p": 0.003400560120633333,
+        "k_rho": 0.12715509779089867,
+        "k_p": 0.1559416561380163
+      },
+      "3": {
+        "n": 80,
+        "e_rho": 0.1533741470119154,
+        "e_p": 0.1743744160358802,
+        "k_rho": 0.03403643965160089,
+        "k_p": 0.764385610188463
+      },
+      "4": {
+        "n": 45,
+        "e_rho": 0.1988591405009858,
+        "e_p": 0.19034039924405913,
+        "k_rho": 0.3894738625370077,
+        "k_p": 0.008181795083291503
+      },
+      "5": {
+        "n": 19,
+        "e_rho": -0.13374406721583576,
+        "e_p": 0.5851610381281208,
+        "k_rho": 0.16300527240773288,
+        "k_p": 0.5049199237256816
+      }
+    },
+    "e_lag_rhos_first3": [
+      0.30891200997701557,
+      0.2590481796729317,
+      0.1533741470119154
+    ],
+    "k_lag_rhos_first3": [
+      0.13398849655605036,
+      0.12715509779089867,
+      0.03403643965160089
+    ],
+    "e_range_first3": 0.15553786296510017,
+    "k_range_first3": 0.09995205690444947,
+    "e_monotonic_decay": true,
+    "verdict": "PHYSICAL_CONTINUITY",
+    "interpretation": "Correlation decays monotonically with lag"
+  },
+  "T4_shuffle_control": {
+    "n_shuffles": 1000,
+    "observed_e_rho": 0.30891200997701557,
+    "shuffle_mean_e": 0.24962711793628606,
+    "shuffle_std_e": 0.05062553470286215,
+    "shuffle_p95_e": 0.3345955938748196,
+    "permutation_p_e": 0.122,
+    "z_score_e": 1.171047227228156,
+    "observed_k_rho": 0.13398849655605036,
+    "shuffle_mean_k": 0.14846552969451848,
+    "shuffle_std_k": 0.052724828316372735,
+    "shuffle_p95_k": 0.23875571960997963,
+    "permutation_p_k": 0.595,
+    "z_score_k": -0.2745771508557487,
+    "verdict": "SHARED_ENVIRONMENT",
+    "interpretation": "Observed adjacent correlation NOT significantly better than shuffled (folio-level signal only)"
+  },
+  "synthesis": {
+    "verdicts": {
+      "T1_adjacent_vs_nonadjacent": "SHARED_ENVIRONMENT",
+      "T2_folio_controlled": "PHYSICAL_CONTINUITY",
+      "T3_lag_gradient": "PHYSICAL_CONTINUITY",
+      "T4_shuffle_control": "SHARED_ENVIRONMENT"
+    },
+    "physical_count": 2,
+    "shared_count": 2,
+    "mixed_count": 0,
+    "ambiguous_count": 0,
+    "overall": "MIXED",
+    "interpretation": "The T5 signal is mixed: 2/4 physical, 2/4 shared, 0/4 mixed, 0/4 ambiguous. Both folio-level and sequential components contribute."
+  }
+}

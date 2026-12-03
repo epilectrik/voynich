@@ -1,0 +1,124 @@
+Phase 470: SUFFIX_MODE_CONTEXT
+============================================================
+
+Loading data via Phase 469 build_b_lines()...
+  B tokens loaded: 23096
+  Paragraphs: 583
+  Body lines: 1945 (1926 classified)
+  Mode A lines: 773 (40.1%)
+  Mode B lines: 1153 (59.9%)
+  Tokens in classified lines: 17818
+  Data built in 1.0s
+
+=== Building context data ===
+  Flexible MIDDLEs (sel<0.8, freq>=20): 28
+  Flexible tokens: 5614
+  Deviation rate: 46.1%
+    a: sel=0.660 freq=47 modal=terminal
+    d: sel=0.550 freq=220 modal=iterate
+    e: sel=0.649 freq=706 modal=terminal
+    ed: sel=0.490 freq=286 modal=iterate
+    ee: sel=0.542 freq=120 modal=bare
+    eed: sel=0.565 freq=69 modal=bare
+    eek: sel=0.792 freq=48 modal=terminal
+    eeo: sel=0.642 freq=106 modal=bare
+    ek: sel=0.599 freq=147 modal=terminal
+    eo: sel=0.489 freq=264 modal=bare
+    ... and 18 more
+
+=== T1: PREFIX Modulation of Suffix Choice ===
+  Tokens: 5614
+  PREFIX groups: ['BARE', 'OTHER', 'ch', 'da', 'ok_group', 'qo', 'sh']
+  Chi2=914.2, V=0.2330, p=0.000000
+    BARE: n=402 terminal=0.157 bare=0.403 dev_rate=0.590
+    OTHER: n=812 terminal=0.318 bare=0.507 dev_rate=0.331
+    ch: n=1008 terminal=0.331 bare=0.330 dev_rate=0.476
+    da: n=162 terminal=0.012 bare=0.932 dev_rate=0.068
+    ok_group: n=745 terminal=0.522 bare=0.242 dev_rate=0.407
+    qo: n=2002 terminal=0.406 bare=0.171 dev_rate=0.543
+    sh: n=483 terminal=0.418 bare=0.329 dev_rate=0.416
+  Conditional MI (suffix; PREFIX | MIDDLE): 0.098410 bits
+  MIDDLEs contributing: 28
+  Null mean MI: 0.034345, Perm p=0.0010
+  Verdict: PASS (MI>0.01:True, perm<0.01:True, V>0.1:True)
+
+=== T2: Line Category Environment ===
+  Flexible tokens with LOO context: 5614
+  Terminal tokens: n=2061, mean THERMAL_frac=0.2652
+  Bare tokens: n=1740, mean THERMAL_frac=0.2328
+  Mann-Whitney U: Z=5.720, p=0.000000
+    Q0: n=1140 mean_thermal=0.038 terminal_frac=0.352
+    Q1: n=1386 mean_thermal=0.160 terminal_frac=0.335
+    Q2: n=975 mean_thermal=0.252 terminal_frac=0.369
+    Q3: n=1135 mean_thermal=0.348 terminal_frac=0.360
+    Q4: n=978 mean_thermal=0.527 terminal_frac=0.436
+  Quintile Spearman rho=0.800, p=0.0839
+  Conditional MI (suffix; LOO_dom_cat | MIDDLE): 0.056307 bits
+  MIDDLEs contributing: 28
+  Verdict: PASS (MW_p<0.01:True, |rho|>0.30:True, MI>0.005:True)
+
+=== T3: Position Within Line ===
+  Tokens: 5614
+  Chi2=37.3, V=0.0576, p=0.000002
+    EARLY: n=1929 terminal=0.344 bare=0.350
+    MID: n=1705 terminal=0.405 bare=0.267
+    LATE: n=1980 terminal=0.358 bare=0.308
+  Spearman rho=0.0952, p=0.000000
+  Conditional MI (suffix; position | MIDDLE): 0.023681 bits
+  MIDDLEs contributing: 28
+  Per-MIDDLE position rho: n=28, mean |rho|=0.181
+  Verdict: PASS (V>0.05:True, chi2_p<0.01:True, MI>0.003:True)
+
+=== T4: Paragraph Opener Mode Propagation ===
+  Non-opener flexible tokens: 4057
+  Chi2=7.2, V=0.0422, p=0.049700
+    Opener A: n=1832 terminal=0.374 bare=0.307 dev_rate=0.480
+    Opener B: n=2225 terminal=0.369 bare=0.298 dev_rate=0.447
+  Conditional MI (suffix; opener_mode | MIDDLE): 0.016548 bits
+  MIDDLEs contributing: 28
+    Section B: n=1501 V=0.0518 p=0.2206
+    Section C: n=296 V=0.1651 p=0.0339
+    Section H: n=631 V=0.0942 p=0.1055
+    Section S: n=1518 V=0.0553 p=0.1656
+    Section T: n=111 V=0.0566 p=0.9572
+  Fisher combined p=0.042775
+  Verdict: MIXED (V>0.05:False, chi2_p<0.01:False, MI>0.003:True, Fisher<0.01:False)
+
+=== T5: Variance Decomposition ===
+  Records: 5614
+  Overall deviation rate: 0.4612
+  prefix_group: var_explained=0.0044, MI=0.035297 bits
+    BARE: n=402 dev_rate=0.5896
+    OTHER: n=812 dev_rate=0.3313
+    ch: n=1008 dev_rate=0.4762
+    da: n=162 dev_rate=0.0679
+    ok_group: n=745 dev_rate=0.4067
+    qo: n=2002 dev_rate=0.5435
+    sh: n=483 dev_rate=0.4161
+  position_zone: var_explained=0.0002, MI=0.000696 bits
+    EARLY: n=1929 dev_rate=0.4422
+    LATE: n=1980 dev_rate=0.4793
+    MID: n=1705 dev_rate=0.4616
+  opener_mode: var_explained=0.0000, MI=0.000004 bits
+    A: n=2474 dev_rate=0.4624
+    B: n=3140 dev_rate=0.4602
+  thermal_bin: var_explained=0.0001, MI=0.000263 bits
+    HIGH: n=1457 dev_rate=0.4708
+    LOW: n=1693 dev_rate=0.4471
+    MED: n=2464 dev_rate=0.4651
+  Combined (PREFIX x position x opener): var_explained=0.0498
+  Redundancy MI(PREFIX; opener_mode): 0.004561 bits
+  Redundancy MI(PREFIX; thermal_bin): 0.005687 bits
+  Verdict: INCONCLUSIVE (combined=5.0%)
+
+============================================================
+SUMMARY
+============================================================
+  T1: PASS
+  T2: PASS
+  T3: PASS
+  T4: MIXED
+  T5: INCONCLUSIVE
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\21d488dc\phases\SUFFIX_MODE_CONTEXT\results\suffix_mode_context.json
+Runtime: 9.2s

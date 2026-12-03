@@ -75,6 +75,39 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 11.1,
+      "patched_abs_path": [
+       "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py"
+      ]
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/LINE_CONTROL_BLOCK_GRAMMAR/results/08_paragraph_line_progression.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/58a13b4c/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/58a13b4c/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/58a13b4c/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/58a13b4c/phases/line_control_block_grammar/results/08_paragraph_line_progression.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -140,6 +173,38 @@
     "outputs_identical_to_committed": [
      "phases/PARAGRAPH_STATE_COLLAPSE/results/01_vocabulary_entropy_collapse.json"
     ],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/2600640b/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/2600640b/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/2600640b/phases/paragraph_state_collapse/results/01_vocabulary_entropy_collapse.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 5.2,
+      "patched_abs_path": [
+       "phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py"
+      ]
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/PARAGRAPH_STATE_COLLAPSE/results/01_vocabulary_entropy_collapse.json"
+    ],
+    "outputs_identical_to_committed": [],
     "openlog": {
      "transcript_opens": [
       "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/2600640b/data/transcriptions/interlinear_full_words.txt"
@@ -229,6 +294,38 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 6.4,
+      "patched_abs_path": [
+       "phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py"
+      ]
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/PARAGRAPH_STATE_COLLAPSE/results/03_suffix_entropy_collapse.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/2600640b/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/2600640b/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/2600640b/phases/paragraph_state_collapse/results/03_suffix_entropy_collapse.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -302,6 +399,36 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 2.7,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/GLOSS_PREDICTION_TESTS/results/terminal_head_carryover.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/phases/gloss_prediction_tests/results/terminal_head_carryover.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -358,6 +485,44 @@
       "cwd": ".",
       "rc": 0,
       "seconds": 9.3,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/b_baseline.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/dark_pipeline_middles.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/decoder_maps.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/middle_affordance_table.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/middle_dictionary.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/token_dictionary.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/phases/axm_residual_decomposition/results/axm_residual_decomposition.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/phases/bridge_middle_selection_mechanism/results/bridge_selection.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/0b87a4ed/results/folio_operational_profiles.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 8.8,
       "patched_abs_path": []
      }
     ],
@@ -464,6 +629,38 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 2.0,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/PREP_PREFIX_PROFILING/results/prep_prefix_profiling.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/8d6fff2c/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/8d6fff2c/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/8d6fff2c/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/8d6fff2c/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/8d6fff2c/phases/prep_prefix_profiling/results/prep_prefix_profiling.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -515,6 +712,39 @@
       "cwd": ".",
       "rc": 0,
       "seconds": 57.8,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/HEBREW_CIPHER_CROSS_VALIDATION/results/hebrew_cipher_cross_validation.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/e7675910/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/e7675910/data/middle_dictionary.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/e7675910/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/e7675910/phases/15-20_kernel_grammar/phase18a_forbidden_inventory.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/e7675910/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/e7675910/phases/hebrew_cipher_cross_validation/results/hebrew_cipher_cross_validation.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 59.0,
       "patched_abs_path": []
      }
     ],
@@ -614,6 +844,37 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 22.7,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/FL_CROSS_LINE_CONTINUITY/results/fl_cross_line.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/47b1a719/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/47b1a719/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/47b1a719/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/47b1a719/phases/fl_cross_line_continuity/results/fl_cross_line.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -675,6 +936,36 @@
     "outputs_identical_to_committed": [
      "phases/I_ATOM_CHARACTERIZATION/results/i_atom_results.json"
     ],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/7632de67/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/7632de67/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/7632de67/phases/i_atom_characterization/results/i_atom_results.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 65.1,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/I_ATOM_CHARACTERIZATION/results/i_atom_results.json"
+    ],
+    "outputs_identical_to_committed": [],
     "openlog": {
      "transcript_opens": [
       "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/7632de67/data/transcriptions/interlinear_full_words.txt"
@@ -762,6 +1053,37 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 9.7,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/SUFFIX_MODE_CONTEXT/results/suffix_mode_context.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/data/middle_dictionary.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/phases/suffix_mode_context/results/suffix_mode_context.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -814,6 +1136,37 @@
       "cwd": ".",
       "rc": 0,
       "seconds": 17.6,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/SUFFIX_MODE_ASSIGNMENT/results/suffix_mode_assignment.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/data/middle_dictionary.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/21d488dc/phases/suffix_mode_assignment/results/suffix_mode_assignment.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 15.2,
       "patched_abs_path": []
      }
     ],
@@ -916,6 +1269,39 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 3.2,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/STATE_C_CONVERGENCE_REVISIT/results/state_c_revisit.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/11a2a3e0/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/11a2a3e0/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/11a2a3e0/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/11a2a3e0/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/11a2a3e0/phases/minimal_state_automaton/results/t3_merged_automaton.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/11a2a3e0/phases/state_c_convergence_revisit/results/state_c_revisit.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -977,6 +1363,36 @@
     "outputs_identical_to_committed": [
      "phases/CROSS_TOKEN_CHAINING/results/chaining_results.json"
     ],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/4ee639d5/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/4ee639d5/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/4ee639d5/phases/cross_token_chaining/results/chaining_results.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 73.5,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/CROSS_TOKEN_CHAINING/results/chaining_results.json"
+    ],
+    "outputs_identical_to_committed": [],
     "openlog": {
      "transcript_opens": [
       "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/4ee639d5/data/transcriptions/interlinear_full_words.txt"
@@ -1069,6 +1485,39 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 9.9,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/LIFECYCLE_DOMAIN_TEST/results/lifecycle_domain_results.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/fe940d58/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/fe940d58/data/decoder_maps.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/fe940d58/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/fe940d58/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/fe940d58/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/fe940d58/phases/lifecycle_domain_test/results/lifecycle_domain_results.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -1118,6 +1567,37 @@
       "cwd": ".",
       "rc": 0,
       "seconds": 11.7,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/PARAGRAPH_PROGRAM_TYPING/results/paragraph_program_typing.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/402c5df9/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/402c5df9/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/402c5df9/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/402c5df9/phases/paragraph_program_typing/results/paragraph_program_typing.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 10.4,
       "patched_abs_path": []
      }
     ],
@@ -1213,6 +1693,36 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 11.1,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/ATOM_EXTENSIBILITY/results/order_carryover_results.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/6c7f043b/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/6c7f043b/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/6c7f043b/phases/atom_extensibility/results/order_carryover_results.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -1267,6 +1777,39 @@
       "cwd": ".",
       "rc": 0,
       "seconds": 5.3,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/phases/a_internal_stratification/results/middle_classes.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/phases/a_record_b_filtering/results/instance_trace_analysis.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/phases/class_cosurvival_test/results/class_token_map.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/phases/regime_semantic_interpretation/results/regime_folio_mapping.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 5.1,
       "patched_abs_path": []
      }
     ],
@@ -1364,6 +1907,36 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 2.5,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/A_RECORD_B_ROUTING_TOPOLOGY/results/t13_ri_position.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/d51d6942/phases/a_record_b_routing_topology/results/t13_ri_position.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -1442,6 +2015,46 @@
     "outputs_identical_to_committed": [
      "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/results/state_dependent_ordering.json"
     ],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/phases/paragraph_program_typing/results/paragraph_program_typing.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/phases/paragraph_state_dependent_ordering/results/state_dependent_ordering.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [
+     {
+      "script": "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py",
+      "rc": 0,
+      "seconds": 9.8
+     }
+    ],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 8.6,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/PARAGRAPH_PROGRAM_TYPING/results/paragraph_program_typing.json",
+     "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/results/state_dependent_ordering.json"
+    ],
+    "outputs_identical_to_committed": [],
     "openlog": {
      "transcript_opens": [
       "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/transcriptions/interlinear_full_words.txt",
@@ -1550,6 +2163,46 @@
      ]
     },
     "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [
+     {
+      "script": "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py",
+      "rc": 0,
+      "seconds": 9.8
+     }
+    ],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 3.4,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/PARAGRAPH_PROGRAM_TYPING/results/paragraph_program_typing.json",
+     "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/results/thermal_disambiguation.json"
+    ],
+    "outputs_identical_to_committed": [],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/phases/paragraph_program_typing/results/paragraph_program_typing.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/639a025f/phases/paragraph_state_dependent_ordering/results/thermal_disambiguation.json"
+     ]
+    },
+    "valid": true
    }
   ]
  },
@@ -1612,6 +2265,37 @@
     "outputs_identical_to_committed": [
      "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/results/c894_reverification.json"
     ],
+    "openlog": {
+     "transcript_opens": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/76eaf155/data/transcriptions/interlinear_full_words.txt"
+     ],
+     "transcript_is_worktree_copy": true,
+     "opened_outside_worktree_in_repo": [],
+     "worktree_inputs": [
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/76eaf155/data/regime_folio_mapping.json",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/76eaf155/data/transcriptions/interlinear_full_words.txt",
+      "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/76eaf155/phases/brunschwig_closed_loop_dimensions/results/c894_reverification.json"
+     ]
+    },
+    "valid": true
+   },
+   {
+    "arm": "B",
+    "producers": [],
+    "attempts": [
+     {
+      "cwd": ".",
+      "rc": 0,
+      "seconds": 2.4,
+      "patched_abs_path": []
+     }
+    ],
+    "rc": 0,
+    "cwd": ".",
+    "outputs": [
+     "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/results/c894_reverification.json"
+    ],
+    "outputs_identical_to_committed": [],
     "openlog": {
      "transcript_opens": [
       "c:/users/epilectrik/appdata/local/temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad/wt798/76eaf155/data/transcriptions/interlinear_full_words.txt"
