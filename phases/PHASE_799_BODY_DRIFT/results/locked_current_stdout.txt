@@ -1,0 +1,44 @@
+{
+ "term": {
+  "detection": "DRIFT DETECTED",
+  "P_label": "EXCEEDS",
+  "F_label": "WITHIN",
+  "attribution": "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)",
+  "qualifiers": [
+   "INTERIOR UNRESOLVED",
+   "SURVIVES LINE-EDGE TRIM"
+  ],
+  "direction_P": "falls",
+  "direction_F": "falls"
+ },
+ "qo": {
+  "detection": "DRIFT DETECTED",
+  "P_label": "EXCEEDS",
+  "F_label": "MARGINAL",
+  "attribution": "ATTRIBUTION UNRESOLVED",
+  "qualifiers": [
+   "INTERIOR UNRESOLVED",
+   "SURVIVES LINE-EDGE TRIM"
+  ],
+  "direction_P": "falls",
+  "direction_F": "falls"
+ },
+ "chsh": {
+  "detection": "UNRESOLVED",
+  "P_label": "MARGINAL",
+  "F_label": "WITHIN",
+  "attribution": null,
+  "qualifiers": [],
+  "direction_P": "rises",
+  "direction_F": "falls"
+ },
+ "len": {
+  "detection": "DRIFT DETECTED",
+  "P_label": "MARGINAL",
+  "F_label": "EXCEEDS",
+  "attribution": "ATTRIBUTION UNRESOLVED",
+  "qualifiers": [],
+  "direction_P": "falls",
+  "direction_F": "falls"
+ }
+}
