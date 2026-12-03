@@ -2,6 +2,8 @@
 
 **Tier:** 3 (was 2; registry cascade 2026-09-28, v7.26 — see INDEX.md row) | **Scope:** B | **Phase:** PARAGRAPH_STATE_COLLAPSE
 
+> **Note (v7.48).** PHASE_796 (2026-12-02, v7.48, C2111): the non-replication part of the v7.26 reason below is withdrawn: C1259 T4 counted MIDDLE letters where this row classifies by PREFIX, and the follow-up (c965_prefix_retest.py, 'WEAKENED +0.058') sorted line ids as text. With this row's own population, variable and formula the measurement replicates against a within-paragraph line-order null: ch/sh-prefix share +0.1005 (p 0.001), share of tokens with neither a k nor a ch/sh prefix −0.0863 (p 0.003), both parsers. It stands as a PREFIX-family share shift across the body (the h rise carried by the first and last body lines; the e fall's interior unresolved). Its kernel clause stands (C2082): the row stays Tier 3 for the kernel reading, as pre-registered.
+
 ## Statement
 
 B paragraph body lines exhibit a kernel composition shift: h-kernel fraction (ch/sh prefix tokens) increases and e-kernel fraction decreases through body lines, controlling for line length. This is a composition change, not a diversity collapse — the number of distinct kernel types per line (~2.6) remains flat.

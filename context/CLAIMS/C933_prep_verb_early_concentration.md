@@ -1,6 +1,8 @@
 # C933: Prep Verb Early Concentration
 
 **Tier:** 3 (was 2; registry cascade 2026-09-28, v7.26 — see INDEX.md row)
+
+> **Note (v7.48).** PHASE_796 (2026-12-02, v7.48, C2111): the v7.26 reason below is withdrawn: C1259 T3's p (0.639) counted rounding outcomes of a permutation of 21 averages, not a test. This row's 'paragraph' was the folio (runs of ≥ 8 consecutive line numbers, headers included). As a folio-position measurement it replicates (MIDDLE-exact tokens mean position 0.419, p 0.0005; PREFIX tokens 0.476, p 0.006; registered parser, the same under today's). Inside paragraph bodies there is no early concentration on the registered parser's token sets (PREFIX tokens 0.493, p 0.36, powered). The replicated quantity is the folio position of tokens whose MIDDLE (or PREFIX) is te, pch, tch or lch; the 'prep verb'/Brunschwig reading is a gloss and is not tested. Tier 3 is kept until a human signs off a return to Tier 2; whether headers or a folio's first lines carry it is not tested.
 **Scope:** B
 **Phase:** PARAGRAPH_EXECUTION_SEQUENCE
 

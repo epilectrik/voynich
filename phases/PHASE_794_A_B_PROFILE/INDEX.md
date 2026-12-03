@@ -1,7 +1,7 @@
 # PHASE_794 — How do Currier A and B differ, and do the differences follow the language/scribe or the subject?
 
-**Status:** RUN COMPLETE (2026-12-01); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.48, 2026-12-02). Registered as C2109 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration.
 
 **Question.** Between A and B the language, the scribe (Davis: Scribe 1 writes all of A) and the subject change
 together. Using the ZL page labels (language, illustration type, hand), this phase measured a profile of statistics

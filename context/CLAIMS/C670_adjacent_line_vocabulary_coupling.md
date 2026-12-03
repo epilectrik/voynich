@@ -2,6 +2,8 @@
 
 **Status:** VALIDATED | **Tier:** 2 (was 0; re-tiered 2026-09-28 — Tier 0 holds only the restated conclusion, C121/C124) | **Phase:** B_LINE_SEQUENTIAL_STRUCTURE | **Scope:** B
 
+> **Note (v7.48).** v7.48 (PHASE_795, C2110): the 'within the Mode-B voice' part of the SCOPE rests on C1258, now retracted (in numeric line order no within-mode track exceeds any null). The paragraph-level coupling (C1834, C1967) is not affected (not re-tested here); this row's line-to-line result stands.
+
 ## Finding
 
 Adjacent lines within Currier B folios do **not** share elevated MIDDLE vocabulary. Mean Jaccard similarity of MIDDLE sets between consecutive lines = 0.1395, vs permuted baseline = 0.1257 (+0.0138 difference). Zero of 79 folios achieve p<0.05 on individual permutation tests (1000 shuffles).

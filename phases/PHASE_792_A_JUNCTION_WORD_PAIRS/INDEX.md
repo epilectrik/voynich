@@ -1,7 +1,7 @@
 # PHASE_792 — Is Currier A's word-junction coupling carried by a few frequent word pairs?
 
-**Status:** RUN COMPLETE (2026-12-01); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.48, 2026-12-02). Registered as C2107 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration.
 
 **Question.** PHASE_791 found a coupling between the last glyph unit of a word and the first unit of the next inside
 Currier A lines (J excess +0.085 bits). Is it carried by a few recurring word pairs, by the frequent words, or by

@@ -118,6 +118,12 @@ text made to look meaningful? And, if it carries content, what content?
 6. **Currier A ↔ B relation after the audits.**
    - What: restate the A-side characterisation (June corrections) against the live registry.
    - Resolves: whether A and B are two notations, two registers of one, or one system with two scribal conventions.
+   - Done (PHASE_791–794): A has B's junction coupling at about half the size, ordinary for language (C2106–C2108);
+     by page group the rule-like properties follow the language descriptively, the vocabulary-like ones move with
+     both language and subject (C2109, MIXED).
+   - Next: B against the language range with its own pre-registered margin; more pages where one hand writes both
+     A and B (hand 3 is two pages); the attested-join excess (7.3% of A's junctions join into a ZL word, language
+     median 0.7%) against combinatorial vocabularies and the uncertain-space marks.
 
 ## Tier C — content (only with prospective, blind designs)
 
@@ -219,6 +225,15 @@ text made to look meaningful? And, if it carries content, what content?
   (C861 class 29 vs C609 'ol'); OPS correlations partly built in (C190, C180, C188).
 - **Rows resting on the Currier A "block" construct** (invalidated with C250): C256, C259, C263, C264 are live
   Tier 2 and have not been audited (seen during PHASE_790).
+- **Line ids sorted as text** (found PHASE_795): `token.line` is a string, and `sorted()` puts line 10 before line 2,
+  which scrambles adjacency and glues paragraphs together. It broke C1258–C1260 and C1259 [C1258 retracted v7.48; C1259/C1260 superseded by C2111, v7.48]'s re-tests (v7.48). A
+  rough grep matches about 127 scripts in 86 phases; a script-level sweep of the live Tier 2 rows is under way.
+- **C932/C933 [C932/C933 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)] headers** (PHASE_796): both replicate as folio-position measurements; test whether paragraph headers
+  or a folio's first lines carry them before any return to Tier 2 (which also needs human sign-off).
+- **Rows using the Mode A/B label** (C1230, C1246, C1256, C1279, C1290, C1309, C1382 and others; scope-noted v7.48):
+  re-test the most cited as associations with terminal share on a continuous scale, under a within-paragraph null.
+- **C1229 [C1229 demoted to Tier 3, v7.48]'s other measurements** (continuous suffix gradient, FL resets vs suffix changes) and C1227's own
+  measurements are not re-tested; C1260 [C1260 superseded by C2111, v7.48]'s carryover question is underpowered on this corpus.
 - **C763, C764 (f57v ring):** flagged in v7.47; re-measure on ZL before citing the period or the R1
   correspondence (PHASE_784).
 - **Residual unannotated citations of non-live constraints:** see `SYSTEM/REGISTRY_INTEGRITY_REPORT.md`, and regenerate

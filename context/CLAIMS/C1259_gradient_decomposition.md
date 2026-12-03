@@ -1,6 +1,8 @@
 # C1259: Gradient Decomposition by Suffix Mode
 
-**Tier:** 2
+**Tier:** SUPERSEDED by C2111 (was 2; v7.48, PHASE_796)
+
+> **Status (v7.48).** STATUS:SUPERSEDED 2026-12-02 by C2111 (PHASE_796, v7.48): the script sorts line ids as text, so 45 of its 63 long paragraphs were pieces of two or more real paragraphs. In numeric order: T1 'Mode A proportion flat' is reversed under the registered parser (ρ −0.109, p 0.005; terminal share −0.122, p 0.003); today's parser: flatness not established (terminal share −0.081, p 0.013; Mode A label p 0.51); T2-T4 withdrawn (scrambled order; T3's p 0.639 counted rounding outcomes of re-averaged numbers; T4 counted MIDDLE letters where C965 classifies by PREFIX); T5 (C1227) unresolved; T6 (C1228) accounted for by token-level PREFIX-suffix pairing; T7 (C676 Mode B leg) upheld under the registered parser, unresolved under today's.
 **Scope:** B
 **Phase:** GRADIENT_DECOMPOSITION (Phase 451)
 **Date:** 2026-02-24

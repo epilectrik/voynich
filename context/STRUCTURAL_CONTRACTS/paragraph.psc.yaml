@@ -54,7 +54,7 @@ ownership:
     - a_b_correspondence       # pool relationship, structural parallel
     - cross_system_manifestation  # A vs B paragraph properties
   psc_does_not_describe:
-    - b_execution_gradient: "-> BCSC (parallel tracks C1258-C1260, thermal state tracking; C932-C934 retracted/weakened)"
+    - b_execution_gradient: "-> BCSC (parallel tracks C1258-C1260, thermal state tracking; C932-C934 retracted/weakened)"  # [v7.48: Mode A/B is a split of lines by terminal share, not a line type (C2110, PHASE_795); C1258 retracted; C1259 and C1260 superseded by C2111 (PHASE_796)]
     - b_ht_paragraph_structure: "-> BCSC (HT enrichment C840-C844, step function, prefix markers)"
     - a_internal_profiling: "-> CASC (size distribution C847, RI variance C848, section profile C849)"
     - a_combinatorial_grammar: "-> CASC (C1039-C1041 cluster selectivity, diversification)"
@@ -293,10 +293,11 @@ cross_system_manifestation:
     ht_prefix_markers: "pch- 16.9% + po- 16.6% = 33.5% of initiators (C843, BCSC)"
     gallows_initial: "71.5% p/t/k/f initial (C841, BCSC)"
     execution_gradient:
+      status_v7_48: "C1258 retracted; C1259/C1260 superseded by C2111 (line ids had been sorted as text). Terminal-heavy lines thin out through the body (registered parser); C932/C933 replicate as folio-position measurements; C965 replicates as a PREFIX-family share shift; Mode B carryover not detected; shortening -0.335."  # [C965 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]
       statement: "REVISED: No spec->exec vocabulary gradient. Body is steady-state with parallel Mode A/B tracks (BCSC-owned)"
       retracted: "C932 NOT REPLICATED (header contamination), C933 ARTIFACT (Mode A vocabulary), C934 WEAKENED"
-      surviving: "Line shortening (rho=-0.243), bare suffix increase in Mode B (rho=0.072), thermal state tracking (C1260)"
-      provenance: "C1258, C1259, C1260 (BCSC)"
+      surviving: "Line shortening (rho=-0.243), bare suffix increase in Mode B (rho=0.072), thermal state tracking (C1260)"  # [C1260 superseded by C2111, v7.48]
+      provenance: "C1258, C1259, C1260 (BCSC)"  # [C1258 retracted v7.48; C1259/C1260 superseded by C2111, v7.48]
     kernel_signature:
       status: "MIXED — the counts (paragraphs whose k/h/e letters are k-rich have 2x FQ; h-rich have more EN) are a Tier-2 row (C893); the 'kernel' framing is superseded (C089 -> C2082: at glyph level k shows nothing; h is half the bench glyph, C104) and C893's Brunschwig operation mapping is Tier-3 interpretation"
       statement: "HIGH_K=2x FQ (p<0.0001); HIGH_H EN (p=0.036)"
@@ -543,13 +544,13 @@ provenance:
         - {id: "C867", topic: "P-T transition paragraph dynamics"}
         - {id: "C869", topic: "Gallows function as paragraph/section delimiters", status: "demoted to Tier 3 (gallows functional model)"}
       execution_gradient:
-        - {id: "C932", topic: "Body vocabulary gradient -- NOT REPLICATED (header contamination)"}  # [v7.26 status: C932 demoted to Tier 3 (not replicated (C1259))]
-        - {id: "C933", topic: "Prep verb early concentration -- ARTIFACT (Mode A vocabulary)"}  # [v7.26 status: C933 demoted to Tier 3 (not replicated (C1259))]
+        - {id: "C932", topic: "Body vocabulary gradient -- NOT REPLICATED (header contamination)", status: "v7.48: demotion basis withdrawn; replicates as a folio-position measurement (C2111)"}  # [v7.26 status: C932 demoted to Tier 3 (not replicated (C1259))]  # [C932 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]
+        - {id: "C933", topic: "Prep verb early concentration -- ARTIFACT (Mode A vocabulary)", status: "v7.48: demotion basis withdrawn; replicates as a folio-position measurement (C2111)"}  # [v7.26 status: C933 demoted to Tier 3 (not replicated (C1259))]  # [C933 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]
         - {id: "C934", topic: "Parallel startup -- WEAKENED (pillars undermined)"}
         - {id: "C935", topic: "Compound specification dual purpose (71.6% hit, 1.21x lift) -- SURVIVES"}
-        - {id: "C1258", topic: "Parallel mode tracks (5/5 PASS, counterpoint architecture)"}
-        - {id: "C1259", topic: "Gradient decomposition (Mode A flat, FL/suffix genuine)"}
-        - {id: "C1260", topic: "Mode B thermal state tracking (energy propagates, FL does not)"}
+        - {id: "C1258", topic: "Parallel mode tracks (5/5 PASS, counterpoint architecture)", status: "RETRACTED v7.48 (C2110)"}
+        - {id: "C1259", topic: "Gradient decomposition (Mode A flat, FL/suffix genuine)", status: "SUPERSEDED by C2111 (v7.48)"}
+        - {id: "C1260", topic: "Mode B thermal state tracking (energy propagates, FL does not)", status: "SUPERSEDED by C2111 (v7.48)"}
       kernel_and_other:
         - {id: "C893", topic: "Paragraph kernel signature prediction (HIGH_K=2x FQ)", status: "Tier 2 row; kernel framing superseded (C089 -> C2082)"}
         - {id: "C894", topic: "REGIME_4 recovery specialization concentration", status: "Tier 2 row; REGIME as 4 crisp classes retired (C1712, C2070) and recovery architecture withdrawn (C458 demoted), historical"}

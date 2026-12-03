@@ -38,6 +38,20 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
   - line regularity (C357);
   - boundary glyph coupling, i.e. the last glyph of a token predicts the first glyph of the next (C1212, C1563). This
     is robust to spacing uncertainty and replicated on ZL (PHASE_761).
+- **Currier A has a word-junction coupling like B's** (C2106–C2108, PHASE_791–793; ZL, uncertain spaces merged).
+  - Inside A lines a word's last glyph unit predicts the next word's first unit (excess +0.085 bits, z +16.5),
+    in the written direction only, with largely the same favoured and avoided junctions as B's table (r +0.70);
+    whether the two share a mechanism is not shown.
+  - It is not carried by a few recurring word pairs or by the frequent words (+0.075 with each pair counted once;
+    +0.079 without the 30 most frequent words), and different halves of the vocabulary share it (C2107).
+  - It is ordinary for written language: within the range of 37 texts in 19 languages laid on A's line
+    skeleton, ranking 4th to 11th of 38 (C2108). B sits at or above the top of that range (descriptive).
+  - So word order inside an A line is not free (the retracted C234 is now contradicted), and C2025's
+    "bag-of-line" holds at the class layer only. Nothing here is about meaning.
+- **Currier A against B by page group** (C2109, PHASE_794; MIXED): word length and ending variety differ between A
+  and B and also change with page subject within one scribe; junction coupling and line-start distinctiveness take
+  the language's value on herbal pages but the within-scribe contrasts are too wide to certify it (UNRESOLVED);
+  descriptively, one scribe (hand 3) writes A-like values on two A pages and B-like values on B pages.
 - **Word-ending routing (C2082):** a token's two-glyph ending predicts the next token's class beyond that coupling,
   above composition, zones and edge counts. Neither Naibbe nor Timm reproduces it.
 - **Common-token zero bigrams reduce** to line composition, zones and boundary coupling (C2081). No prohibition layer
@@ -117,6 +131,21 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
   degrees in the same category (masculine/feminine, light/dark, terms, faces, monomoiria; Alcabitius, Paulus) are
   not more alike than others (omnibus p 0.54). Bounded for codes carried by half the labels or more; nothing at a
   tenth.
+- **Currier B paragraph bodies, with lines in numeric order** (C2110, C2111, PHASE_795–796; v7.48).
+  - Lines differ in terminal-suffix share a little more than a within-paragraph shuffle gives (spread 1.22 against
+    1.01, registered parser), not explained by PREFIX family. Two line types and a continuous spread cannot be told
+    apart; "Mode A/B" anywhere in the registry means the high and low ends of terminal share, not a line type.
+  - Terminal-heavy lines thin out through the body (registered parser: terminal share rho −0.12, Mode A share
+    −0.11, interior lines too; today's parser −0.08, marginal). Lines get shorter (rho −0.335 along the low-terminal
+    lines, not only the last line).
+  - Measured at folio level, rare vocabulary and te/pch/tch/lch tokens sit early in the folio (C932, C933 [C932/C933 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]:
+    quintile r −0.97; MIDDLE-exact mean position 0.419). Inside paragraph bodies neither shows. Both rows stay Tier
+    3 until a human signs off; whether headers or a folio's first lines carry them is untested.
+  - The ch/sh-prefix share rises and the share of tokens with neither a k nor a ch/sh prefix falls across the
+    body (C965, +0.10 and −0.086; Tier 3, the kernel reading withdrawn); the rise sits in the first and last body
+    lines.
+  - The bare-suffix rise holds on low-terminal lines (C676 leg, registered parser). Carryover of energy variables
+    from one low-terminal line to the next is not detected (underpowered).
 - **Occupancy:** 57.8% of folios end in their dominant macro-state (C074, measurement only).
 - **Class-level sequence reduces to the boundary rules** (C2094, PHASE_776). Fix each word's edges, the previous
   word's two-unit ending and the page's composition, and the class-pair dependence left is +0.004 bits (at most about
@@ -151,6 +180,8 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
 | C2031/C2032 section alternation contrast | Length-confounded | PHASE_755 |
 | Mensural-notation hypothesis | Falsified | project memory; C2032 axis |
 | Virtual-apparatus family as manuscript knowledge | Model diagnostics, not text facts | C1581–C1680 (review §5) |
+| Two suffix modes of B lines as line types; "parallel mode tracks"; the Mode B "thermal state track" | Withdrawn v7.48: the two-cluster evidence is reproduced by random lines; the track evidence was built in by the labelling and computed on line ids sorted as text (in numeric order nothing exceeds any null); Mode B carryover not detected (PHASE_795–796) | C1229, C1231 Tier 3; C1258 retracted; C1259, C1260 superseded by C2111 |
+| C1259's demotions of C932, C933, C965 ("not replicated", "Mode A artifact") | Reasons withdrawn v7.48: scrambled line order, a non-test p, a different variable, a different position unit; the originals replicate as measured (PHASE_796) | C932, C933, C965 (still Tier 3; see C2111) |
 | Rows resting on the constructs above (registry cascade, v7.26) | 31 demoted to Tier 3; 67 scope-tagged at Tier 2 (they measure a defined set, e.g. the 17 zero pairs or 'ol' tokens, not a hazard or monitoring layer) | See CHANGELOG v7.26 |
 
 ## 4. Rivals excluded (negative knowledge, scoped)

@@ -2,6 +2,8 @@
 
 **Status:** VALIDATED | **Tier:** 2 (was 0; re-tiered 2026-09-28 — Tier 0 holds only the restated conclusion, C121/C124) | **Phase:** B_LINE_SEQUENTIAL_STRUCTURE | **Scope:** B
 
+> **Note (v7.48).** v7.48 (PHASE_795, C2110): Mode A/B is a split of lines by terminal share, not a voice, and C1258 is retracted; the within-voice retest the SCOPE asks for no longer arises as posed. This row's result stands.
+
 ## Finding
 
 CC trigger type (daiin/ol/ol_d) shows **no sequential memory** across lines. Self-transition fraction = 0.390 vs permuted baseline = 0.395. Permutation p=1.0. The CC trigger for each line is selected independently of the previous line's CC trigger.

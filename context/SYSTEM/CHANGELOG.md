@@ -4,6 +4,47 @@
 
 ---
 
+## Version 7.48 (2026-12-02) — PHASE_791–796 registered: C2106–C2111 (Currier A word-junction series; A against B by page group; the suffix modes and the C1259/C1260 re-test in numeric line order)
+
+### Summary
+Bookkeeping for six phases run 2026-11-30 to 2026-12-02 under locks (`phase791-lock` to `phase796-lock`) and held as
+phase records until now. A lean-expert check of the draft rows and notes against the locked result files was run
+before registration; its 17 required corrections are in the rows (dropped qualifiers such as "below power" and
+today's-parser labels, two overstatements in C2108 and the C1212 note, missing limits, and missing notes on C681,
+C1256, C1257 and C1308-C1312, whose scripts sort line ids as text).
+
+PHASE_795 and PHASE_796 are corrections. `token.line` is a string, and the scripts behind C1258, C1259 and C1260 sorted
+it as text, so line 10 came before line 2 and paragraph splits glued real paragraphs together (45 of C1259's 63 long
+paragraphs were mixtures). With lines in numeric order and exact permutation nulls:
+- the two suffix modes of B lines (C1229, C1231) are reproduced by random lines; lines differ in terminal share only a
+  little more than chance, and two types cannot be told from a continuum;
+- the "parallel mode tracks" (C1258) were built in by the labelling and vanish in numeric order;
+- C1259's "Mode A share flat" reverses (terminal-heavy lines thin out through the body, registered parser);
+- C1259's re-tests that demoted C932, C933 and C965 in v7.26 were faulty (scrambled order, a non-test p, a different
+  variable, a different position unit); the originals replicate as measured, C932/C933 as folio-position effects;
+- C1260's line-to-line carryover is not detected (underpowered); line shortening holds (−0.335).
+
+| Row | Phase | Statement | Verdict |
+|---|---|---|---|
+| C2106 | 791 | Inside A lines a word's last glyph unit predicts the next word's first unit (excess +0.085 bits, z +16.5), in the written direction, aligned with B's junction table (r +0.70) | PRESENT, DIRECTIONAL, ALIGNED |
+| C2107 | 792 | Not carried by recurring pairs (+0.075 each pair once) or the frequent words (+0.079); shared across vocabulary halves (H z +15.5) | PRESENT, PRESENT, GENERALISES |
+| C2108 | 793 | A's coupling against 37 language texts on A's line skeleton: J rank 6–11, T2 rank 4–6 of 38 | WITHIN THE RANGE (12/12 placings); B at or above the top (descriptive) |
+| C2109 | 794 | A against B by page group (herbal A/B; one scribe, two subjects) | MIXED: word length and ending variety BOTH; junction and line start UNRESOLVED |
+| C2110 | 795 | B lines' terminal-share spread exceeds a within-paragraph shuffle (1.22 vs 1.01); two-mode and two-track evidence reproduced by random lines / the labelling | clustering MARGINAL (registered), NOT DISTINGUISHED (today's); TRACKS NOT SUPPORTED |
+| C2111 | 796 | C1259/C1260 re-decided in numeric line order | T1 GRADIENT PRESENT (negative); C965 REPLICATES; C932/C933 replicate at folio level; C1228 token-level pairing; C676 leg UPHELD; C1260 carryover NOT DETECTED (underpowered); shortening PRESENT |
+
+### Changes
+| Item | Change |
+|---|---|
+| Registry | C2106–C2111 added (Tier 2). C1229, C1231 Tier 2 → 3 (null-driven). C1258 retracted. C1259, C1260 superseded by C2111. C932, C933, C965: the non-replication bases of their v7.26 demotions withdrawn; tiers unchanged (C965 Tier 3 for the kernel reading, as pre-registered; C932/C933 Tier 3 until a human signs off a return to Tier 2) |
+| Notes | C676, C1227, C1228, C1341 (C1259 legs); C1423 (its 50% baseline is not its own null: the file's shuffle gives 58.3%, excess about 2.3 points); C670, C673, C681, C1031 (scope notes citing C1258/C1260); C1212, C2025 (A junction coupling); C234 (retracted; now contradicted at the junction); a Mode A/B scope note on 24 rows that use the label; a line-order flag on C1256, C1257, C1308–C1312 (not re-tested) |
+| Claim files | Flags on C670, C673, C676, C932, C933, C934, C965, C1031, C1206, C1212, C1227–C1229, C1231, C1258–C1260, C1341, C1423 |
+| Living documents | BCSC (body_homogeneity and execution_gradient status fields; stale lines annotated), PSC, MODEL_CONTEXT, INTERPRETATION_SUMMARY (XX, XXVI), fits F-BRU-033/034, CLAUDE_INDEX, MAPS, CRAZY_EXPERT_STANCE; STATUS_BRIEF §2 (A junction coupling; A against B; B paragraph bodies in numeric order) and §3 (two withdrawn constructs); RESEARCH_AGENDA (A↔B next steps; line-sort debt; C932/C933 headers; label rows on a continuous scale) |
+| Phase records | PHASE_791–796 set to COMPLETE |
+| Integrity | Unannotated citations of non-live rows back to the 9 pre-existing ones (all in two files outside this change) |
+| Not done | the C932/C933 header test; the script-level sweep for the line-sort fault and related faults (started after this version); re-tests of the label rows as associations with terminal share |
+- Live: 1,909 (T0 2, T1 38, T2 1,696, T3 169, T4 4); 796 phases.
+
 ## Version 7.47 (2026-11-30) — PHASE_783–789 registered: C2099–C2105 (diagram label sets, zodiac labels against degree tables, the line-start avoidance series)
 
 ### Summary

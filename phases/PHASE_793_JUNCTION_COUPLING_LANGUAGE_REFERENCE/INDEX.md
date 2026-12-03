@@ -1,7 +1,7 @@
 # PHASE_793 — Is Currier A's word-junction coupling ordinary for written language?
 
-**Status:** RUN COMPLETE (2026-12-01); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.48, 2026-12-02). Registered as C2108 (Tier 2). A lean-expert check of
+the registry wording against the locked results was run before registration.
 
 **Question.** PHASE_791/792 found that inside Currier A lines a word's last glyph unit predicts the next word's first
 unit (J excess +0.085 bits), mostly outside the frequent words (+0.079). Is that unusual, or ordinary for written

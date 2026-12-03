@@ -1,8 +1,11 @@
 # PHASE_795 — Are the two suffix modes of B lines (C1229, C1231) and the mode "tracks" (C1258) beyond random lines?
 
-**Status:** RUN COMPLETE (2026-12-02); results recorded; **bookkeeping not done** (no constraint row change, no version
-bump, not pushed). The registry changes below are the pre-registered dispositions, to be applied at bookkeeping on the
-user's word.
+**Status:** COMPLETE (bookkeeping done in v7.48, 2026-12-02). Registered as C2110 (Tier 2). Dispositions applied:
+C1229 and C1231 to Tier 3; C1258 retracted; a scope note on the rows that use the Mode A/B label (the pre-registered
+list plus C1236, C1267, C1379, C1382, C1384, C1385, which also use it); C670, C673, C681, C1031 notes; a note on
+C1423 (its 50% baseline is not its own null). The results check found the same line sort in the Phase 450 and
+Phase 460 scripts: C1256, C1257 and C1308-C1312 carry a line-order flag (not re-tested). A lean-expert check of
+the wording against the locked results was run first; its 17 required corrections are in the rows.
 
 **Question.** C1229 and C1231 registered that B paragraphs contain two kinds of line by word ending: "Mode A"
 (terminal-heavy) and "Mode B" (bare-heavy). C1258 registered that the two kinds form two coupled tracks. About 20 more

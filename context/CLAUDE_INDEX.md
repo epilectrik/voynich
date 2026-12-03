@@ -1,6 +1,6 @@
 # Voynich Manuscript Analysis - Context Index
 
-**Version:** 7.47 | **Status:** characterization ACTIVE | **Constraints:** 1,906 live in the generated table (T0 2, T1 38, T2 1,695, T3 167, T4 4) | **Phases:** 790 (784, 790: exploratory records only) | **Date:** 2026-11-30
+**Version:** 7.48 | **Status:** characterization ACTIVE | **Constraints:** 1,909 live in the generated table (T0 2, T1 38, T2 1,696, T3 169, T4 4) | **Phases:** 796 (784, 790: exploratory records only) | **Date:** 2026-12-02
 
 *(Header previously read "Version 6.03 | FROZEN | 1907 constraints | 2026-03-29" — historical.)*
 
@@ -83,7 +83,7 @@ In B, tokens behave as members of grammar classes, not as semantic words. ("Inst
 
 4. **6-state macro-automaton** compresses 49 classes (C976, C1010). AXM is the mass-dominant state (self=0.697 is composition, C978 scope note); there is no sequential convergence to it (C1402, C1403). 6 folio archetypes (C1025); REGIME is a soft gradient, not 4 crisp classes (C1712, C2070). [v7.26 status: C1025 demoted to Tier 3 (reduced by C2063)]
 
-5. **Paragraph body cycling:** Two universal suffix modes alternate within paragraphs — Mode A (specification/energy) and Mode B (continuation/equilibration). Cross-mode coupling is positional and paragraph-scoped, not sequential (C1229-C1231, C1308-C1312).
+5. **Paragraph body cycling:** Two universal suffix modes alternate within paragraphs — Mode A (specification/energy) and Mode B (continuation/equilibration). Cross-mode coupling is positional and paragraph-scoped, not sequential (C1229-C1231, C1308-C1312). [v7.48: lines are not shown to fall into two modes; they differ a little in terminal share, which falls through the body (C2110, C2111); C1229/C1231 Tier 3]
 
 ### Currier A: Registry Vocabulary
 
@@ -279,8 +279,8 @@ See [CORE/falsifications.md](CORE/falsifications.md) for complete list with evid
 - 8 operational categories spanning all 4 systems (C1250) — taxonomy keyword-imposed (C2069); only the atom-independent signal is kept
 - PREFIX base-modifier positional grammar (C929, C1218-C1219)
 - Sister pairs achieve category divergence through vocabulary selection (C1303-C1307)
-- Paragraph body: suffix mode cycling within execution gradient envelope (C1229-C1232)
-- Cross-mode parallel tracks: positional alignment, B→A thermal feedback, no sequential coupling (C1308-C1312)
+- Paragraph body: suffix mode cycling within execution gradient envelope (C1229-C1232) [v7.48: C1229/C1231 Tier 3 (C2110)]
+- Cross-mode parallel tracks: positional alignment, B→A thermal feedback, no sequential coupling (C1308-C1312) [v7.48: parallel tracks retracted (C1258, C2110)]
 - 5 apparatus profiles from marker MIDDLEs (C1247-C1249) — "REGIME encodes apparatus type" is interpretive; REGIME is a soft gradient, and REGIME effects need a within-section re-test (C1712, C2070)
 - Generative sufficiency: 49-class Markov + forbidden suppression reproduces 87% of structure (C1025/C1030) — the forbidden-suppression test is an idealization test (C2063) and the prohibition layer is withdrawn (C2081)
 
@@ -297,7 +297,7 @@ See [CORE/model_boundary.md](CORE/model_boundary.md) for complete boundary.
 
 | Category | Count |
 |----------|-------|
-| Live constraints (generated table, v7.47) | 1,906 (T0 2, T1 38, T2 1,695, T3 167, T4 4) |
+| Live constraints (generated table, v7.48) | 1,909 (T0 2, T1 38, T2 1,696, T3 169, T4 4) |
 | Completed phases | 763 |
 | Folios enumerated | 83 |
 | Currier B tokens (H-track) | 23,243 (the legacy "75,248 instructions cataloged" appears to be a pre-H-filter count) |

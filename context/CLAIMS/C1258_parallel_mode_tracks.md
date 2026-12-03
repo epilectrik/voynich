@@ -1,6 +1,8 @@
 # C1258: Parallel Mode Tracks
 
-**Tier:** 2
+**Tier:** RETRACTED (was 2; v7.48, PHASE_795 — see INDEX.md row)
+
+> **Status (v7.48).** STATUS:RETRACTED (v7.48, 2026-12-02, PHASE_795, C2110): the loader sorts line ids as text (104 of 174 paragraphs out of order; in f26r line 10 becomes the header). In that order the headline within-Mode-B vocabulary continuity (+0.018) is reproduced once tokens keep their suffix category (p 0.37) or exact suffix (p 0.35), so it is built in by the labelling; in numeric order no track statistic exceeds any null, including same-mode lines across an opposite-mode line; the A->B and B->A coupling is what lines of the same paragraph show (the original null shuffled partners across paragraphs). TWO TRACKS NOT SUPPORTED. Part 2 was blind but has no positive control: WITHIN means the registered evidence is reproduced, not that no structure exists. Descriptive: at matched profile distance same-mode neighbours share slightly more vocabulary (above N1c), explained at most by the exact suffix strings.
 **Scope:** B
 **Phase:** SEQUENTIAL_CONTENT_PREDICTION (Phase 450)
 **Date:** 2026-02-24

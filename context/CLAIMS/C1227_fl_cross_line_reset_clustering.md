@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** APPARATUS_TRANSITION_DETECTION (Phase 438)
 
+> **Note (v7.48).** PHASE_796 (2026-12-02, v7.48, C2111): the support C1259 T5 gave this row (FL resets 'genuine within B-track') is UNRESOLVED with lines in numeric order: B->B minus cross-mode regression rate +0.091 (p 0.033; today's parser +0.054, p 0.16: NO SEQUENCE EFFECT DETECTED, below power for 0.091). This row's own measurements are not re-tested.
+
 ## Statement
 
 FL state regressions between consecutive body lines occur in 36.4% of cross-line FL pairs (257/707) and cluster at non-uniform positions within paragraphs (KS vs uniform p<0.0001). The dominant regression is LATE->MEDIAL (190/257 = 73.9%), not LATE->EARLY (33/257 = 12.8%). This partial reset pattern marks cycle boundaries within a continuous process - the process returns to active processing mode without full restart.

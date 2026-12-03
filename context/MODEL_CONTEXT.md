@@ -631,7 +631,7 @@ Lines are **boundary-constrained free-interior** control blocks:
 
 Most token-level constraints are STRUCTURAL (role/position driven), not lexical — confirmed by negative control (C964).
 
-### Paragraph Execution Gradient (C932-C935) [v7.26 status: C932, C933 demoted to Tier 3 (not replicated (C1259))]
+### Paragraph Execution Gradient (C932-C935) [v7.26 status: C932, C933 demoted to Tier 3 (not replicated (C1259))] [v7.48: C1259 is superseded (C2111). C932 and C933 measured folio position, where they replicate; no gradient inside paragraph bodies (Tier 3 pending sign-off)]
 
 Paragraph body lines follow a **specification → execution gradient**:
 

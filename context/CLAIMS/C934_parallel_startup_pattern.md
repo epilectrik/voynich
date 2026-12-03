@@ -77,6 +77,8 @@ The 65% heat-first rate is well above chance (50% if independent) but not univer
 
 ## Status
 
+> **Note (v7.48).** v7.48 (PHASE_796, C2111): the Status section below rests on C1259 T3 and c965_prefix_retest.py, both now withdrawn (a non-test p and line ids sorted as text). C933 replicates as a folio-position measurement and C965 replicates. This row itself is not re-tested.
+
 WEAKENED — Both pillars of C934 are undermined by Phase 451 findings. C933 (prep verb early concentration) is an ARTIFACT of prep verbs being Mode A vocabulary (C1259 T3). C965 (kernel composition gradient) does not survive Bonferroni correction in PREFIX-based retest (h rho=+0.058, p=0.037 vs original +0.10, p=0.0004). The "heat before prep" ordering may simply reflect that k-containing MIDDLEs are distributed across both modes while prep MIDDLEs are concentrated in Mode A. A direct mode-decomposed retest of first-occurrence ordering has not been run, but the circumstantial case for artifact is strong.
 
 **Provenance:** C1259, `phases/GRADIENT_DECOMPOSITION/results/c965_prefix_retest.json`.

@@ -2,6 +2,8 @@
 
 **Status:** VALIDATED | **Tier:** 2 (was 0; re-tiered 2026-09-28 — Tier 0 holds only the restated conclusion, C121/C124) | **Phase:** B_LINE_SEQUENTIAL_STRUCTURE | **Scope:** B
 
+> **Note (v7.48).** PHASE_796 (2026-12-02, v7.48, C2111): the aggregate replicates against a within-folio permutation null (bare +0.092, qo −0.086, both p 0.001; registered parser; reported, not decided by the rule). On Mode B (low-terminal-share) lines the bare trend is upheld (+0.099, p 0.001; today's parser +0.056, p 0.031, UNRESOLVED).
+
 ## Finding
 
 While class proportions and MIDDLE identity are position-stable (C664, C675), the **morphological parameterization** of tokens evolves significantly across folio position. PREFIX profile (chi2 p=3.7e-9) and suffix profile (chi2 p=1.7e-7) both shift. Late-program lines have more bare tokens (+4.7pp), fewer e_family suffixes (-3.7pp), and fewer qo-prefixed tokens (-3.2pp).

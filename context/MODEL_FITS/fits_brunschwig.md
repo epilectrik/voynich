@@ -2378,6 +2378,8 @@ The ke/ek ratio mapping to process sensitivity is consistent with Brunschwig fir
 
 ## F-BRU-033: Iterative Extraction Cycling Within Paragraphs
 
+**[v7.48: C1229's alternating modes are reproduced by random lines (C2110; C1229 Tier 3).]**
+
 **Tier:** F3 (Domain Model Test)
 **Scope:** B
 **Result:** ITERATIVE_CYCLING_SUPPORTED
@@ -2461,6 +2463,8 @@ The iterative cycling pattern matches historical distillation practice:
 ---
 
 ## F-BRU-034: Extraction Cycling Mode Differentiation
+
+**[v7.48: C1229/C1231 are Tier 3; Mode A/B is a split of lines by terminal share, not two operational phases (C2110).]**
 
 **Tier:** F3 (Domain Model Test)
 **Scope:** B

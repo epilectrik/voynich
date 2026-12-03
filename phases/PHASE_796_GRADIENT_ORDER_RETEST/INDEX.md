@@ -1,8 +1,10 @@
 # PHASE_796 — C1259 and C1260 re-tested with the lines in numeric order
 
-**Status:** RUN COMPLETE (2026-12-02); results recorded. **Bookkeeping not done**: no constraint row change, no version
-bump, not pushed. The registry changes below follow the pre-registered rules and are applied only at bookkeeping, on
-the user's word.
+**Status:** COMPLETE (bookkeeping done in v7.48, 2026-12-02). Registered as C2111 (Tier 2). Dispositions applied:
+C1259 and C1260 superseded by C2111; the v7.26 demotion reasons of C932, C933 and C965 withdrawn (tiers unchanged:
+C965 Tier 3 as pre-registered; C932 and C933 Tier 3 until a human signs off a return to Tier 2); notes on C676,
+C1227, C1228, C1341, C934, C1206; the line-order flag recorded. A lean-expert check of the wording against the
+locked results was run first.
 
 **Question.** C1259 and C1260 were computed by scripts that sort line ids as text, so line 10 comes before line 2
 (found in PHASE_795). C1259's verdicts were used to demote C932, C933 and C965 to Tier 3, and to label legs of C1227,

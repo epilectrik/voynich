@@ -1,6 +1,8 @@
 # C1423: Line-Level Mode Persistence With Weak Inertia
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Note (v7.48).** PHASE_795 (2026-12-02, v7.48): Mode A/B is a split of lines by suffix profile, not a line type (C2110); this row uses C1410's atom majority and skips MIXED lines. The '50% random' baseline is not this row's null: its own within-paragraph shuffle of line modes gives 58.3% same-mode (mean switch rate 0.4168 in its results file), so persistence beyond paragraph composition is about 2.3 points (still beyond that shuffle, p about 0.001). Its script keeps lines in transcript order (not affected by the line-sort fault).
 **Scope:** B, suffix, mode, line, sequential, persistence
 **Phase:** SUFFIX_MODE_CYCLING_MECHANISM (Phase 518)
 **Extends:** C1229 (alternating suffix modes), C1422 (MIDDLE-determined without sequential dependency)

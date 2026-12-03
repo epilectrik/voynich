@@ -1,6 +1,8 @@
 # C1341: Suffix Mode Is an Emergent Property
 
 **Tier:** 2
+
+> **Note (v7.48).** PHASE_795/796 (2026-12-02, v7.48): Mode A/B is a split of lines by suffix profile, not a line type (C2110). The 'C1259 flat mode proportion' it resolves is withdrawn: with lines in order the Mode A share falls through the paragraph body under the registered parser (C2111; today's parser: flatness not established). The token-identity measurement is not re-tested and is not contradicted.
 **Scope:** B
 **Phase:** SUFFIX_MODE_ASSIGNMENT (469)
 

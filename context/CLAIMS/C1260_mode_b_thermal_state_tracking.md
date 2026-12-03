@@ -1,6 +1,8 @@
 # C1260: Mode B Thermal State Tracking
 
-**Tier:** 2
+**Tier:** SUPERSEDED by C2111 (was 2; v7.48, PHASE_796)
+
+> **Status (v7.48).** STATUS:SUPERSEDED 2026-12-02 by C2111 (PHASE_796, v7.48): the script sorts line ids as text (96 of 174 paragraphs out of order). In numeric order, with the Mode B lines' order permuted within each paragraph: carryover not detected (omnibus p 0.108; below power for the registered ke size); ke_ratio lag-1 not supported, below power (0.230 against 0.177, p 0.061); association beyond the folio level unresolved (p 0.015); FL stage carryover not detected (below power); ordinal trend unresolved (qo p 0.005 against a family bar of 0.0025); line shortening present, ρ −0.335 (p 0.001), not only the last line.
 **Scope:** B
 **Phase:** GRADIENT_DECOMPOSITION (Phase 451)
 **Date:** 2026-02-24

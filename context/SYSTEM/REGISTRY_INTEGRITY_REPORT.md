@@ -1,10 +1,10 @@
 # Registry Integrity Report
 
-**Generated:** 2026-11-30 by `scripts/registry_integrity_check.py` (regenerate after every registry change).
+**Generated:** 2026-12-03 by `scripts/registry_integrity_check.py` (regenerate after every registry change).
 
-**Generated table:** LIVE (Tier 0/2) 1678, TIER1 38, DEMOTED (Tier 3/4) 88, SPECULATIVE (Tier 3/4 from the start, not flagged) 83; registered numbers in INDEX.md: 1912; dead (registered, not in table): 25.
+**Generated table:** LIVE (Tier 0/2) 1679, TIER1 38, DEMOTED (Tier 3/4) 90, SPECULATIVE (Tier 3/4 from the start, not flagged) 83; registered numbers in INDEX.md: 1918; dead (registered, not in table): 28.
 
-**Citations of non-live constraints in living docs:** 2317 (9 without a nearby annotation).  **Unannotated closure-banner lines:** 0.
+**Citations of non-live constraints in living docs:** 2540 (9 without a nearby annotation).  **Unannotated closure-banner lines:** 0.
 
 
 ## Unannotated citations by file

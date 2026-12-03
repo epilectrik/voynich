@@ -6557,6 +6557,8 @@ No three-way interaction exists between sister identity, category, and position 
 
 ## XX. Cross-Mode Category Coupling (Phase 460)
 
+**[v7.48: the "parallel tracks" this section builds on are retracted (C1258, C2110); Mode A/B is a split of lines by terminal share, not a line type. Historical.]**
+
 **Phase:** CROSS_MODE_CATEGORY_COUPLING (460)
 **Constraints:** C1308-C1312 | **Date:** 2026-02-25
 
@@ -6990,12 +6992,14 @@ The MARKING front-loading means each catalog entry begins with annotations: what
 
 ## XXVI. Suffix Mode as Emergent Property (Phase 469)
 
+**[v7.48: the context paragraph below is historical: C1229/C1231 are Tier 3 (reproduced by random lines, C2110), C1258 is retracted and C1259 superseded (C2111: the Mode A share falls through the body under the registered parser). The token-identity measurements (C1338-C1341) are not contradicted.]**
+
 **Phase:** SUFFIX_MODE_ASSIGNMENT (469)
 **Constraints:** C1338-C1341 | **Date:** 2026-02-26
 
 ### Context
 
-The alternating suffix modes (C1229: Mode A = terminal-heavy/specification, Mode B = bare-heavy/continuation) are a universal B grammar property. They form coupled parallel tracks (C1258) with B→A thermal feedback (C1311). The opener MIDDLE selects mode (C1256, V=0.30). But what fundamentally determines whether a line is Mode A or Mode B? Two competing models:
+The alternating suffix modes (C1229 [demoted to Tier 3, v7.48]: Mode A = terminal-heavy/specification, Mode B = bare-heavy/continuation) are a universal B grammar property. They form coupled parallel tracks (C1258 [C1258 retracted v7.48; C1229 demoted to Tier 3, v7.48]) with B→A thermal feedback (C1311). The opener MIDDLE selects mode (C1256, V=0.30). But what fundamentally determines whether a line is Mode A or Mode B? Two competing models:
 
 1. **Identity model**: Each MIDDLE has a preferred suffix; mode emerges from which tokens happen to be on the line.
 2. **Context model**: The line is assigned a mode, and tokens receive suffixes accordingly.
@@ -7032,7 +7036,7 @@ When the same MIDDLE appears in Mode A and Mode B lines, its suffix distribution
 
 If each token is assigned its most common suffix (the "modal suffix" — the suffix this MIDDLE usually carries), the resulting predicted mode matches actual mode with **80.0% accuracy** (baseline 59.7%, lift 1.34x). Mode A is especially predictable: 89.4% recall.
 
-The ~20% accuracy gap represents genuine contextual modulation: some MIDDLEs (the 23% "low selectivity" group) have flexible suffixes that respond to line-level or paragraph-level context. This minority contextual channel likely drives the cross-mode coupling (C1258) and thermal feedback (C1311).
+The ~20% accuracy gap represents genuine contextual modulation: some MIDDLEs (the 23% "low selectivity" group) have flexible suffixes that respond to line-level or paragraph-level context. This minority contextual channel likely drives the cross-mode coupling (C1258 [C1258 retracted v7.48]) and thermal feedback (C1311).
 
 ### Interpretation: Mode as Compositional Emergence (Tier 3)
 
@@ -7046,14 +7050,14 @@ The generative mechanism for suffix modes is now clear:
 In distillation terms: Mode A lines ("specification") are lines that happen to contain MIDDLEs requiring explicit parameter-setting suffixes — measurements, energy settings, tight tolerances. Mode B lines ("continuation") contain MIDDLEs that need no such specification — they describe ongoing processes, equilibrium states, steady conditions. The distinction between "set a parameter" and "maintain a state" is intrinsic to the vocabulary, not imposed by a line-level grammar.
 
 This resolves three previously unexplained facts:
-- **C1259**: Mode proportion is flat across body position (rho=-0.027) — because the vocabulary pool doesn't change position
+- **C1259**: Mode proportion is flat across body position (rho=-0.027) — because the vocabulary pool doesn't change position [v7.48: withdrawn; in numeric line order the share falls, rho -0.109 (C2111)]
 - **C1233**: Mode alternation has near-random entropy (97.8%) — because mode is a consequence of vocabulary sampling, not a deterministic sequence
 - **C1267**: Mode distinction doesn't organize A records — because mode is a B-execution phenomenon that emerges from how B tokens are suffixed, not from which MIDDLEs are selected
 
 ### Caveats
 
 - The 80% accuracy of the identity model means 20% of mode assignment involves something beyond token identity — likely paragraph-level cycling or adjacent-token interaction effects
-- The suffix sets and centroids (C1231) are defined from the corpus itself, so the "mode" construct is inherently circular at some level — mode is defined by suffixes, and we're testing what determines suffixes
+- The suffix sets and centroids (C1231 [C1231 demoted to Tier 3, v7.48]) are defined from the corpus itself, so the "mode" construct is inherently circular at some level — mode is defined by suffixes, and we're testing what determines suffixes
 - Low-selectivity MIDDLEs (23%) are the locus of contextual modulation but their exact mechanism is uncharacterized
 
 

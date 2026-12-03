@@ -1,7 +1,8 @@
 # PHASE_791 — Word-junction coupling inside Currier A lines
 
-**Status:** RUN COMPLETE (2026-11-30); results recorded; **bookkeeping not done** (no constraint row, no version
-bump, not pushed). No results check by the lean-expert has been run.
+**Status:** COMPLETE (bookkeeping done in v7.48, 2026-12-02). Registered as C2106 (Tier 2); scope notes on C2025
+and C1212. A lean-expert check of the registry wording against the locked results was run before registration;
+where the row and this record differ in wording, the row carries the corrected scope.
 
 **Question.** With C234 ("Currier A is position-free") retracted, is word order inside a Currier A line free? At the
 junction of two words, does the last glyph unit of one predict the first unit of the next beyond what the line's

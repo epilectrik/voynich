@@ -174,7 +174,7 @@ Look up constraint number to find source phase.
 | C900-C904 | AZC_PLACEMENT_REASSESSMENT, A_MORPHOLOGY_DEEP_DIVE |
 | C905-C955 | Various (FL, MIDDLE, section, vocabulary phases) (C907 Tier 4, C936 Tier 3 — demoted/speculative) |
 | C956-C964 | B_TOKEN_LEVEL_SYNTAX (C957 superseded by C2081, dead) |
-| C965 | PARAGRAPH_STATE_COLLAPSE [v7.26 status: C965 demoted to Tier 3 (not replicated (C1259))] |
+| C965 | PARAGRAPH_STATE_COLLAPSE [v7.26 status: C965 demoted to Tier 3 (not replicated (C1259))] [v7.48: demotion basis withdrawn, replicates (C2111, PHASE_796)] |
 | C966-C970 | LANE_OSCILLATION_CONTROL_LAW |
 | C971-C975 | FINGERPRINT_UNIQUENESS (C973 demoted to Tier 3: broken baseline + sparsity) |
 | C976-C980 | MINIMAL_STATE_AUTOMATON |

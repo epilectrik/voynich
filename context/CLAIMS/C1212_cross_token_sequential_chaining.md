@@ -1,6 +1,8 @@
 # C1212: Cross-Token Sequential Chaining
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Note (v7.48).** PHASE_791 (2026-11-30, v7.48, C2106): a last-unit -> first-unit junction coupling, measured the same way, is present inside Currier A lines (excess +0.085 bits, z +16.5), directional and aligned with B's junction table, about half B's size on that measure. A's coupling is, in size, within the range of written language (C2108); B's sits at or above the top of that range (descriptive).
 **Scope:** B
 **Phase:** CROSS_TOKEN_CHAINING (Phase 430)
 **Relates to:** C1207 (atom correlation clusters), C1208 (atom carryover classification), C1209 (MIDDLE positional grammar), C1210 (MIDDLE slot syntax), C1001 (cross-token MI through PREFIX)

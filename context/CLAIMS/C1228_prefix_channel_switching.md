@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** APPARATUS_TRANSITION_DETECTION (Phase 438)
 
+> **Note (v7.48).** PHASE_796 (2026-12-02, v7.48, C2111): the reading C1259 T6 attached to this row ('MIXTURE, partly mode alternation') is withdrawn: the cross- minus within-mode PREFIX JSD difference (+0.0209) is what token-level PREFIX-suffix pairing gives any split of lines by ending (exact-suffix shuffle mean +0.0211, p 0.51). This row's own measurements are not re-tested.
+
 ## Statement
 
 73.2% of B paragraphs (202/276 with 3+ body lines) have at least one interior body line pair where PREFIX distribution divergence (JSD) matches or exceeds the header-to-body opening divergence. Interior JSD mean (0.470) is nearly as high as opening JSD mean (0.504). PREFIX operational channels routinely reset mid-paragraph, indicating the operational mode changes between processing cycles.

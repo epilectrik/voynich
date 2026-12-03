@@ -1,6 +1,8 @@
 # C932: B Paragraph Body Vocabulary Gradient
 
 **Tier:** 3 (was 2; registry cascade 2026-09-28, v7.26 — see INDEX.md row)
+
+> **Note (v7.48).** PHASE_796 (2026-12-02, v7.48, C2111): the v7.26 non-replication figure below (body-only RARE r −0.054) is withdrawn: C1259 T2 ran on scrambled paragraphs (line ids sorted as text). Its observation that the original included header lines stands: this row's 'body' was the folio, the original script taking runs of ≥ 8 consecutive line numbers, headers included. As a folio-position measurement it replicates against a within-folio permutation null (RARE-token position −0.041, p 0.001; quintile r −0.97, p 0.005; both parsers). Inside paragraph bodies no gradient is detected (below power). Tier 3 is kept until a human signs off a return to Tier 2; whether headers or a folio's first lines carry it is not tested.
 **Scope:** B
 **Phase:** PARAGRAPH_EXECUTION_SEQUENCE
 

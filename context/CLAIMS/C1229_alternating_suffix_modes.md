@@ -1,6 +1,8 @@
 # C1229 - Alternating Suffix Modes Within Paragraphs
 
-**Tier:** 2 | **Scope:** B | **Phase:** APPARATUS_TRANSITION_DETECTION (Phase 438)
+**Tier:** 3 (was 2; v7.48, PHASE_795 — see INDEX.md row) | **Scope:** B | **Phase:** APPARATUS_TRANSITION_DETECTION (Phase 438)
+
+> **Note (v7.48).** PHASE_795 (2026-12-02, v7.48, C2110): Tier 2 → 3. The two-clusters-per-paragraph claim, with its '80% interleaved' and 'two modes alternate throughout the body' clauses, is reproduced by random lines: with tokens shuffled among a paragraph's body lines (line lengths kept) the mean silhouette is 0.4613 against the real 0.4586 (p 0.61) and 96.7% of paragraphs 'have two modes' against the real 55/57 (p 0.71), under the parser this row was registered with (git 90ddca37) and today's. Withdrawn as a null-driven demotion. The row's other measurements (continuous suffix gradient without breakpoints; FL resets not coinciding with suffix changes; length not predicting suffix diversity) are not re-tested and stand as recorded; its loader keeps transcript order. What stands instead: lines differ in terminal share a little more than chance, and two types cannot be told from a continuum (C2110).
 
 ## Statement
 

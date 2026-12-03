@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** FL_CROSS_LINE_CONTINUITY
 
+> **Note (v7.48).** v7.48 (PHASE_795/796): the SCOPE's 'within the Mode-B voice FL continuity registers (C1258)' rests on C1258, now retracted (C2110), and C1260 is superseded (C2111: FL stage carryover not detected, below power). This row's cross-line null stands.
+
 ## Statement
 
 FL stage (C777) does not propagate across line boundaries. Each line independently samples its FL stages from the folio's available pool. Within-line FL coherence (68.2% SAME, C786) collapses to 27.9% at cross-line transitions, and backward transitions jump from 4.5% to 44.3%. Endpoint stage correlation is zero (rho = 0.003, p = 0.963).

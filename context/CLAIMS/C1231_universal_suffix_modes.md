@@ -1,6 +1,8 @@
 # C1231 - Universal Suffix Mode Centroids
 
-**Tier:** 2 | **Scope:** B | **Phase:** EXTRACTION_CYCLING_VALIDATION (Phase 439)
+**Tier:** 3 (was 2; v7.48, PHASE_795 — see INDEX.md row) | **Scope:** B | **Phase:** EXTRACTION_CYCLING_VALIDATION (Phase 439)
+
+> **Note (v7.48).** PHASE_795 (2026-12-02, v7.48, C2110): Tier 2 → 3. Its decision statistics (silhouette > 0.2, F > 2) are met by random lines (tokens shuffled among a paragraph's body lines: paragraph-label silhouette 0.2925 against 0.2615, p 0.14; F 4.56 against 3.87, p 0.18). Under the registered parser the refit silhouette (0.4281 against 0.4066, p 0.017) and the cluster gap (p 0.009) show a small excess, equal to C2110's line spread (a two-type gap of about 0.14 or an equal continuous spread); under today's parser p 0.30 and 0.053. The universality claim is withdrawn. The centroids remain the definition of the Mode A/B split, a split of lines by terminal share, not a line type.
 
 ## Statement
 
