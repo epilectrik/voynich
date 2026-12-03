@@ -1,0 +1,105 @@
+Phase 469: SUFFIX_MODE_ASSIGNMENT
+============================================================
+
+Building B body lines...
+  B tokens loaded: 23096
+  Paragraphs: 583
+  Body lines: 1945 (1927 classified)
+  Mode A lines: 777 (40.3%)
+  Mode B lines: 1150 (59.7%)
+  Tokens in classified lines: 17844
+  Data built in 1.1s
+
+=== S1: MIDDLE Suffix Selectivity ===
+  Tokens with MIDDLEs: 17844
+  Frequent MIDDLEs (20+): 70
+  Tokens from frequent MIDDLEs: 16004
+  I(MIDDLE; suffix_cat) = 0.6966 bits
+  I(line_mode; suffix_cat) = 0.0602 bits
+  Ratio: 11.57x
+  Mean selectivity: 0.8006
+  Median selectivity: 0.8889
+  Distribution:
+    bare_locked: 26 (37.1%)
+    terminal_locked: 16 (22.9%)
+    high_sel: 0 (0.0%)
+    moderate: 12 (17.1%)
+    low: 16 (22.9%)
+  Top 10 most selective MIDDLEs:
+    eck: 1.000 (terminal, n=78)
+    ect: 1.000 (terminal, n=43)
+    eey: 1.000 (bare, n=558)
+    in: 1.000 (bare, n=222)
+    kc: 1.000 (terminal, n=24)
+    ly: 1.000 (bare, n=36)
+    om: 1.000 (bare, n=20)
+    ry: 1.000 (bare, n=23)
+    ey: 0.999 (bare, n=727)
+    edy: 0.998 (bare, n=1545)
+  Verdict: PASS (MIDDLE→suffix 0.6966 > mode→suffix 0.0602)
+
+=== S2: MIDDLE Mode Preference Distribution ===
+  Frequent MIDDLEs (10+): 104
+  Mode-locked A (>80%): 2 (1.9%)
+  Mode-locked B (<20%): 6 (5.8%)
+  Leaning A (60-80%): 17 (16.3%)
+  Leaning B (20-40%): 43 (41.3%)
+  Flexible (40-60%): 36 (34.6%)
+  Total mode-locked: 8/104 (7.7%)
+  Category mean mode_A_fraction:
+    CONTAINMENT: 0.3974 (n=8) -> Mode B
+    FLOW: 0.4847 (n=18) -> Mode B
+    MARKING: 0.4771 (n=13) -> Mode B
+    MONITORING: 0.5864 (n=8) -> Mode A
+    OPERATION: 0.4649 (n=11) -> Mode B
+    STAGING: 0.3934 (n=12) -> Mode B
+    THERMAL: 0.4062 (n=17) -> Mode B
+    TRANSITION: 0.3279 (n=14) -> Mode B
+  Verdict: FAIL (mode-locked 7.7% <= 30%)
+
+=== S3: Same-MIDDLE Suffix Shift Across Modes ===
+  MIDDLEs with 5+ in both modes: 91
+  Mean cross-mode JSD: 0.0354
+  Median cross-mode JSD: 0.0199
+  MIDDLEs with significant shift (p<0.01): 11/91 (12.1%)
+  Null mean JSD: 0.0255
+  Permutation p: 0.0030
+  Top 5 shifters (highest JSD):
+    ka: JSD=0.3183 (n_A=11, n_B=9)
+    lsh: JSD=0.1812 (n_A=14, n_B=5)
+    cph: JSD=0.1639 (n_A=8, n_B=5)
+    lke: JSD=0.1639 (n_A=13, n_B=5)
+    eet: JSD=0.1620 (n_A=9, n_B=9)
+  Top 5 stable (lowest JSD):
+    ec: JSD=0.0000 (n_A=7, n_B=7)
+    eck: JSD=0.0000 (n_A=47, n_B=31)
+    ect: JSD=0.0000 (n_A=32, n_B=11)
+    eey: JSD=0.0000 (n_A=171, n_B=387)
+    es: JSD=0.0000 (n_A=7, n_B=5)
+  Verdict: MIXED
+
+=== S4: Mode as Emergent vs Imposed Property ===
+  MIDDLEs with modal suffix: 888
+  Predictable lines: 1927
+  Accuracy: 0.7997 (1541/1927)
+  Baseline (majority B): 0.5968
+  Lift over baseline: 1.340x
+  Mode A: precision=0.696, recall=0.894
+  Mode B: precision=0.912, recall=0.736
+  Confusion matrix:
+              Pred A  Pred B
+    Actual A:    695     82
+    Actual B:    304    846
+  Verdict: MIXED (accuracy 0.7997)
+
+============================================================
+SUMMARY
+============================================================
+  S1: PASS
+  S2: FAIL
+  S3: MIXED
+  S4: MIXED
+
+Runtime: 17.2s
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\21d488dc\phases\SUFFIX_MODE_ASSIGNMENT\results\suffix_mode_assignment.json

@@ -1,0 +1,148 @@
+======================================================================
+Phase 512: PARAGRAPH_STATE_DEPENDENT_ORDERING
+======================================================================
+Phase 510 paragraph labels loaded: 264 paragraphs
+Total Currier B tokens: 23096
+Total paragraphs built: 585
+Matched with Phase 510 zones: 264
+
+Computing terminal and initial state features...
+
+Consecutive paragraph pairs: 184
+  Same-zone: 103 (56.0%)
+  Cross-zone: 81 (44.0%)
+
+======================================================================
+T1: TERMINAL KERNEL STATE -> NEXT ZONE
+======================================================================
+  N pairs: 184
+  Overall mode baseline: 0.3533
+  Folio-mode baseline: 0.6848
+  Logistic Regression (kernel): 0.3803 +/- 0.0759
+  Random Forest (kernel): 0.3749 +/- 0.0457
+  Verdict: NOT_PREDICTIVE
+
+======================================================================
+T2: TERMINAL CATEGORY PROFILE -> NEXT ZONE
+======================================================================
+  Logistic Regression (category): 0.4568 +/- 0.0543
+  Random Forest (category): 0.4347 +/- 0.0558
+  Verdict: NOT_PREDICTIVE
+
+======================================================================
+T3: CROSS-ZONE TRANSITION STATE PREDICTION
+======================================================================
+  Cross-zone pairs: 81
+  Cross-zone mode baseline: 0.4074
+  LR (full state): 0.2963
+  RF (full state): 0.2846
+  Verdict: NOT_PREDICTIVE
+
+======================================================================
+T4: TERMINAL e/k RATIO BY TRANSITION TYPE
+======================================================================
+
+  Transition              N Mean e/(k+e)   Mean k   Mean e
+  -------------------- ---- ------------ -------- --------
+  0->0                   45       0.6162   0.2535   0.3983
+  0->1                    6       0.6348   0.2450   0.4100
+  0->2                   13       0.6527   0.2335   0.4725
+  0->3                    1       0.7126   0.1176   0.2941
+  1->0                    8       0.6118   0.1783   0.2890
+  1->1                   21       0.5946   0.1927   0.2875
+  1->2                    8       0.6149   0.2025   0.3077
+  1->3                    2       0.7605   0.1295   0.4018
+  2->0                   10       0.6954   0.1644   0.3781
+  2->1                    6       0.6793   0.1268   0.3211
+  2->2                   26       0.6628   0.1662   0.3217
+  2->3                   10       0.7699   0.1320   0.4348
+  3->0                    2       0.6819   0.2667   0.5667
+  3->1                    3       0.5858   0.1577   0.2235
+  3->2                   12       0.7294   0.1591   0.4092
+  3->3                   11       0.6567   0.2152   0.3944
+
+  Same-zone mean e/(k+e): 0.6279 (n=103)
+  Cross-zone mean e/(k+e): 0.6783 (n=81)
+  Mann-Whitney U=3485.0, p=0.0558
+
+  Kruskal-Wallis across 12 transition types (n>=5 each): H=15.246, p=0.1715
+  Verdict: NO_THERMAL_DIFFERENTIATION
+
+======================================================================
+T5: CROSS-PARAGRAPH THERMAL CONTINUITY
+======================================================================
+  Terminal -> Initial correlations (Spearman, n=184):
+    e_frac: rho=0.2303, p=1.6604e-03
+    k_frac: rho=0.2378, p=1.1496e-03
+    h_frac: rho=0.1542, p=3.6574e-02
+    qo_frac: rho=0.1355, p=6.6640e-02
+    chsh_frac: rho=0.2339, p=1.3960e-03
+
+  Reference: within-paragraph B-track thermal continuity rho=0.376 (C1260)
+
+  Cross-zone only (n=81):
+    e_frac: rho=0.2777, p=1.2057e-02
+    k_frac: rho=0.0099, p=9.2994e-01
+  Verdict: THERMAL_CONTINUITY
+
+======================================================================
+T6: TAIL PRODUCT SIGNATURE -> NEXT ZONE
+======================================================================
+
+  Tail type centroids:
+    Type 0 (n=53): k_frac=0.290, e_frac=0.373, h_frac=0.111, bare_suffix_frac=0.400, dy_frac=0.010
+    Type 1 (n=34): k_frac=0.169, e_frac=0.313, h_frac=0.048, bare_suffix_frac=0.622, dy_frac=0.089
+    Type 2 (n=97): k_frac=0.161, e_frac=0.386, h_frac=0.032, bare_suffix_frac=0.577, dy_frac=-0.000
+
+  Contingency (tail_type x next_zone):
+              Z0  Z1  Z2  Z3
+  Tail_   0   21    7   15   10
+  Tail_   1   15   10    7    2
+  Tail_   2   29   19   37   12
+
+  Chi-squared = 10.108, p = 0.1202, V = 0.1657
+  Verdict: NO_PREDICTION
+
+======================================================================
+T7: COMBINED STATE MODEL
+======================================================================
+
+  Model comparison (5-fold CV accuracy, n=184):
+    Overall mode baseline              : 0.3533
+    Folio-mode baseline                : 0.6848 ***
+    Zone-only (LR)                     : 0.5655
+    State-only (LR)                    : 0.4185
+    Combined zone+state (LR)           : 0.4841
+    Combined zone+state (RF)           : 0.5167
+
+  State incremental over zone-only: -0.0814
+  State over overall baseline: +0.0652
+  Verdict: ZONE_SUFFICIENT
+
+======================================================================
+T8: SECTION-CONTROLLED STATE PREDICTION
+======================================================================
+  BIO (n=61): baseline=0.672, zone=0.736, combined=0.555, gain=-0.181
+  STARS_RECIPE (n=96): baseline=0.490, zone=0.479, combined=0.407, gain=-0.072
+
+  Mean within-section gain: -0.1264
+  Verdict: NO_WITHIN_SECTION_GAIN
+
+======================================================================
+SYNTHESIS
+======================================================================
+
+  Results: 1 PASS, 7 FAIL, 0 OTHER
+    T1_kernel_prediction                    : NOT_PREDICTIVE (FAIL)
+    T2_category_prediction                  : NOT_PREDICTIVE (FAIL)
+    T3_cross_zone_prediction                : NOT_PREDICTIVE (FAIL)
+    T4_thermal_differentiation              : NO_THERMAL_DIFFERENTIATION (FAIL)
+    T5_thermal_continuity                   : THERMAL_CONTINUITY (PASS)
+    T6_tail_product_prediction              : NO_PREDICTION (FAIL)
+    T7_combined_model                       : ZONE_SUFFICIENT (FAIL)
+    T8_section_controlled                   : NO_WITHIN_SECTION_GAIN (FAIL)
+
+  OVERALL: WEAK_STATE_SIGNAL
+  Weak state signal. Only 1/8 tests positive. Ordering is primarily driven by folio theme (zone inertia 2.02x), not by terminal physical state. State carries minimal cross-paragraph information.
+
+Results saved to C:\Users\EPILEC~1\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\639a025f\phases\PARAGRAPH_STATE_DEPENDENT_ORDERING\scripts\..\results\state_dependent_ordering.json

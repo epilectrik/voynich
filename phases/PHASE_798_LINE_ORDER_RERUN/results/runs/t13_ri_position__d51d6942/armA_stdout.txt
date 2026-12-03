@@ -1,0 +1,94 @@
+======================================================================
+T13: RI POSITIONAL ANALYSIS
+======================================================================
+
+Total paragraphs: 306
+Paragraphs with RI: 250
+
+======================================================================
+TEST 1: RI POSITION WITHIN PARAGRAPH (TOKEN-LEVEL)
+======================================================================
+
+Mean relative position (0=start, 1=end):
+  RI: 0.456 (n=778)
+  PP: 0.504 (n=9381)
+
+Position distribution:
+  Position         RI      RI%       PP      PP%
+  ---------- -------- -------- -------- --------
+  INITIAL         214    27.5%     1872    20.0%
+  EARLY           138    17.7%     1843    19.6%
+  MIDDLE          141    18.1%     1836    19.6%
+  LATE            141    18.1%     1840    19.6%
+  FINAL           144    18.5%     1990    21.2%
+
+Mann-Whitney U test (RI vs PP position): p=1.34e-05
+
+======================================================================
+TEST 2: RI DISTRIBUTION BY LINE WITHIN PARAGRAPH
+======================================================================
+
+RI tokens by line position:
+    Line       RI    RI/para       PP    PP/para
+  ------ -------- ---------- -------- ----------
+       0      258       1.03     1730       6.92
+       1      109       0.47     1661       7.22
+       2       80       0.42     1232       6.45
+       3       59       0.39      975       6.46
+       4       67       0.53      818       6.49
+       5       33       0.32      700       6.86
+       6       44       0.55      552       6.90
+       7       32       0.49      419       6.45
+       8       22       0.42      346       6.65
+       9       23       0.55      260       6.19
+
+======================================================================
+TEST 3: FIRST RI vs FIRST PP POSITION
+======================================================================
+
+Mean position of FIRST occurrence:
+  First RI: 0.260
+  First PP: 0.011
+  --> PP tends to appear BEFORE RI
+
+======================================================================
+TEST 4: RI IN FIRST LINE vs REST
+======================================================================
+
+RI density:
+  First line: 258 RI / 1988 tokens = 13.0%
+  Other lines: 520 RI / 8171 tokens = 6.4%
+  Ratio: 2.04x
+
+======================================================================
+TEST 5: RI POSITION WITHIN LINE
+======================================================================
+
+Mean position within LINE (0=start, 1=end):
+  RI: 0.522
+  PP: 0.498
+
+RI within-line distribution:
+  INITIAL      195 ( 25.2%) ############
+  EARLY        109 ( 14.1%) #######
+  MIDDLE       114 ( 14.7%) #######
+  LATE         116 ( 15.0%) #######
+  FINAL        240 ( 31.0%) ###############
+
+======================================================================
+SUMMARY: RI POSITIONAL RULES
+======================================================================
+
+PARAGRAPH-LEVEL:
+- RI mean position: 0.456 vs PP: 0.504
+- First RI at: 0.260 vs First PP at: 0.011
+- RI density in first line: 13.0% vs other lines: 6.4%
+
+LINE-LEVEL:
+- RI mean position within line: 0.522
+- PP mean position within line: 0.498
+
+FINDING: RI is NEUTRAL in paragraphs (scattered throughout)
+FINDING: RI concentrates in FIRST LINE of paragraph
+
+Results saved to t13_ri_position.json

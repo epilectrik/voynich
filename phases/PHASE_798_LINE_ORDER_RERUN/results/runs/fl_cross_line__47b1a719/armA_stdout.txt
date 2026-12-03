@@ -1,0 +1,135 @@
+Loading data...
+Loaded 82 folios
+
+Collecting cross-line FL pairs...
+
+============================================================
+METHOD: ALL FL MIDDLEs (~25% of tokens)
+============================================================
+Adjacent line pairs with FL on both: 1446
+
+A) Cross-line stage gap (first_N+1 - last_N):
+   Mean gap: -0.429 +/- 1.773
+   (Negative = reset toward INITIAL; ~0 = continuity)
+
+B) Endpoint stage correlation (last_N vs first_N+1):
+   Spearman rho = 0.0322, p = 0.2205
+
+C) Mean stage correlation (mean_N vs mean_N+1):
+   Spearman rho = 0.0631, p = 0.0164
+
+D) Cross-line transition direction (last_N -> first_N+1):
+   Forward:  27.9% (403/1446)
+   Same:     27.9% (403/1446)
+   Backward: 44.3% (640/1446)
+   [Within-line C786: 27.3% forward, 68.2% same, 4.5% backward]
+
+E) Permutation test (N=10000):
+   Endpoint rho: observed=0.0322, p_perm=0.2164
+   Mean-stage rho: observed=0.0631, p_perm=0.0167
+   Gap null mean: -0.429 (observed: -0.429)
+
+F) Chi-squared independence of transition matrix:
+   chi2 = 55.84, df = 25, p = 0.0004
+
+G) Marginal stage distributions:
+   Last FL on line N:
+     INITIAL: 34 (2.4%)
+     EARLY: 46 (3.2%)
+     MEDIAL: 304 (21.0%)
+     LATE: 488 (33.7%)
+     FINAL: 189 (13.1%)
+     TERMINAL: 385 (26.6%)
+   First FL on line N+1:
+     INITIAL: 61 (4.2%)
+     EARLY: 101 (7.0%)
+     MEDIAL: 365 (25.2%)
+     LATE: 555 (38.4%)
+     FINAL: 138 (9.5%)
+     TERMINAL: 226 (15.6%)
+
+   Top cross-line transitions:
+     LATE -> LATE: 208 (14.4%) [SAME]
+     TERMINAL -> LATE: 146 (10.1%) [BACKWARD]
+     LATE -> MEDIAL: 116 (8.0%) [BACKWARD]
+     MEDIAL -> LATE: 114 (7.9%) [FORWARD]
+     MEDIAL -> MEDIAL: 86 (5.9%) [SAME]
+     TERMINAL -> MEDIAL: 84 (5.8%) [BACKWARD]
+     TERMINAL -> TERMINAL: 72 (5.0%) [SAME]
+     LATE -> TERMINAL: 71 (4.9%) [FORWARD]
+     FINAL -> MEDIAL: 58 (4.0%) [BACKWARD]
+     FINAL -> LATE: 54 (3.7%) [BACKWARD]
+
+============================================================
+METHOD: FLOW_OPERATOR role (4.7%)
+============================================================
+Adjacent line pairs with FL on both: 230
+
+A) Cross-line stage gap (first_N+1 - last_N):
+   Mean gap: -0.139 +/- 1.719
+   (Negative = reset toward INITIAL; ~0 = continuity)
+
+B) Endpoint stage correlation (last_N vs first_N+1):
+   Spearman rho = 0.0031, p = 0.9632
+
+C) Mean stage correlation (mean_N vs mean_N+1):
+   Spearman rho = 0.0666, p = 0.3146
+
+D) Cross-line transition direction (last_N -> first_N+1):
+   Forward:  32.6% (75/230)
+   Same:     32.2% (74/230)
+   Backward: 35.2% (81/230)
+   [Within-line C786: 27.3% forward, 68.2% same, 4.5% backward]
+
+E) Permutation test (N=10000):
+   Endpoint rho: observed=0.0031, p_perm=0.9634
+   Mean-stage rho: observed=0.0666, p_perm=0.3110
+   Gap null mean: -0.139 (observed: -0.139)
+
+F) Chi-squared independence of transition matrix:
+   chi2 = 32.81, df = 25, p = 0.1358
+
+G) Marginal stage distributions:
+   Last FL on line N:
+     INITIAL: 15 (6.5%)
+     EARLY: 25 (10.9%)
+     MEDIAL: 86 (37.4%)
+     LATE: 69 (30.0%)
+     FINAL: 9 (3.9%)
+     TERMINAL: 26 (11.3%)
+   First FL on line N+1:
+     INITIAL: 16 (7.0%)
+     EARLY: 22 (9.6%)
+     MEDIAL: 102 (44.3%)
+     LATE: 67 (29.1%)
+     FINAL: 4 (1.7%)
+     TERMINAL: 19 (8.3%)
+
+   Top cross-line transitions:
+     MEDIAL -> MEDIAL: 40 (17.4%) [SAME]
+     LATE -> MEDIAL: 32 (13.9%) [BACKWARD]
+     MEDIAL -> LATE: 27 (11.7%) [FORWARD]
+     LATE -> LATE: 24 (10.4%) [SAME]
+     EARLY -> MEDIAL: 14 (6.1%) [FORWARD]
+     TERMINAL -> MEDIAL: 9 (3.9%) [BACKWARD]
+     MEDIAL -> EARLY: 7 (3.0%) [BACKWARD]
+     MEDIAL -> TERMINAL: 6 (2.6%) [FORWARD]
+     LATE -> INITIAL: 5 (2.2%) [BACKWARD]
+     TERMINAL -> LATE: 5 (2.2%) [BACKWARD]
+
+======================================================================
+OVERALL VERDICT
+======================================================================
+
+Significance summary (alpha=0.05):
+  endpoint_rho: not significant
+  mean_stage_rho: SIGNIFICANT
+  chi2: SIGNIFICANT
+
+  Cross-line SAME rate: 27.9% vs within-line: 68.2%
+  -> Cross-line coherence much weaker than within-line (expected for independent lines)
+
+VERDICT: FL_CROSS_LINE_WEAK
+Weak cross-line FL correlation, likely folio-mediated (C681). No evidence of paragraph-level state tracking beyond shared folio context.
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\47b1a719\phases\FL_CROSS_LINE_CONTINUITY\results\fl_cross_line.json

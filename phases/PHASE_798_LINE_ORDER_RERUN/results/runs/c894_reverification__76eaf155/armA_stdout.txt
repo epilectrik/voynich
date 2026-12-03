@@ -1,0 +1,109 @@
+======================================================================
+C894 REVERIFICATION
+Using NEW authoritative regime mapping (data/regime_folio_mapping.json)
+======================================================================
+
+Total paragraphs: 527
+Folios with paragraph data: 82
+Folios with >=3 paragraphs: 70
+
+REGIME       RECOVERY     DISTILL      MIXED        Total    %Recovery   
+--------------------------------------------------------------------
+REGIME_1     1            0            27           28       3.6%
+REGIME_2     5            1            6            12       41.7%
+REGIME_3     0            9            9            18       0.0%
+REGIME_4     0            3            9            12       0.0%
+
+Contingency table shape: (4, 3)
+
+Chi-square test (REGIME x SPECIALIZATION):
+  chi2 = 38.73
+  df = 6
+  p = 0.000001
+  -> HIGHLY SIGNIFICANT
+
+======================================================================
+PAIRWISE FISHER EXACT TESTS: RECOVERY vs NOT by REGIME
+======================================================================
+  REGIME_1: 1/28 recovery (4%)  OR=0.27  p=0.3905 
+  REGIME_2: 5/12 recovery (42%)  OR=40.71  p=0.0004 ***
+  REGIME_3: 0/18 recovery (0%)  OR=0.00  p=0.3273 
+  REGIME_4: 0/12 recovery (0%)  OR=0.00  p=0.5806 
+
+======================================================================
+CONTINUOUS MEASURE: K/(K+H) RATIO BY REGIME
+======================================================================
+
+REGIME       Mean K/(K+H)    Std        N     
+-------------------------------------------
+REGIME_1     0.188           0.312      23    
+REGIME_2     0.683           0.289      15    
+REGIME_3     0.062           0.149      20    
+REGIME_4     0.050           0.107      10    
+
+Kruskal-Wallis H=33.487, p=0.0000
+  -> Significant difference in K/(K+H) across REGIMEs
+
+======================================================================
+SECTION CONFOUND CONTROL
+Within same section, does REGIME still predict K/(K+H)?
+======================================================================
+
+Section B:
+  REGIME_1: K/(K+H) = 0.124 (n=14)
+
+Section C:
+  REGIME_2: K/(K+H) = 0.417 (n=2)
+  REGIME_3: K/(K+H) = 0.000 (n=2)
+  REGIME_4: K/(K+H) = 0.000 (n=1)
+  Kruskal-Wallis H=2.667, p=0.1025
+
+Section H:
+  REGIME_1: K/(K+H) = 0.500 (n=1)
+  REGIME_2: K/(K+H) = 0.724 (n=13)
+  REGIME_3: K/(K+H) = 0.040 (n=5)
+  REGIME_4: K/(K+H) = 0.048 (n=7)
+  Kruskal-Wallis H=18.310, p=0.0001
+
+Section S:
+  REGIME_1: K/(K+H) = 0.260 (n=8)
+  REGIME_3: K/(K+H) = 0.087 (n=12)
+  REGIME_4: K/(K+H) = 0.000 (n=1)
+  Kruskal-Wallis H=0.817, p=0.3662
+
+======================================================================
+RECOVERY-SPECIALIZED FOLIOS (>=50% HIGH_K, >=3 paragraphs)
+======================================================================
+
+Folio        Section    REGIME       Prob     HIGH_K   HIGH_H   BAL     
+------------------------------------------------------------------
+f107v        S          REGIME_1     0.992    11       1        6       
+f39v         H          REGIME_2     1.000    3        1        0       
+f40r         H          REGIME_2     0.991    3        0        1       
+f50r         H          REGIME_2     1.000    2        2        0       
+f50v         H          REGIME_2     0.992    2        1        1       
+f94r         H          REGIME_2     0.995    2        0        1       
+
+======================================================================
+COMPARISON WITH OLD C894 CLAIM
+======================================================================
+
+OLD C894 (broken regime mapping):
+  REGIME_4: 33% recovery-specialized (8/24), K/(K+H) = 0.32
+  REGIME_1: 3% (1/31), K/(K+H) = 0.21
+  REGIME_2: 0% (0/10), K/(K+H) = 0.27
+  REGIME_3: 0% (0/16), K/(K+H) = 0.10
+  Chi-square = 28.41, p = 0.0001
+
+NEW (authoritative regime mapping):
+  REGIME_1: 4% recovery (1/28), K/(K+H) = 0.188
+  REGIME_2: 42% recovery (5/12), K/(K+H) = 0.683
+  REGIME_3: 0% recovery (0/18), K/(K+H) = 0.062
+  REGIME_4: 0% recovery (0/12), K/(K+H) = 0.050
+
+======================================================================
+VERDICT
+======================================================================
+  REGIME_2 shows SIGNIFICANT recovery concentration (p=0.0004)
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\76eaf155\phases\BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS\results\c894_reverification.json

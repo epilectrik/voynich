@@ -1,0 +1,175 @@
+{
+ "transform": [
+  {
+   "arm": "B",
+   "changed_other_fields": 0,
+   "folios": 227,
+   "folios_failing_order_target": 0
+  },
+  {
+   "arm": "C",
+   "changed_other_fields": 0,
+   "folios": 227,
+   "folios_failing_order_target": 0
+  }
+ ],
+ "targets": [
+  {
+   "rows": [
+    "C963"
+   ],
+   "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py",
+   "commit": "58a13b4c"
+  },
+  {
+   "rows": [
+    "C963"
+   ],
+   "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py",
+   "commit": "2600640b"
+  },
+  {
+   "rows": [
+    "C963"
+   ],
+   "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py",
+   "commit": "2600640b"
+  },
+  {
+   "rows": [
+    "C1393"
+   ],
+   "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+   "commit": "0b87a4ed"
+  },
+  {
+   "rows": [
+    "C1396"
+   ],
+   "script": "phases/PREP_PREFIX_PROFILING/scripts/prep_prefix_profiling.py",
+   "commit": "8d6fff2c"
+  },
+  {
+   "rows": [
+    "C1375"
+   ],
+   "script": "phases/HEBREW_CIPHER_CROSS_VALIDATION/scripts/hebrew_cipher_cross_validation.py",
+   "commit": "e7675910"
+  },
+  {
+   "rows": [
+    "C1031"
+   ],
+   "script": "phases/FL_CROSS_LINE_CONTINUITY/scripts/fl_cross_line.py",
+   "commit": "47b1a719"
+  },
+  {
+   "rows": [
+    "C1206"
+   ],
+   "script": "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py",
+   "commit": "7632de67"
+  },
+  {
+   "rows": [
+    "C1342",
+    "C1343",
+    "C1344",
+    "C1345",
+    "C1346"
+   ],
+   "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+   "commit": "21d488dc"
+  },
+  {
+   "rows": [
+    "C1338",
+    "C1339",
+    "C1340",
+    "C1341"
+   ],
+   "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+   "commit": "21d488dc"
+  },
+  {
+   "rows": [
+    "C1402",
+    "C1403"
+   ],
+   "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+   "commit": "11a2a3e0"
+  },
+  {
+   "rows": [
+    "C1212"
+   ],
+   "script": "phases/CROSS_TOKEN_CHAINING/scripts/chaining_test.py",
+   "commit": "4ee639d5"
+  },
+  {
+   "rows": [
+    "C1120",
+    "C1121"
+   ],
+   "script": "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py",
+   "commit": "fe940d58"
+  },
+  {
+   "rows": [
+    "C1398"
+   ],
+   "script": "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py",
+   "commit": "402c5df9"
+  },
+  {
+   "rows": [
+    "C1200"
+   ],
+   "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+   "commit": "6c7f043b"
+  },
+  {
+   "rows": [
+    "C690",
+    "C691"
+   ],
+   "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+   "commit": "d51d6942"
+  },
+  {
+   "rows": [
+    "C1400"
+   ],
+   "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/state_dependent_ordering.py",
+   "commit": "639a025f"
+  },
+  {
+   "rows": [
+    "C1400"
+   ],
+   "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/thermal_disambiguation.py",
+   "commit": "639a025f"
+  },
+  {
+   "rows": [
+    "C894"
+   ],
+   "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/c894_reverification.py",
+   "commit": "76eaf155"
+  },
+  {
+   "rows": [
+    "C833"
+   ],
+   "script": "phases/A_RECORD_B_ROUTING_TOPOLOGY/scripts/t13_ri_position.py",
+   "commit": "d51d6942"
+  },
+  {
+   "rows": [
+    "C1387"
+   ],
+   "script": "phases/R_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_r10_cycling_correlation.py",
+   "commit": "0b87a4ed"
+  }
+ ]
+}

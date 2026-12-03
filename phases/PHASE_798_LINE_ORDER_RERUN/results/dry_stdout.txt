@@ -1,0 +1,3 @@
+padding check {'changed_other_fields': 0, 'folios': 227, 'folios_where_padded_text_order_differs_from_numeric': 0, 'folios_where_unpadded_text_order_is_wrong': 186}
+['C1031'] fl_cross_line.py 47b1a719 arm A rc 0 [{'cwd': '.', 'rc': 0, 'seconds': 29.1}] 1 outputs
+done

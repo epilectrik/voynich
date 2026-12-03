@@ -1,0 +1,41 @@
+Total paragraphs: 537
+Paragraphs with 5+ lines: 174
+Total body lines analyzed: 1324
+
+--- Raw Spearman correlations ---
+  EN_fraction              : rho=-0.0232  p=3.99e-01
+  FL_fraction              : rho=-0.0501  p=6.83e-02
+  CC_fraction              : rho=-0.0489  p=7.55e-02
+  mean_middle_length       : rho=+0.0318  p=2.48e-01
+  line_length              : rho=-0.2287  p=3.58e-17
+  TTR                      : rho=+0.0634  p=2.10e-02
+  qo_prefix_fraction       : rho=-0.0513  p=6.23e-02
+
+--- Length-controlled partial Spearman ---
+  EN_fraction              : rho=-0.0330  p=2.31e-01
+  FL_fraction              : rho=+0.0035  p=9.00e-01
+  CC_fraction              : rho=-0.0032  p=9.06e-01
+  qo_prefix_fraction       : rho=-0.0758  p=5.76e-03
+
+--- Shuffle p-values (raw) | Bonferroni threshold=0.0014 ---
+  EN_fraction              : p=0.3497
+  FL_fraction              : p=0.0679
+  CC_fraction              : p=0.0759
+  mean_middle_length       : p=0.2248
+  line_length              : p=0.0010 ***
+  TTR                      : p=0.0140
+  qo_prefix_fraction       : p=0.0460
+
+--- Shuffle p-values (length-controlled) | Bonferroni threshold=0.0014 ---
+  EN_fraction              : p=0.1708
+  FL_fraction              : p=0.8971
+  CC_fraction              : p=0.9161
+  qo_prefix_fraction       : p=0.0040
+
+============================================================
+VERDICT: FAIL
+Significant features (1): ['line_length']
+Only 1 feature(s) significant after Bonferroni correction (threshold p<0.0014): body lines are homogeneous.
+============================================================
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\58a13b4c\phases\LINE_CONTROL_BLOCK_GRAMMAR\results\08_paragraph_line_progression.json

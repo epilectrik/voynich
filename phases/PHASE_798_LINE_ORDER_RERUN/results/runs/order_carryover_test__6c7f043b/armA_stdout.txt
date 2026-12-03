@@ -1,0 +1,126 @@
+ORDER CARRYOVER TEST — Phase 425 Extension
+======================================================================
+
+Loading data...
+Loaded 23096 tokens across 2420 lines
+Within-line consecutive pairs: 20676
+======================================================================
+T6a: TERMINAL-TO-INITIAL TRANSITION BIAS
+======================================================================
+
+Total within-line MIDDLE transitions: 20676
+
+  k/e TERMINAL -> INITIAL transitions:
+  From / To    -> k       -> e       Total      % -> e    
+  --------------------------------------------------
+  ends k        394        944        1338       70.6%
+  ends e        366        510        876        58.2%
+
+  STATE CARRYOVER TEST:
+  P(starts-e | ends-k) = 0.706  (hot -> should cool)
+  P(starts-e | ends-e) = 0.582  (cool -> no urgency to cool)
+  Difference: +0.123
+
+  P(starts-k | ends-e) = 0.418  (cool -> should heat)
+  P(starts-k | ends-k) = 0.294  (hot -> no urgency to heat)
+  Difference: +0.123
+
+  Carryover signal (e): +0.123 (SUPPORTS)
+  Carryover signal (k): +0.123 (SUPPORTS)
+
+  Full transition matrix chi-squared: 2432.5 (df~169)
+  Transitions are DEPENDENT
+
+  k/e carryover permutation test: p=0.0000
+  Observed combined carryover: +0.247
+
+======================================================================
+T6b: ke vs ek PRECEDING CONTEXT
+======================================================================
+
+Does the previous MIDDLE's terminal state predict ke vs ek ordering?
+Carryover hypothesis: predecessors ending in k -> next starts with e (=ek)
+                      predecessors ending in e -> next starts with k (=ke)
+
+  Before KE (starts with k) (n=377):
+    Predecessor ends with k: 45 (11.9%)
+    Predecessor ends with e: 80 (21.2%)
+    Predecessor ends other:  252 (66.8%)
+    Predecessor contains k:  91 (24.1%)
+    Predecessor contains e:  244 (64.7%)
+
+  Before EK (starts with e) (n=169):
+    Predecessor ends with k: 32 (18.9%)
+    Predecessor ends with e: 9 (5.3%)
+    Predecessor ends other:  128 (75.7%)
+    Predecessor contains k:  40 (23.7%)
+    Predecessor contains e:  51 (30.2%)
+
+  Before KEE (starts with k) (n=27):
+    Predecessor ends with k: 4 (14.8%)
+    Predecessor ends with e: 3 (11.1%)
+    Predecessor ends other:  20 (74.1%)
+    Predecessor contains k:  6 (22.2%)
+    Predecessor contains e:  14 (51.9%)
+
+  Before EEK (starts with e) (n=51):
+    Predecessor ends with k: 9 (17.6%)
+    Predecessor ends with e: 3 (5.9%)
+    Predecessor ends other:  39 (76.5%)
+    Predecessor contains k:  12 (23.5%)
+    Predecessor contains e:  16 (31.4%)
+
+  --- CARRYOVER PREDICTION ---
+  Before EK (cool-first): 18.9% predecessors end in k
+  Before KE (heat-first): 11.9% predecessors end in k
+  Difference: +0.070 (SUPPORTS carryover)
+
+  Before KE (heat-first): 21.2% predecessors end in e
+  Before EK (cool-first): 5.3% predecessors end in e
+  Difference: +0.159 (SUPPORTS carryover)
+
+======================================================================
+T6c: FULL k/e TRANSITION MATRIX
+======================================================================
+
+  Transition matrix (row=previous, col=next):
+  From / To     K-DOM       BALANCED    E-DOM       NEITHER     Total     Self%   
+  K-DOM           456  16%    162   6%    883  31%   1379  48%  2880      15.8%
+  BALANCED        214  22%     76   8%    307  31%    379  39%  976       7.8%
+  E-DOM          1227  18%    386   6%   2059  30%   3103  46%  6775      30.4%
+  NEITHER         999  10%    313   3%   3122  31%   5611  56%  10045     55.9%
+
+  ALTERNATION TEST:
+  After K-DOM: -> E-DOM=30.7%, -> K-DOM=15.8%
+  After E-DOM: -> K-DOM=18.1%, -> E-DOM=30.4%
+  K-DOM alternation ratio (switch/stay): 1.94
+  E-DOM alternation ratio (switch/stay): 0.60
+  (>1 = prefers switching, <1 = prefers staying, =1 = indifferent)
+
+======================================================================
+T6d: LINE BOUNDARY RESET TEST
+======================================================================
+
+  WITHIN-LINE (n=20676, k/e transitions=2214):
+    P(e after k) = 0.706
+    P(e after e) = 0.582
+    P(k after e) = 0.418
+    P(k after k) = 0.294
+    Combined carryover signal: +0.247
+
+  ACROSS-LINE (n=2338, k/e transitions=127):
+    P(e after k) = 0.736
+    P(e after e) = 0.725
+    P(k after e) = 0.275
+    P(k after k) = 0.264
+    Combined carryover signal: +0.021
+
+  --- COMPARISON ---
+  Within-line carryover:  +0.247
+  Across-line carryover:  +0.021
+  Difference: +0.225
+  Verdict: STRONGER_WITHIN — carryover exists everywhere but stronger within lines
+
+======================================================================
+Results saved to phases\ATOM_EXTENSIBILITY\results\order_carryover_results.json
+======================================================================

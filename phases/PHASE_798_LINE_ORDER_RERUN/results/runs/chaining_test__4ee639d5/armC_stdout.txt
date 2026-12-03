@@ -1,0 +1,372 @@
+CROSS-TOKEN CHAINING -- Phase 430
+======================================================================
+
+Loading data (multi-char MIDDLEs only)...
+Loaded 16153 tokens across 2416 lines
+
+======================================================================
+T1: CROSS-TOKEN TERMINAL -> INITIAL
+======================================================================
+  Pairs: 13737
+  Chi2=1242.9, Cramer's V=0.0709, MI=0.0637 bits
+
+  Contingency (TERMINAL of N -> INITIAL of N+1):
+   T\I       a     c     d     e     f     g     h     i     k     l     m     o     p     q     r     s     t     x     y  Total
+     a      13     4     1    30     0     0     0     4     1     4     0     6     0     0     2     0     4     0     2     71
+     c      26    11    10    66     2     0     0    11    11     6     0    29     7     0     1     0     8     0     2    190
+     d     189    32    46   360     3     0     0    39    69    11     0   160    14     4     4     0    33     1     4    969
+     e     160    35    30   320     0     0     1    24    81    22     0    95    11     6    11     2    28     0     2    828
+     f      10     3     6    13     0     0     0     2     0     1     0    11     2     0     0     0     0     0     0     48
+     h     159    48    63   333     8     0     0    63    86    35     0   193    29     7    17     2    40     0     7   1090
+     i      93    13     7   118     1     0     1     9    18     6     0    96    10     2     4     0     2     0     1    381
+     k     144    32    50   315     1     0     2    44    49    22     0   108     0     5     7     0    17     0     2    798
+     l     281    49   102   571     3     0     1    97    65    24     1   215     5    10     4     2    20     0     0   1450
+     m      14     3     4    15     0     0     0     1     0     0     0     7     0     0     0     0     0     0     1     45
+     n     489    98    58   744     1     0     1    57    60    18     0   294     7     3     2     3    16     0     5   1856
+     o     169    27    27   292     3     1     0    52    70    24     0    90     4     3     7     2    22     0     3    796
+     p      19     4     2    30     0     0     0     6     4     2     0    14     2     0     1     1     1     0     1     87
+     q       0     1     0     0     0     0     0     0     0     0     0     1     0     0     0     0     1     0     0      3
+     r     417    30    40   292     1     0     0    18    25     7     0   182     9     2     5     2     6     0     6   1042
+     s      14     6     7    48     2     0     0     5     6     5     0    21     2     1     0     0     3     0     0    120
+     t      52    14    24   107     0     0     1    18    20    12     0    44     2     1     6     0    12     0     1    314
+     x       5     0     0     3     0     0     0     0     0     0     0     2     0     0     0     0     0     0     0     10
+     y     509   165   248  1410    13     0     7   181   327   109     0   434    36    45    29     3   106     0    17   3639
+
+  Enriched cross-token pairs (>= 1.5x, obs >= 20):
+    h(MONI)->p(STRU): 29/11.1 = 2.61x [SWITCH]
+    r(ITER)->a(ITER): 417/209.6 = 1.99x [SAME]
+    y(CLOS)->q(OTHE): 45/23.6 = 1.91x [SWITCH]
+    i(ITER)->o(STRU): 96/55.5 = 1.73x [SWITCH]
+    h(MONI)->t(FREE): 40/25.3 = 1.58x [SWITCH]
+    e(STAB)->k(ENER): 81/53.8 = 1.51x [SWITCH]
+
+  Depleted cross-token pairs (<= 0.5x, exp >= 20):
+    r(ITER)->t(FREE): 6/24.2 = 0.25x [SWITCH]
+    r(ITER)->l(ENER): 7/23.4 = 0.3x [SWITCH]
+    i(ITER)->d(CLOS): 7/20.1 = 0.35x [SWITCH]
+    n(ITER)->t(FREE): 16/43.1 = 0.37x [SWITCH]
+    r(ITER)->k(ENER): 25/67.7 = 0.37x [SWITCH]
+    r(ITER)->i(ITER): 18/47.9 = 0.38x [SAME]
+    n(ITER)->l(ENER): 18/41.6 = 0.43x [SWITCH]
+    n(ITER)->k(ENER): 60/120.5 = 0.5x [SWITCH]
+
+  Running 1000 within-line shuffle permutations...
+  Observed MI:  0.0637 bits
+  Shuffle mean: 0.0272 bits
+  Shuffle std:  0.0019
+  Z-score:      19.74
+  -> GENUINE sequential structure (beyond co-occurrence)
+
+======================================================================
+T1b: CROSS-TOKEN TERMINAL -> INITIAL (excl daiin/ol)
+======================================================================
+  Pairs: 12418
+  Chi2=1166.0, Cramer's V=0.0722, MI=0.0663 bits
+
+  Contingency (TERMINAL of N -> INITIAL of N+1):
+   T\I       a     c     d     e     f     g     h     i     k     l     m     o     p     q     r     s     t     x     y  Total
+     a      13     4     2    30     0     0     0     3     1     4     0     5     0     0     2     0     4     0     2     70
+     c      29    11    11    72     2     0     0     3    11     6     0    27     7     0     1     0     8     0     2    190
+     d     201    38    51   380     3     0     0    15    70    11     0   129    14     6     4     0    33     1     4    960
+     e     168    36    31   338     0     0     1    11    81    22     0    69    11     6    11     2    32     0     2    821
+     f      10     3     6    13     0     0     0     0     0     1     0    11     2     0     0     0     0     0     0     46
+     h     177    53    69   366     9     0     0    25    91    37     0   144    29     7    17     2    42     0     7   1075
+     i     106    13     7   122     1     0     1     3    19     6     0    77    11     2     4     0     2     0     1    375
+     k     156    32    54   335     1     0     2    20    50    24     0    75     0     5     7     0    18     0     2    781
+     l     170    30    49   320     3     0     1    30    51    17     1    91     4     7     3     1    12     0     0    790
+     m      16     3     4    15     0     0     0     0     0     0     0     5     0     0     0     0     0     0     1     44
+     n     417    70    44   563     0     0     1    20    44    12     0   139     6     2     1     1    11     0     5   1336
+     o     182    27    30   312     3     1     0    18    71    25     0    79     4     3     7     3    24     0     3    792
+     p      20     4     3    30     0     0     0     4     4     2     0    14     2     0     1     1     1     0     1     87
+     q       0     1     0     0     0     0     0     0     0     0     0     1     0     0     0     0     1     0     0      3
+     r     433    33    45   310     1     0     0     9    26     8     0   132     9     2     5     2     7     0     6   1028
+     s      16     7     7    57     2     0     0     2     6     5     0    11     2     1     0     0     3     0     0    119
+     t      58    15    24   115     0     0     1     5    21    13     0    29     2     1     6     0    12     0     1    303
+     x       5     0     0     3     0     0     0     0     0     0     0     2     0     0     0     0     0     0     0     10
+     y     544   179   268  1530    13     0     7    79   334   111     0   282    36    46    31     4   107     0    17   3588
+
+  Enriched cross-token pairs (>= 1.5x, obs >= 20):
+    h(MONI)->p(STRU): 29/12.0 = 2.41x [SWITCH]
+    i(ITER)->o(STRU): 77/39.9 = 1.93x [SWITCH]
+    r(ITER)->a(ITER): 433/225.3 = 1.92x [SAME]
+    l(ENER)->i(ITER): 30/15.7 = 1.91x [SWITCH]
+    y(CLOS)->q(OTHE): 46/25.4 = 1.81x [SWITCH]
+    e(STAB)->t(FREE): 32/21.0 = 1.53x [SWITCH]
+    h(MONI)->t(FREE): 42/27.4 = 1.53x [SWITCH]
+
+  Depleted cross-token pairs (<= 0.5x, exp >= 20):
+    r(ITER)->t(FREE): 7/26.2 = 0.27x [SWITCH]
+    n(ITER)->t(FREE): 11/34.1 = 0.32x [SWITCH]
+    r(ITER)->l(ENER): 8/25.2 = 0.32x [SWITCH]
+    i(ITER)->d(CLOS): 7/21.3 = 0.33x [SWITCH]
+    r(ITER)->k(ENER): 26/72.8 = 0.36x [SWITCH]
+    n(ITER)->l(ENER): 12/32.7 = 0.37x [SWITCH]
+    r(ITER)->i(ITER): 9/20.4 = 0.44x [SAME]
+    n(ITER)->k(ENER): 44/94.7 = 0.46x [SWITCH]
+    d(CLOS)->l(ENER): 11/23.5 = 0.47x [SWITCH]
+
+  Running 1000 within-line shuffle permutations...
+  Observed MI:  0.0663 bits
+  Shuffle mean: 0.0332 bits
+  Shuffle std:  0.0021
+  Z-score:      16.13
+  -> GENUINE sequential structure (beyond co-occurrence)
+
+======================================================================
+T2: CROSS-TOKEN vs WITHIN-MIDDLE COMPARISON
+======================================================================
+  Within-MIDDLE (INITIAL->TERMINAL): V=0.3073, MI=1.0714 bits
+  Cross-token (TERMINAL->INITIAL):   V=0.0709, MI=0.0637 bits
+  Ratio (cross/within):              V=0.231, MI=0.059
+
+  Enriched pair comparison (same atom pair, reversed direction):
+    Within-MIDDLE enriched: 40
+    Cross-token enriched (reversed): 12
+    Overlap (both): 6
+    Pairs enriched in BOTH directions:
+      a<->m: within=4.38x, cross=1.55x
+      a<->r: within=3.03x, cross=1.99x
+      k<->e: within=7.94x, cross=1.51x
+      o<->f: within=2.71x, cross=1.57x
+      p<->h: within=7.24x, cross=2.61x
+      t<->h: within=2.92x, cross=1.58x
+
+======================================================================
+T3: AXIS CONTINUITY vs SWITCHING
+======================================================================
+  Total transitions: 13737
+  Same-axis: 2092 (15.2%)
+  Axis-switch: 11645 (84.8%)
+  Expected same-axis (independence): 13.2%
+  Observed / Expected: 1.15x
+
+  Axis transition matrix (TERMINAL axis -> INITIAL axis):
+                 CLOSURE    ENERGY    FREE_T  ITERATIO  MONITORI     OTHER  STABILIT  STRUCTUR
+     CLOSURE        6.8%     11.2%      3.0%     20.6%      4.4%      1.5%     38.4%     14.0%
+      ENERGY        6.9%      7.1%      1.6%     25.7%      3.7%      1.0%     39.4%     14.6%
+      FREE_T        8.0%     10.2%      3.8%     24.2%      4.8%      0.3%     34.1%     14.6%
+   ITERATION        3.6%      4.1%      0.8%     33.2%      4.4%      0.4%     35.3%     18.0%
+  MONITORING        6.4%     10.8%      3.8%     21.6%      4.6%      1.5%     31.2%     20.2%
+       OTHER        8.0%      5.3%      1.8%     22.6%      5.8%      1.3%     35.0%     20.4%
+   STABILITY        3.9%     12.4%      3.4%     23.6%      4.3%      1.0%     38.6%     12.8%
+  STRUCTURAL        3.7%     11.3%      2.6%     28.8%      3.5%      1.1%     36.5%     12.5%
+
+  Same-axis rate by section:
+    B: 11.8% (430/3643)
+    C: 19.9% (187/939)
+    H: 19.4% (399/2061)
+    S: 15.5% (1037/6710)
+    T: 10.2% (39/384)
+
+======================================================================
+T4: CROSS-LINE BOUNDARY COMPARISON
+======================================================================
+  Within-line:  n=13737, V=0.0709, MI=0.0637 bits
+  Cross-line:   n=2334, V=0.0868, MI=0.0804 bits
+  MI ratio (cross/within): 1.262
+
+  Within-line enriched (top 10):
+    h->p: 2.61x (29)
+    r->a: 1.99x (417)
+    y->q: 1.91x (45)
+    i->o: 1.73x (96)
+    h->t: 1.58x (40)
+    e->k: 1.51x (81)
+    d->t: 1.47x (33)
+    e->t: 1.46x (28)
+    l->i: 1.46x (97)
+    t->d: 1.45x (24)
+
+  Cross-line enriched (top 10):
+    i->a: 3.25x (16)
+    t->o: 1.6x (15)
+    y->y: 1.57x (7)
+    r->a: 1.56x (27)
+    o->o: 1.54x (21)
+    s->o: 1.47x (5)
+    m->i: 1.45x (29)
+    n->l: 1.45x (19)
+    a->i: 1.36x (9)
+    f->e: 1.36x (9)
+
+======================================================================
+T5: FULL 3x3 SLOT MATRIX (all cross-token slot pairings)
+======================================================================
+
+  Pairs with both tokens having MEDIAL: 3809
+  Pairs missing at least one MEDIAL: 9928
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  V=0.070 MI=0.052  V=0.067 MI=0.046  V=0.060 MI=0.039  
+           MEDIAL(N)  V=0.083 MI=0.070  V=0.114 MI=0.092  V=0.085 MI=0.064  
+         TERMINAL(N)  V=0.071 MI=0.064  V=0.074 MI=0.060  V=0.073 MI=0.057  
+
+  Ranked by MI (strongest cross-token slot relationship):
+    1. MEDIAL(N) -> MEDIAL(N+1): V=0.1140, MI=0.0924 bits (n=3809)
+    2. MEDIAL(N) -> INITIAL(N+1): V=0.0828, MI=0.0703 bits (n=7332)
+    3. MEDIAL(N) -> TERMINAL(N+1): V=0.0849, MI=0.0638 bits (n=7332)
+    4. TERMINAL(N) -> INITIAL(N+1): V=0.0709, MI=0.0637 bits (n=13737)
+    5. TERMINAL(N) -> MEDIAL(N+1): V=0.0737, MI=0.0596 bits (n=7080)
+    6. TERMINAL(N) -> TERMINAL(N+1): V=0.0725, MI=0.0566 bits (n=13737)
+    7. INITIAL(N) -> INITIAL(N+1): V=0.0704, MI=0.0521 bits (n=13737)
+    8. INITIAL(N) -> MEDIAL(N+1): V=0.0669, MI=0.0462 bits (n=7080)
+    9. INITIAL(N) -> TERMINAL(N+1): V=0.0596, MI=0.0385 bits (n=13737)
+
+  Top cell enriched pairs (MEDIAL(N) -> MEDIAL(N+1), >= 1.5x, obs >= 15):
+    p->p: 26/6.7 = 3.89x
+    d->s: 25/14.1 = 1.77x
+    c->a: 17/10.5 = 1.62x
+    o->o: 33/20.7 = 1.59x
+    c->c: 77/48.8 = 1.58x
+    a->c: 17/10.8 = 1.57x
+    d->t: 18/11.9 = 1.52x
+
+  Top cell depleted pairs (<= 0.5x, exp >= 15):
+    p->e: 11/27.1 = 0.41x
+
+======================================================================
+T5b: SHUFFLE CONTROL ON ALL 9 SLOT CELLS (500 iterations)
+======================================================================
+  Shuffle 0/500...
+  Shuffle 100/500...
+  Shuffle 200/500...
+  Shuffle 300/500...
+  Shuffle 400/500...
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  z=  13.5          z=   2.6          z=   6.3          
+           MEDIAL(N)  z=  10.4          z=   3.4          z=   6.8          
+         TERMINAL(N)  z=  20.3          z=   5.8          z=  11.6          
+
+  Ranked by z-score (genuine sequential structure):
+    1. TERMINAL(N) -> INITIAL(N+1): z=20.3 (obs=0.0637, shuf=0.0270) ***
+    2. INITIAL(N) -> INITIAL(N+1): z=13.5 (obs=0.0521, shuf=0.0283) ***
+    3. TERMINAL(N) -> TERMINAL(N+1): z=11.6 (obs=0.0566, shuf=0.0336) ***
+    4. MEDIAL(N) -> INITIAL(N+1): z=10.4 (obs=0.0703, shuf=0.0389) ***
+    5. MEDIAL(N) -> TERMINAL(N+1): z=6.8 (obs=0.0638, shuf=0.0424) ***
+    6. INITIAL(N) -> TERMINAL(N+1): z=6.3 (obs=0.0385, shuf=0.0272) ***
+    7. TERMINAL(N) -> MEDIAL(N+1): z=5.8 (obs=0.0596, shuf=0.0422) ***
+    8. MEDIAL(N) -> MEDIAL(N+1): z=3.4 (obs=0.0924, shuf=0.0739) **
+    9. INITIAL(N) -> MEDIAL(N+1): z=2.6 (obs=0.0462, shuf=0.0387) *
+
+======================================================================
+T5c: PREFIX LANE STRATIFIED 3x3 MATRIX
+======================================================================
+
+  Token lane distribution:
+    BARE: 3073
+    ol: 3059
+    ch: 2926
+    OTHER: 2836
+    sh: 1969
+    qo: 1559
+    da: 731
+
+  Same-lane consecutive pairs:
+    BARE->BARE: 735
+    ol->ol: 634
+    ch->ch: 525
+    OTHER->OTHER: 415
+    sh->sh: 256
+    qo->qo: 213
+    da->da: 33
+
+  ============================================================
+  LANE: BARE (735 same-lane consecutive pairs)
+  ============================================================
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  V=0.178 MI=0.142  V=0.263 MI=0.245  V=0.178 MI=0.206  
+           MEDIAL(N)  V=0.239 MI=0.312  V=0.381 MI=0.725  V=0.297 MI=0.592  
+         TERMINAL(N)  V=0.239 MI=0.289  V=0.273 MI=0.511  V=0.222 MI=0.385  
+
+  Top 3 for BARE:
+    1. MEDIAL(N) -> MEDIAL(N+1): V=0.3811, MI=0.7251 (n=124)
+    2. MEDIAL(N) -> TERMINAL(N+1): V=0.2972, MI=0.5917 (n=279)
+    3. TERMINAL(N) -> MEDIAL(N+1): V=0.2726, MI=0.5115 (n=336)
+
+  ============================================================
+  LANE: OTHER (415 same-lane consecutive pairs)
+  ============================================================
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  V=0.178 MI=0.187  V=0.216 MI=0.259  V=0.186 MI=0.219  
+           MEDIAL(N)  V=0.411 MI=0.338  V=0.325 MI=0.488  V=0.421 MI=0.443  
+         TERMINAL(N)  V=0.231 MI=0.239  V=0.276 MI=0.298  V=0.197 MI=0.290  
+
+  Top 3 for OTHER:
+    1. MEDIAL(N) -> MEDIAL(N+1): V=0.3250, MI=0.4878 (n=116)
+    2. MEDIAL(N) -> TERMINAL(N+1): V=0.4212, MI=0.4430 (n=220)
+    3. MEDIAL(N) -> INITIAL(N+1): V=0.4114, MI=0.3384 (n=220)
+
+  ============================================================
+  LANE: ch (525 same-lane consecutive pairs)
+  ============================================================
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  V=0.244 MI=0.104  V=0.252 MI=0.208  V=0.193 MI=0.125  
+           MEDIAL(N)  V=0.216 MI=0.162  V=0.286 MI=0.513  V=0.225 MI=0.279  
+         TERMINAL(N)  V=0.251 MI=0.127  V=0.260 MI=0.407  V=0.168 MI=0.222  
+
+  Top 3 for ch:
+    1. MEDIAL(N) -> MEDIAL(N+1): V=0.2864, MI=0.5131 (n=141)
+    2. TERMINAL(N) -> MEDIAL(N+1): V=0.2600, MI=0.4067 (n=265)
+    3. MEDIAL(N) -> TERMINAL(N+1): V=0.2253, MI=0.2788 (n=271)
+
+  da: skipping (only 33 same-lane pairs, need 200)
+
+  ============================================================
+  LANE: ol (634 same-lane consecutive pairs)
+  ============================================================
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  V=0.235 MI=0.127  V=0.275 MI=0.139  V=0.181 MI=0.126  
+           MEDIAL(N)  V=0.254 MI=0.148  V=0.325 MI=0.282  V=0.276 MI=0.238  
+         TERMINAL(N)  V=0.218 MI=0.140  V=0.224 MI=0.256  V=0.188 MI=0.227  
+
+  Top 3 for ol:
+    1. MEDIAL(N) -> MEDIAL(N+1): V=0.3255, MI=0.2822 (n=197)
+    2. TERMINAL(N) -> MEDIAL(N+1): V=0.2240, MI=0.2564 (n=329)
+    3. MEDIAL(N) -> TERMINAL(N+1): V=0.2761, MI=0.2375 (n=358)
+
+  ============================================================
+  LANE: qo (213 same-lane consecutive pairs)
+  ============================================================
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  V=0.359 MI=0.319  V=0.320 MI=0.379  V=0.232 MI=0.327  
+           MEDIAL(N)  V=0.359 MI=0.423  V=0.418 MI=0.550  V=0.362 MI=0.575  
+         TERMINAL(N)  V=0.302 MI=0.242  V=0.342 MI=0.502  V=0.273 MI=0.482  
+
+  Top 3 for qo:
+    1. MEDIAL(N) -> TERMINAL(N+1): V=0.3618, MI=0.5755 (n=123)
+    2. MEDIAL(N) -> MEDIAL(N+1): V=0.4175, MI=0.5502 (n=81)
+    3. TERMINAL(N) -> MEDIAL(N+1): V=0.3418, MI=0.5023 (n=128)
+
+  ============================================================
+  LANE: sh (256 same-lane consecutive pairs)
+  ============================================================
+
+                            INITIAL(N+1)       MEDIAL(N+1)     TERMINAL(N+1)
+          INITIAL(N)  V=0.250 MI=0.130  V=0.320 MI=0.223  V=0.299 MI=0.222  
+           MEDIAL(N)  V=0.411 MI=0.315  V=0.360 MI=0.413  V=0.291 MI=0.449  
+         TERMINAL(N)  V=0.313 MI=0.213  V=0.339 MI=0.473  V=0.274 MI=0.485  
+
+  Top 3 for sh:
+    1. TERMINAL(N) -> TERMINAL(N+1): V=0.2737, MI=0.4847 (n=256)
+    2. TERMINAL(N) -> MEDIAL(N+1): V=0.3387, MI=0.4729 (n=153)
+    3. MEDIAL(N) -> TERMINAL(N+1): V=0.2912, MI=0.4486 (n=144)
+
+  ============================================================
+  COMPARISON: Unstratified vs Within-Lane (MEDIAL x MEDIAL)
+  ============================================================
+    BARE: V=0.3811, MI=0.7251 (n=124)
+    OTHER: V=0.3250, MI=0.4878 (n=116)
+    ch: V=0.2864, MI=0.5131 (n=141)
+    ol: V=0.3255, MI=0.2822 (n=197)
+    qo: V=0.4175, MI=0.5502 (n=81)
+    sh: V=0.3604, MI=0.4130 (n=85)
+
+======================================================================
+Results saved to phases\CROSS_TOKEN_CHAINING\results\chaining_results.json
+======================================================================

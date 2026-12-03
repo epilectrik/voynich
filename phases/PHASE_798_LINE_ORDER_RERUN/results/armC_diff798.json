@@ -1,0 +1,581 @@
+[
+ {
+  "rows": [
+   "C963"
+  ],
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py",
+  "commit": "58a13b4c",
+  "json_files": [
+   "phases/LINE_CONTROL_BLOCK_GRAMMAR/results/08_paragraph_line_progression.json"
+  ],
+  "stdout_lines_A": 42,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C963"
+  ],
+  "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py",
+  "commit": "2600640b",
+  "json_files": [
+   "phases/PARAGRAPH_STATE_COLLAPSE/results/01_vocabulary_entropy_collapse.json"
+  ],
+  "stdout_lines_A": 37,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C963"
+  ],
+  "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py",
+  "commit": "2600640b",
+  "json_files": [
+   "phases/PARAGRAPH_STATE_COLLAPSE/results/03_suffix_entropy_collapse.json"
+  ],
+  "stdout_lines_A": 42,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1393"
+  ],
+  "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+  "commit": "0b87a4ed",
+  "json_files": [
+   "phases/GLOSS_PREDICTION_TESTS/results/terminal_head_carryover.json"
+  ],
+  "stdout_lines_A": 163,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1387"
+  ],
+  "script": "phases/R_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_r10_cycling_correlation.py",
+  "commit": "0b87a4ed",
+  "json_files": [],
+  "stdout_lines_A": 75,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1396"
+  ],
+  "script": "phases/PREP_PREFIX_PROFILING/scripts/prep_prefix_profiling.py",
+  "commit": "8d6fff2c",
+  "json_files": [
+   "phases/PREP_PREFIX_PROFILING/results/prep_prefix_profiling.json"
+  ],
+  "stdout_lines_A": 301,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1375"
+  ],
+  "script": "phases/HEBREW_CIPHER_CROSS_VALIDATION/scripts/hebrew_cipher_cross_validation.py",
+  "commit": "e7675910",
+  "json_files": [
+   "phases/HEBREW_CIPHER_CROSS_VALIDATION/results/hebrew_cipher_cross_validation.json"
+  ],
+  "stdout_lines_A": 107,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1031"
+  ],
+  "script": "phases/FL_CROSS_LINE_CONTINUITY/scripts/fl_cross_line.py",
+  "commit": "47b1a719",
+  "json_files": [
+   "phases/FL_CROSS_LINE_CONTINUITY/results/fl_cross_line.json"
+  ],
+  "stdout_lines_A": 136,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1206"
+  ],
+  "script": "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py",
+  "commit": "7632de67",
+  "json_files": [
+   "phases/I_ATOM_CHARACTERIZATION/results/i_atom_results.json"
+  ],
+  "stdout_lines_A": 284,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1342",
+   "C1343",
+   "C1344",
+   "C1345",
+   "C1346"
+  ],
+  "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+  "commit": "21d488dc",
+  "json_files": [
+   "phases/SUFFIX_MODE_CONTEXT/results/suffix_mode_context.json"
+  ],
+  "stdout_lines_A": 123,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": [
+   {
+    "file": "phases/SUFFIX_MODE_CONTEXT/results/suffix_mode_context.json",
+    "leaf": "/meta/runtime_s",
+    "A": "14.4",
+    "C": "10.6"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "C1338",
+   "C1339",
+   "C1340",
+   "C1341"
+  ],
+  "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+  "commit": "21d488dc",
+  "json_files": [
+   "phases/SUFFIX_MODE_ASSIGNMENT/results/suffix_mode_assignment.json"
+  ],
+  "stdout_lines_A": 104,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": [
+   {
+    "file": "phases/SUFFIX_MODE_ASSIGNMENT/results/suffix_mode_assignment.json",
+    "leaf": "/meta/runtime_s",
+    "A": "14.9",
+    "C": "17.2"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "C1402",
+   "C1403"
+  ],
+  "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+  "commit": "11a2a3e0",
+  "json_files": [
+   "phases/STATE_C_CONVERGENCE_REVISIT/results/state_c_revisit.json"
+  ],
+  "stdout_lines_A": 134,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1212"
+  ],
+  "script": "phases/CROSS_TOKEN_CHAINING/scripts/chaining_test.py",
+  "commit": "4ee639d5",
+  "json_files": [
+   "phases/CROSS_TOKEN_CHAINING/results/chaining_results.json"
+  ],
+  "stdout_lines_A": 373,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1120",
+   "C1121"
+  ],
+  "script": "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py",
+  "commit": "fe940d58",
+  "json_files": [
+   "phases/LIFECYCLE_DOMAIN_TEST/results/lifecycle_domain_results.json"
+  ],
+  "stdout_lines_A": 74,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1398"
+  ],
+  "script": "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py",
+  "commit": "402c5df9",
+  "json_files": [
+   "phases/PARAGRAPH_PROGRAM_TYPING/results/paragraph_program_typing.json"
+  ],
+  "stdout_lines_A": 310,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1200"
+  ],
+  "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+  "commit": "6c7f043b",
+  "json_files": [
+   "phases/ATOM_EXTENSIBILITY/results/order_carryover_results.json"
+  ],
+  "stdout_lines_A": 127,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C690",
+   "C691"
+  ],
+  "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+  "commit": "d51d6942",
+  "json_files": [
+   "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json"
+  ],
+  "stdout_lines_A": 189,
+  "stdout_diff_lines": [
+   {
+    "i": 14,
+    "A": "    Minimal-PP    : f102r2:0a, PP=0, classes=0, comp=UNKNOWN",
+    "C": "    Minimal-PP    : f102r2:00a, PP=0, classes=0, comp=UNKNOWN"
+   },
+   {
+    "i": 15,
+    "A": "    Low-PP        : f32v:11, PP=3, classes=6, comp=PURE_PP",
+    "C": "    Low-PP        : f32v:011, PP=3, classes=6, comp=PURE_PP"
+   },
+   {
+    "i": 16,
+    "A": "    Median-PP     : f100r:1, PP=6, classes=8, comp=MIXED",
+    "C": "    Median-PP     : f100r:01, PP=6, classes=8, comp=MIXED"
+   },
+   {
+    "i": 17,
+    "A": "    High-PP       : f102v2:7, PP=11, classes=24, comp=PURE_PP",
+    "C": "    High-PP       : f102v2:07, PP=11, classes=24, comp=PURE_PP"
+   },
+   {
+    "i": 18,
+    "A": "    PURE_RI       : f23r:11, PP=1, classes=1, comp=PURE_RI",
+    "C": "    PURE_RI       : f23r:011, PP=1, classes=1, comp=PURE_RI"
+   },
+   {
+    "i": 19,
+    "A": "    PURE_PP       : f100r:10, PP=5, classes=12, comp=PURE_PP",
+    "C": "    PURE_PP       : f100r:010, PP=5, classes=12, comp=PURE_PP"
+   },
+   {
+    "i": 20,
+    "A": "    Max-classes   : f101r1:2, PP=14, classes=38, comp=PURE_PP",
+    "C": "    Max-classes   : f101r1:02, PP=14, classes=38, comp=PURE_PP"
+   },
+   {
+    "i": 21,
+    "A": "    Min-classes   : f102v2:2, PP=2, classes=1, comp=PURE_PP",
+    "C": "    Min-classes   : f102v2:02, PP=2, classes=1, comp=PURE_PP"
+   }
+  ],
+  "json_diff_leaves": [
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/High-PP|Largest/record",
+    "A": "f102v2:7",
+    "C": "f102v2:07"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/High-PP|REGIME_1/record",
+    "A": "f102v2:7",
+    "C": "f102v2:07"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/High-PP|REGIME_2/record",
+    "A": "f102v2:7",
+    "C": "f102v2:07"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/High-PP|REGIME_4/record",
+    "A": "f102v2:7",
+    "C": "f102v2:07"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Low-PP|Largest/record",
+    "A": "f32v:11",
+    "C": "f32v:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Low-PP|REGIME_1/record",
+    "A": "f32v:11",
+    "C": "f32v:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Low-PP|REGIME_2/record",
+    "A": "f32v:11",
+    "C": "f32v:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Low-PP|REGIME_4/record",
+    "A": "f32v:11",
+    "C": "f32v:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Max-classes|Largest/record",
+    "A": "f101r1:2",
+    "C": "f101r1:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Max-classes|REGIME_1/record",
+    "A": "f101r1:2",
+    "C": "f101r1:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Max-classes|REGIME_2/record",
+    "A": "f101r1:2",
+    "C": "f101r1:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Max-classes|REGIME_4/record",
+    "A": "f101r1:2",
+    "C": "f101r1:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Median-PP|Largest/record",
+    "A": "f100r:1",
+    "C": "f100r:01"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Median-PP|REGIME_1/record",
+    "A": "f100r:1",
+    "C": "f100r:01"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Median-PP|REGIME_2/record",
+    "A": "f100r:1",
+    "C": "f100r:01"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Median-PP|REGIME_4/record",
+    "A": "f100r:1",
+    "C": "f100r:01"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Min-classes|Largest/record",
+    "A": "f102v2:2",
+    "C": "f102v2:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Min-classes|REGIME_1/record",
+    "A": "f102v2:2",
+    "C": "f102v2:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Min-classes|REGIME_2/record",
+    "A": "f102v2:2",
+    "C": "f102v2:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Min-classes|REGIME_4/record",
+    "A": "f102v2:2",
+    "C": "f102v2:02"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Minimal-PP|Largest/record",
+    "A": "f102r2:0a",
+    "C": "f102r2:00a"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Minimal-PP|REGIME_1/record",
+    "A": "f102r2:0a",
+    "C": "f102r2:00a"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Minimal-PP|REGIME_2/record",
+    "A": "f102r2:0a",
+    "C": "f102r2:00a"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/Minimal-PP|REGIME_4/record",
+    "A": "f102r2:0a",
+    "C": "f102r2:00a"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_PP|Largest/record",
+    "A": "f100r:10",
+    "C": "f100r:010"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_PP|REGIME_1/record",
+    "A": "f100r:10",
+    "C": "f100r:010"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_PP|REGIME_2/record",
+    "A": "f100r:10",
+    "C": "f100r:010"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_PP|REGIME_4/record",
+    "A": "f100r:10",
+    "C": "f100r:010"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_RI|Largest/record",
+    "A": "f23r:11",
+    "C": "f23r:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_RI|REGIME_1/record",
+    "A": "f23r:11",
+    "C": "f23r:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_RI|REGIME_2/record",
+    "A": "f23r:11",
+    "C": "f23r:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/T9_legality_map/pairings/PURE_RI|REGIME_4/record",
+    "A": "f23r:11",
+    "C": "f23r:011"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/High-PP",
+    "A": "f102v2:7 (PP=11, classes=24, comp=PURE_PP)",
+    "C": "f102v2:07 (PP=11, classes=24, comp=PURE_PP)"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/Low-PP",
+    "A": "f32v:11 (PP=3, classes=6, comp=PURE_PP)",
+    "C": "f32v:011 (PP=3, classes=6, comp=PURE_PP)"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/Max-classes",
+    "A": "f101r1:2 (PP=14, classes=38, comp=PURE_PP)",
+    "C": "f101r1:02 (PP=14, classes=38, comp=PURE_PP)"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/Median-PP",
+    "A": "f100r:1 (PP=6, classes=8, comp=MIXED)",
+    "C": "f100r:01 (PP=6, classes=8, comp=MIXED)"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/Min-classes",
+    "A": "f102v2:2 (PP=2, classes=1, comp=PURE_PP)",
+    "C": "f102v2:02 (PP=2, classes=1, comp=PURE_PP)"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/Minimal-PP",
+    "A": "f102r2:0a (PP=0, classes=0, comp=UNKNOWN)",
+    "C": "f102r2:00a (PP=0, classes=0, comp=UNKNOWN)"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/PURE_PP",
+    "A": "f100r:10 (PP=5, classes=12, comp=PURE_PP)",
+    "C": "f100r:010 (PP=5, classes=12, comp=PURE_PP)"
+   },
+   {
+    "file": "phases/A_RECORD_B_FILTERING/results/instance_trace_analysis.json",
+    "leaf": "/metadata/selected_records/PURE_RI",
+    "A": "f23r:11 (PP=1, classes=1, comp=PURE_RI)",
+    "C": "f23r:011 (PP=1, classes=1, comp=PURE_RI)"
+   }
+  ]
+ },
+ {
+  "rows": [
+   "C833"
+  ],
+  "script": "phases/A_RECORD_B_ROUTING_TOPOLOGY/scripts/t13_ri_position.py",
+  "commit": "d51d6942",
+  "json_files": [
+   "phases/A_RECORD_B_ROUTING_TOPOLOGY/results/t13_ri_position.json"
+  ],
+  "stdout_lines_A": 95,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1400"
+  ],
+  "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/state_dependent_ordering.py",
+  "commit": "639a025f",
+  "json_files": [
+   "phases/PARAGRAPH_PROGRAM_TYPING/results/paragraph_program_typing.json",
+   "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/results/state_dependent_ordering.json"
+  ],
+  "stdout_lines_A": 149,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C1400"
+  ],
+  "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/thermal_disambiguation.py",
+  "commit": "639a025f",
+  "json_files": [
+   "phases/PARAGRAPH_PROGRAM_TYPING/results/paragraph_program_typing.json",
+   "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/results/thermal_disambiguation.json"
+  ],
+  "stdout_lines_A": 132,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ },
+ {
+  "rows": [
+   "C894"
+  ],
+  "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/c894_reverification.py",
+  "commit": "76eaf155",
+  "json_files": [
+   "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/results/c894_reverification.json"
+  ],
+  "stdout_lines_A": 110,
+  "stdout_diff_lines": [],
+  "json_diff_leaves": []
+ }
+]

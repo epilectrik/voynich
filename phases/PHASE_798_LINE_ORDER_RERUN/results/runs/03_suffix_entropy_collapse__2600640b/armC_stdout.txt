@@ -1,0 +1,41 @@
+Total paragraphs: 537
+Paragraphs with 5+ lines: 174
+Total body lines analyzed: 1324
+
+--- Raw Spearman correlations ---
+  suffix_entropy           : rho=-0.0474  p=8.49e-02
+  n_distinct_suffixes      : rho=-0.1072  p=9.27e-05
+
+--- Length-controlled partial Spearman ---
+  suffix_entropy           : rho=-0.0111  p=6.86e-01
+  n_distinct_suffixes      : rho=-0.0004  p=9.87e-01
+
+--- Shuffle p-values (raw) | Bonferroni threshold=0.0050 ---
+  suffix_entropy           : p=0.0759
+  n_distinct_suffixes      : p=0.0010 ***
+
+--- Shuffle p-values (length-controlled) | Bonferroni threshold=0.0050 ---
+  suffix_entropy           : p=0.6853
+  n_distinct_suffixes      : p=0.9900
+
+--- Quintile means ---
+  suffix_entropy:
+    Q0: 1.6743
+    Q1: 1.7126
+    Q2: 1.6611
+    Q3: 1.6943
+    Q4: 1.614
+  n_distinct_suffixes:
+    Q0: 4.4814
+    Q1: 4.488
+    Q2: 4.3462
+    Q3: 4.464
+    Q4: 4.0779
+
+============================================================
+VERDICT: FAIL
+Significant metrics (0): []
+Neither metric shows significant negative length-controlled rho (shuffle p < 0.005): no suffix entropy collapse.
+============================================================
+
+Results saved to C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\2600640b\phases\PARAGRAPH_STATE_COLLAPSE\results\03_suffix_entropy_collapse.json

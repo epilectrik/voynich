@@ -1,0 +1,309 @@
+======================================================================
+Phase 510: PARAGRAPH_PROGRAM_TYPING
+======================================================================
+Total Currier B tokens: 23096
+Total paragraphs found: 585
+Paragraphs with 3+ body lines: 264
+  (excluded 321 short paragraphs)
+
+Extracting features...
+Feature dimensions: 23
+Feature matrix shape: (264, 23)
+Paragraphs in analysis: 264
+Section distribution: {'S': 119, 'H': 44, 'B': 81, 'T': 5, 'C': 15}
+
+======================================================================
+T1: UNSUPERVISED CLUSTERING
+======================================================================
+  k=2: silhouette=0.1069, inertia=5361.5, sizes={np.int32(0): 141, np.int32(1): 123}
+  k=3: silhouette=0.1116, inertia=4830.3, sizes={np.int32(0): 85, np.int32(1): 89, np.int32(2): 90}
+  k=4: silhouette=0.1135, inertia=4513.9, sizes={np.int32(0): 34, np.int32(1): 68, np.int32(2): 86, np.int32(3): 76}
+  k=5: silhouette=0.1112, inertia=4249.0, sizes={np.int32(0): 69, np.int32(1): 55, np.int32(2): 57, np.int32(3): 53, np.int32(4): 30}
+  k=6: silhouette=0.1018, inertia=4065.3, sizes={np.int32(0): 29, np.int32(1): 49, np.int32(2): 42, np.int32(3): 38, np.int32(4): 51, np.int32(5): 55}
+  k=7: silhouette=0.0972, inertia=3917.5, sizes={np.int32(0): 26, np.int32(1): 49, np.int32(2): 37, np.int32(3): 44, np.int32(4): 37, np.int32(5): 44, np.int32(6): 27}
+  k=8: silhouette=0.0899, inertia=3820.6, sizes={np.int32(0): 28, np.int32(1): 39, np.int32(2): 37, np.int32(3): 31, np.int32(4): 36, np.int32(5): 24, np.int32(6): 32, np.int32(7): 37}
+
+Best k=4 with silhouette=0.1135
+
+Cluster sizes: {np.int32(0): 87, np.int32(1): 68, np.int32(2): 75, np.int32(3): 34}
+
+Cluster centroids (original feature space):
+
+  Cluster 0 (n=87):
+    THERMAL                  : 0.4237
+    CONTAINMENT              : 0.1697
+    FLOW                     : 0.1053
+    MONITORING               : 0.0562
+    OPERATION                : 0.0776
+    STAGING                  : 0.1182
+    MARKING                  : 0.0037
+    TRANSITION               : 0.0455
+    headless_frac            : 0.1949
+    mode_a_frac              : 0.4939
+    prep_prefix_frac         : 0.0421
+    k_kernel                 : 0.2522
+    e_kernel                 : 0.4142
+    h_kernel                 : 0.0580
+    body_line_count          : 7.0460
+    mean_middle_len          : 2.0843
+    headless_d_frac          : 0.1649
+    headless_i_frac          : 0.2895
+    headless_c_frac          : 0.2109
+    qo_frac                  : 0.2465
+    chsh_frac                : 0.2719
+    bare_frac                : 0.1156
+    dy_frac                  : 0.0175
+
+  Cluster 1 (n=68):
+    THERMAL                  : 0.2658
+    CONTAINMENT              : 0.2299
+    FLOW                     : 0.0873
+    MONITORING               : 0.0709
+    OPERATION                : 0.0993
+    STAGING                  : 0.2129
+    MARKING                  : 0.0110
+    TRANSITION               : 0.0229
+    headless_frac            : 0.2773
+    mode_a_frac              : 0.4302
+    prep_prefix_frac         : 0.0551
+    k_kernel                 : 0.1829
+    e_kernel                 : 0.2767
+    h_kernel                 : 0.0611
+    body_line_count          : 6.7206
+    mean_middle_len          : 2.1220
+    headless_d_frac          : 0.4258
+    headless_i_frac          : 0.2172
+    headless_c_frac          : 0.1783
+    qo_frac                  : 0.1393
+    chsh_frac                : 0.2443
+    bare_frac                : 0.1693
+    dy_frac                  : 0.0722
+
+  Cluster 2 (n=75):
+    THERMAL                  : 0.3384
+    CONTAINMENT              : 0.0927
+    FLOW                     : 0.0745
+    MONITORING               : 0.0461
+    OPERATION                : 0.1592
+    STAGING                  : 0.2490
+    MARKING                  : 0.0080
+    TRANSITION               : 0.0321
+    headless_frac            : 0.1628
+    mode_a_frac              : 0.4696
+    prep_prefix_frac         : 0.0402
+    k_kernel                 : 0.1484
+    e_kernel                 : 0.3285
+    h_kernel                 : 0.0532
+    body_line_count          : 4.8000
+    mean_middle_len          : 2.3005
+    headless_d_frac          : 0.1384
+    headless_i_frac          : 0.4517
+    headless_c_frac          : 0.1078
+    qo_frac                  : 0.1351
+    chsh_frac                : 0.2067
+    bare_frac                : 0.2269
+    dy_frac                  : 0.0101
+
+  Cluster 3 (n=34):
+    THERMAL                  : 0.3506
+    CONTAINMENT              : 0.1295
+    FLOW                     : 0.0581
+    MONITORING               : 0.1380
+    OPERATION                : 0.0930
+    STAGING                  : 0.1894
+    MARKING                  : 0.0097
+    TRANSITION               : 0.0317
+    headless_frac            : 0.1932
+    mode_a_frac              : 0.5556
+    prep_prefix_frac         : 0.0596
+    k_kernel                 : 0.1914
+    e_kernel                 : 0.3800
+    h_kernel                 : 0.1471
+    body_line_count          : 3.9412
+    mean_middle_len          : 2.4354
+    headless_d_frac          : 0.1343
+    headless_i_frac          : 0.2092
+    headless_c_frac          : 0.2764
+    qo_frac                  : 0.1781
+    chsh_frac                : 0.3027
+    bare_frac                : 0.1529
+    dy_frac                  : 0.0180
+
+======================================================================
+T2: CLUSTER INTERPRETATION
+======================================================================
+
+  Cluster 0 (n=87):
+    Top 3 discriminating features:
+      qo_frac                  : z=+0.805 (HIGH)
+      STAGING                  : z=-0.792 (LOW)
+      THERMAL                  : z=+0.691 (HIGH)
+    Enriched (z>0.5):
+      qo_frac                  : z=+0.805
+      THERMAL                  : z=+0.691
+      k_kernel                 : z=+0.679
+      e_kernel                 : z=+0.518
+    Depleted (z<-0.5):
+      STAGING                  : z=-0.792
+      bare_frac                : z=-0.684
+      mean_middle_len          : z=-0.548
+      OPERATION                : z=-0.530
+
+  Cluster 1 (n=68):
+    Top 3 discriminating features:
+      dy_frac                  : z=+1.228 (HIGH)
+      headless_d_frac          : z=+1.010 (HIGH)
+      CONTAINMENT              : z=+0.896 (HIGH)
+    Enriched (z>0.5):
+      dy_frac                  : z=+1.228
+      headless_d_frac          : z=+1.010
+      CONTAINMENT              : z=+0.896
+      headless_frac            : z=+0.762
+    Depleted (z<-0.5):
+      THERMAL                  : z=-0.777
+      e_kernel                 : z=-0.592
+      mode_a_frac              : z=-0.559
+
+  Cluster 2 (n=75):
+    Top 3 discriminating features:
+      OPERATION                : z=+0.876 (HIGH)
+      bare_frac                : z=+0.831 (HIGH)
+      CONTAINMENT              : z=-0.818 (LOW)
+    Enriched (z>0.5):
+      OPERATION                : z=+0.876
+      bare_frac                : z=+0.831
+      STAGING                  : z=+0.673
+      headless_i_frac          : z=+0.647
+    Depleted (z<-0.5):
+      CONTAINMENT              : z=-0.818
+      k_kernel                 : z=-0.598
+      dy_frac                  : z=-0.560
+      chsh_frac                : z=-0.536
+      qo_frac                  : z=-0.512
+
+  Cluster 3 (n=34):
+    Top 3 discriminating features:
+      h_kernel                 : z=+1.720 (HIGH)
+      MONITORING               : z=+1.612 (HIGH)
+      mean_middle_len          : z=+1.106 (HIGH)
+    Enriched (z>0.5):
+      h_kernel                 : z=+1.720
+      MONITORING               : z=+1.612
+      mean_middle_len          : z=+1.106
+      mode_a_frac              : z=+0.891
+      chsh_frac                : z=+0.645
+    Depleted (z<-0.5):
+      FLOW                     : z=-0.538
+
+======================================================================
+T3: SECTION CORRESPONDENCE
+======================================================================
+
+  Contingency table (Section x Cluster):
+  Section               C0  C1  C2  C3  Total
+  BIO                    55   18    7    1    81
+  COSMO                   0    6    6    3    15
+  HERBAL                  3   29    7    5    44
+  PHARMA                  0    3    1    1     5
+  STARS_RECIPE           29   12   54   24   119
+
+  Chi-squared = 131.89, p = 2.58e-22, dof = 12
+  Cramer's V = 0.4081
+  => STRONG section-cluster correspondence
+
+======================================================================
+T4: REGIME CORRESPONDENCE
+======================================================================
+
+  Contingency table (REGIME x Cluster):
+  REGIME                C0  C1  C2  C3  Total
+  REGIME_1               80   27   27    5   139
+  REGIME_2                0   16    7    2    25
+  REGIME_3                6   17   34   23    80
+  REGIME_4                1    8    7    4    20
+
+  Chi-squared = 108.84, p = 2.53e-19, dof = 9
+  Cramer's V = 0.3707
+  => STRONG REGIME-cluster correspondence
+
+======================================================================
+T5: FOLIO DISTRIBUTION
+======================================================================
+  Total folios with analyzed paragraphs: 80
+  Mean clusters per folio: 1.68
+  Folios with 2+ cluster types: 40/80 (50.0%)
+  Mono-type folios: 40/80 (50.0%)
+  Distribution of clusters per folio:
+    1 cluster type(s): 40 folios
+    2 cluster type(s): 26 folios
+    3 cluster type(s): 14 folios
+
+  Multi-type folio examples:
+    f103r: clusters [0, 1], 5 paragraphs
+
+======================================================================
+T6: FEATURE IMPORTANCE
+======================================================================
+
+  Feature importance (between-cluster / total variance):
+    dy_frac                  : 0.5317  ##########################
+    h_kernel                 : 0.4416  ######################
+    MONITORING               : 0.4277  #####################
+    CONTAINMENT              : 0.4200  #####################
+    headless_d_frac          : 0.3573  #################
+    mean_middle_len          : 0.3547  #################
+    bare_frac                : 0.3546  #################
+    STAGING                  : 0.3542  #################
+    qo_frac                  : 0.3429  #################
+    OPERATION                : 0.3255  ################
+    THERMAL                  : 0.3156  ###############
+    k_kernel                 : 0.2618  #############
+    headless_frac            : 0.2220  ###########
+    mode_a_frac              : 0.1962  #########
+    e_kernel                 : 0.1947  #########
+    headless_i_frac          : 0.1859  #########
+    chsh_frac                : 0.1602  ########
+    headless_c_frac          : 0.1082  #####
+    FLOW                     : 0.0983  ####
+    body_line_count          : 0.0883  ####
+    TRANSITION               : 0.0747  ###
+    prep_prefix_frac         : 0.0470  ##
+    MARKING                  : 0.0423  ##
+
+======================================================================
+T7: STABILITY CHECK (100 runs)
+======================================================================
+  Mean ARI: 0.7645 +/- 0.1787
+  Range: [0.4393, 1.0000]
+  => MODERATELY STABLE clustering
+
+======================================================================
+T8: PARAGRAPH LENGTH ASSOCIATION
+======================================================================
+  Cluster 0: mean=7.05, median=5.0, std=4.93, range=[3, 28]
+  Cluster 1: mean=6.72, median=6.0, std=4.20, range=[3, 25]
+  Cluster 2: mean=4.80, median=4.0, std=2.71, range=[3, 21]
+  Cluster 3: mean=3.94, median=3.0, std=1.43, range=[3, 8]
+
+  ANOVA F = 8.40, p = 2.39e-05
+  Eta-squared = 0.0883
+  => STRONG length differentiation across clusters
+
+======================================================================
+SUMMARY
+======================================================================
+  Paragraphs analyzed: 264 (with 3+ body lines)
+  Feature dimensions: 23
+  Best k: 4 (silhouette=0.1135)
+  Stability: ARI=0.7645
+  Section correspondence: chi2=131.89, V=0.4081, p=2.58e-22
+  REGIME correspondence: chi2=108.84, V=0.3707, p=2.53e-19
+  Multi-type folios: 40/80 (50.0%)
+  Length association: F=8.40, eta2=0.0883, p=2.39e-05
+
+  INTERPRETATION: Weak clustering (sil=0.113 < 0.25).
+  Paragraph programs form a CONTINUOUS variation space,
+  not discrete types. 4 clusters represent gradient
+  zones along a continuum, not distinct program types.
+
+Results saved to C:\Users\EPILEC~1\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\402c5df9\phases\PARAGRAPH_PROGRAM_TYPING\scripts\..\results\paragraph_program_typing.json

@@ -1,0 +1,300 @@
+======================================================================
+Phase 508: PREP_PREFIX_PROFILING
+======================================================================
+
+Collecting Currier B tokens...
+  Total B tokens: 23096
+  Lines: 2420
+
+Extracting prep prefix tokens...
+
+Token counts:
+  pch: 245
+  tch: 172
+  dch: 104
+  lch: 315
+  te: 289
+  ch: 3492
+
+Building sequential context...
+
+======================================================================
+T1: POSITIONAL DIFFERENTIATION
+======================================================================
+  pch  : mean=0.2994 std=0.3382 n=  245  initial= 48.2%  final=  2.4%
+  tch  : mean=0.2828 std=0.3348 n=  172  initial= 52.9%  final=  2.3%
+  dch  : mean=0.1676 std=0.2868 n=  104  initial= 71.2%  final=  2.9%
+  lch  : mean=0.5296 std=0.3293 n=  315  initial=  6.7%  final= 16.8%
+  te   : mean=0.4409 std=0.3396 n=  289  initial= 19.7%  final=  5.9%
+  ch   : mean=0.5153 std=0.2953 n= 3492  initial=  4.8%  final=  8.9%
+
+  Pairwise KS tests (prep vs prep):
+    pch  vs tch : D=0.0474  p=1.000000 ns
+    pch  vs dch : D=0.2179  p=0.001566 **
+    pch  vs lch : D=0.4068  p=0.000000 ***
+    pch  vs te  : D=0.2797  p=0.000000 ***
+    tch  vs dch : D=0.1905  p=0.015462 *
+    tch  vs lch : D=0.4434  p=0.000000 ***
+    tch  vs te  : D=0.3042  p=0.000000 ***
+    dch  vs lch : D=0.6096  p=0.000000 ***
+    dch  vs te  : D=0.4820  p=0.000000 ***
+    lch  vs te  : D=0.1438  p=0.003441 **
+
+  Prep vs bare ch:
+    pch  vs ch: D=0.4262  p=0.000000 ***
+    tch  vs ch: D=0.4566  p=0.000000 ***
+    dch  vs ch: D=0.6277  p=0.000000 ***
+    lch  vs ch: D=0.0854  p=0.027701 *
+    te   vs ch: D=0.1568  p=0.000003 ***
+
+  T1 Verdict: DIFFERENTIATED (9/10 prep pairs sig, 5/5 vs bare ch)
+
+======================================================================
+T2: SEQUENTIAL CONTEXT
+======================================================================
+
+  Top 3 predecessor classes:
+    pch  : C8:11(14%)  C29:11(14%)  C31:7(9%)
+    tch  : C34:12(19%)  C8:7(11%)  C31:6(9%)
+    dch  : C6:3(16%)  C31:2(11%)  C9:2(11%)
+    lch  : C33:29(13%)  C13:22(10%)  C34:22(10%)
+    te   : C8:18(10%)  C34:17(10%)  C13:14(8%)
+    ch   : C33:345(14%)  C13:190(8%)  C32:159(6%)
+
+  Top 3 successor classes:
+    pch  : C33:17(13%)  C8:10(7%)  C30:8(6%)
+    tch  : C33:14(12%)  C31:9(8%)  C32:9(8%)
+    dch  : C33:10(14%)  C8:8(11%)  C28:8(11%)
+    lch  : C33:24(13%)  C29:15(8%)  C8:13(7%)
+    te   : C33:22(12%)  C13:20(11%)  C34:12(6%)
+    ch   : C33:287(13%)  C13:156(7%)  C32:138(6%)
+
+  Predecessor chi2 (prep PREFIXes): chi2=212.3 dof=164 p=0.006581 V=0.308
+  Successor chi2 (prep PREFIXes):   chi2=203.1 dof=184 p=0.158760 V=0.271
+
+  Predecessor chi2 (all incl ch):   chi2=462.6 dof=235 p=0.000000 V=0.175
+  Successor chi2 (all incl ch):     chi2=288.0 dof=235 p=0.010399 V=0.140
+
+  T2 Verdict: DIFFERENTIATED
+
+======================================================================
+T3: SUFFIX PATTERN DIVERGENCE
+======================================================================
+
+  Top 5 suffixes per prefix:
+    pch  : BARE:51%  ar:11%  dy:7%  aiin:4%  al:4%
+    tch  : BARE:73%  dy:5%  aiin:4%  or:3%  s:3%
+    dch  : BARE:65%  s:7%  dy:6%  edy:4%  ar:3%
+    lch  : BARE:81%  edy:4%  hy:2%  am:2%  dy:2%
+    te   : BARE:71%  dy:8%  ar:4%  ain:3%  edy:2%
+    ch   : BARE:47%  hy:10%  dy:5%  y:5%  ar:5%
+
+  Suffix chi2 (prep PREFIXes): chi2=183.4 dof=92 p=0.000000 V=0.202
+  Suffix chi2 (all incl ch):   chi2=420.0 dof=150 p=0.000000 V=0.135
+
+  Bare (no suffix) rate:
+    pch  : 50.6% (124/245)
+    tch  : 73.3% (126/172)
+    dch  : 65.4% (68/104)
+    lch  : 81.3% (256/315)
+    te   : 71.3% (206/289)
+    ch   : 47.0% (1641/3492)
+
+  T3 Verdict: DIFFERENTIATED
+
+======================================================================
+T4: REGIME DISTRIBUTION
+======================================================================
+
+  REGIME distribution (%):
+           REGIME_1    REGIME_2    REGIME_3    REGIME_4
+  pch         35.5%        7.3%       40.0%       17.1%
+  tch         29.1%       14.0%       43.6%       13.4%
+  dch         41.3%        6.7%       39.4%       12.5%
+  lch         70.5%        2.9%       23.8%        2.9%
+  te          47.8%        8.0%       24.6%       19.7%
+  ch          48.1%        7.4%       35.1%        9.4%
+
+  REGIME chi2 (prep PREFIXes): chi2=138.7 dof=12 p=0.000000 V=0.203
+  REGIME chi2 (all incl ch):   chi2=158.4 dof=15 p=0.000000 V=0.107
+
+  T4 Verdict: DIFFERENTIATED
+
+======================================================================
+T5: SPECIFIC MIDDLE VOCABULARY
+======================================================================
+
+  Top 10 MIDDLEs per prefix:
+    pch  : edy:52 ed:26 d:19 dy:18 ey:16
+           eo:13 e:12 or:9 eol:7 ol:6
+    tch  : edy:43 dy:26 ey:15 ed:11 eo:9
+           y:8 o:6 d:6 or:5 eod:5
+    dch  : edy:26 ey:7 dy:7 eol:7 eey:6
+           ed:6 eo:6 d:4 e:4 ol:4
+    lch  : edy:118 ey:45 e:20 dy:18 eey:14
+           ed:13 y:8 eol:8 d:7 o:6
+    te   : dy:75 edy:45 ey:38 o:15 d:15
+           eo:14 y:12 ol:12 ed:11 e:9
+    ch   : edy:508 ey:259 e:196 eey:147 ed:145
+           dy:135 eo:128 ck:122 ol:109 eol:102
+
+  Pairwise Jaccard (MIDDLE type sets) among prep PREFIXes:
+    pch  vs tch : J=0.2714  |pch|=53 |tch|=36 |inter|=19
+    pch  vs dch : J=0.2769  |pch|=53 |dch|=30 |inter|=18
+    pch  vs lch : J=0.2703  |pch|=53 |lch|=41 |inter|=20
+    pch  vs te  : J=0.2778  |pch|=53 |te|=39 |inter|=20
+    tch  vs dch : J=0.3200  |tch|=36 |dch|=30 |inter|=16
+    tch  vs lch : J=0.3509  |tch|=36 |lch|=41 |inter|=20
+    tch  vs te  : J=0.3158  |tch|=36 |te|=39 |inter|=18
+    dch  vs lch : J=0.2909  |dch|=30 |lch|=41 |inter|=16
+    dch  vs te  : J=0.3529  |dch|=30 |te|=39 |inter|=18
+    lch  vs te  : J=0.3333  |lch|=41 |te|=39 |inter|=20
+
+  Prep vs bare ch Jaccard:
+    pch  vs ch: J=0.1042  |pch|=53 |ch|=318 |inter|=35
+    tch  vs ch: J=0.0793  |tch|=36 |ch|=318 |inter|=26
+    dch  vs ch: J=0.0807  |dch|=30 |ch|=318 |inter|=26
+    lch  vs ch: J=0.1115  |lch|=41 |ch|=318 |inter|=36
+    te   vs ch: J=0.0753  |te|=39 |ch|=318 |inter|=25
+
+  Unique MIDDLEs (exclusive to one prep PREFIX):
+    pch  : 28 unique MIDDLEs  (examples: allar, aral, cfh, dair, daro)
+    tch  : 13 unique MIDDLEs  (examples: cs, dar, dolt, edai, ede)
+    dch  : 8 unique MIDDLEs  (examples: ckh, da, dal, eeokeo, efo)
+    lch  : 17 unique MIDDLEs  (examples: ain, ck, cph, ea, eal)
+    te   : 15 unique MIDDLEs  (examples: dcheo, do, dsh, dyk, echypc)
+
+  Mean prep-prep Jaccard: 0.3060
+  T5 Verdict: PARTIAL
+
+======================================================================
+T6: PARAGRAPH POSITION PROFILE
+======================================================================
+  pch  : mean=0.1339 std=0.2760 n=  245  par_initial=41.2%
+  tch  : mean=0.3660 std=0.3665 n=  172  par_initial=22.7%
+  dch  : mean=0.5492 std=0.3313 n=  104  par_initial=3.8%
+  lch  : mean=0.5379 std=0.3301 n=  315  par_initial=0.0%
+  te   : mean=0.4268 std=0.3278 n=  289  par_initial=4.2%
+  ch   : mean=0.5349 std=0.3358 n= 3492  par_initial=0.1%
+
+  Pairwise KS tests (paragraph position):
+    pch  vs tch : D=0.3959  p=0.000000 ***
+    pch  vs dch : D=0.6642  p=0.000000 ***
+    pch  vs lch : D=0.6585  p=0.000000 ***
+    pch  vs te  : D=0.5506  p=0.000000 ***
+    tch  vs dch : D=0.2780  p=0.000064 ***
+    tch  vs lch : D=0.2790  p=0.000000 ***
+    tch  vs te  : D=0.1692  p=0.003567 **
+    dch  vs lch : D=0.0612  p=1.000000 ns
+    dch  vs te  : D=0.1478  p=0.063841 ns
+    lch  vs te  : D=0.1518  p=0.001657 **
+
+  Prep vs bare ch (paragraph position):
+    pch  vs ch: D=0.6370  p=0.000000 ***
+    tch  vs ch: D=0.2573  p=0.000000 ***
+    dch  vs ch: D=0.0325  p=1.000000 ns
+    lch  vs ch: D=0.0389  p=0.821939 ns
+    te   vs ch: D=0.1321  p=0.000156 ***
+
+  T6 Verdict: DIFFERENTIATED (8/10 prep pairs sig)
+
+======================================================================
+T7: SECTION DISTRIBUTION
+======================================================================
+
+  Section distribution (%):
+              B       C       H       S       T
+  pch     17.1%    7.8%   18.8%   51.4%    4.9%
+  tch     18.0%   14.0%   26.2%   40.7%    1.2%
+  dch     30.8%    7.7%   17.3%   41.3%    2.9%
+  lch     40.0%    1.6%    3.5%   53.3%    1.6%
+  te      24.2%   11.4%   20.1%   42.9%    1.4%
+  ch      24.0%    4.5%   16.8%   52.2%    2.5%
+
+  Section chi2 (prep PREFIXes): chi2=127.3 dof=16 p=0.000000 V=0.168
+  Section chi2 (all incl ch):   chi2=167.3 dof=20 p=0.000000 V=0.095
+
+  T7 Verdict: DIFFERENTIATED
+
+======================================================================
+T8: BARE CH COMPARISON
+======================================================================
+
+  Divergence from bare ch across all dimensions:
+
+  pch vs ch:
+    Position KS:    D=0.4262  p=0.000000
+    Suffix chi2:    V=0.143  p=0.000007
+    REGIME chi2:    V=0.079  p=0.000060
+    Section chi2:   V=0.064  p=0.004590
+    Para pos KS:    D=0.6370  p=0.000000
+    MIDDLE Jaccard: 0.1042
+    Pred chi2:      V=0.207  p=0.000001
+    Succ chi2:      V=0.183  p=0.001920
+    Significant dimensions: 7/7  (position_KS, suffix_chi2, regime_chi2, section_chi2, para_pos_KS, pred_chi2, succ_chi2)
+
+  tch vs ch:
+    Position KS:    D=0.4566  p=0.000000
+    Suffix chi2:    V=0.130  p=0.000387
+    REGIME chi2:    V=0.087  p=0.000009
+    Section chi2:   V=0.113  p=0.000000
+    Para pos KS:    D=0.2573  p=0.000000
+    MIDDLE Jaccard: 0.0793
+    Pred chi2:      V=0.197  p=0.000021
+    Succ chi2:      V=0.170  p=0.021249
+    Significant dimensions: 7/7  (position_KS, suffix_chi2, regime_chi2, section_chi2, para_pos_KS, pred_chi2, succ_chi2)
+
+  dch vs ch:
+    Position KS:    D=0.6277  p=0.000000
+    Suffix chi2:    V=0.097  p=0.243442
+    REGIME chi2:    V=0.027  p=0.465569
+    Section chi2:   V=0.043  p=0.159747
+    Para pos KS:    D=0.0325  p=1.000000
+    MIDDLE Jaccard: 0.0807
+    Pred chi2:      V=0.185  p=0.000507
+    Succ chi2:      V=0.156  p=0.158577
+    Significant dimensions: 2/7  (position_KS, pred_chi2)
+
+  lch vs ch:
+    Position KS:    D=0.0854  p=0.027701
+    Suffix chi2:    V=0.205  p=0.000000
+    REGIME chi2:    V=0.128  p=0.000000
+    Section chi2:   V=0.134  p=0.000000
+    Para pos KS:    D=0.0389  p=0.821939
+    MIDDLE Jaccard: 0.1115
+    Pred chi2:      V=0.219  p=0.000000
+    Succ chi2:      V=0.146  p=0.276296
+    Significant dimensions: 5/7  (position_KS, suffix_chi2, regime_chi2, section_chi2, pred_chi2)
+
+  te vs ch:
+    Position KS:    D=0.1568  p=0.000003
+    Suffix chi2:    V=0.169  p=0.000000
+    REGIME chi2:    V=0.099  p=0.000000
+    Section chi2:   V=0.094  p=0.000002
+    Para pos KS:    D=0.1321  p=0.000156
+    MIDDLE Jaccard: 0.0753
+    Pred chi2:      V=0.193  p=0.000018
+    Succ chi2:      V=0.145  p=0.306539
+    Significant dimensions: 6/7  (position_KS, suffix_chi2, regime_chi2, section_chi2, para_pos_KS, pred_chi2)
+
+  T8 Verdict: DIFFERENTIATED (27/35 total significant)
+
+======================================================================
+OVERALL SYNTHESIS
+======================================================================
+
+  Results: 7 DIFFERENTIATED, 1 PARTIAL, 0 NOT_DIFFERENTIATED
+    +++ T1_position: DIFFERENTIATED
+    +++ T2_context: DIFFERENTIATED
+    +++ T3_suffix: DIFFERENTIATED
+    +++ T4_regime: DIFFERENTIATED
+    ++- T5_vocabulary: PARTIAL
+    +++ T6_paragraph: DIFFERENTIATED
+    +++ T7_section: DIFFERENTIATED
+    +++ T8_bare_ch: DIFFERENTIATED
+
+  OVERALL VERDICT: PREP_PREFIXES_DIFFERENTIATED
+  Prep PREFIXes show genuine multi-dimensional differentiation despite C1221's finding of identical MIDDLE category content. The modifier characters (p, t, d, l) alter non-content dimensions: position, suffix, REGIME, section, or sequential context.
+
+Results saved to: C:\Users\epilectrik\AppData\Local\Temp\claude\157221c08219ed8f\07456414-9a20-4b3e-a016-e12d400193fc\scratchpad\wt798\8d6fff2c\phases\PREP_PREFIX_PROFILING\results\prep_prefix_profiling.json
+DONE.
