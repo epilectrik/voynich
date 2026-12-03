@@ -1,0 +1,38 @@
+{
+ "tokens": 23096,
+ "folios": 82,
+ "paragraphs_all": 537,
+ "P_paragraphs": 187,
+ "P_body_lines": 1315,
+ "P_by_section": {
+  "H": 49,
+  "B": 71,
+  "T": 2,
+  "C": 15,
+  "S": 50
+ },
+ "F_folios": 71,
+ "F_paragraphs": 385,
+ "F_by_section_paragraphs": {
+  "H": 54,
+  "B": 80,
+  "T": 8,
+  "C": 15,
+  "S": 228
+ },
+ "R_folios": 70,
+ "R_paragraphs": 262,
+ "R_by_section_paragraphs": {
+  "H": 47,
+  "B": 77,
+  "T": 4,
+  "C": 15,
+  "S": 119
+ },
+ "corr_nbody_folio_position_within_folio": -0.031116356899553263,
+ "lettered_body_lines": 10,
+ "folios_numeric_order_differs_from_file_order": [
+  "f66r"
+ ],
+ "body_lines_dropped_in_trim_arm": 9
+}

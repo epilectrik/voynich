@@ -1,0 +1,64 @@
+beta {'term': np.float64(-0.0055207801246775455), 'qo': np.float64(-0.004298081741131198), 'chsh': np.float64(-0.004792294437688702), 'len': np.float64(-0.07369178461512181)}
+{
+ "beta": {
+  "term": -0.0055207801246775455,
+  "qo": -0.004298081741131198,
+  "chsh": -0.004792294437688702,
+  "len": -0.07369178461512181
+ },
+ "issuable_labels": {
+  "term": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  },
+  "qo": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  },
+  "chsh": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  },
+  "len": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  }
+ },
+ "K_ATT": {
+  "term": 0.9230040056050338,
+  "qo": 0.8783611599368234,
+  "chsh": 0.9399234278173176,
+  "len": 0.9599412019845004
+ },
+ "detection_rate": {
+  "term": {
+   "null": 0.02,
+   "continuous": 1.0,
+   "start": 0.72,
+   "centre": 0.69
+  },
+  "qo": {
+   "null": 0.01,
+   "continuous": 1.0,
+   "start": 0.59,
+   "centre": 0.63
+  },
+  "chsh": {
+   "null": 0.01,
+   "continuous": 1.0,
+   "start": 0.74,
+   "centre": 0.74
+  },
+  "len": {
+   "null": 0.03,
+   "continuous": 1.0,
+   "start": 0.58,
+   "centre": 0.66
+  }
+ },
+ "length_control_pass": {
+  "term": true,
+  "qo": true,
+  "chsh": true
+ }
+}

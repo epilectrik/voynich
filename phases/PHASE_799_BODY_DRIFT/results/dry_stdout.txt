@@ -1,0 +1,74 @@
+{
+ "P": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "PI": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "P_trim": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "F": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "F_trim": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "F_nolast": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "F_nofirst": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "F_nbody": {
+  "term": "WITHIN",
+  "qo": "WITHIN",
+  "chsh": "WITHIN",
+  "len": "WITHIN"
+ },
+ "R": {
+  "term": "UNRESOLVED",
+  "qo": "UNRESOLVED",
+  "chsh": "UNRESOLVED",
+  "len": "UNRESOLVED"
+ },
+ "mde80_P": {
+  "term": 0.1022,
+  "qo": 0.1039,
+  "chsh": 0.1075,
+  "len": 0.1094
+ },
+ "mde80_PI": {
+  "term": 0.1287,
+  "qo": 0.1253,
+  "chsh": 0.1274,
+  "len": 0.1369
+ },
+ "mde80_F": {
+  "term": 0.2085,
+  "qo": 0.1944,
+  "chsh": 0.1994,
+  "len": 0.221
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "beta": {
+  "term": -0.0055207801246775455,
+  "qo": -0.004298081741131198,
+  "chsh": -0.004792294437688702,
+  "len": -0.07369178461512181
+ },
+ "confusion": {
+  "R": {
+   "term": {
+    "null": {
+     "UNRESOLVED": 93,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 7
+    },
+    "continuous": {
+     "UNRESOLVED": 88,
+     "CONTINUOUS ACROSS PARAGRAPHS": 12
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 97,
+     "UNRESOLVED": 3
+    },
+    "centre": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 95,
+     "UNRESOLVED": 5
+    }
+   },
+   "qo": {
+    "null": {
+     "UNRESOLVED": 97,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 3
+    },
+    "continuous": {
+     "CONTINUOUS ACROSS PARAGRAPHS": 4,
+     "UNRESOLVED": 96
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 90,
+     "UNRESOLVED": 10
+    },
+    "centre": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 92,
+     "UNRESOLVED": 8
+    }
+   },
+   "chsh": {
+    "null": {
+     "UNRESOLVED": 96,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 4
+    },
+    "continuous": {
+     "UNRESOLVED": 88,
+     "CONTINUOUS ACROSS PARAGRAPHS": 12
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 97,
+     "UNRESOLVED": 3
+    },
+    "centre": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 94,
+     "UNRESOLVED": 6
+    }
+   },
+   "len": {
+    "null": {
+     "UNRESOLVED": 91,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 9
+    },
+    "continuous": {
+     "UNRESOLVED": 68,
+     "CONTINUOUS ACROSS PARAGRAPHS": 32
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 95,
+     "UNRESOLVED": 5
+    },
+    "centre": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 96,
+     "UNRESOLVED": 4
+    }
+   }
+  },
+  "R_nolast": {
+   "term": {
+    "null": {
+     "UNRESOLVED": 95,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 5
+    },
+    "continuous": {
+     "UNRESOLVED": 93,
+     "CONTINUOUS ACROSS PARAGRAPHS": 7
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 94,
+     "UNRESOLVED": 6
+    },
+    "centre": {
+     "UNRESOLVED": 8,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 92
+    }
+   },
+   "qo": {
+    "null": {
+     "UNRESOLVED": 93,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 7
+    },
+    "continuous": {
+     "UNRESOLVED": 100
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 86,
+     "UNRESOLVED": 14
+    },
+    "centre": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 89,
+     "UNRESOLVED": 11
+    }
+   },
+   "chsh": {
+    "null": {
+     "UNRESOLVED": 96,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 4
+    },
+    "continuous": {
+     "UNRESOLVED": 84,
+     "CONTINUOUS ACROSS PARAGRAPHS": 16
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 94,
+     "UNRESOLVED": 6
+    },
+    "centre": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 94,
+     "UNRESOLVED": 6
+    }
+   },
+   "len": {
+    "null": {
+     "UNRESOLVED": 93,
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 7
+    },
+    "continuous": {
+     "UNRESOLVED": 76,
+     "CONTINUOUS ACROSS PARAGRAPHS": 24
+    },
+    "start": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 92,
+     "UNRESOLVED": 8
+    },
+    "centre": {
+     "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": 94,
+     "UNRESOLVED": 6
+    }
+   }
+  }
+ },
+ "issuable_labels": {
+  "term": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  },
+  "qo": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  },
+  "chsh": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  },
+  "len": {
+   "BETWEEN-PARAGRAPH SLOPE BELOW WITHIN (RESET OR PARTIAL)": true,
+   "CONTINUOUS ACROSS PARAGRAPHS": true
+  }
+ },
+ "K_ATT": {
+  "term": 0.9230040056050338,
+  "qo": 0.8783611599368234,
+  "chsh": 0.9399234278173176,
+  "len": 0.9599412019845004
+ },
+ "detection_rate": {
+  "term": {
+   "null": 0.02,
+   "continuous": 1.0,
+   "start": 0.72,
+   "centre": 0.69
+  },
+  "qo": {
+   "null": 0.01,
+   "continuous": 1.0,
+   "start": 0.59,
+   "centre": 0.63
+  },
+  "chsh": {
+   "null": 0.01,
+   "continuous": 1.0,
+   "start": 0.74,
+   "centre": 0.74
+  },
+  "len": {
+   "null": 0.03,
+   "continuous": 1.0,
+   "start": 0.58,
+   "centre": 0.66
+  }
+ },
+ "P_mean": {
+  "term": {
+   "null": -0.0021437849233543003,
+   "continuous": -0.10849548484586062,
+   "start": -0.1053911765807476,
+   "centre": -0.10500570000562799
+  },
+  "qo": {
+   "null": -0.0003695462598813714,
+   "continuous": -0.09992802833924035,
+   "start": -0.0960557967834408,
+   "centre": -0.09746232640440866
+  },
+  "chsh": {
+   "null": 0.0004039060084288586,
+   "continuous": -0.10815208959996005,
+   "start": -0.11577815830632682,
+   "centre": -0.11159140513107449
+  },
+  "len": {
+   "null": 0.0001029944863763595,
+   "continuous": -0.09584486970160955,
+   "start": -0.10024597803767939,
+   "centre": -0.10290446445539811
+  }
+ },
+ "F_mean": {
+  "term": {
+   "null": 0.0027750455605737323,
+   "continuous": -0.4621941799554621,
+   "start": -0.01083913529408184,
+   "centre": 0.008503311650189018
+  },
+  "qo": {
+   "null": -0.004426761773275376,
+   "continuous": -0.46872575288515284,
+   "start": 0.00395562236737178,
+   "centre": 0.011234798554925955
+  },
+  "chsh": {
+   "null": -0.0014595397657203224,
+   "continuous": -0.4406187708696545,
+   "start": 0.0031906850873273163,
+   "centre": 0.0034973417579445025
+  },
+  "len": {
+   "null": -0.0007034590961011128,
+   "continuous": -0.5880999875444188,
+   "start": 0.003805439951273717,
+   "centre": -0.0004491070914422468
+  }
+ },
+ "length_only": {
+  "term": {
+   "P": {
+    "mean_z": 0.03240215505126843,
+    "reject_rate_05": 0.035
+   },
+   "PI": {
+    "mean_z": 0.037753526319489444,
+    "reject_rate_05": 0.06
+   },
+   "F": {
+    "mean_z": 0.20924226265125817,
+    "reject_rate_05": 0.075
+   },
+   "pass": true
+  },
+  "qo": {
+   "P": {
+    "mean_z": -0.02986494492113842,
+    "reject_rate_05": 0.035
+   },
+   "PI": {
+    "mean_z": 0.1315429254650078,
+    "reject_rate_05": 0.06
+   },
+   "F": {
+    "mean_z": 0.26806681346972777,
+    "reject_rate_05": 0.06
+   },
+   "pass": true
+  },
+  "chsh": {
+   "P": {
+    "mean_z": 0.045795027553017384,
+    "reject_rate_05": 0.05
+   },
+   "PI": {
+    "mean_z": -0.08484379252388767,
+    "reject_rate_05": 0.05
+   },
+   "F": {
+    "mean_z": -0.2558505567571547,
+    "reject_rate_05": 0.055
+   },
+   "pass": true
+  }
+ },
+ "length_control_pass": {
+  "term": true,
+  "qo": true,
+  "chsh": true
+ },
+ "draws_per_world": 100,
+ "R": 1000,
+ "B": 200,
+ "runtime_s": 3891.7
+}
