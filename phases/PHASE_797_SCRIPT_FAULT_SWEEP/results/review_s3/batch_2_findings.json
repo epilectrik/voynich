@@ -1,0 +1,182 @@
+[
+ {
+  "row": "C664",
+  "source_scripts": ["phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py (Test 1)"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1"],
+  "evidence": "folio_temporal_metrics.py:85-94 line_sort_key (numeric, '9a' -> (9,'a')); :165 'lines_sorted = sorted(folio_lines[folio].keys(), key=line_sort_key)'; flagged :274 sorts REGIME names only. S1: :252 'spearmanr(positions, fracs)' and :257 kruskal pool 2,420 lines from 82 folios with analytic p (lines treated as independent). Results JSON matches the row (AX rho 0.0818, Q1 0.1536, Q4 0.1806).",
+  "effect": "Line order is numeric, so quartiles are right. Reconstruction (scratchpad s3b2_temporal.py, s3b2_temporal2.py): mean per-folio Spearman of AX fraction vs position +0.072 (53 of 82 folios positive), within-folio position permutation z +2.75, p about 0.006; after removing line-length means (late lines are shorter, rho -0.197) z +2.75, p 0.006. The AX rise holds at folio level; the registered p 5.6e-5 overstates it by about two orders. Regime legs: KW on per-folio Q4-Q1 slopes is folio-level (fine), but REGIME is entangled with section (C2070) and no within-section check was run.",
+  "registered_value_at_risk": "p=5.6e-05 (folio-level p about 0.006); AX trend itself stands",
+  "confidence": "high"
+ },
+ {
+  "row": "C668",
+  "source_scripts": ["phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py (Test 5)"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1", "S3"],
+  "evidence": "folio_temporal_dynamics.py:74-83 line_sort_key (numeric); :175 sorted(..., key=line_sort_key); flagged :292 sorts REGIME names. S1: :451 pooled line-level spearmanr with analytic p. S3: :475-487 regime slopes (REGIME_2 -9.9pp, REGIME_4 +1.4pp) are Q4-Q1 differences of pooled line means with no interval or test. Results JSON matches (n_lines_with_lane 2244, rho -0.0576).",
+  "effect": "No order fault. Reconstruction: mean per-folio rho -0.071 (30 of 81 folios positive), within-folio permutation z -2.57, p 0.010; after line-length control z -2.79, p 0.008 (QO share falls with line length, rho -0.096, but the trend survives the control). The corpus-wide decline stands at folio level. The regime ranking ('REGIME_2 strongest', 'REGIME_4 flat') is descriptive with no interval, and REGIME is section-entangled (C2070).",
+  "registered_value_at_risk": "regime-stratified slopes (untested); corpus trend stands",
+  "confidence": "high"
+ },
+ {
+  "row": "C669",
+  "source_scripts": ["phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py (Test 6)"],
+  "verdict": "AFFECTED",
+  "faults": ["S3"],
+  "evidence": "folio_temporal_dynamics.py:229-244 mean distance from each non-hazard token to the nearest hazard-class token within the line, no adjustment for line length or hazard count; :502 'safe_spearmanr(dist_pos, dist_vals)' compared with no null. Line order is numeric (:175), the flagged :292 sorts regime names.",
+  "effect": "The distance is mechanically smaller on shorter lines, and late lines are shorter (Q1 10.31 to Q4 8.86 tokens, rho -0.197, p 1e-22). Reconstruction (s3b2_temporal.py): observed rho -0.104 (p 8.3e-06; Q1 2.750, Q4 2.454, reproducing the row exactly); within-line token-shuffle expectation (same tokens, same length, same hazard count) gives rho -0.122 (Q1 2.738, Q4 2.481); observed minus expected rho -0.008, p 0.73. The 'late-program tightening' is entirely line length and hazard count; no position effect remains. The QO-lane (rho -0.082) and regime slopes use the same unadjusted metric (not separately measured).",
+  "registered_value_at_risk": "rho=-0.104 p=8.3e-06 Q1 2.75 -> Q4 2.45 as a positional effect (fully explained by line length); QO-lane tightening and regime slopes likewise unadjusted",
+  "confidence": "high"
+ },
+ {
+  "row": "C667",
+  "source_scripts": ["phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py (Test 4)"],
+  "verdict": "AFFECTED",
+  "faults": ["S2", "S3"],
+  "evidence": "folio_temporal_dynamics.py:202-213 escape = first EN after a hazard-class token in the same line; :396-407 escape/hazard ratio by quartile with no null. :128-134 and :193-199 'forbidden events' count the 17 token pairs of phase18a_forbidden_inventory.json, which C109 defines as unrealised pairs (~0% realised rate). Line order numeric (:175); flagged :292 sorts regime names.",
+  "effect": "Hazard-density and escape-density stationarity (rho +0.009, -0.029) are unaffected. The Q4 escape-efficiency leg is a line-length effect: a hazard token near the end of a short line has no following EN. Within-line shuffle expectation of the ratio falls the same way (Q1..Q4 0.703, 0.687, 0.674, 0.637; observed 0.636, 0.636, 0.632, 0.579; observed/expected 0.905, 0.926, 0.938, 0.909, with no Q4-specific drop). '0 forbidden events in corpus' is built in by the definition of the 17 pairs (S2), not a finding (the hazard layer is withdrawn, C2081).",
+  "registered_value_at_risk": "Q4 escape/hazard 0.579 vs 0.635 ('late escape routes constrained'); '0 forbidden events' (definitional). Density nulls stand.",
+  "confidence": "high"
+ },
+ {
+  "row": "C666",
+  "source_scripts": ["phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py (Test 3)"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1", "S4"],
+  "evidence": "folio_temporal_metrics.py:165 numeric line order; flagged :274 sorts regime names. S4: :72-82 'kernel' = word endings (endswith 'k' or 'h', or 'ey'/'eey'/'edy'), not kernel contact; S1: :386 pooled line-level Spearman.",
+  "effect": "Line order correct. The stationarity null is not weakened by the pooled analytic p (that p is anti-conservative). What is measured is word-ending categories, not kernel operators; the claim file concedes this, and the kernel reading is withdrawn (C2082).",
+  "registered_value_at_risk": "none as a measurement; 'kernel contact' wording only",
+  "confidence": "high"
+ },
+ {
+  "row": "C665",
+  "source_scripts": ["phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py (Test 2)"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1"],
+  "evidence": "folio_temporal_metrics.py:67-69 LINK = 'ol' in word; :165 numeric line order; :338 pooled spearmanr; flagged :274 sorts regime names.",
+  "effect": "Per-line LINK density over numerically ordered lines; correct quartiles. Null result (rho +0.020) is not weakened by the pooled analytic p.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1197",
+  "source_scripts": ["phases/ATOM_EXTENSIBILITY/scripts/atom_extensibility_test.py (T1)"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["S3"],
+  "evidence": "atom_extensibility_test.py:192-273 census of consecutive repeats per character inside MIDDLEs; :221 'STRUCTURAL_THRESHOLD = 20' hand-set. Flagged :663-677 (line number buckets, int-converted) feed only a printed T4 table. carryover_validation.py and order_carryover_test.py (phase-linked) do not feed this row.",
+  "effect": "No line order involved. The e/i vs rest partition is stark (about 1,555 vs at most 13 tokens), so the hand-set cutoff does not change it. Reading caveat (transliteration units): 'ii' runs are EVA minim groups (in/iin/iiin) and the non-repetition of c and h is the EVA digraph identity (ch, sh, ckh, cth); 'hh' occurs only inside ckhh/cphh. The partition is partly a property of EVA, not of the script.",
+  "registered_value_at_risk": "none as a count; 'extensible vs binary atoms' reading partly an EVA identity",
+  "confidence": "high"
+ },
+ {
+  "row": "C1198",
+  "source_scripts": ["phases/ATOM_EXTENSIBILITY/scripts/atom_extensibility_test.py (T3)"],
+  "verdict": "AFFECTED",
+  "faults": ["F5", "S3"],
+  "evidence": "atom_extensibility_test.py:145-147 'sec_counts = Counter(t['section'] ...); sections = ['HERBAL','RECIPE','BIO','PHARMA']; sec_fracs = {s: sec_counts.get(s, 0) / n ...}', but token.section is a letter code (S, B, H, C, T; voynich.py:219), so all four section features are 0 for every MIDDLE (silent default, value-code variant of F5). :164-174 unstandardised features mixed in scale (n_folios up to 70, prefix_types/suffix_types up to about 10, rates 0-1); :44-56 Pearson r across them; :181-185 no standardisation.",
+  "effect": "'Near-identical profiles (section, position, prefix/suffix context)': section never entered, and r is driven by n_folios and the type counts, so any two frequent MIDDLEs correlate at about 0.96 (the script's own between-group mean is 0.957). Reconstruction (s3b2_atom.py; reproduces ke/ek 0.999): with section letters fixed and features z-scored, ke/ek 0.666, kee/eek 0.504, kee/eke -0.444, or/ro -0.066, eckh/kech -0.446; mean within-group 0.19 vs between -0.01. Reordered MIDDLEs are somewhat more alike than random pairs, but not near-identical, and several pairs are unlike. The registered r values and 'order does not affect textual distribution' are not supported by this instrument.",
+  "registered_value_at_risk": "ke/ek r=0.999, kch/ckh 0.995, etc.; mean within 0.967 vs between 0.957; 'MIDDLE order irrelevance'",
+  "confidence": "high"
+ },
+ {
+  "row": "C1199",
+  "source_scripts": ["phases/ATOM_EXTENSIBILITY/scripts/atom_extensibility_test.py (T4, T5)"],
+  "verdict": "AFFECTED",
+  "faults": ["S4", "S3", "S1"],
+  "evidence": "atom_extensibility_test.py:561-562 'header_tokens = [t for t in tokens if t['par_initial']]' with comment 'par_initial=True tokens are in the first line of a paragraph', but par_initial marks only the paragraph's first token (results JSON header n = 583 = number of B paragraphs). :621-642 token-level chi-square with p = exp(-chi2/2). T5 :843-854 within-section CV of folio ee-rates reported with no sampling null. Section leg :797-821 permutes section labels across folios (folio-level; fine). Flagged :663-677 print-only.",
+  "effect": "Header leg (S4): the 5.8% vs 13.7% contrast is first word of each paragraph vs all other tokens. Reconstruction with today's parser (s3b2_atom.py): first words 9.3% vs rest 20.7% (ratio 0.45); whole header lines 15.9% vs body lines 22.0% (ratio 0.72). Header depletion holds in direction but is about half as strong, and the registered unit is not the header. Folio-variation leg (S3, s3b2_atom2.py, today's parser): Herbal within-section CV 0.36 equals the sampling null (mean 0.36, p 0.43; median 37 e-tokens per folio), Cosmo p 0.26; Bio and Stars/Recipe exceed noise (p < 0.001). 'HERBAL CV=0.54 (high; individual folios differ substantially)' is the section least distinguishable from sampling noise. Section-effect leg stands as tested (folio-level permutation). Parser drift since registration moves absolute rates; values above are leads.",
+  "registered_value_at_risk": "header 5.8% vs body 13.7% chi2=29.88 (wrong unit; header lines about 16% vs 22% today); within-section CVs as evidence of folio parameterisation (Herbal at noise)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1154",
+  "source_scripts": ["phases/SECTION_CONDITIONED_GENERATIVE_FIDELITY/scripts/section_conditioned_fidelity.py (T3)"],
+  "verdict": "POSSIBLY AFFECTED",
+  "faults": ["S2", "S3"],
+  "evidence": "section_conditioned_fidelity.py:425-443 k/h/e fractions are shares of k+h+e characters in MIDDLEs (closed composition); :366-405 synthetic folios are consecutive chunks of one section-wide M2 corpus whose class-to-token table is section-pooled (:259-271); :679-684 and the claim's 'captured' calls use hand-set ratio cutoffs (1.2/1.5) with no interval; 20 instantiations; Cosmo has 5 folios. Flagged :296 sorts section codes; lines are built in file order (:189-229), so no F1.",
+  "effect": "Ratios are computed correctly. Closure (S2): with h about 6-12% and stable, k_frac is about 1 - e_frac; reconstruction (s3b2_scgf.py) gives per-folio corr(k, e) of -0.94 (B), -1.00 (C), -0.93 (H), -0.85 (S), so 'e tracks k closely / coupled execution pair' is built in and the e ratio is not independent evidence. The h split (captured at 0.74-1.29x, not at 2.18x) rests on cutoffs inside the sampling error of a real-folio SD over 5-32 folios (about 13-35%); untested. Ratios near 2 are expected because the generator erases folio-specific vocabulary (folios carry their own vocabulary, Tier 0), and kernel fractions are a token-vocabulary property.",
+  "registered_value_at_risk": "k/e 'coupled execution pair' (built in); 'h section-determined in 3 of 4 sections' (no interval); k and e ratios stand as measurements",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1153",
+  "source_scripts": ["phases/SECTION_CONDITIONED_GENERATIVE_FIDELITY/scripts/section_conditioned_fidelity.py (T5)"],
+  "verdict": "AFFECTED",
+  "faults": ["S3", "S1"],
+  "evidence": "section_conditioned_fidelity.py:798-813 'uncaptured(ratio) = 1 - 1/ratio' applied to T1 (ratio of mean pairwise JSD, a variance-like quantity, :131-142, :492) and to T2/T3 (ratios of standard deviations, :570, :659-661), then averaged; :830-831 'consistent' = within 0.25 of 0.663 or 0.570.",
+  "effect": "The three components are on different scales. On a variance scale (1 - 1/ratio^2 for the SD ratios) T2 is 0.678 and T3 0.687, and the aggregate (0.324 + 0.678 + 0.687)/3 = 0.563, not 0.399. The '~40%' figure is an artefact of mixing scales. Further, the T2 'AXM spread' component is class composition, not dynamics (see C1152: a within-folio shuffle reproduces it), and the 'C1035 consistency PASS' is a 0.25 tolerance band.",
+  "registered_value_at_risk": "design freedom 39.9% (32.4/43.2/44.0%); 'AXM component consistent with C1035'",
+  "confidence": "high"
+ },
+ {
+  "row": "C1152",
+  "source_scripts": ["phases/SECTION_CONDITIONED_GENERATIVE_FIDELITY/scripts/section_conditioned_fidelity.py (T1-T4)"],
+  "verdict": "AFFECTED",
+  "faults": ["S1", "S3"],
+  "evidence": "section_conditioned_fidelity.py:410-422 AXM self-transition rate on each folio's flat token list; :528-599 real per-folio SD compared only with synthetic folio chunks from a section-pooled M2 (:366-405); no composition-preserving within-folio shuffle anywhere. :425-443 kernel fractions are order-free. :510-515, :586-591 hand-set verdict cutoffs; T1 is a JSD (variance-scale) ratio compared with T2/T3 SD ratios. Flagged :296 sorts section codes; lines built in file order.",
+  "effect": "Reconstruction (s3b2_scgf.py; real SDs reproduce the registered 0.0758, 0.0313, 0.1167, 0.0698 exactly): shuffling tokens within each folio (composition kept, sequence destroyed) gives SDs of 0.0731 (B), 0.0710 (C), 0.1130 (H), 0.0713 (S); P(shuffle >= real) = 0.25, 1.00, 0.33, 0.66. Per-folio self-rate correlates +0.86 to +0.97 with the folio's AXM share. The 'sequential dynamics not captured' layer (T2, 1.76x) is folio class composition; T3 (1.79x) is token-vocabulary composition. The 'vocabulary vs dynamics' two-layer separation is not what was measured.",
+  "registered_value_at_risk": "AXM spread 1.76x as 'sequential dynamics'; the two-layer architecture (vocabulary section-determined, dynamics program-specific)",
+  "confidence": "high"
+ },
+ {
+  "row": "C906",
+  "source_scripts": ["phases/MIDDLE_COVERAGE_ANALYSIS/scripts/core_suffix_comparison.py", "phases/MIDDLE_COVERAGE_ANALYSIS/scripts/ol_or_absorption_test.py"],
+  "verdict": "AFFECTED",
+  "faults": ["S2"],
+  "evidence": "Rates are Morphology.extract output (core_suffix_comparison.py:21-35; ol_or_absorption_test.py:22-32, :82-94; printed, no results JSON). Registration-era parser (phases/PHASE_758_ERUN_GLYPH_GATE/scripts/voynich_pre_c1957.py:64-81) has 'eey','edy','ey','ol','or','ar','al','ain','aiin','am' in SUFFIXES; extract's empty-MIDDLE fallback (today scripts/voynich.py:468-494, same logic then) returns MIDDLE = remainder and suffix = None when the post-prefix remainder is itself a suffix string. Flagged unknown_middle_analysis.py:75 sorts with safe_int (numeric) and profiles l/r/d/in/iin; it is not this row's source.",
+  "effect": "Built in: a 'compound' MIDDLE exists only when the remainder equals a suffix string, and that path assigns no suffix. Reconstruction with the old parser (s3b2_c906.py) reproduces the table (e 98.4% suffixed, edy 0.4%, ey 0.6%, eey 0.0%, ol 3.3%, or 2.7%, al 7.1%, ar 5.8%, ain 0.5%, aiin 0.5%, am 2.3%) and shows the split is exactly suffix-string vs not: every MIDDLE in SUFFIXES is at most 7.1% suffixed, every other is 76-99.6% (k 99.6%, t 99.1%, so 'e' is not special). 'Suffix saturation / absorption' and the 19.1% to 57.3% coverage gain restate the parser rule.",
+  "registered_value_at_risk": "e 98.3% vs edy 0.4% etc. as a property of the text; 'vowel primitive suffix saturation'",
+  "confidence": "high"
+ },
+ {
+  "row": "C907",
+  "source_scripts": ["phases/MIDDLE_COVERAGE_ANALYSIS/scripts/hy_suffix_analysis.py", "phases/MIDDLE_COVERAGE_ANALYSIS/scripts/hy_connector_test.py"],
+  "verdict": "AFFECTED",
+  "faults": ["S4", "S3"],
+  "evidence": "hy_suffix_analysis.py:59-64 hard-coded SECTION_MAP: 'HERBAL_B' = f102v, f103r..f108v, f111r..f112v. In the transcript all of f103r-f112v are section S (stars/recipe), and 'f102v' matches nothing (the file has f102v1/f102v2, Currier A). :82-104 line position FIRST/MIDDLE/LAST with no baseline. hy_connector_test.py:54-56 lines grouped by (folio, line) in file order, :138-142 enrichment vs all mid-line tokens with no test. Flagged unknown_middle_analysis.py is not the source.",
+  "effect": "Section leg: '30% HERBAL_B' is 30% in recipe folios f103-f112, and 'OTHER 38%' mixes the real Herbal-B pages with the other S, C and T folios; 'Even' has no baseline (B token shares: S 46%, B 30%, H 15%). '86% mid-line' has no baseline (about 80% expected for lines of about 10 tokens). Counts, MIDDLE and PREFIX tables and the connector null are unaffected by order. Reading caveat: the 'consonant cluster MIDDLE + hy' pattern is the parser splitting EVA benched gallows ckh/cth before y; today's parser has no 'hy' suffix (blocked 2026-04-05), so a re-run finds 0 tokens.",
+  "registered_value_at_risk": "section distribution 'Even (38% OTHER, 32% BIO, 30% HERBAL_B)' mislabelled; 86% mid-line without baseline",
+  "confidence": "high"
+ },
+ {
+  "row": "C1372",
+  "source_scripts": ["phases/THERMODYNAMIC_ARC_VALIDATION/scripts/thermodynamic_arc_validation.py"],
+  "verdict": "AFFECTED",
+  "faults": ["S3", "S2"],
+  "evidence": "thermodynamic_arc_validation.py:128-146 within-line positions over (folio, line) groups in file order (no line sort; static flag is F4 only). :735-741 'survives_t1 = rho_resid >= 0.40 and p_resid < 0.10; survives_t2 = correct_resid >= 4; ... COLLAPSES' tests the thermodynamic model on PREFIX residuals, not whether category gradients survive. :406-419 the 'uniform decay null' is a hand-made profile [1.1, 1.05, 1.0, 0.95, 0.9]; :630 binomial vs 50% on 28 non-independent pairs.",
+  "effect": "Main falsification (0/7; rho 0.286) stands. PREFIX leg is a claim substitution: the residualised model rho rose (0.286 to 0.333), and the script's own residual COMs span 0.40 quintiles (THERMAL -0.142 ... CONTAINMENT +0.260) against a raw span of 0.36 (1.873 ... 2.235), with the same earliest and latest categories. Nothing collapses; the gradient survives PREFIX control. Note: CategoryClassifier's d -> MARKING mapping was corrected in PHASE_745 (C2069); MARKING/OPERATION COMs predate the fix.",
+  "registered_value_at_risk": "'after controlling for PREFIX positional grammar the category gradient collapses ... thermal arc may be a downstream consequence of PREFIX' (contradicted by its own output); MSE ratio 2.81 against an arbitrary profile",
+  "confidence": "high"
+ },
+ {
+  "row": "C764",
+  "source_scripts": ["phases/F57V_COORDINATE_RING/scripts/t2_pf_position_mapping.py", "phases/F57V_COORDINATE_RING/scripts/t3_ring_alignment.py", "phases/F57V_COORDINATE_RING/scripts/t1_zodiac_ring_survey.py"],
+  "verdict": "AFFECTED",
+  "faults": ["F1"],
+  "evidence": "F1 variant (unstable sort on a constant line id): every f57v ring token has line_number '1' (one line per ring), and t3_ring_alignment.py:31 / t1_zodiac_ring_survey.py:73 'sort_values('line_number')' use pandas' default quicksort, which is not stable, so the 69 R2 tokens are reordered. t2_pf_position_mapping.py:13 hard-codes the sequence 'o d r x k k p t r y c o l c y r t ...' (copied from C763). Reconstruction (s3b2_f57v.py, pandas 2.3.3): sort_values on the R2 subset reproduces that sequence exactly; the H file order (asterisks removed) is 'o l d r x k k f t r y c | o l d r x k m f t r y c | o l d r x k k p t r y c | o l d r x k k p t r y c r n'. R1, R3 and R4 are also reordered by the sort.",
+  "effect": "Order-dependent legs are artefacts of the scramble: 'p at 6, f at 33, 27 apart, ~194 degrees'; 'x at [3, 20, 30, 44]'; 'p first, then f'; 'm n terminators'. In file order: f at 7 and 19, p at 31 and 43; x at 4, 16, 28, 40 (period 12); m sits at 17 (the 'x k m f' variant), and the ring ends 'r n'. The f/p split by halves stands, now as f first, p second. Order-free legs stand: T1 uniqueness (single-char share), the 50 = 50 count (which depends on dropping uncertain tokens, per the PHASE_784 flag), and x absent from R1. PHASE_784 attributed the anomalies to the removal of uncertain tokens; the scramble is the direct cause. C763 carries the same scrambled sequence (outside this batch).",
+  "registered_value_at_risk": "p/f 27 positions apart / 194 degrees; x positions; m n terminators; the 'x k k marker / p-f variant / terminator' structural model",
+  "confidence": "high"
+ },
+ {
+  "row": "C2101",
+  "source_scripts": ["phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py", "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/run786.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "F3 flag is a false positive: ls786.py:77 'if r['transcriber'] != 'H' or not r['placement'].startswith('P'): continue'; the confirmatory track is ZL from data/transcriptions/reference/ZL_official.txt (:42-67). Lines are kept in file order (:73-82, an order list, no sort). Null :366 'lab[np.lexsort((rng.random(n), para))]' shuffles line order within each paragraph, the right level for the claim.",
+  "effect": "Correct track, correct line order, within-paragraph null. No fault found.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C2090",
+  "source_scripts": ["phases/PHASE_772_ZODIAC_LABEL_INVENTORY/scripts/zod772.py", "phases/PHASE_772_ZODIAC_LABEL_INVENTORY/scripts/run772.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "F3 flag is a false positive: confirmatory labels from ZL (zod772.py:43-73); the H replication strips quotes and filters 'r['transcriber'] != 'H'' (zod772.py:81-82). The only sort is numeric clock position within a ring (run772.py:94).",
+  "effect": "R and W are recurrence statistics over labels, not line-ordered. No fault found.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,867 @@
+[
+ {
+  "row": "C747",
+  "tier": 2,
+  "citations": 39,
+  "title": "**Line-1 HT Enrichment** (50.2% HT vs 29.8% rest, +20.3pp, d=0.99, p<10^-6; 69/82 folios positive; permutation z=11.07)",
+  "claim_file": "context/CLAIMS/C747_line1_ht_enrichment.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_compound_middle_test.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      },
+      {
+       "line": 136,
+       "call": "min",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      },
+      {
+       "line": 136,
+       "call": "max",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_folio_uniqueness.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 63,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 88,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition_v2.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 77,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C748",
+  "tier": 2,
+  "citations": 17,
+  "title": "**Line-1 Step Function** (pos 1=50.2%, pos 2=31.7%, pos 3-10=27-33%; enrichment confined to single opening line)",
+  "claim_file": "context/CLAIMS/C748_line1_step_function.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_compound_middle_test.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      },
+      {
+       "line": 136,
+       "call": "min",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      },
+      {
+       "line": 136,
+       "call": "max",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_folio_uniqueness.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 63,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 88,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition_v2.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 77,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C750",
+  "tier": 2,
+  "citations": 14,
+  "title": "**Opening-Only HT Asymmetry** (last line 30.8% HT = interior 29.8%, p=0.50; no closing HT enrichment)",
+  "claim_file": "context/CLAIMS/C750_opening_only_asymmetry.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_compound_middle_test.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      },
+      {
+       "line": 136,
+       "call": "min",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      },
+      {
+       "line": 136,
+       "call": "max",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_folio_uniqueness.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 63,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 88,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition_v2.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 77,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C749",
+  "tier": 2,
+  "citations": 9,
+  "title": "**First-Line HT Morphological Distinction** (95.9% unique types vs 62.8% working; pch prefix 7.0% vs 1.9%; articulator 13.0% vs 9.9%; chi2=4",
+  "claim_file": "context/CLAIMS/C749_line1_ht_morphological_distinction.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_compound_middle_test.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      },
+      {
+       "line": 136,
+       "call": "min",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      },
+      {
+       "line": 136,
+       "call": "max",
+       "code": "print(f\"  Line-1 folio-unique: mean={sum(line1_fum_lengths)/len(line1_fum_lengths):.2f}, range={min(line1_fum_lengths)}-{max(line1_fum_lengths)}\")"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_folio_uniqueness.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 63,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 88,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_POSITION_HT/scripts/ht_middle_composition_v2.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 77,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1158",
+  "tier": 2,
+  "citations": 23,
+  "title": "**Entry Divergence Dominates Boundary Divergence Effect** (entry dR\u00b2=0.098 vs exit dR\u00b2=0.028, 3.5\u00d7; entry is the \"reset to base\" intensity; ",
+  "claim_file": "context/CLAIMS/C1158_entry_dominates_boundary_divergence.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 316,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1161",
+  "tier": 2,
+  "citations": 7,
+  "title": "**Gatekeeper Classes Partially Mediate Boundary Divergence** (excluding gatekeepers reduces dR\u00b2 by 30.5%; effect survives: GK-free rho=-0.67",
+  "claim_file": "context/CLAIMS/C1161_gatekeeper_partial_mediation.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 316,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1159",
+  "tier": 2,
+  "citations": 6,
+  "title": "**Boundary Divergence Is a Routing Shift, Not AXM Persistence Decay** (AXM\u2192AXM only 3.2% of total delta; dominant: AXm\u2192AXM +0.124, FQ\u2192AXM +0",
+  "claim_file": "context/CLAIMS/C1159_boundary_divergence_is_routing_shift.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 316,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1160",
+  "tier": 2,
+  "citations": 4,
+  "title": "**Boundary Divergence Is Section-Confounded but Carries Independent Signal** (section R\u00b2=0.70 on BD; partial rho=-0.459 vs AXM controlling s",
+  "claim_file": "context/CLAIMS/C1160_boundary_divergence_section_confounded_but_independent.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 316,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1168",
+  "tier": 2,
+  "citations": 27,
+  "title": "**Dual Boundary Architecture** (entry+exit independent channels; dual R\u00b2=0.852 LOO=0.732; exit dR\u00b2=0.039 LOO+0.036; all 3 sections benefit; ",
+  "claim_file": "context/CLAIMS/C1168_dual_boundary_architecture.md",
+  "scripts_named_in_claim_file": [
+   "exit_divergence_symmetry.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/EXIT_DIVERGENCE_SYMMETRY/scripts/exit_divergence_symmetry.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 298,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1166",
+  "tier": 2,
+  "citations": 12,
+  "title": "**Exit Divergence Redundant After Entry Control** (bivariate rho=-0.710 but partial rho=-0.097 p=0.101 after entry bundle; exit JSD collinea",
+  "claim_file": "context/CLAIMS/C1166_exit_divergence_redundant_after_entry_control.md",
+  "scripts_named_in_claim_file": [
+   "exit_divergence_symmetry.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/EXIT_DIVERGENCE_SYMMETRY/scripts/exit_divergence_symmetry.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 298,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1167",
+  "tier": 2,
+  "citations": 8,
+  "title": "**AXM Departure Rate at Exit Extends Residual** (dR\u00b2=0.035, F=11.80, p=0.0012, LOO 0.696\u21920.745; closer features R\u00b2=0.338; AXM departure rho=",
+  "claim_file": "context/CLAIMS/C1167_axm_departure_rate_extends_residual.md",
+  "scripts_named_in_claim_file": [
+   "exit_divergence_symmetry.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/EXIT_DIVERGENCE_SYMMETRY/scripts/exit_divergence_symmetry.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 298,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2091",
+  "tier": 2,
+  "citations": 12,
+  "title": "**No within-line 5-token sequence recurs in Currier B's P-text (PHASE_774 T arm; measurement and negative knowledge; pre-registered, lock-au",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_774_VARIANT_MERGE/scripts/ef774.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 42,
+       "call": "sorted",
+       "code": "vocab = sorted({w for ln in lines for w in ln if w is not None})"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/PHASE_774_VARIANT_MERGE/scripts/run774.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2092",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Which merges can expose hidden repeats under interchangeable spellings (PHASE_774 methods; controls, with B measured descriptively).** On ",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_774_VARIANT_MERGE/scripts/ef774.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 42,
+       "call": "sorted",
+       "code": "vocab = sorted({w for ln in lines for w in ln if w is not None})"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/PHASE_774_VARIANT_MERGE/scripts/run774.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1015",
+  "tier": 2,
+  "citations": 44,
+  "title": "**PREFIX-Conditioned Macro-State Mutability with FL-Specific Routing Asymmetry** (da unique FL router OR=126.67 p\u22480 routes both FL_HAZ+FL_SA",
+  "claim_file": "context/CLAIMS/C1015_prefix_composition_state_routing.md",
+  "scripts_named_in_claim_file": [
+   "prefix_composition_routing.py",
+   "voynich.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PREFIX_COMPOSITION_STATE_ROUTING/scripts/prefix_composition_routing.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 1,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2110",
+  "tier": 2,
+  "citations": 65,
+  "title": "**Currier B lines in a paragraph differ in terminal-suffix share somewhat more than a within-paragraph token shuffle gives, but are not show",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_795_SUFFIX_MODES_NULL/scripts/run795.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2106",
+  "tier": 2,
+  "citations": 15,
+  "title": "**Inside Currier A lines a word's last glyph unit predicts the next word's first unit beyond line position and line composition; the depende",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_791_A_JUNCTION_COUPLING/scripts/run791.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2096",
+  "tier": 2,
+  "citations": 10,
+  "title": "**Table-and-grille generation (Rugg 2004; Hyde & Rugg 2014; Rugg & Taylor 2016; Zandbergen 2021; PHASE_778, rival panel II) is not excluded ",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/run778.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ }
+]

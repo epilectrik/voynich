@@ -1,0 +1,172 @@
+[
+ {
+  "row": "C747",
+  "source_scripts": ["phases/B_LINE_POSITION_HT/scripts/ht_line_position.py"],
+  "verdict": "AFFECTED",
+  "faults": ["F1 variant: line ids sorted with key int(x) if x.isdigit() else 0, so letter-suffixed ids sort BEFORE line 1 and become the folio's 'line 1'"],
+  "evidence": "Source identified from the claim file (Source: results/ht_line_position.json T1, T5) and the phase README (scripts/ht_line_position.py, all tests); the four flagged scripts (ht_compound_middle_test.py, ht_folio_uniqueness.py, ht_middle_composition*.py) are not the source and their plain text sort happens to put '1' first, so their first-line pick is correct. ht_line_position.py:53 sorted(lines.keys(), key=lambda x: int(x) if x.isdigit() else 0); :58 first_line = sorted_line_nums[0]; :59 rest_lines = the others; same key at :138 (T2), :195 (T3), :365 (T5), :413 (T6). In 11 of 82 B folios (f75v 4a, f85r1 29a, f85r2 5a, f86v5 9a/18a, f95v2 2a, f103v 28a/36a, f105r 9a, f108v 24a, f112v 44a, f115r 36a, f116r 43a) a letter-suffixed line is taken as line 1 and the true line 1 is pooled into 'lines 2+'. Script ordering reproduces the registered values exactly (L1 50.17%, rest 29.85%, delta 20.32pp, d 0.989, 69+/13-, W 3127, z 11.18 at 2,000 perms vs registered 11.07).",
+  "effect": "Biases toward the null. In file order (numeric order gives the same first line): line-1 HT 52.3%, lines 2+ 29.7%, delta +22.6pp, Cohen's d 1.22, 74 positive / 8 negative folios, Wilcoxon W 3289, permutation z 13.15 (2,000 perms, same within-folio null); section deltas H +28.9, B +20.6, S +17.1pp (registered 27.1/19.1/14.7). Direction and conclusion hold and strengthen; the registered numbers are off. No semantic fault found: T5 shuffles tokens within folio, the right level for a within-folio claim.",
+  "registered_value_at_risk": "50.2% vs 29.8%, +20.3pp, d=0.99, 69/82 positive, W=3127, z=11.07, section deltas (all understated)",
+  "confidence": "high"
+ },
+ {
+  "row": "C748",
+  "source_scripts": ["phases/B_LINE_POSITION_HT/scripts/ht_line_position.py"],
+  "verdict": "AFFECTED",
+  "faults": ["F1 variant: letter-suffixed line ids keyed 0 and sorted before line 1 (T2 position profile)"],
+  "evidence": "ht_line_position.py:138 same key; :140 enumerate(sorted_line_nums[:10]) assigns positions 1-10 from that order, so in 11 folios a letter line is position 1 and every true line moves down one position up to the letter line. Script order reproduces the registered table (pos1 50.17, pos2 31.71, pos3 29.47). Claim file also lists C233 (retracted v7.46) as a dependency (bookkeeping, not a script fault).",
+  "effect": "Biases toward a smoother profile. File/numeric order: pos1 52.3%, pos2 29.1% (registered 31.7%), pos3 29.4%, pos4 28.2%, pos5 29.7%, pos6 26.9%, pos7 32.1% (30.4), pos8 31.4% (32.8), pos9 31.4% (30.7), pos10 32.6% (32.8). The step is sharper (pos 2 already at baseline); conclusion unchanged, registered table values shift by up to 2.6pp; the Mann-Whitney pos1 vs 2-5 will be stronger.",
+  "registered_value_at_risk": "position table (pos1 50.2%, pos2 31.7%, pos7 30.4%, pos8 32.8%), U=20,852",
+  "confidence": "high"
+ },
+ {
+  "row": "C750",
+  "source_scripts": ["phases/B_LINE_POSITION_HT/scripts/ht_line_position.py"],
+  "verdict": "AFFECTED",
+  "faults": ["F1 variant: letter-suffixed ids sorted first, so the true line 1 is pooled into the comparison set for 11 folios; f66r's last line differs by ordering", "S2/S4: the 'interior (2 to N-1)' of the claim is computed as lines 2..N, i.e. it includes the last line being compared"],
+  "evidence": "ht_line_position.py:413-416 last_line = sorted_line_nums[-1] under the int-or-0 key; :424 rest_fracs_3 = folio_rest_ht (built at :68 from ALL lines after the first, including the last line). f66r: file order ends with its R-placement lines 9, 23, 27 (last = '27'); numeric last = '34'.",
+  "effect": "Negligible. Script: last 30.77% vs 'interior' 29.85%, p 0.497 (reproduced). True interior (2..N-1): file order last 30.9% vs 29.65%, p 0.448; numeric order last 30.8% vs 29.6%, p 0.459. Conclusion (no closing enrichment) unchanged.",
+  "registered_value_at_risk": "30.8% vs 29.8%, p=0.497 (becomes ~30.8-30.9% vs 29.6%, p~0.45)",
+  "confidence": "high"
+ },
+ {
+  "row": "C749",
+  "source_scripts": ["phases/B_LINE_POSITION_HT/scripts/ht_line_position.py"],
+  "verdict": "AFFECTED",
+  "faults": ["F1 variant: letter-suffixed ids taken as line 1 in 11 folios (T3 token pools)", "S3: type uniqueness (types/tokens) compared at very different sample sizes (414 vs 6,628 tokens)", "Chi-square construction bug: each distribution pooled to its OWN top-4 PREFIX categories, creating structural zeros", "S1: token-level chi-square pooled over 82 folios, no folio-level null"],
+  "evidence": "ht_line_position.py:195 int-or-0 key; :200-210 first/working pools. :273-278 type diversity = len(set)/len. :282-296 pool_for_chi2(dist, total, top_n=4) is applied separately to the first-line and working distributions; 'ol' is in working's top 4 but in first-line's _OTHER, 'pch' the reverse, giving the table [NONE, _OTHER, chsh, ol, pch, qo] = [82,178,86,0,29,39] vs [1067,2734,1630,373,0,824]; :296 chi2_contingency on it.",
+  "effect": "F1 alone: first-line HT n 414 -> 456, unique types 95.9% -> 94.3%, pch 7.0% -> 6.6%, qo 9.4% -> 10.1%, no prefix 19.8% -> 21.9%, articulator 13.0% -> 12.9%, working HT 6,628 -> 6,586; chi2 (same bug) 496 -> 474. Semantic faults change the reading: (1) at matched N=414 working-line HT has 95.0% unique types (500 subsamples, 95% range 92.9-96.9%), so 95.9% vs 62.8% is a sample-size artifact (file order: 94.3% vs 94.6% matched) - the 'dramatically higher type uniqueness' leg does not stand. (2) With consistent categories the PREFIX difference is far smaller: top-5 + other chi2 10.2 (dof 5, p 0.07); all categories with expected >= 5, chi2 76.5 (dof 18, p 3e-9), file order 85.7 (dof 19, p 2e-10). A PREFIX difference (notably pch 6.6-7.0% vs 1.9%) remains; chi2=496.37 is an artifact.",
+  "registered_value_at_risk": "95.9% vs 62.8% unique types (artifact of N); chi2=496.37 (artifact; ~77-86 with consistent categories); 414/6,628 counts and prefix shares shift modestly",
+  "confidence": "high"
+ },
+ {
+  "row": "C1158",
+  "source_scripts": ["phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless", "S3 (confirmed, large): per-folio JSD between zone matrices has no null; most of it is finite-sample bias", "S2: boundary divergence and the response axm_self are computed from the same within-line transitions", "S4: transitions are between consecutive CLASSIFIED tokens after unclassified tokens are dropped", "P-value bug in the hand-written spearman_r (also used for partials)"],
+  "evidence": "Results JSON matches the row (entry dR2 0.097895, exit 0.028341, partials -0.260/-0.192). :316 sorted(folio_lines[folio].keys()) only builds the list of lines; zones ENTRY/INTERIOR/EXIT are positions within a line (:341-357), so line order is never used. :284-292 unclassified tokens skipped before line lists (20.8% of the 13,645 pairs bridge a dropped token; only 42.3% of ENTRY pairs are the line's tokens 1-2). :224-230 JSD on flattened 6x6 joint counts with epsilon; zones need only 10 transitions (:40, :359-362). :106-141 p = 1 - _betainc(...) with an off-by-one continued fraction: anti-conservative for |rho| below ~0.3 at n=70.",
+  "effect": "Replication with a within-folio zone-label shuffle (300 per folio): null JSD_entry mean 0.163 vs observed 0.174, exit 0.167 vs 0.176; only 8/70 folios exceed their own null at 5% (entry and exit each; 3.5 expected). Bivariate rho(entry, AXM) -0.664 is reproduced by the null-mean JSD alone (-0.706); the excess over null gives -0.10 (exit: -0.693 vs null -0.695, excess -0.09). Incremental dR2: entry 0.098 = bias-only 0.060 / excess 0.047; exit 0.028 = bias-only 0.057 / excess 0.0004. 'Entry dominates exit' survives in reduced form (excess 0.047 vs 0.000); the bivariate correlations and half of the entry dR2 are finite-sample bias. Correct p: entry|exit 0.030 (reg. 0.020); exit|entry 0.111 (reg. 0.057).",
+  "registered_value_at_risk": "bivariate rho -0.664/-0.693 (bias), entry dR2 0.098 (excess 0.047), partial p 0.020/0.057 (true 0.030/0.111)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1161",
+  "source_scripts": ["phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless", "S3: hard-coded original dR2 (0.0845, n=70) compared with the gatekeeper-free dR2 on a different set (n=66)", "S3: JSD finite-sample bias (as C1158) in both BD versions", "P-value bug (spearman_r)", "Side finding: T4 dark-MIDDLE loader silently empty (not used by this row)"],
+  "evidence": ":795 original_dr2 = 0.0845 (Phase 413 value) vs :791 dr2_gkfree on gkfree_folios (n=66). :744-751 GK correlations through the buggy spearman_r. :270 set(json.load(f)) on data/dark_pipeline_middles.json, which is a dict {meta, middles}, so dark_middles = {'meta','middles'} and every folio's dark fraction is 0 (JSON dark_frac mean 0.0; T4 VOCABULARY_INDEPENDENT is vacuous).",
+  "effect": "Like-for-like on the same 66 folios the original BD adds dR2 0.0817, so the drop is 28.1%, not 30.5%. Correct p: GK density vs AXM rho 0.051 p 0.67 (registered 0.073); GK vs BD rho 0.016 p 0.89 (JSON 0.026). The 'survives gatekeeper removal' rho -0.673 is the same bias-dominated metric (C1158: null-mean BD alone gives rho -0.695 with AXM).",
+  "registered_value_at_risk": "30.5% drop (28.1%), p=0.073 (0.67), survival rho -0.673 (bias-driven)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1159",
+  "source_scripts": ["phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless", "S3: 'share of total delta' sums unweighted row-normalised |deltas| over 36 cells, so rows with a handful of transitions count as much as the AXM row; no null for cell deltas", "S4: bridged pairs over dropped unclassified tokens (20.8%)"],
+  "evidence": ":506-508 row-normalised pooled zone matrices; :531-538 AXM->AXM |delta| / sum of all |deltas|. Pooled zone row totals: FL_SAFE 6 entry / 26 interior / 10 exit transitions (e.g. FL_SAFE->CC -0.115 = 0/6 vs 3/26), AXm 83/234/72, CC 151/380/82, AXM 1,628/6,038/1,471.",
+  "effect": "Weighting each row's |delta| by its zone transition count gives AXM->AXM shares of 19% (entry) and 27% (exit) instead of 2.4% / 3.6%. Several listed top deltas (FL_SAFE rows) rest on 6-26 transitions. 'Routing shift, not AXM persistence decay' is not established by this statistic.",
+  "registered_value_at_risk": "AXM->AXM 2.4% / 3.6% / 3.2% of delta; FL_SAFE cell deltas",
+  "confidence": "high"
+ },
+ {
+  "row": "C1160",
+  "source_scripts": ["phases/BOUNDARY_DIVERGENCE_DECOMPOSITION/scripts/boundary_divergence_decomposition.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless", "S3 (confirmed): section R2 on BD and part of BD's independent signal are finite-sample JSD bias", "S2/S4 as C1158"],
+  "evidence": ":573-587 section R2 / ANOVA on raw BD; :593 partial rho; :597-605 dR2 on section baseline; no null for BD.",
+  "effect": "Null-mean BD (pure bias from a within-folio zone-label shuffle) has section R2 0.786 (observed 0.702); the BD excess over its null has section R2 0.032. Partial rho BD vs AXM | section -0.459 (reproduced): null-mean BD alone -0.385; BD excess -0.325 (p 0.006). dR2 on the section-only baseline 0.135: bias-only 0.088, excess 0.047. Section confounding is a property of the bias; an independent signal survives at about a third of the registered size.",
+  "registered_value_at_risk": "section R2=0.702 (bias), partial rho -0.459 (excess -0.325), dR2=0.135 (excess 0.047)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1168",
+  "source_scripts": ["phases/EXIT_DIVERGENCE_SYMMETRY/scripts/exit_divergence_symmetry.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless", "S2 (confirmed, large): AXM departure (and partly AXM return) are computed from a subset of the transitions that define the response axm_self", "S3: per-section 'exit helps' judged against a fixed dR2 >= 0.03 below or near chance", "S3: JSD finite-sample bias", "P-value bug (spearman_r)"],
+  "evidence": ":298 text sort only builds the list of lines; zones are within-line (:321-332, :376-401). :411-414 axm_departure_rate from (penultimate, closer) pairs; axm_self (AXM_RESIDUAL_DECOMPOSITION build_folio_matrices) is the AXM self-rate over all within-line classified pairs; exit-zone AXM-sourced pairs are ~15% of them. Test 5 section rule dr2_sec >= 0.03. Results JSON reproduced (entry bundle R2 0.8136/LOO 0.6958; dual 0.8523/0.7321).",
+  "effect": "Replacing exit departure with the departure rate of an equal-size random draw of INTERIOR AXM-sourced pairs gives a 'dual' R2 0.962 / LOO 0.932, so the model's R2 measures part-whole overlap, not an exit channel. Chance dR2 for 2 added noise predictors: B 0.033 (n=20), H 0.066 (n=17), S 0.020 (n=23) vs observed 0.189/0.107/0.100. Partial rho(entry, exit | baseline) 0.259: true p 0.037 (reg. 0.025), and the entry-exit association is shared bias (null-mean entry vs exit JSD rho 0.994). 'Irreducible residual ~27%' is not interpretable.",
+  "registered_value_at_risk": "dual R2 0.852 / LOO 0.732, exit dR2 0.039, section dR2s, partial p=0.025 (0.037), residual 27%",
+  "confidence": "high"
+ },
+ {
+  "row": "C1166",
+  "source_scripts": ["phases/EXIT_DIVERGENCE_SYMMETRY/scripts/exit_divergence_symmetry.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless", "S3 (confirmed): the entry-exit JSD collinearity and the exit-AXM correlation are finite-sample bias", "P-value bug (spearman_r)"],
+  "evidence": ":298 line list only; :311-352 JSD per zone without a null; :484-498 correlations and partials via the buggy p formula (same code as boundary_divergence_decomposition.py :106-141).",
+  "effect": "Within-folio zone-label shuffle (200 per folio, n=65): null-mean entry vs null-mean exit JSD rho 0.994; excess vs excess -0.151, so rho(entry, exit)=0.697 is shared bias. rho(exit, AXM) -0.710 is reproduced by the null-mean exit (-0.739); the excess gives -0.082. True p: exit|entry 0.122 (reg. 0.062), exit|entry bundle 0.444 (reg. 0.101). The verdict (exit JSD adds nothing beyond entry) holds more strongly; the 'collinear routing information' reading is an artifact.",
+  "registered_value_at_risk": "rho 0.697 and -0.710 (bias), p=0.062 / 0.101 (0.122 / 0.444)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1167",
+  "source_scripts": ["phases/EXIT_DIVERGENCE_SYMMETRY/scripts/exit_divergence_symmetry.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless", "S2 (confirmed, decisive): the predictor is a subsample of the dependent variable (part-whole)"],
+  "evidence": ":411-414 axm_departure_rate = share of exit-zone AXM-sourced pairs that leave AXM = 1 - exit-zone AXM self-rate; the response axm_self is the AXM self-rate over all within-line pairs, of which the exit AXM-sourced pairs are on average 15.2%. Reproduced: +departure dR2 0.0350, LOO 0.7452.",
+  "effect": "A departure rate from an equal-size random draw of interior AXM-sourced pairs gives rho -0.936 with AXM self-rate and dR2 0.146 (LOO 0.929) beyond the entry bundle, against 0.035 (LOO 0.745) for exit departure. Any subsample of the folio's own AXM transitions predicts the response; exit transitions predict less than random interior ones. The exit-specific signal claimed is not shown.",
+  "registered_value_at_risk": "dR2=0.035, F=11.80, p=0.0012, LOO 0.696->0.745, rho(departure, AXM self) -0.687",
+  "confidence": "high"
+ },
+ {
+  "row": "C2091",
+  "source_scripts": ["phases/PHASE_774_VARIANT_MERGE/scripts/run774.py", "phases/PHASE_774_VARIANT_MERGE/scripts/ef774.py", "phases/PHASE_774_VARIANT_MERGE/scripts/merge774.py", "phases/PHASE_768_HIDDEN_REPEATS/scripts/hr768.py (b_skeleton)", "phases/PHASE_756_C957_JOINT_NULL/scripts/c957_joint_null_n5.py (load_primary)"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless (sorts word types)", "F3 flag harmless (raw file only checksummed)"],
+  "evidence": "ef774.py:42 vocab = sorted(set of words): type ids, not line ids. run774.py:41 lists the raw file in INPUTS for sha256 only. Data: hr768.b_skeleton -> load_primary (c957_joint_null_n5.py:54-69): voynich.py currier_b (H track), P placement, lines keyed (folio, line) in file order (keys = list(lines)), uncertain tokens kept as blockers so windows never bridge them (ef774.py:81-85). EF null: exact permutation within folio x zone x edge cell, the right level. Observed 0 repeated windows.",
+  "effect": "None.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C2092",
+  "source_scripts": ["phases/PHASE_774_VARIANT_MERGE/scripts/run774.py", "phases/PHASE_774_VARIANT_MERGE/scripts/ef774.py", "phases/PHASE_774_VARIANT_MERGE/scripts/gen774.py", "phases/PHASE_774_VARIANT_MERGE/scripts/merge774.py", "phases/PHASE_774_VARIANT_MERGE/scripts/prelock_*.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F1 flag harmless (sorts word types)", "F3 flag harmless (raw file only checksummed)"],
+  "evidence": "As C2091 for the B data path. gen774.py sorts are over word frequencies (:120-121, :408-409), lemma sets (:254) and section names (:170, output reassembled by original line index); a_material (:56-65) uses voynich.py currier_a in file order. Controls are written into B's skeleton.",
+  "effect": "None.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1015",
+  "source_scripts": ["phases/PREFIX_COMPOSITION_STATE_ROUTING/scripts/prefix_composition_routing.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F4 flag harmless (a description string; T5 uses a permutation null)", "S2 (likely): the FL-routing tests restate the class map's membership", "S4: T6 'consecutive' transitions bridge dropped unclassified tokens", "S3 (minor): T6 state labels from hand-set cutoffs"],
+  "evidence": ":1262 'PREFIX state purity exceeds random expectation' is the F4 hit; T5 (:544-560) is a 10,000-permutation null. No line sort (T6 :624-640 uses dict insertion order within (folio, line)). The four FL classes hold 19 types, all da-/ar-/al- forms: class 7 {ar, al}, 30 {dar, dal, dain, dair, dam}, 38 {aral, aldy, arody, aram, arol, daim}, 40 {daly, aly, ary, dary, daiir, dan}; T3/T4 (:338-506) run Fisher/binomial tests on these class-assigned types as if independent draws, and 'ar' was picked for being 5/5 (no multiplicity correction). T6 :631-640 skips unclassified words, so 20.8% of the 13,645 'consecutive' pairs bridge at least one dropped token. :729-736 'near-absorbing' self > 0.5, 'pure initiator' self < 0.2 and ->AXM > 0.5.",
+  "effect": "Not measured beyond the composition count. 'da unique bi-directional FL router' (OR 126.67, p~0) and 'ar pure FL_SAFE selector' (p~1e-8) describe how the class map groups da/ar/al types; the p-values do not test a structural property unless class assignment is independent of PREFIX. The T6 matrix is over classified-token sequences, not adjacent tokens.",
+  "registered_value_at_risk": "OR=126.67 / binomial p (nominal significance); 'consecutive' wording of the 13,645 transitions",
+  "confidence": "medium"
+ },
+ {
+  "row": "C2110",
+  "source_scripts": ["phases/PHASE_795_SUFFIX_MODES_NULL/scripts/run795.py", "phases/PHASE_795_SUFFIX_MODES_NULL/scripts/modes795.py", "phases/PHASE_795_SUFFIX_MODES_NULL/scripts/voynich_registered_90ddca37.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F3 flag harmless (raw file only checksummed)"],
+  "evidence": "run795.py:46 raw file path is a key in a checksum dict. Data come through voynich.py or the registered 90ddca37 library (csv.DictReader, transcriber stripped and filtered to H by default, :131-158 of that file). Paragraphs for C1229/C1231 are built from file-order folio_lines (modes795.py:91-125; ect loader appends keys in file order); the corrected C1258 arm sorts lines with a numeric key (modes795.py:131-160, _line_key -> (int, suffix)); the text-sorted original is kept only as the declared replication arm. Null N0 shuffles tokens among a paragraph's body lines, the right level for the claim.",
+  "effect": "None.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C2106",
+  "source_scripts": ["phases/PHASE_791_A_JUNCTION_COUPLING/scripts/run791.py", "phases/PHASE_791_A_JUNCTION_COUPLING/scripts/wj791.py", "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F3 flag harmless (raw file only listed as a locked file)"],
+  "evidence": "run791.py:40 the raw file appears in LOCKED_FILES (git lock check only). Confirmatory data: wj791.load_zl reads ZL_official.txt by IVTFF line tags in file order, P text, words before the first drawing break. H descriptive: ls786.load_h (:70-97) uses csv.DictReader with transcriber == 'H' and P placements, keys in file order. Statistics are within line interiors with band permutations inside each line; wj791.py:94 sorts groups by interior length, not by line id.",
+  "effect": "None.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C2096",
+  "source_scripts": ["phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/run778.py", "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/grille778.py", "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/fit778.py", "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/band778.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": ["F3 flag harmless (raw file only checksummed)"],
+  "evidence": "run778.py:42 raw file in INPUTS (checksums). B skeleton from grille778.skeleton (:55-75): voynich.py currier_b (H), P placement, (folio, line) keys in file order, uncertain tokens as blockers; run778.py:276-277 asserts it equals PHASE_757's skeleton. Sorts in the scripts are over fit distances, families and generated entries, not line ids. Data path only; the rival panel's fitting logic was not re-audited.",
+  "effect": "None.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ }
+]

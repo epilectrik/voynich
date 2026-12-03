@@ -1,0 +1,285 @@
+[
+ {
+  "row": "C1308",
+  "source_scripts": [
+   "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py (T8)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1 (design weakness; effect survives a within-folio comparison)"
+  ],
+  "evidence": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py:355-383 groups tokens by (folio, line-string), iterates sorted(line_groups.items()) (line 10 before 2) and splits paragraphs at par_initial over that order; T8 (:1073-1198) computes the within-paragraph A/B JSD over these glued units (in the same build used by SEQUENTIAL_CONTENT_PREDICTION only 263 of 537 text-order paragraphs equal a true paragraph). Cross-paragraph JSDs are sampled from A and B paragraph means anywhere in the corpus (:1148-1155; the comment at :1154 says same-paragraph pairs are excluded but no exclusion is coded), so folio/section composition is not separated from paragraph coherence.",
+  "effect": "Text order reproduces 0.141 vs 0.170, MW p 7.4e-6, n 258. True order: 0.146 vs 0.167, MW p 3.3e-5, n 260 (effect attenuated, survives). S1 check in true order: cross pairs restricted to other paragraphs of the same folio give 0.167 (p 7e-5); restricted further to same-folio paragraphs that also contain both modes (size-matched) 0.164, MW p 0.003 (pairs not independent, so this p is optimistic). The paragraph-level coherence is real but about two-thirds the registered contrast once units and comparison set are corrected.",
+  "registered_value_at_risk": "within-para A-B JSD 0.141 < cross-para 0.170, p=7.4e-6, 258 paragraphs",
+  "confidence": "high"
+ },
+ {
+  "row": "C1309",
+  "source_scripts": [
+   "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py (T8 global profiles)",
+   "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py (P5 coverage)"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless for this row",
+   "S2 (confirmed, large)"
+  ],
+  "evidence": "F1 flags at phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py:362 and phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py:218 do not change the profile: the header of every paragraph is the par_initial line (or the folio-first line) in either order, and single-line paragraphs drop only a header, so the set of body lines and their modes is identical; true-order run gives THERMAL A 0.3248 / B 0.2074 exactly as registered; P5 coverage 6.13 -> 6.14, perm p 1.0 -> 0.997. S2: the mode label (suffix-class shares of the line, classify_suffix_mode :158-177) and the category profile (MIDDLE atoms, :193-202) are computed from the same tokens, and MIDDLE and suffix are coupled inside the token: P(THERMAL | terminal suffix) = 0.46 vs P(THERMAL | bare) = 0.13.",
+  "effect": "No F-fault effect. Measured S2: predicting each token category from its own suffix class alone reproduces 82% of the A-B THERMAL difference (expected 0.312 vs 0.216; observed 0.325 vs 0.207), 72% for TRANSITION, 91% STAGING, 72% FLOW, 86% MONITORING. The mode specialization is mostly the within-token MIDDLE-suffix dependence restated at line level, not a property of two line types.",
+  "registered_value_at_risk": "none from F1; interpretation of A=THERMAL 32.5% / MONITORING 2.6x; B=STAGING 1.37x, TRANSITION 1.64x, FLOW 1.22x (built in by suffix-MIDDLE coupling); v7.48 line-order flag can be lifted for these numbers",
+  "confidence": "high"
+ },
+ {
+  "row": "C1310",
+  "source_scripts": [
+   "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py (P1, P6)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1 (null credits pair-level association to position)"
+  ],
+  "evidence": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py:211-259 builds paragraphs from sorted((folio, line-string)) keys (:218) and takes AB pairs of consecutive classified body lines in that order. P1 (:268-391) compares same-bin dominant categories against a null that shuffles B lines across all AB pairs corpus-wide (:344-377), so any shared folio/paragraph composition of the two lines counts as positional alignment; no same-position vs other-position contrast is made.",
+  "effect": "Text order reproduces 21.4% vs 16.9% (1.27x), p 0.001, 300 pairs. True order: 20.8% vs 16.9% (1.23x), p 0.001, 293 pairs. S1 check (true order): enrichment over the same shuffle is 1.21x at the same bin but already 1.09x between mismatched bins, so about 40% of the same-bin excess is generic pair association; the position-specific part (about 2 points) is untested.",
+  "registered_value_at_risk": "same-position same-category 21.4% vs 16.9% = 1.27x, perm p 0.001 (300 AB pairs); THERMAL->THERMAL 7.6%",
+  "confidence": "high"
+ },
+ {
+  "row": "C1311",
+  "source_scripts": [
+   "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py (T3; T7 for the direction claim)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1 (confirmed, large)",
+   "direction claim compares different variables"
+  ],
+  "evidence": "BA pairs come from get_body_line_pairs (:409-425) over the text-order paragraph build (:362, :373-383). T3 (:604-677) correlates B.ke_ratio with the next A line category fractions with analytic Spearman p over pairs pooled across folios, with no within-folio or within-paragraph null. The B->A-only claim contrasts T3 (B.ke_ratio -> A categories) with T7 AB (A.qo_frac -> B.THERMAL, :951-993); with T7 own matched variables the BA direction is also null (rho 0.063, p 0.28).",
+  "effect": "Text order reproduces ke->MARKING -0.198 (p 0.00056), ke->THERMAL +0.176 (p 0.0023), 300 pairs. True order: -0.183 (p 0.0015) and +0.183 (p 0.0015), 297 pairs; supporting k_frac->THERMAL 0.147 (p 0.011) -> 0.084 (p 0.15); BA handoff TRANSITION->THERMAL 12.0% -> 10.4%. S1 check (true order): pairing each B line with a random non-adjacent A line of the same folio gives rho -0.119 (sd 0.049) for MARKING and +0.164 (sd 0.049) for THERMAL; the adjacent pairs exceed this by p 0.10 and 0.34. The feedback signal is mostly folio composition; adjacency adds nothing detectable.",
+  "registered_value_at_risk": "ke_ratio->MARKING rho -0.198 p 0.0006; ke_ratio->THERMAL rho +0.176 p 0.002; B->A only; TRANSITION->THERMAL 12.0%; 300 BA pairs",
+  "confidence": "high"
+ },
+ {
+  "row": "C1312",
+  "source_scripts": [
+   "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py (T1, T2, T4, T5, T6)",
+   "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py (P3, P4)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S3 (P3 entropy comparison built in by sequence length)"
+  ],
+  "evidence": "All pair-based tests use consecutive body lines of the glued text-order paragraphs (phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py:362, :409-425; phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py:218). P3 (phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py:469-572) compares plug-in transition entropy of single lines with that of two merged lines; merged sequences are about twice as long and plug-in entropy rises with sample size (the plain A+B concatenation, no interleaving, already gives 1.297 vs 0.798), so \"every interleaving ratio raises entropy\" and the falsification clause (P3 delta < 0) are unattainable by construction. T6 rests on the withdrawn forbidden-pair inventory (C2081).",
+  "effect": "Text order reproduces all registered values. True order: T5 zig-zag Z -3.39 -> -2.33 (perm p 0.999 -> 0.991); T2 V 0.170 p 0.146 -> 0.173 p 0.129 (perm p 0.154 both); T4 per type AB p 0.085 -> 0.043 (nominal), AA 0.51 -> 0.074, BB 0.006 -> 0.013, BA 0.49 -> 0.70; T1 AA 0.463 -> 0.475, BA 0.328 -> 0.360, KW p 6.4e-5 -> 1.3e-4; P3 1:1 Z -0.01 -> -0.15. The null conclusions hold in true order (no Bonferroni-level sequential coupling); the registered numbers change and T4 AB becomes nominally significant.",
+  "registered_value_at_risk": "zig-zag Z=-3.39 perm p 0.999; V=0.170 p 0.146; T4 p values; AA r 0.463 vs BA r 0.328; all interleaving ratios increase entropy",
+  "confidence": "high"
+ },
+ {
+  "row": "C991",
+  "source_scripts": [
+   "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t3_escape_zone_association.py (T3)"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "none of F1/F2/F3/F5 in source",
+   "S3 (hand-set zone escape rates)",
+   "reproducibility: silent index misalignment on re-run"
+  ],
+  "evidence": "Source is T3, not the flagged t2/t4/t5. Per-line MIDDLE sets (:207-241); no ordering used. Escape score of a MIDDLE is a weighted mean of hard-coded per-zone rates (:32 ZONE_ESCAPE_RATE), so escape->E is AZC-zone composition -> E; depth and E are both functions of the same embedding, with no matched null; analytic p (1e-164) treats lines that share MIDDLEs as independent. Re-run hazard (all four scripts T2-T5): reconstruct_middle_list rebuilds the 972-MIDDLE index from the current library with no size check (only t1 asserts); the current library yields 999 A MIDDLEs, so a re-run today would silently mis-index the stored 972x972 matrix.",
+  "effect": "None on the registered values (produced with the phase-era library; the stored matrix matches it exactly).",
+  "registered_value_at_risk": "none from the F-faults",
+  "confidence": "high"
+ },
+ {
+  "row": "C990",
+  "source_scripts": [
+   "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t1_energy_definition.py (T1)",
+   "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t2_hazard_association.py (T2)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1 (folio-position leg only)",
+   "S3/S1 (type-uniform null)",
+   "S2 (A-line energy built in)"
+  ],
+  "evidence": "t2_hazard_association.py:131-136 ranks lines by sorted(lines) with string ids to get folio position; the claim table registers \"Folio position: Flat (rho=0.003), p=0.90\". The headline legs (E, null shift, EN density, lane, REGIME) are per-line and order-free. t1_energy_definition.py:131-156 draws the null from MIDDLE types chosen uniformly (rng.choice over 972 types), not frequency- or B-inventory-matched. The embedding is the spectrum of binary A-line co-occurrence (DISCRIMINATION_SPACE_DERIVATION/scripts/t1_definitive_matrix.py:58-68), so every MIDDLE pair in an A line is compatible by construction; A E=+0.073 \"above random\" and the B-A shift (p 1e-175) inherit that.",
+  "effect": "Phase-era library + stored matrix: text order reproduces rho +0.0027, p 0.895. True order: rho -0.068, p 8.2e-4 (energy falls through the folio); per REGIME R2 -0.125 (p 0.03), R3 -0.109 (p 0.025), R1 -0.048 (p 0.08), all flat in text order. The \"folio position flat\" leg reverses; headline values are unchanged.",
+  "registered_value_at_risk": "Folio position flat (rho 0.003, p 0.90); interpretively, B below random and A above random rest on a type-uniform null and an A-built embedding",
+  "confidence": "high"
+ },
+ {
+  "row": "C993",
+  "source_scripts": [
+   "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t4_regime_convergence.py (T4)",
+   "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t2_hazard_association.py (REGIME means)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1 (decisive)",
+   "S3 (trend on 5 quintile means, uncorrected across 4 REGIMEs)"
+  ],
+  "evidence": "t4_regime_convergence.py:119-121 folio_ordered_lines = sorted(lines) with string ids; quintile = rank/n in that order (:250-263); per-REGIME trend is Spearman over the 5 quintile means (:274-276). With text order, Q5 of a 40-line folio holds lines 4, 40, 5-9; 1,896 of 2,419 lines (78%) sit in a different quintile than in true order.",
+  "effect": "Phase-era library + stored matrix: text order reproduces R4 rho -0.90 (p 0.037), var Q5/Q1 0.281. True order: R4 rho -0.30 (p 0.62), var Q5/Q1 1.30 (no convergence); R3 rho -1.0 (monotone decline), var ratio 1.92; R2 -0.6; overall trend rho -0.071 (p 4.6e-4) instead of flat 0.005 (p 0.81). REGIME_4 does not uniquely converge and the other REGIMEs are not flat. Lowest mean E (R4 -0.014) is per-line and unaffected.",
+  "registered_value_at_risk": "R4 trend rho -0.90 p 0.037; var Q5/Q1 0.28; all other REGIMEs flat (the row claim fails in true line order)",
+  "confidence": "high"
+ },
+ {
+  "row": "C992",
+  "source_scripts": [
+   "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t5_kernel_composition.py (T5)"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless for this row",
+   "S2 (possible: both variables are functions of the line MIDDLE set)"
+  ],
+  "evidence": "Kernel-fraction correlations are per line (:168-222). The flagged sort (:164) feeds only position (early/late printout, not registered) and is_first; the first line in text order is line 1 in every folio (checked: 0 folios differ), so the first-line vs body table is correct. S2: E comes from the embedding of the line MIDDLEs and e_frac from \"e\" in the same MIDDLE strings; the line-level rho (analytic p 2e-54 over 2,412 lines sharing MIDDLEs) restates a MIDDLE-level property without a MIDDLE-level or composition-matched null. The kernel reading itself is withdrawn (C2082). Same re-run hazard as C991 (no MIDDLE-index size check).",
+  "effect": "None on the registered values.",
+  "registered_value_at_risk": "none from the F-faults",
+  "confidence": "high"
+ },
+ {
+  "row": "C1256",
+  "source_scripts": [
+   "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/sequential_content_prediction.py (T1-T4)",
+   "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/paragraph_continuation_test.py (Q1-Q5)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1 (paragraph legs only)",
+   "S2 (confirmed, measured: T2 label includes the opener; Q5 fraction includes the opening line)"
+  ],
+  "evidence": "sequential_content_prediction.py:86 ftoks.sort(key=line string), :92 sorted(lines_dict.keys()); paragraph_continuation_test.py:95, :99 the same; paragraphs split at par_initial over that order. The T2 headline is not changed: header lines are the par_initial lines in either order, so the body-line set is identical. S2 (a): sequential_content_prediction.py:222 classifies the mode over the whole line including the opener token (docstring says body), so the opener own suffix is inside the label it is said to predict. S2 (b): paragraph_continuation_test.py:139-151 counts the opening line itself in the Mode-A fraction that is compared between opening modes.",
+  "effect": "Phase-era library: text order reproduces V 0.2994 (null 0.171), Q5 54.0% vs 28.9%, Q3 means 0.506 vs 0.497 and Q1 means 0.229 vs 0.227 (Monte Carlo p 0.61 / 0.57 here vs registered 0.662 / 0.601). True order: V 0.2994 (unchanged); Q5 55.1% vs 28.0% (B-opening n 148 -> 165); Q3 (B-opening later in folio) p 0.662 registered -> 0.016; Q1 p 0.27. S2 measured: with the opener excluded from the mode label V 0.299 -> 0.238 (null 0.169; 1.76x -> 1.41x; still p < 0.001); with the opening line excluded from the fraction, Q5 becomes 40.9% vs 37.0% (p 0.27) in text order and 42.2% vs 36.5% (p 0.14) in true order. The paragraph-composition leg is mostly part-whole.",
+  "registered_value_at_risk": "Mode-B-opening paragraphs 28.9% Mode A lines vs 54.0% (built in); Cramer's V 0.30 / 1.76x overstated (0.24 / 1.41x without the opener); 'do not cluster later in folio p=0.662' (p 0.016 in true order)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1257",
+  "source_scripts": [
+   "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/sequential_content_prediction.py (T7-T9)"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1"
+  ],
+  "evidence": "sequential_content_prediction.py:86, :92 order lines as strings; paragraphs split at par_initial over that order (:95-104), so paragraphs are glued from pieces of different real paragraphs (263 of 537 text-order paragraphs equal a true paragraph) and the paragraph order within a folio is scrambled. T7 (:756-813) then compares consecutive vs non-consecutive paragraph Jaccard against a within-folio shuffle of paragraph order (right null level).",
+  "effect": "Phase-era library: text order reproduces 0.2258 vs 0.1990, null diff 0.0151, p 0.000 (430 consecutive pairs, 55 folios, 485 paragraphs). True order: 0.2287 vs 0.2034, null diff 0.0190, p 0.011 (426 pairs, 54 folios, 480 paragraphs): the excess over the null halves (0.0116 -> 0.0063) and p 0.011 fails the phase's Bonferroni alpha 0.0056. T9 mode autocorrelation 0.053 p 0.71 -> 0.060 p 0.72 (unchanged). T8 not re-run.",
+  "registered_value_at_risk": "consecutive Jaccard 0.226 vs 0.199, p=0.000 (true order p 0.011, not Bonferroni-significant)",
+  "confidence": "high"
+ },
+ {
+  "row": "C887",
+  "source_scripts": [
+   "phases/CURRIER_A_STRUCTURE_V2/scripts/19_backward_reference_test.py",
+   "phases/CURRIER_A_STRUCTURE_V2/scripts/21_crossfolio_continuity.py"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless",
+   "S3 (no null; hand-set ratio cutoffs)"
+  ],
+  "evidence": "Paragraphs are built in file order from tx.currier_a() (19_backward_reference_test.py:41-58; 21_crossfolio_continuity.py:40-60, folio order = file order); the flagged sorted(set(t.line)) (:81 / :85) only collects a set of PP MIDDLEs. S3: the verdict rests on raw mean Jaccards and fixed 1.1x / 1.2x ratio cutoffs (19_backward_reference_test.py:297-321) with no permutation null; backward and forward means are taken over different pair sets (WITHOUT-RI paragraph second vs first), so set-size and position-in-folio differences are uncontrolled (n 85 WITHOUT-RI paragraphs).",
+  "effect": "None from F-faults (backward_reference_test.json values match the claim). The 1.23x asymmetry is untested against chance.",
+  "registered_value_at_risk": "none from F-faults; 1.23x backward/forward asymmetry and 0.228 after WITH-RI are unvalidated descriptives",
+  "confidence": "high"
+ },
+ {
+  "row": "C889",
+  "source_scripts": [
+   "phases/CURRIER_A_STRUCTURE_V2/scripts/24_section_h_crossref_mechanism.py"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless",
+   "S2 (transliteration-unit identity)"
+  ],
+  "evidence": "Counts only (:83-160, :273-308); the flagged sort (:106) iterates a set of lines for counting. S2: MIDDLEs h/hy/ho exist only where the parser splits the benched gallows cth into PREFIX ct + MIDDLE h...; checked with the phase-era library: in Currier A 432 of 437 h-initial MIDDLEs carry PREFIX ct and 98.9% of their words contain a benched gallows c?h; the Section H exceptions are yct/sct/dct words (still cth) and one ykh. The h after ct is the bench stroke of one glyph.",
+  "effect": "None from F-faults. The \"reserved vocabulary\" (98-100% ct-prefixed) is an EVA/parser identity of the cth glyph, not a usage finding (cf. C1440/C1209 transliteration-unit artifacts).",
+  "registered_value_at_risk": "none from F-faults; the 98-100% reservation is built in by the unit split",
+  "confidence": "high"
+ },
+ {
+  "row": "C549",
+  "source_scripts": [
+   "phases/CLASS_SEMANTIC_VALIDATION/scripts/interleaving_significance.py"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "flagged phase scripts are not the source",
+   "S4 (minor: transitions skip intervening tokens)"
+  ],
+  "evidence": "Named source groups tokens by (folio, line) in file order (:57-60) and keeps within-line order; null is a within-line shuffle of the qo/ch-sh sequence (:113-126). The flagged class9/ol_function/regime3 scripts do not produce these numbers. S4: get_energy_sequence (:64-72) drops non-family tokens, so a \"transition\" can span other words.",
+  "effect": "Reproduced 3,634 transitions, 56.3%. Only 50.2% of them are adjacent tokens; on adjacent pairs only the alternation is stronger: 66.7% vs a within-line token-shuffle null 50.7% (z about 13). The finding stands; consistent with the PHASE_738/779 re-grounding (0.585 on adjacent pairs).",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C384",
+  "source_scripts": [
+   "archive/scripts/a_b_entry_mapping.py",
+   "archive/scripts/a_b_folio_cooccurrence.py",
+   "archive/scripts/a_b_rare_token_probe.py"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "flagged ANIMAL_PRECISION_CORRELATION scripts are not the source",
+   "S3 (non-discriminating tests behind a negative claim)"
+  ],
+  "evidence": "Provenance from phases/A-ARCH_global_type_system/summary.md. Loaders use csv.DictReader(quotechar='\"') (headers parse) with transcriber == H (a_b_entry_mapping.py:23-48; a_b_folio_cooccurrence.py:17-43); no F2/F3/F5; labels not excluded. The flagged groupby([folio, line_number]) lines in ANIMAL_PRECISION_CORRELATION build per-record sets and are unrelated to these numbers. S3: Test 2 (Jaccard 0.998) compares the SET of A folios sharing any token with each B folio (a_b_entry_mapping.py:138-155); frequent tokens occur in nearly every A folio, so the sets saturate and Jaccard is about 1 by construction. Test 1 compares top-5 concentration with a uniform 5/n baseline (:107-118) and dismisses 2.39x as a frequency artifact without a frequency-matched null. Test 3 (a_b_folio_cooccurrence.py:146-167) states \"no repeats beyond noise\" without computing the expectation.",
+  "effect": "No F-fault effect. Test 3 checked: 215 one-to-one tokens, 207 pairs, 8 repeated pairs; shuffling B folios among the 215 tokens gives 4.9 +/- 2.0 repeated pairs, P(>=8) = 0.10, so the observation is about at chance but slightly above the mean. Test 2 cannot detect coupling at all; the negative claim rests on tests without power.",
+  "registered_value_at_risk": "Jaccard 0.998 between all B folios (saturated metric, not evidence); 215 -> 207 pairs (now quantified: p 0.10)",
+  "confidence": "medium-high"
+ },
+ {
+  "row": "C2085",
+  "source_scripts": [
+   "phases/PHASE_767_TOKEN_UNIT_TEST/scripts/token_unit_test.py",
+   "phases/PHASE_767_TOKEN_UNIT_TEST/scripts/tu767.py",
+   "phases/PHASE_764_HUMAN_GIBBERISH_CONTROL/scripts/g764.py (loaders)"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag false positive"
+  ],
+  "evidence": "tu767.py:406 sorts token frequency counts, not line ids. B is read in file order: ZL file sequentially (tu767.py:233-276; g764.load_b_zl), H variant via insertion-ordered (folio, line) keys (g764.py:68-97). VOCAB threshold calibrated on controls before lock.",
+  "effect": "None.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1363",
+  "source_scripts": [
+   "phases/GRADIENT_STEEPNESS/scripts/gradient_steepness.py"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless",
+   "S4 (minor)",
+   "negative result of unknown power"
+  ],
+  "evidence": "gradient_steepness.py:334 orders a folio lines as strings, but lines are only pooled: per-line quintile transitions go into Counters (:372-397, :503-522); section is read from lines[0] of the same folio. S4: AXM self-transitions are between consecutive classified tokens (:373-378), skipping unclassified ones; the within-line shuffle null (:499-522) has the same structure, so it is consistent. T1 compares slope variance with a null that removes the gradient (p 0.105) with no plant to show power, and the permutation p omits the +1.",
+  "effect": "None from F-faults. \"Universal, not tunable\" rests on p 0.105 from an unpowered variance test.",
+  "registered_value_at_risk": "none from F-faults",
+  "confidence": "high"
+ },
+ {
+  "row": "C2095",
+  "source_scripts": [
+   "phases/PHASE_777_PAYLOAD_CHANNEL/scripts/run777.py",
+   "phases/PHASE_777_PAYLOAD_CHANNEL/scripts/chan777.py",
+   "phases/PHASE_756_C957_JOINT_NULL/scripts/c957_joint_null_n5.py (load_primary)"
+  ],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F3 flag false positive"
+  ],
+  "evidence": "run777.py:41 names the raw file only in INPUTS for checksums. Data come from hr768.b_skeleton -> c957_joint_null_n5.load_primary (Transcript, H track, P placement, insertion-ordered (folio, line) keys, :54-69); line types and paragraph groups from par_initial in that order (gen775.py:43-62; chan777.py:128-137).",
+  "effect": "None.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ }
+]

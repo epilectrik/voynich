@@ -1,0 +1,233 @@
+[
+  {
+    "row": "C1579",
+    "source_scripts": [
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t7_closure_cts_redesign.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t8_revised_trace_executor.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t9_revised_validation.py",
+      "phases/WITHIN_DOMAIN_COMPOSITIONAL_CONTROL/scripts/t1_domain_decomposition.py (upstream corpus)"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["S2"],
+    "evidence": "F1 flag is harmless: t7:256 and :307 'for pkey in sorted(para_lines)' only iterate paragraph keys ('folio|paragraph_idx'); per-paragraph means, LOO means and envelope fractions are order-free. Paragraphs and within-line positions come from the upstream corpus built in transcript file order (t1_domain_decomposition.py:106-140, par_initial in file order; only 3 of 586 B paragraph starts sit on dropped '*' tokens). S2 (part-whole): CTS = 0.22*closure_armed + 0.22*norm(close_opacity_bias) + 0.28*norm(m_close_bias) + 0.18*norm(q4_shift_strength) + ... (t7:73-79), where closure_armed = q4_opaque_rate > section median (t3_line_packet_realizer.py:435) and close_opacity_bias = q4_opaque_rate / line opaque rate (t3:446). t9:389-416 then correlates CTS with q4_opaque_rate (B5a r=0.809), with m_close_bias (B5b r=0.395) and splits lines by q4_shift_strength (B5d p=1.19e-29): each compared variable is a CTS component. The E3 closure gain uses a paragraph LOO mean but an in-sample paragraph sd that includes the scored line (t7:262-276, t8:487-497); no null was run (t9:349-354 'B4: CTS null model - deferred'). Reconstruction (scratchpad s3b3_cts.py) reproduces E2 0.1870, E3 0.2263 (+0.0393) exactly; with CTS permuted across lines within folio (no paragraph structure, 50 reps) the same pipeline gives E3-E2 = +0.0071 +/- 0.0120 (max +0.0305).",
+    "effect": "The validation legs r=0.81, r=0.395 and the q3-q4 discontinuity p=1.19e-29 are built in by the CTS definition and are not evidence that CTS 'captures' anything. The headline E3>E2 closure gain is about 18% built in (+0.007 of +0.039 arises with no paragraph structure); the real value exceeds all 50 within-folio null draws (z about 2.7), so a modest paragraph effect survives a null the phase never ran.",
+    "registered_value_at_risk": "CTS vs q4_opaque_rate r=0.81; q3->q4 discontinuity p=1.19e-29 (and B5b r=0.395); E3 closure +0.039 (in-sample share about +0.007)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1577",
+    "source_scripts": [
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t5_trace_validation.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t3_line_packet_realizer.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t2_folio_budget_paragraph_cloud.py"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["S2", "S1"],
+    "evidence": "F1 flags are harmless: t5:632, :715, :758 sort tokens of one line by numeric line_pos; t3:651 sorts section names. S2: each line's hazard envelope and packet phase are derived from that line's own tokens (t3:142-147 hazard fractions via the same derive_hazard_posture used as the target, t3:294-303 envelope, t3:261-291 phase) and folio priors from the folio's own tokens (t2:412-418); E4 then scores those same tokens (t5:395-405). The nulls keep these real-data fits fixed: N1 applies the real packet_states and folio_priors to shuffled tokens (t5:1440-1443), N3 hands each line another line's packet (t5:1466-1476), N4 keeps in-sample folio priors for the non-domain axes. Reconstruction (scratchpad s3b3_trace.py) reproduces the hazard-axis E4-E2 gain (+0.00393). For the hazard-envelope part of N3: own-vs-remapped gap +0.00814 on real data, +0.00682 on data with no line structure (tokens shuffled within folio, envelopes refit; 10 reps).",
+    "effect": "N3 compares an in-sample fit with an out-of-sample one, so most of its gap exists without any line structure: in composite units the N3 gap is 0.0065, of which the hazard envelope gives 0.0041 and about 0.0034 of that is reproduced with no line structure. Net of that, N3 would be at most about z 4.4 at the registered null sd (0.0007), and less if the phase part (not measured) is also partly in-sample. N1 (gap 0.043) is mostly routing/adjacency and survives; N4 carries an unmeasured in-sample share from folio priors refit on real data; N5 has no in-sample asymmetry (clean). Token-level z from 50-100 permutations is reported as if tokens were independent.",
+    "registered_value_at_risk": "N3 z=9.27 (largely built in); N4 z=8.77 (partly); N1 z=14.07 and N5 z=14.18 not materially affected",
+    "confidence": "high"
+  },
+  {
+    "row": "C1575",
+    "source_scripts": [
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t4_token_trace_executor.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t5_trace_validation.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t2_folio_budget_paragraph_cloud.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t3_line_packet_realizer.py"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["S2", "S1"],
+    "evidence": "F1 flags harmless (t5:632 numeric line_pos; t3:651 section names). E1-E4 are all in-sample: folio priors are fractions of the scored folio's tokens (t2:412-418), line packets come from the scored line's tokens (t3:142-147, 430-446), and E4 uses them to score the same tokens (t4:476). E3 is set equal to E2 on every axis by construction (t4:435-440), so 'E4 >= E3 >= E2' contains a hard-coded equality. Reconstructions from the stored corpus: E2-E1 domain +0.0382 and hazard +0.0156 reproduce t4's summary; with folio labels permuted within section and priors refit, the same gains are +0.0082 (domain, 21%) and +0.0049 (hazard, 31%) (scratchpad s3b3_e2.py). The E4-E2 hazard step (+0.0039) is +0.0023 (60%) on data with no line structure (s3b3_trace.py). Wilcoxon E4 vs E1 (z=-27.85) treats 23,096 tokens as independent although the improvement is a folio- and line-level parameterisation. Per-section t4 summary: E4 is below E2 on domain and hazard in H and T.",
+    "effect": "The direction of E2>E1 survives (about 70-80% of the domain and hazard gain exceeds a refit null), but the 2.39% improvement is inflated by in-sample fitting, the E4>E2 step is largely built in for the hazard envelope (phase part not measured), and E3=E2 is not a finding. The p-value is token-level.",
+    "registered_value_at_risk": "composite improvement 2.39% (E1 -3.3635 -> E4 -3.2832) magnitude; 'weakly monotonic E4>=E3>=E2'; Wilcoxon z=-27.85 p=9.5e-171; 'all 3 ablations significant'",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1576",
+    "source_scripts": [
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t5_trace_validation.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t4_token_trace_executor.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t2_folio_budget_paragraph_cloud.py"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["S2", "S4", "S3", "claim-substitution"],
+    "evidence": "No F1 (claim file names no script; t5:632 numeric, t3:651 section names). P2 (t5:985-1082) compares energy distances to each folio's real paragraph cloud for clouds predicted from E1 (section), E2 (folio fractions) and E4 (folio fractions x phase x routing). E2/E4 use the folio's own in-sample domain fractions (t2:416-418, t5:1021-1025) although t5:7 calls P2 'leakage-safe'; no paragraph cloud or kNN prior enters E4 (t5:990-1018). Stored result (t5_trace_validation.json P2): H E1 0.2953, E2 0.0986, E4 0.1127 (E4 worse than E2, ratio 1.14); S E1 0.2457, E2 0.1947, E4 0.1884. E3 domain = E2 is hard-coded (t4:435-437); no script or result file contains the kNN weight sweep (5%, 20%, 80%) the claim cites. Threshold 0.70 is hand-set (t5:1118).",
+    "effect": "The 'paragraph cloud recovery' (H 0.382, B 0.588) is the in-sample folio composition (E2) reproducing its own folio, not paragraph-cloud information; the paragraph cloud is not used by the predictor at all. 'E3 = E2 (kNN at any weight degrades)' is a design choice plus an unrecorded test.",
+    "registered_value_at_risk": "P2 cloud recovery H=0.382, B=0.588 (2/3 PASS) as evidence about paragraph clouds; 'kNN at any weight degrades'",
+    "confidence": "high"
+  },
+  {
+    "row": "C1578",
+    "source_scripts": [
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t5_trace_validation.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t4_token_trace_executor.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t3_line_packet_realizer.py"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["S2", "S1"],
+    "evidence": "F1 flags harmless (numeric line_pos sorts; section-name sort). The hazard envelope of a line is computed from the hazard postures of that line's tokens (t3:142-147, 294-303, 430) and then used to predict those tokens' hazard postures (t4:476; t5:404); E7 removes it (t5:533+). Reconstruction (scratchpad s3b3_trace.py) reproduces the hazard-axis E4-E2 gain +0.00393 exactly (E4-E7 composite +0.00197 = 0.5 x that). With token content shuffled within folio and envelopes refit from the shuffled lines (no line structure), the same gain is +0.00234 (10 reps, range +0.00183 to +0.00334). Packet phase is likewise derived from the line's own headed-token positions (t3:261-291) and used to adjust the same tokens' domain prior (E5 ablation); its in-sample share was not measured. Ablation p-values are token-level Wilcoxon tests on 23,096 tokens (t5 P5).",
+    "effect": "About 60% of the hazard-envelope 'improvement source' exists with no line structure; a residual (+0.0016) exceeds all 10 null draws. E7 p~0 and E5 p=3.7e-58 are not evidence of line-level structure because the line packet is fitted on the tokens it predicts and the test unit is the token.",
+    "registered_value_at_risk": "hazard envelope source (hazard +0.004 vs E2, E7 ablation p~0); E5 ablation p=3.7e-58 (in-sample share unmeasured)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1580",
+    "source_scripts": [
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t8_revised_trace_executor.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t9_revised_validation.py",
+      "phases/SECTION_TEMPLATE_TRACE_EXECUTOR/scripts/t7_closure_cts_redesign.py"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["F5", "S4", "S3"],
+    "evidence": "F5 pattern (missing field read with a silent default): t9:129 para_key = f\"{fol}|{tok.get('para_idx', tok.get('paragraph', '?'))}\" but corpus tokens carry 'paragraph_idx' (t1_domain_decomposition.json keys: ..., 'paragraph_idx', 'paragraph_zone', ...), so every token gets '?' and the 'paragraph' groups are folios: t9_revised_validation.json C3 n_paragraphs = 82 (the B folio count). C3 (t9:550-575) then compares the mean within-group sd of per-token E3 hazard log-likelihoods with the sd of group means; with about 280 tokens per group the sd of means is smaller by construction (sqrt(n) shrinkage), and the quantity is token hazard LL, not line envelopes. The primary leg (E3 paragraph-blend hazard LL -1.097 vs E2 -1.092) uses correct paragraph keys (t8:611-668 para_key from paragraph_idx; t7:252-254) and file-order paragraphs; F1 flags harmless.",
+    "effect": "'Within-paragraph envelope std 0.563 >> between-paragraph 0.090' is a within-folio vs between-folio-means comparison of token LLs that holds for any data; it says nothing about paragraph envelope consistency. The negative E3<E2 hazard result stands (the blend is in-sample, which would favour E3, yet E3 is worse).",
+    "registered_value_at_risk": "Within-paragraph envelope std 0.563 vs between-paragraph 0.090; 'paragraphs not envelope-consistent' as supported by it",
+    "confidence": "high"
+  },
+  {
+    "row": "C1007",
+    "source_scripts": [
+      "phases/REGIME_DWELL_ARCHITECTURE/scripts/dwell_architecture.py (T8: chi2=178.21, enrichment table)",
+      "phases/AXM_GATEKEEPER_INVESTIGATION/scripts/gatekeeper_analysis.py (T1-T9)"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["S4"],
+    "evidence": "F1 flags harmless: gatekeeper_analysis.py:124, :671, :905, :1078 and dwell_architecture.py:532 iterate sorted(lines_dict.items()) but runs and transitions are built within a line (tokens in file order); no cross-line use. S4: the 'exit boundary' is the last class of every AXM run of length >= 3, including runs ended by the end of the line (next_state None; dwell_architecture.py:1149-1155, gatekeeper_analysis.py:204-212). Reconstruction with today's library (scratchpad s3b3_axm.py) reproduces chi2=178.21 and the enrichments exactly; 672 of the 1,633 runs end at the line end. True exits only (961 runs): chi2 58.42, gatekeeper enrichment 15: 0.78x, 20: 1.77x, 21: 1.39x, 22: 5 exits vs 0 mid-run, 25: 1.89x. Line-end runs only: 15: 7.1x, 20: 3.9x, 21: 11.8x, 22: 8.5x, 25: 2.9x (chi2 195). Secondary S4: tokens outside the class map (7,042 of 23,096, 30.5%) are dropped before runs are built (gatekeeper_analysis.py:93-96), so 'adjacent' states can skip words.",
+    "effect": "The 3-10x 'gatekeeper' enrichment at run exits is mostly line-final position: at mid-line exits the five classes are 0.8-1.9x. The exit/entry skylines (FQ 57.1% / 55.1%) use true exits only and stand.",
+    "registered_value_at_risk": "chi2=178.21; class 22 9.58x, 21 4.25x, 15 3.08x 'at run exit boundaries'",
+    "confidence": "high"
+  },
+  {
+    "row": "C1009",
+    "source_scripts": ["phases/AXM_GATEKEEPER_INVESTIGATION/scripts/gatekeeper_analysis.py (T6, T8)"],
+    "verdict": "AFFECTED",
+    "faults": ["S4", "S1", "library-drift"],
+    "evidence": "F1 flags harmless (runs within lines). S4: T8 (gatekeeper_analysis.py:770-790) and T6 (:603-620) take positions back from the last token of every AXM run, including runs ended by the end of the line (482 of the 1,016 runs of length >= 4); 'exit' t-0 is then line-final position for 47% of runs. S1: Spearman over pooled positions t-0..t-5 of the same runs (:836-845) treats them as independent. Reconstruction with today's library (scratchpad s3b3_axm.py, s3b3_axm2.py): the class-based statistics reproduce exactly, but MIDDLE-based ones do not (T6 sub-role totals 1,178/2,748 vs registered 1,114/2,525; Morphology changed since 2026-02-12): HT gradient rho -0.016 (p 0.26) on all runs, -0.0004 (p 0.99) on true exits, -0.030 (p 0.14) on line-end runs; HT share t-0 17.1% vs t-3 15.5% (registered 15.6% vs 9.6%); sub-role chi2 10.42 (all) / 12.09 (true exits) vs registered 13.89.",
+    "effect": "The 'approach to exit' mixes line endings with exits, and with the current parser there is no HAZARD_TARGET gradient in any subset. The registered rho=-0.055 cannot be re-derived from today's library; it needs a re-run under the old parser restricted to true exits before it is cited.",
+    "registered_value_at_risk": "HAZARD_TARGET 10% -> 16%, rho=-0.055 p=0.0001; exit sub-role chi2=13.89 p=0.003",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1008",
+    "source_scripts": ["phases/AXM_GATEKEEPER_INVESTIGATION/scripts/gatekeeper_analysis.py (T1, T3, T7, T9)"],
+    "verdict": "AFFECTED",
+    "faults": ["S4", "S3", "claim-substitution"],
+    "evidence": "F1 flags harmless (runs within lines). T1 (gatekeeper_analysis.py:204-245) compares first vs last classes of runs of length >= 3, where 906 of 1,633 runs start at the line start and 672 end at the line end: entry vs exit is largely line-initial vs line-final composition. Reconstruction (scratchpad s3b3_axm.py) reproduces chi2=152.60; runs with a true entry and a true exit (381): chi2 73.6 (p 1.6e-5). 'Survives mid-line control (chi2=58.42, p=0.002)' (:380-391) is a 32-class exit-vs-mid-run chi2, not the gatekeeper enrichment; the stored per-class mid-line enrichments are 15: 0.78x, 20: 1.77x, 21: 1.39x, 22: undefined (0 mid-run), 25: 1.89x vs line-end 4-6x (gatekeeper_analysis.json T3). T7 (:666-712) compares plug-in successor entropies of classes with very different sample sizes (gatekeepers n = 17-137 transitions; others median 180, up to 1,587; Spearman n vs H across AXM classes 0.73). Subsampled to equal n: n=17, 3.473 vs 3.448 bits (MW p 0.72); n=30, 3.927 vs 3.897 (p 0.71). The gatekeeper set itself was selected as the top-5 exit-enriched classes on the same data (C1007).",
+    "effect": "Some entry/exit asymmetry remains among interior runs, but the 'five AUXILIARY classes 2-10x enriched at exit only' is a line-end effect (0.8-1.9x at mid-line exits), the positional-control claim substitutes an all-class chi2 for the gatekeeper enrichment, and the lower-entropy result is a small-sample bias that disappears at matched n.",
+    "registered_value_at_risk": "chi2=152.60 as directional gating; '2-10x enriched at exit'; 'survives mid-line control p=0.002'; 'lower transition entropy 4.12 vs 4.56 bits p=0.016'",
+    "confidence": "high"
+  },
+  {
+    "row": "C719",
+    "source_scripts": ["phases/RI_BINDING_ANALYSIS/scripts/ri_binding_tests.py (T1, T3, T5, T6)"],
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3", "S1", "library-drift"],
+    "evidence": "Flagged visual_inspection.py:169 only prints one B folio for display; it produces no registered number (wrong link). The source uses RecordAnalyzer.analyze_folio (scripts/voynich.py:824-833), which orders a folio's records by sorted((folio, line)) i.e. line ids as text, but no test uses record order: T1-T5 are per-record sets, T6 adjacency is within a record (ri_binding_tests.py:638-657). S3: pass gates are invented ratio cutoffs (t1_pass = ratio > 1.3 and p < 0.01, :233); in the registered run T1 was significant (MW p 3.4e-4) and was called FAIL by the ratio gate. S1: within-RI pairs re-use records across many pairs, so the MW p is anti-conservative. Reconstruction with today's library (scratchpad s3b3_ri.py): 68 RI MIDDLEs on 2+ records, all on 2+ folios; 1,173 of 1,190 within pairs are cross-folio; within J 0.0864 vs cross-folio baseline 0.0820, MW p 0.13 (registered 0.0742 vs 0.0646).",
+    "effect": "None from F1. The 'does not predict' reading of T1 rested on the 1.3 gate in the registered run, but with the current parser the excess is small and not significant, which supports the row. T5 (1.05, p 0.32) and T6 (0.99, p 0.61) are plain nulls.",
+    "registered_value_at_risk": "none material (J=0.074 vs 0.065 does not reproduce exactly with today's library; the conclusion holds)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C721",
+    "source_scripts": ["phases/RI_BINDING_ANALYSIS/scripts/ri_binding_tests.py (T2)"],
+    "verdict": "POSSIBLY AFFECTED",
+    "faults": ["S3", "S1", "claim-substitution"],
+    "evidence": "No F1 (order unused; flagged visual_inspection.py is display-only). T2 (ri_binding_tests.py:270-324): within-section share of folio pairs sharing an RI MIDDLE, 596/778 = 76.6% vs expectation sum of squared section shares 71.5%; binomial p 7.3e-4 treats the 778 pairs as independent although one RI on k folios yields k(k-1)/2 pairs (S1, anti-conservative). Gate t2_pass = ratio > 1.3 and p < 0.01 (:319): with an expectation of 0.7148 the largest possible ratio is 1/0.7148 = 1.40, so PASS needs >= 92.9% within-section sharing (S3). The row's 'trivially explained by 95/114 folios being Herbal' misreads the test: the 71.5% expectation already includes section sizes, and the 1.07x is the excess beyond them.",
+    "effect": "The verdict 'trivial' comes from a gate set near the ceiling, not from the measurement; the excess's significance is unknown until tested against a null that keeps the RI-by-folio structure (e.g. permuting section labels across folios, or resampling by RI).",
+    "registered_value_at_risk": "'enrichment 1.07x trivially explained by section sizes' (the 76.6% vs 71.5% numbers themselves are correct)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C720",
+    "source_scripts": ["phases/RI_BINDING_ANALYSIS/scripts/ri_binding_tests.py (T4)"],
+    "verdict": "NOT AFFECTED",
+    "faults": ["S4"],
+    "evidence": "No F1 (order unused; flagged visual_inspection.py is display-only). T4 (ri_binding_tests.py:476-528): gallows cosine of PP between records sharing an RI MIDDLE (0.2437) vs random RI-bearing record pairs (0.2441), p 0.52. Reconstruction with today's library (scratchpad s3b3_ri.py): within 0.2427, and 1,173 of the 1,190 within pairs are cross-folio (17 same-folio pairs, cosine 0.297). The second clause, 'within-record gallows enrichment C530 is folio-level not RI-mediated', has no test in the script: almost no same-folio pairs enter T4, so it neither shows nor excludes a folio-level effect.",
+    "effect": "The null measurement (cosine 0.244 vs 0.244) stands. The 'folio-level' attribution is interpretation, not a result of this phase.",
+    "registered_value_at_risk": "none for the cosine; the 'C530 is folio-level' clause is untested",
+    "confidence": "high"
+  },
+  {
+    "row": "C2103",
+    "source_scripts": [
+      "phases/PHASE_788_LINE_START_POSITION/scripts/run788.py",
+      "phases/PHASE_788_LINE_START_POSITION/scripts/ls788.py",
+      "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py (loaders)"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "F3 flag is a false positive: run788.py:30 names interlinear_full_words.txt only in the LOCKED file list. The confirmatory track is ZL (ls786.load_zl, ls786.py:42-67, file order, paragraphs from '@'/'<%>' markers); the H track loader filters transcriber == 'H' and P placements (ls786.py:77) via csv.DictReader, which strips the quoted header, and keeps file order (:74-81). No line-id sort in ls788/run788 (only section names, ls788.py:280). Tests permute first glyphs within section x position class (T) or interior order within paragraph (S), the right levels for a consecutive-line claim; T's not keeping a paragraph's own mix of starts is conservative, as stated.",
+    "effect": "None.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C2104",
+    "source_scripts": [
+      "phases/PHASE_788_LINE_START_POSITION/scripts/run788.py",
+      "phases/PHASE_788_LINE_START_POSITION/scripts/ls788.py",
+      "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py (loaders)"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "Same loaders as C2103: ZL in file order; H track filtered to transcriber 'H' (ls786.py:77), file order kept; F3 flag only from the lock list (run788.py:30). P shuffles line order within paragraph; G compares line 2 with interior lines after the same head glyph. The row already states P's calibration problem and G's power.",
+    "effect": "None.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C1214",
+    "source_scripts": ["phases/LINE_COMPOSITIONAL_MODES/scripts/line_modes_test.py"],
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S3", "library-drift"],
+    "evidence": "line_modes_test.py:429 lines_sorted = sorted(lines, key=lambda x: x['line']) sorts each folio's line ids as text before assigning position quintiles (:430-434); T3's 'no position gradient' (Pearson r of quintile vs axis fraction, :444-460) uses those quintiles. The other F1 flags (:118, :244, :336, :410, :491) only iterate lines; T1 PCA and the T2/T4 homogeneity z-scores (within-folio shuffle of atoms across lines, :266-290) are order-free. Reconstruction (scratchpad s3b3_c1214.py): 1,465 of 1,891 lines (77.5%) get a different quintile in file order. File order: ITERATION r = +0.109 (p 2e-6), OTHER -0.056 (p 0.015), STRUCTURAL -0.051 (p 0.026); text order: STABILITY +0.101, STRUCTURAL -0.081, ITERATION +0.022. Today's library gives 1,891 lines vs the registered 2,101, so the registered r values do not reproduce exactly. No significance test is run for 'near zero' (|r| < 0.06 cutoff only).",
+    "effect": "'No position gradient' is measured on scrambled line positions; in true order ITERATION rises through the folio (r about +0.11). The homogeneity measurement (z=-7.0, 3.8%; slots -8.1/-7.0/-8.2; daiin z -6.78) is not affected; its null is within folio, so paragraph-level clustering is not excluded from it.",
+    "registered_value_at_risk": "'no position gradient' (all |r| < 0.06)",
+    "confidence": "high"
+  },
+  {
+    "row": "C966",
+    "source_scripts": [
+      "phases/LANE_OSCILLATION_CONTROL_LAW/scripts/t6_model_assembly_validation.py (BIC)",
+      "phases/LANE_OSCILLATION_CONTROL_LAW/scripts/t7_generative_simulation.py (fidelity)",
+      "phases/LANE_OSCILLATION_CONTROL_LAW/scripts/t9_alternation_corrected_simulation.py (2nd-order correction)",
+      "phases/LANE_OSCILLATION_CONTROL_LAW/scripts/t5_folio_drift_estimation.py (drift; cited as part of the t1-t9 battery)"
+    ],
+    "verdict": "AFFECTED",
+    "faults": ["claim-substitution", "S2", "F1"],
+    "evidence": "Flagged F1 lines are harmless (t1:250, t4:336, t4:748 sort section names; lines are built within line in file order, t6:87-127, t7:131-158, t9:149-176). Claim substitution: t7 computes the composite over 9 metrics, 1.427 with 6/9 within CI, verdict PARTIAL_SUCCESS (t7:453-470; t7_generative_simulation.json); the registered 'composite deviation 0.975 on 8 valid metrics' is that mean recomputed by hand after dropping the worst metric (post_cc_daiin_chsh_rate, deviation 5.03): (12.839 - 5.028)/8 = 0.976. Even then only 6/8 are within CI against t7's own target of 7/8, and the statement that the model reproduces the run-length distributions within 95% CI is contradicted by its own table (QO run mean outside, deviation 2.02; post-hazard CHSH outside, 2.18). 'No hidden accumulator, no cross-line memory' is a verdict string printed when fidelity checks pass (t9:548-551); per-line reset is a model assumption (t6:20, t9:16), not tested here. S2/label: the '5-fold cross-validation' scores held-out folios with parameters estimated on all data (t6:325-327), so the 'held-out' LL and perplexity are in-sample (the BIC itself is a valid in-sample BIC). F1 outside the flagged lines: t5:117 valid_folios = {f: sorted(lns.keys())} sorts line ids as text before quartiles (t5:133-155); this bears on C968 ('no drift'), not on C966's numbers.",
+    "effect": "BIC=9166.3 for markov_haz and 'the 2nd-order correction worsens fidelity' (1.427 -> 1.495, same 9-metric composite) stand. 'Composite deviation 0.975 on 8 valid metrics' is a post-hoc figure; on the script's own terms the first-order model is PARTIAL_SUCCESS (1.427, 6/9). The 'no cross-line memory / no accumulator' clause is assumed, not shown, and the phase's only cross-line test (t5 drift) uses text-ordered lines.",
+    "registered_value_at_risk": "composite deviation 0.975 on 8 valid metrics; 'reproduces ... run-length distributions within 95% CI'; 'no hidden accumulator, no cross-line memory'",
+    "confidence": "high"
+  },
+  {
+    "row": "C2093",
+    "source_scripts": [
+      "phases/PHASE_775_BOUNDARY_KEY/scripts/run775.py",
+      "phases/PHASE_775_BOUNDARY_KEY/scripts/gen775.py",
+      "phases/PHASE_775_BOUNDARY_KEY/scripts/key775.py",
+      "phases/PHASE_756_C957_JOINT_NULL/scripts/c957_joint_null_n5.py (load_primary)"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "F3 flag is a false positive: run775.py:35 lists interlinear_full_words.txt only as a hashed input. Lines come from Transcript().currier_b (H track, P placement) via c957_joint_null_n5.load_primary (:54-69), in file order (dict insertion), with uncertain tokens as blockers; line types from par_initial (gen775.py:43-57). Rank MI is computed on consecutive tokens within a line against an edge-frame null within folio x line type; no line-id sort.",
+    "effect": "None.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C2107",
+    "source_scripts": [
+      "phases/PHASE_792_A_JUNCTION_WORD_PAIRS/scripts/run792.py",
+      "phases/PHASE_792_A_JUNCTION_WORD_PAIRS/scripts/wp792.py",
+      "phases/PHASE_791_A_JUNCTION_COUPLING/scripts/wj791.py (loaders)"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "F3 flag is a false positive: run792.py:33-34 list the transcription files for locking. The analysis track is ZL (wj791.load_zl, wj791.py:34-61: single transcription, file order, P loci, language from the page header); the H variant goes through ls786.load_h, which filters transcriber == 'H'. Junctions are within-line word boundaries (interiors of 4+ words); line order is not used.",
+    "effect": "None.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  }
+]

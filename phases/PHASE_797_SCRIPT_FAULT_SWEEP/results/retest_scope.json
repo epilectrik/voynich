@@ -1,0 +1,480 @@
+[
+ {
+  "row": "C963",
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py",
+  "added": "58a13b4c 2026-02-10",
+  "last_change": "58a13b4c 2026-02-10",
+  "abs_paths": [
+   "sys.path.insert(0, str(Path(\"C:/git/voynich\").resolve()))",
+   "PROJECT_ROOT = Path(\"C:/git/voynich\").resolve()"
+  ],
+  "literal_line_cmp": [],
+  "int_line": true,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 391
+ },
+ {
+  "row": "C963",
+  "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py",
+  "added": "2600640b 2026-02-10",
+  "last_change": "2600640b 2026-02-10",
+  "abs_paths": [
+   "sys.path.insert(0, str(Path(\"C:/git/voynich\").resolve()))",
+   "PROJECT_ROOT = Path(\"C:/git/voynich\").resolve()"
+  ],
+  "literal_line_cmp": [],
+  "int_line": true,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 382
+ },
+ {
+  "row": "C963",
+  "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py",
+  "added": "2600640b 2026-02-10",
+  "last_change": "2600640b 2026-02-10",
+  "abs_paths": [
+   "sys.path.insert(0, str(Path(\"C:/git/voynich\").resolve()))",
+   "PROJECT_ROOT = Path(\"C:/git/voynich\").resolve()"
+  ],
+  "literal_line_cmp": [],
+  "int_line": true,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 349
+ },
+ {
+  "row": "C1393",
+  "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+  "added": "0b87a4ed 2026-03-04",
+  "last_change": "0b87a4ed 2026-03-04",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 251
+ },
+ {
+  "row": "C1396",
+  "script": "phases/PREP_PREFIX_PROFILING/scripts/prep_prefix_profiling.py",
+  "added": "8d6fff2c 2026-03-04",
+  "last_change": "8d6fff2c 2026-03-04",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 866
+ },
+ {
+  "row": "C1375",
+  "script": "phases/HEBREW_CIPHER_CROSS_VALIDATION/scripts/hebrew_cipher_cross_validation.py",
+  "added": "dc3afad9 2026-02-27",
+  "last_change": "e7675910 2026-02-27",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 1493
+ },
+ {
+  "row": "C1031",
+  "script": "phases/FL_CROSS_LINE_CONTINUITY/scripts/fl_cross_line.py",
+  "added": "47b1a719 2026-02-14",
+  "last_change": "47b1a719 2026-02-14",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 428
+ },
+ {
+  "row": "C1206",
+  "script": "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py",
+  "added": "7632de67 2026-02-22",
+  "last_change": "7632de67 2026-02-22",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 1064
+ },
+ {
+  "row": "C1342",
+  "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "block_gallows_ordering",
+   "scripts.voynich",
+   "suffix_mode_assignment",
+   "text_block_parallel_operators"
+  ],
+  "loc": 1016
+ },
+ {
+  "row": "C1346",
+  "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "block_gallows_ordering",
+   "scripts.voynich",
+   "suffix_mode_assignment",
+   "text_block_parallel_operators"
+  ],
+  "loc": 1016
+ },
+ {
+  "row": "C1343",
+  "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "block_gallows_ordering",
+   "scripts.voynich",
+   "suffix_mode_assignment",
+   "text_block_parallel_operators"
+  ],
+  "loc": 1016
+ },
+ {
+  "row": "C1344",
+  "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "block_gallows_ordering",
+   "scripts.voynich",
+   "suffix_mode_assignment",
+   "text_block_parallel_operators"
+  ],
+  "loc": 1016
+ },
+ {
+  "row": "C1345",
+  "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "block_gallows_ordering",
+   "scripts.voynich",
+   "suffix_mode_assignment",
+   "text_block_parallel_operators"
+  ],
+  "loc": 1016
+ },
+ {
+  "row": "C1403",
+  "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+  "added": "11a2a3e0 2026-03-05",
+  "last_change": "11a2a3e0 2026-03-05",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 861
+ },
+ {
+  "row": "C1402",
+  "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+  "added": "11a2a3e0 2026-03-05",
+  "last_change": "11a2a3e0 2026-03-05",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 861
+ },
+ {
+  "row": "C1212",
+  "script": "phases/CROSS_TOKEN_CHAINING/scripts/chaining_test.py",
+  "added": "594a50f4 2026-02-22",
+  "last_change": "4ee639d5 2026-02-22",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 917
+ },
+ {
+  "row": "C1121",
+  "script": "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py",
+  "added": "fe940d58 2026-02-19",
+  "last_change": "fe940d58 2026-02-19",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 923
+ },
+ {
+  "row": "C1120",
+  "script": "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py",
+  "added": "fe940d58 2026-02-19",
+  "last_change": "fe940d58 2026-02-19",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 923
+ },
+ {
+  "row": "C1398",
+  "script": "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py",
+  "added": "402c5df9 2026-03-04",
+  "last_change": "402c5df9 2026-03-04",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 773
+ },
+ {
+  "row": "C1200",
+  "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+  "added": "6c7f043b 2026-02-22",
+  "last_change": "6c7f043b 2026-02-22",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 552
+ },
+ {
+  "row": "C1341",
+  "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich",
+   "text_block_parallel_operators"
+  ],
+  "loc": 837
+ },
+ {
+  "row": "C1338",
+  "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich",
+   "text_block_parallel_operators"
+  ],
+  "loc": 837
+ },
+ {
+  "row": "C1339",
+  "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich",
+   "text_block_parallel_operators"
+  ],
+  "loc": 837
+ },
+ {
+  "row": "C1340",
+  "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+  "added": "21d488dc 2026-02-26",
+  "last_change": "21d488dc 2026-02-26",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich",
+   "text_block_parallel_operators"
+  ],
+  "loc": 837
+ },
+ {
+  "row": "C690",
+  "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+  "added": "d51d6942 2026-01-29",
+  "last_change": "d51d6942 2026-01-29",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 606
+ },
+ {
+  "row": "C691",
+  "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+  "added": "d51d6942 2026-01-29",
+  "last_change": "d51d6942 2026-01-29",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 606
+ },
+ {
+  "row": "C1400",
+  "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/thermal_disambiguation.py",
+  "added": "639a025f 2026-03-05",
+  "last_change": "639a025f 2026-03-05",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 762
+ },
+ {
+  "row": "C1400",
+  "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/state_dependent_ordering.py",
+  "added": "639a025f 2026-03-05",
+  "last_change": "639a025f 2026-03-05",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich",
+   "sklearn.linear_model",
+   "sklearn.model_selection"
+  ],
+  "loc": 1052
+ },
+ {
+  "row": "C894",
+  "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/c894_reverification.py",
+  "added": "76eaf155 2026-02-12",
+  "last_change": "76eaf155 2026-02-12",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 382
+ },
+ {
+  "row": "C894",
+  "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/paragraph_type_spatial_analysis.py",
+  "added": "fb4dd2ae 2026-02-08",
+  "last_change": "fb4dd2ae 2026-02-08",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "voynich"
+  ],
+  "loc": 349
+ },
+ {
+  "row": "C833",
+  "script": "phases/A_RECORD_B_ROUTING_TOPOLOGY/scripts/t13_ri_position.py",
+  "added": "d51d6942 2026-01-29",
+  "last_change": "d51d6942 2026-01-29",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 317
+ },
+ {
+  "row": "C1387",
+  "script": "phases/R_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_r10_cycling_correlation.py",
+  "added": "0b87a4ed 2026-03-04",
+  "last_change": "0b87a4ed 2026-03-04",
+  "abs_paths": [],
+  "literal_line_cmp": [],
+  "int_line": false,
+  "raw_file": false,
+  "local_imports": [
+   "scripts.voynich"
+  ],
+  "loc": 423
+ }
+]

@@ -1,0 +1,727 @@
+[
+ {
+  "row": "C1174",
+  "tier": 2,
+  "citations": 149,
+  "title": "**LINK Is Morphological Artifact** (synthesis: STRATIFIED + ROLE_DOMINANT + PASSIVE \u2192 `ol` is morphological component not functional layer; ",
+  "claim_file": "context/CLAIMS/C1174_link_is_morphological_artifact.md",
+  "scripts_named_in_claim_file": [
+   "link_functional_architecture.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINK_FUNCTIONAL_ARCHITECTURE/scripts/link_functional_architecture.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1170",
+  "tier": 2,
+  "citations": 18,
+  "title": "**LINK Vocabulary Stratified by Role** (chi2=1493, V=0.404; CC=1 type all MIDDLE; AX=49 types 59% PREFIX; EN=12 types MIDDLE/SPAN/SUFFIX; UN",
+  "claim_file": "context/CLAIMS/C1170_link_vocabulary_stratified_by_role.md",
+  "scripts_named_in_claim_file": [
+   "link_functional_architecture.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINK_FUNCTIONAL_ARCHITECTURE/scripts/link_functional_architecture.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1171",
+  "tier": 2,
+  "citations": 11,
+  "title": "**LINK Behavior Is Role-Dominant** (4/4 roles sig different MW p<0.05; cross-role JSD LINK=0.014 \u2248 non-LINK=0.013; no unified substrate)",
+  "claim_file": "context/CLAIMS/C1171_link_behavior_role_dominant.md",
+  "scripts_named_in_claim_file": [
+   "link_functional_architecture.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINK_FUNCTIONAL_ARCHITECTURE/scripts/link_functional_architecture.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1173",
+  "tier": 2,
+  "citations": 9,
+  "title": "**LINK Boundary Enrichment Is Passive** (entry 17.2% interior 12.4% exit 15.3% chi2=54.5; entry rho=-0.059 p=0.074; exit rho=-0.151 p=0.108;",
+  "claim_file": "context/CLAIMS/C1173_link_boundary_enrichment_passive.md",
+  "scripts_named_in_claim_file": [
+   "link_functional_architecture.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINK_FUNCTIONAL_ARCHITECTURE/scripts/link_functional_architecture.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1172",
+  "tier": 2,
+  "citations": 8,
+  "title": "**BIO LINK Excess Is SPAN-Targeted** (BIO 20.2%; EN_SPAN 4.65\u00d7, AX_SPAN 2.15\u00d7, UN_SPAN 1.88\u00d7; MIDDLE depleted 0.47\u00d7; section\u00d7role chi2=82.2 ",
+  "claim_file": "context/CLAIMS/C1172_bio_link_excess_span_targeted.md",
+  "scripts_named_in_claim_file": [
+   "link_functional_architecture.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINK_FUNCTIONAL_ARCHITECTURE/scripts/link_functional_architecture.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1291",
+  "tier": 2,
+  "citations": 17,
+  "title": "**Category-REGIME Association is Kernel-Mediated** (chi2=526 V=0.106 p=5.5e-98; but after kernel residualization Fisher p=0.061; THERMAL ker",
+  "claim_file": "context/CLAIMS/C1291_category_regime_kernel_mediation.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CATEGORY_REGIME_INTEGRATION/scripts/category_regime_integration.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 460,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1294",
+  "tier": 2,
+  "citations": 16,
+  "title": "**Category Fractions Do Not Extend C1169 AXM Model** (all 8 Spearman |rho|<0.14 with C1169 residuals; none Holm-significant; C1169 replicati",
+  "claim_file": "context/CLAIMS/C1294_categories_do_not_extend_c1169.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CATEGORY_REGIME_INTEGRATION/scripts/category_regime_integration.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 460,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1292",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Section-Independent Category-REGIME Association** (within-section stratified chi2=216.4 dof=49 p<1e-20; H chi2=67.4 S chi2=116.9 C chi2=32",
+  "claim_file": "context/CLAIMS/C1292_section_independent_regime_category.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CATEGORY_REGIME_INTEGRATION/scripts/category_regime_integration.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 460,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1293",
+  "tier": 2,
+  "citations": 7,
+  "title": "**Categories Discriminate Beyond Role Profiles** (category JSD > role JSD in 5/6 REGIME pairs; role-residualized Fisher p=7.5e-8; 4/8 catego",
+  "claim_file": "context/CLAIMS/C1293_category_discriminates_beyond_roles.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CATEGORY_REGIME_INTEGRATION/scripts/category_regime_integration.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 460,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C485",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Grammar Minimality** (e-operator and h->k suppression are load-bearing)",
+  "claim_file": "context/CLAIMS/C485_grammar_minimality.md",
+  "scripts_named_in_claim_file": [
+   "counterfactual_grammar.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SEMANTIC_CEILING_EXTENSION/counterfactual_grammar.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 2,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": [
+      {
+       "line": 58,
+       "column": "line",
+       "code": "line = int(row.get('line', 0) or 0)"
+      },
+      {
+       "line": 59,
+       "column": "word_in_line",
+       "code": "position = int(row.get('word_in_line', 0) or 0)"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "row": "C487",
+  "tier": 3,
+  "citations": 2,
+  "title": "A-Registry Memory Optimization (z=-97 vs random, 0th percentile)",
+  "claim_file": "context/CLAIMS/C487_memory_optimization.md",
+  "scripts_named_in_claim_file": [
+   "memory_optimality.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SEMANTIC_CEILING_EXTENSION/memory_optimality.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 2,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": [
+      {
+       "line": 85,
+       "column": "line",
+       "code": "line = int(row.get('line', 0) or 0)"
+      },
+      {
+       "line": 86,
+       "column": "word_in_line",
+       "code": "position = int(row.get('word_in_line', 0) or 0)"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "row": "C763",
+  "tier": 2,
+  "citations": 18,
+  "title": "**f57v R2 Single-Char Ring Anomaly** (100% single chars, 0% morphology; ~27-char repeating pattern with p/f variation; m,n unique terminator",
+  "claim_file": "context/CLAIMS/C763_f57v_r2_single_char_ring.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/AZC_FOLIO_DIFFERENTIATION/scripts/single_char_investigation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 79,
+       "call": "sort",
+       "code": "single_char_lines.sort(key=lambda x: x[4], reverse=True)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C762",
+  "tier": 2,
+  "citations": 5,
+  "title": "**Cross-System Single-Char Primitive Overlap** (f49v/f76r/f57v share 4 chars d,k,o,r - all C085 primitives; spans PREFIX/MIDDLE/SUFFIX posit",
+  "claim_file": "context/CLAIMS/C762_cross_system_single_char_primitives.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/AZC_FOLIO_DIFFERENTIATION/scripts/single_char_investigation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 79,
+       "call": "sort",
+       "code": "single_char_lines.sort(key=lambda x: x[4], reverse=True)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1376",
+  "tier": 2,
+  "citations": 10,
+  "title": "**Character-Level RTL Signal Is Grammar-Internal** (within-token RTL z=36.8 replicated; MIDDLE slot syntax INITIAL\u2192MEDIAL\u2192TERMINAL fully exp",
+  "claim_file": "context/CLAIMS/C1376_char_level_rtl_is_grammar.md",
+  "scripts_named_in_claim_file": [
+   "eva_char_asymmetry_decomposition.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/EVA_CHAR_ASYMMETRY_DECOMPOSITION/scripts/eva_char_asymmetry_decomposition.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 100,
+       "call": "sorted",
+       "code": "sorted_keys = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1111",
+  "tier": 2,
+  "citations": 8,
+  "title": "**Stars Paradox is REGIME Composition Artifact** (Gate 1.2 FAIL: within-REGIME Stars not anomalous; R1 ratio=1.45 p=0.075, R3 ratio=0.60 wro",
+  "claim_file": "context/CLAIMS/C1111_stars_paradox_regime_artifact.md",
+  "scripts_named_in_claim_file": [
+   "stars_paradox_resolution.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/STARS_PARADOX_RESOLUTION/scripts/stars_paradox_resolution.py",
+    "link": "named",
+    "F1": 7,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 156,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      },
+      {
+       "line": 169,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      },
+      {
+       "line": 220,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      },
+      {
+       "line": 238,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      },
+      {
+       "line": 445,
+       "call": "sorted",
+       "code": "for line_key in sorted(stripped_lines[f].keys()):"
+      },
+      {
+       "line": 468,
+       "call": "sorted",
+       "code": "for line_key in sorted(stripped_lines[f].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2094",
+  "tier": 2,
+  "citations": 17,
+  "title": "**Currier B's class-pair dependence reduces to its word-boundary rules plus folio x line-type composition (PHASE_776; measurement; pre-regis",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_776_EIGENSTRUCTURE_EF/scripts/audit/audit776.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 70,
+       "call": "sorted",
+       "code": "vocab = sorted({w for ln in sk['lines'] for w in ln if w is not None})"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/PHASE_776_EIGENSTRUCTURE_EF/scripts/run776.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2098",
+  "tier": 2,
+  "citations": 12,
+  "title": "**Hand-1 herbal text: no co-variation with the coded plant drawings is detected; NOT DETECTED (unpowered) (PHASE_780; pre-registered; locked",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_780_HERBAL_PICTURE_TEXT/scripts/build_sets780.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 108,
+       "call": "min",
+       "code": "wc = [(j, L[j]) for j in range(h['line'] + 1, min(end, h['line'] + 6)) if L[j].startswith('[WOODCUT')]"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/PHASE_780_HERBAL_PICTURE_TEXT/scripts/run780.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1390",
+  "tier": 2,
+  "citations": 5,
+  "title": "p-atom marking pause profile",
+  "claim_file": "context/CLAIMS/C1390_p_atom_marking_pause_profile.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/P_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_p03_carryover_run_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 228,
+       "call": "sorted",
+       "code": "for key in sorted(line_atoms.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/P_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_p05_junction_enrichment.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 223,
+       "call": "sorted",
+       "code": "for key in sorted(line_tokens.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/P_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_p10_alternative_discrimination.py",
+    "link": "phase",
+    "F1": 5,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 86,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      },
+      {
+       "line": 130,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      },
+      {
+       "line": 169,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      },
+      {
+       "line": 195,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      },
+      {
+       "line": 221,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ }
+]

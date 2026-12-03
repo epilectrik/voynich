@@ -1,7 +1,7 @@
 # PHASE_797 — Script-level sweep of the live registry for known fault patterns
 
-**Status:** STAGES 1–2 COMPLETE (2026-12-03); audit (reading only). **Bookkeeping not done**: no registry change.
-Stage 3 (weak links, an F5 detector, re-tests) not started.
+**Status:** STAGES 1–3 COMPLETE (2026-12-03); audit (reading only). **Bookkeeping not done**: no registry change.
+Re-runs of the 28 line-sort rows with order corrected: PHASE_798.
 
 **Question.** Several registered rows have fallen to faults in their scripts rather than in their statistics: line
 ids sorted as text (C1258–C1260, PHASE_795/796), header lookups that silently fell back to the wrong columns
@@ -106,6 +106,51 @@ in (mode is computed from the same suffixes). Both notes need rewording at the n
 - 266 more live rows link to flagged scripts only through their phase folder (weak links); they are not reviewed.
 - Semantic faults are invisible to the static scan; rows whose scripts were not flagged were not reviewed at all.
 - C1387 and C833 do not reproduce with today's library in either line order: a re-run is owed.
+
+## Stage 3 (weak links and a missing-column detector; `results/review_s3/`)
+- **F5 detector added** (a column the raw transcript does not have, read with a silent default such as
+  `row.get('line', '')`): 22 scripts (`static_scan_s3.json`, `candidates_s3.json`). New strong links: C485, C487
+  (F5/F3), C1376.
+- **Rows reviewed:** 142 (3 new strong links; 41 whose named script was flagged but converts line ids somewhere; 98
+  whose claim file names no script, so the reviewer first identified the producing script). 129 weakly linked rows
+  whose named scripts are unflagged were not reviewed.
+- **Verdicts:** 56 AFFECTED, 2 POSSIBLY AFFECTED, 82 NOT AFFECTED, 2 SOURCE NOT FOUND (C762, C763). Stage 3 reviewers
+  were asked to measure semantic faults too, so AFFECTED here includes rows whose conclusion still holds with a
+  changed number or p value; each entry in `row_verdicts_s3.json` says which. Many reconstructions loaded each
+  phase's own library from git and first reproduced the registered values exactly in text order.
+- **New fault forms found:**
+  - lettered line ids placed first or last by `int(x) if x.isdigit() else 0` keys or by the library decoder
+    (C747–C750: line 1 misidentified in 11 of 82 folios, biasing toward the null; C1233, C1237 minor);
+  - an unstable pandas sort on a constant key scrambling the f57v ring (every ring token has line id '1'): the
+    registered R2 sequence of C763/C764 is that scramble; in file order the ring is one 12-glyph unit written four
+    times, so "p/f 27 apart", the x positions and the "m n terminators" are artefacts (the f-then-p split by halves
+    stands);
+  - `(folio, line)` keys merging separate text blocks that share a line number (placements, circle text; 14 folios,
+    118 lines): C677, C680, C681 trends inflated, directions survive;
+  - a broken hand-written Spearman p function (continued-fraction error) in about eight phase scripts, and a normal
+    approximation where a t distribution is needed: C1155, C1162, C1164, C1169, C1173, C1384 (H within-section p
+    0.035 → 0.060);
+  - results generated before the H filter existed and never regenerated: C485, C487 (all tracks; on H the
+    conclusions do not hold);
+  - in-sample scoring of fitted models (C1362, C1575–C1578), part-whole constructions (C1579, C906, C1296, C1167),
+    token-level chi-square for folio-level labels (C1291, C1292: "all three sections significant" fails), and
+    boundaries mixing line ends with run exits (C1007–C1009).
+- **Rows whose registered conclusion fails or reverses on reconstruction** (leads for locked re-tests, not
+  results): C993 (REGIME_4 convergence absent in true order; the overall trend is not flat), C1214 ("no position
+  gradient" fails: ITERATION r +0.109), C1257 (p 0.000 → 0.011, fails its Bonferroni), C1295 (glued paragraphs; the
+  Mode A/B test goes p 0.64 → 0.011), C764/C763 (ring artefacts), C485/C487, C1007–C1009, C1292, C1311 (adjacency adds
+  nothing beyond same-folio pairing), C1384 (the k-initial share adds nothing once folio AXM occupancy is controlled),
+  C1160/C1167/C1168 (the divergence score is mostly small-sample noise; see batch 7), C420 ("do not occur elsewhere"
+  is false), C1580.
+- **Rows where the fault biased toward the null and the effect is stronger when fixed:** C747 (line-1 HT +22.6 pp, d
+  1.22 against registered +20.3, d 0.99), C990's folio-position leg (energy falls through the folio, rho −0.068).
+- **Library-level faults with the widest reach:** `scripts/voynich.py` orders lettered line ids last in
+  `BFolioDecoder.analyze_folio_lines` and sorts Currier A records by line id as text in `RecordAnalyzer`; lines keyed
+  by `(folio, line)` without placement merge blocks.
+
+## Combined (stages 2 and 3)
+225 live rows reviewed (of 1,736 at Tier 0–2): 91 AFFECTED, 4 POSSIBLY AFFECTED, 125 NOT AFFECTED by the flagged
+faults, 3 WRONG SCRIPT LINK, 2 SOURCE NOT FOUND. This is a sample selected by flags, not an estimate for the registry.
 
 ## Reading
 - The line-sort fault is widespread among scripts that build paragraphs or adjacent-line pairs: 28 of the 84

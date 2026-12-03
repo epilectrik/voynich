@@ -1,0 +1,1031 @@
+[
+ {
+  "row": "C664",
+  "tier": 2,
+  "citations": 17,
+  "title": "**Role Profile Trajectory** (AX increases late rho=+0.082 p<0.001 Q1=15.4% Q4=18.1%; EN marginal decline; CC/FL/FQ flat; EN slope regime-dep",
+  "claim_file": "context/CLAIMS/C664_role_profile_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "folio_temporal_metrics.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 274,
+       "call": "sorted",
+       "code": "regimes = sorted(set(f['regime'] for f in line_features if f['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 292,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_dynamics if d['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C668",
+  "tier": 2,
+  "citations": 17,
+  "title": "**Lane Balance Trajectory** (QO fraction declines rho=-0.058 p=0.006 Q1=46.3% Q4=41.3%; REGIME_2 strongest -9.9pp; REGIME_4 flat +1.4pp; CHS",
+  "claim_file": "context/CLAIMS/C668_lane_balance_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "folio_temporal_dynamics.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 292,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_dynamics if d['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 274,
+       "call": "sorted",
+       "code": "regimes = sorted(set(f['regime'] for f in line_features if f['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C669",
+  "tier": 2,
+  "citations": 15,
+  "title": "**Hazard Proximity Trajectory** (mean distance-to-hazard tightens rho=-0.104 p<0.001 Q1=2.75 Q4=2.45; QO tightens rho=-0.082 p=0.003 CHSH st",
+  "claim_file": "context/CLAIMS/C669_hazard_proximity_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "folio_temporal_dynamics.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 292,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_dynamics if d['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 274,
+       "call": "sorted",
+       "code": "regimes = sorted(set(f['regime'] for f in line_features if f['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C667",
+  "tier": 2,
+  "citations": 6,
+  "title": "**Escape/Hazard Density Trajectory** (hazard density flat rho=+0.009 p=0.650; 0 forbidden events in corpus; escape density flat; Q4 escape e",
+  "claim_file": "context/CLAIMS/C667_escape_hazard_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "folio_temporal_dynamics.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 292,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_dynamics if d['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 274,
+       "call": "sorted",
+       "code": "regimes = sorted(set(f['regime'] for f in line_features if f['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C666",
+  "tier": 2,
+  "citations": 5,
+  "title": "**Kernel Contact Trajectory** (k/h/e all stationary within folios; e dominates ~29% flat; k rare ~0.2% flat; k/e ratio flat rho=-0.023 p=0.2",
+  "claim_file": "context/CLAIMS/C666_kernel_contact_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "folio_temporal_metrics.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 274,
+       "call": "sorted",
+       "code": "regimes = sorted(set(f['regime'] for f in line_features if f['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 292,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_dynamics if d['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C665",
+  "tier": 2,
+  "citations": 3,
+  "title": "**LINK Density Trajectory** (stationary within folios rho=+0.020 p=0.333 KW p=0.559; folio-scale stationarity independent of C365 line-level",
+  "claim_file": "context/CLAIMS/C665_link_density_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "folio_temporal_metrics.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_metrics.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 274,
+       "call": "sorted",
+       "code": "regimes = sorted(set(f['regime'] for f in line_features if f['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_FOLIO_TEMPORAL_PROFILE/scripts/folio_temporal_dynamics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 292,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_dynamics if d['regime'] != 'UNKNOWN'))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1197",
+  "tier": 2,
+  "citations": 41,
+  "title": "**Atom Extensibility Partition** (only e and i repeat consecutively at structural levels (1555/1554 tokens); 18 other atoms are binary (pres",
+  "claim_file": "context/CLAIMS/C1197_atom_extensibility_partition.md",
+  "scripts_named_in_claim_file": [
+   "atom_extensibility_test.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/atom_extensibility_test.py",
+    "link": "named",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 674,
+       "call": "sorted",
+       "code": "for line_num in sorted(line_extension.keys()):"
+      },
+      {
+       "line": 666,
+       "call": "min",
+       "code": "bucket = min(line_num, 10)  # Cap at 10+"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/carryover_validation.py",
+    "link": "phase",
+    "F1": 7,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 87,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 244,
+       "call": "sorted",
+       "code": "for sec in sorted(section_lines):"
+      },
+      {
+       "line": 368,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 402,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 416,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 186,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+    "link": "phase",
+    "F1": 6,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 246,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 424,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 434,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 65,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 72,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 439,
+       "call": "sorted",
+       "code": "lines = sorted(folio_lines[folio])"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1198",
+  "tier": 2,
+  "citations": 7,
+  "title": "**MIDDLE Order Irrelevance** (reordered MIDDLEs with identical composition show near-identical behavioral profiles: ke/ek r=0.999, kch/ckh r",
+  "claim_file": "context/CLAIMS/C1198_middle_order_irrelevance.md",
+  "scripts_named_in_claim_file": [
+   "atom_extensibility_test.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/atom_extensibility_test.py",
+    "link": "named",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 674,
+       "call": "sorted",
+       "code": "for line_num in sorted(line_extension.keys()):"
+      },
+      {
+       "line": 666,
+       "call": "min",
+       "code": "bucket = min(line_num, 10)  # Cap at 10+"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/carryover_validation.py",
+    "link": "phase",
+    "F1": 7,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 87,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 244,
+       "call": "sorted",
+       "code": "for sec in sorted(section_lines):"
+      },
+      {
+       "line": 368,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 402,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 416,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 186,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+    "link": "phase",
+    "F1": 6,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 246,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 424,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 434,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 65,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 72,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 439,
+       "call": "sorted",
+       "code": "lines = sorted(folio_lines[folio])"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1199",
+  "tier": 2,
+  "citations": 3,
+  "title": "**Extension Distributional Gradient** (ee-rate varies by section: S=24.5%, B=10.8%, p<0.001; headers depleted vs bodies 5.8% vs 13.7%, p<0.0",
+  "claim_file": "context/CLAIMS/C1199_extension_distributional_gradient.md",
+  "scripts_named_in_claim_file": [
+   "atom_extensibility_test.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/atom_extensibility_test.py",
+    "link": "named",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 674,
+       "call": "sorted",
+       "code": "for line_num in sorted(line_extension.keys()):"
+      },
+      {
+       "line": 666,
+       "call": "min",
+       "code": "bucket = min(line_num, 10)  # Cap at 10+"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/carryover_validation.py",
+    "link": "phase",
+    "F1": 7,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 87,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 244,
+       "call": "sorted",
+       "code": "for sec in sorted(section_lines):"
+      },
+      {
+       "line": 368,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 402,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 416,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 186,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+    "link": "phase",
+    "F1": 6,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 246,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 424,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 434,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 65,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 72,
+       "call": "sorted",
+       "code": "for key in sorted(line_groups.keys()):"
+      },
+      {
+       "line": 439,
+       "call": "sorted",
+       "code": "lines = sorted(folio_lines[folio])"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1154",
+  "tier": 2,
+  "citations": 20,
+  "title": "**k-Kernel and e-Kernel Variance Are Universally Program-Specific** (k ratio 1.82-2.32x, e ratio 1.76-2.21x across all sections; h-kernel se",
+  "claim_file": "context/CLAIMS/C1154_k_kernel_universally_program_specific.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SECTION_CONDITIONED_GENERATIVE_FIDELITY/scripts/section_conditioned_fidelity.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "for sec in sorted(section_lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1153",
+  "tier": 2,
+  "citations": 10,
+  "title": "**Generative Design Freedom Is ~40%** (32.4% class-dist + 43.2% AXM + 44.0% kernel uncaptured; aggregate 39.9%; AXM consistent with C1035's ",
+  "claim_file": "context/CLAIMS/C1153_generative_design_freedom.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SECTION_CONDITIONED_GENERATIVE_FIDELITY/scripts/section_conditioned_fidelity.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "for sec in sorted(section_lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1152",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Section-M2 Captures Vocabulary Composition but Not Sequential Dynamics** (class dist ratio 1.48x near-captured; AXM spread 1.76x uncapture",
+  "claim_file": "context/CLAIMS/C1152_vocabulary_dynamics_layer_separation.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SECTION_CONDITIONED_GENERATIVE_FIDELITY/scripts/section_conditioned_fidelity.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "for sec in sorted(section_lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C906",
+  "tier": 2,
+  "citations": 8,
+  "title": "**Vowel Primitive Suffix Saturation** (Vowel MIDDLEs a/e/o + END-class suffix = closed compound that suppresses further suffixation; e\u219298.3%",
+  "claim_file": "context/CLAIMS/C906_vowel_primitive_suffix_saturation.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/MIDDLE_COVERAGE_ANALYSIS/scripts/unknown_middle_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "tokens_sorted = sorted(tokens, key=lambda t: (safe_int(t.line), 0))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C907",
+  "tier": 4,
+  "citations": 8,
+  "title": "**-hy Consonant Cluster Infrastructure** (Tokens with -hy suffix form formulaic class: ch/sh prefix + consonant cluster MIDDLE + hy; 910 tok",
+  "claim_file": "context/CLAIMS/C907_hy_consonant_cluster_infrastructure.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/MIDDLE_COVERAGE_ANALYSIS/scripts/unknown_middle_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "tokens_sorted = sorted(tokens, key=lambda t: (safe_int(t.line), 0))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1372",
+  "tier": 2,
+  "citations": 15,
+  "title": "**Thermodynamic Arc Validation** (First-principles thermodynamic ordering model FAILS 0/7 tests; rho=0.286 p=0.493; 2/8 shapes correct; MSE ",
+  "claim_file": "context/CLAIMS/C1372_thermodynamic_arc_validation.md",
+  "scripts_named_in_claim_file": [
+   "thermodynamic_arc_validation.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/THERMODYNAMIC_ARC_VALIDATION/scripts/thermodynamic_arc_validation.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 2,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C764",
+  "tier": 2,
+  "citations": 23,
+  "title": "**f57v R2 Coordinate System** (UNIQUE to f57v across 13 Zodiac folios; p/f at 27-pos apart mark ring halves; R1-R2 1:1 token correspondence;",
+  "claim_file": "context/CLAIMS/C764_f57v_coordinate_system.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/F57V_COORDINATE_RING/scripts/t1_zodiac_ring_survey.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 73,
+       "call": "sort_values",
+       "code": "seq = subset.sort_values('line_number')['word'].tolist()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/F57V_COORDINATE_RING/scripts/t3_ring_alignment.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 31,
+       "call": "sort_values",
+       "code": "subset = f57v[f57v['placement'] == ring_name].sort_values('line_number')"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2101",
+  "tier": 2,
+  "citations": 13,
+  "title": "**Consecutive lines of a paragraph begin with the same glyph unit less often than chance, in both Currier languages; words 3 to n\u22121 of inter",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/run786.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2090",
+  "tier": 2,
+  "citations": 7,
+  "title": "**Zodiac nymph labels are not a full per-sign inventory (PHASE_772; measurement; pre-registered, lock-audited, calibrated on Currier A forms",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_772_ZODIAC_LABEL_INVENTORY/scripts/run772.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,3 @@
+scripts scanned 3807 | flagged 593 {'F1_files': 346, 'F3_files': 120, 'F4_files': 18, 'F1_files_converts': 98, 'F5_files': 22, 'F2_files': 10}
+live T0-2 rows 1736 | rows linked to any script/phase 1547
+candidate rows 354 | strong 86 | by tier Counter({2: 324, 3: 26, 1: 3, 4: 1})

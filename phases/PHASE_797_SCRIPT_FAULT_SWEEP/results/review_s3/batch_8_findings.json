@@ -1,0 +1,288 @@
+[
+  {
+    "row": "C1381",
+    "source_scripts": ["phases/GLOSS_PREDICTION_TESTS/scripts/gloss_prediction_tests.py (P7, lines 202-298)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "WRONG LINK: flagged terminal_head_carryover.py and translate_f103r.py share the phase folder only; neither produces C1381's numbers (terminal_head_carryover.py:77-89 does have a real across-line text-sort F1, but its output feeds no row in this batch)",
+      "S1: token-level chi-square (gloss_prediction_tests.py:243-245) for a corpus-level AZC vs B contrast; repeated word types and folio clustering make p anti-conservative",
+      "S3: B-shared vs B-exclusive comparison (gloss_prediction_tests.py:270-291) is not frequency-matched; shared words are the frequent B types"
+    ],
+    "evidence": "Source counts MIDDLE initials over tx.azc() and tx.currier_b() tokens (lines 203-235); no line ordering, no raw-file read, library H-track filter.",
+    "effect": "No F1/F2/F3/F5 fault in the source. Rates (22.4% vs 11.8%) are order-free counts. The chi2=281 p-value is token-level and overstates independence.",
+    "registered_value_at_risk": "chi2=281.3 p<0.0001 (token-level p only); 13.5% vs 9.8% shared/exclusive contrast (frequency confound, not a code fault)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1382",
+    "source_scripts": ["phases/GLOSS_PREDICTION_TESTS/scripts/gloss_prediction_tests_p9_p11.py (P10, lines 240-381)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "WRONG LINK: flagged terminal_head_carryover.py / translate_f103r.py are phase-folder links only",
+      "S2 (measured): the line's Mode A/B label is computed from the suffix categories of the same tokens whose MIDDLE-initial is then compared (classify_suffix_mode p9_p11.py:273-281 applied at 293-316). k-initial rate depends strongly on the token's own suffix category (current library: iterate 34.9%, terminal 17.9%, bare 4.5%), so self-inclusion builds part of the effect in",
+      "S1: token-level chi-square (p9_p11.py:332-333) for a line-level label",
+      "Inconsistency: TERMINAL_SUFFIXES differ between this script (p9_p11.py:248-249) and the P6 script used by C1383 E1 (gloss_prediction_tests.py:25-26), so C1382 and C1383 use different Mode A/B definitions"
+    ],
+    "evidence": "Per-line aggregates over tokens_by_line built in file order (p9_p11.py:100-118); no line sort. Read-only replication (current library, s3b8_gloss.py): B/A = 0.549 with the token in its own line's mode; 0.683 when each token's line mode is computed leaving that token out.",
+    "effect": "No F1/F2/F3/F5 fault. Semantic: about a third of the log-depletion is self-inclusion in the current library (0.549 -> 0.683); the depletion survives leave-self-out but is smaller. Note library drift: the current library assigns Mode A to 17,170 tokens and Mode B to 5,904, the reverse of the registered 5,625 / 17,449, so the registered table cannot be reproduced exactly.",
+    "registered_value_at_risk": "k-initial B/A = 0.583x, chi2=245 (inflated by part-whole and token-level p); a-initial 2.034x likewise",
+    "confidence": "high"
+  },
+  {
+    "row": "C1383",
+    "source_scripts": [
+      "phases/GLOSS_PREDICTION_TESTS/scripts/gloss_prediction_tests.py (P6, E1 mode-transition lines 90-193)",
+      "phases/GLOSS_PREDICTION_TESTS/scripts/gloss_prediction_tests_p9_p11.py (P9, E2 line-final and E3 mean position, lines 124-237)"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "WRONG LINK: flagged terminal_head_carryover.py / translate_f103r.py are phase-folder links only",
+      "F1 cleared: E1 orders lines with line_sort_key, which converts ids to (int, suffix) (gloss_prediction_tests.py:102-117)",
+      "S1: token-level chi-square for line-level labels (gloss_prediction_tests.py:162-163; p9_p11.py:193-194)",
+      "S2 (possible, not measured): Mode labels come from the suffixes of the same tokens; n-terminal-MIDDLE tokens are mostly bare-suffixed, which pulls lines toward Mode B",
+      "S4: transitions are taken between consecutive lines that have a mode (>=3 tokens), so short lines are skipped and transitions cross paragraph boundaries (gloss_prediction_tests.py:98-131)",
+      "S3: line-final depletion has no control for known line-final word-ending rules (C2082 routing); fixed comparison, no within-line shuffle"
+    ],
+    "evidence": "E2/E3 use within-line token index in file order (p9_p11.py:139-161); E1 sorts numerically.",
+    "effect": "No F1/F2/F3/F5 fault. Registered ratios computed on correctly ordered lines; p-values token-level.",
+    "registered_value_at_risk": "p-values (chi2=23.9 p<0.0001; chi2=22.4 p=0.000005) are token-level; ratios 0.81x/0.694x not affected by any code fault",
+    "confidence": "high"
+  },
+  {
+    "row": "C1384",
+    "source_scripts": [
+      "phases/GLOSS_PREDICTION_TESTS/scripts/gloss_prediction_tests_p12_p14.py (P13, lines 220-306)",
+      "upstream axm_self: phases/AXM_RESIDUAL_DECOMPOSITION/scripts/axm_residual_decomposition.py (build_folio_matrices 219-253)"
+    ],
+    "verdict": "AFFECTED",
+    "faults": [
+      "PVAL: Spearman p from a normal approximation to the t statistic (p12_p14.py:81-83), anti-conservative at small n; used for the within-section claim",
+      "S2 (measured): k-initial fraction and AXM self-transition both track folio AXM occupancy. Read-only replication: rho(k-frac, axm_self)=+0.620 (n=72, reproduces); rho(k-frac, AXM occupancy)=+0.661; rho(occupancy, axm_self)=+0.934; partial rho(k-frac, axm_self | occupancy)=+0.019, p=0.875",
+      "S4 (upstream): axm_self drops tokens not in the class map (axm_residual_decomposition.py:172-178) before counting within-line transitions (234-238), so about 30% of tokens are skipped and non-adjacent tokens are counted as adjacent",
+      "F1 cleared: k-fraction is an order-free folio count; upstream axm_self uses within-line transitions only",
+      "WRONG LINK: flagged terminal_head_carryover.py / translate_f103r.py are phase-folder links only"
+    ],
+    "evidence": "Within-section rho (registered rho values): H rho=+0.407 n=22 -> t-distribution p=0.060 (registered p=0.035); B rho=+0.496 n=20 -> t p=0.026 (registered 0.011); C rho=+0.700 n=5 -> t p=0.188 (registered 0.069).",
+    "effect": "Registered 'B and H significant within-section' fails for H under the correct t-distribution (p=0.060). Headline rho=+0.620 reproduces, but it adds nothing beyond AXM occupancy (partial rho 0.019), so the 'sub-token morphology -> macro-state dynamics chain' is composition. No line-order fault.",
+    "registered_value_at_risk": "H within-section p=0.035 (true ~0.060, not significant); B p=0.011 (true ~0.026); 'effect holds within sections' and the four-level chain reading",
+    "confidence": "high"
+  },
+  {
+    "row": "C1163",
+    "source_scripts": [
+      "phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py (load_data 262-316, compute_opener_properties 364-441, test3 622-716)",
+      "upstream axm_self: phases/AXM_RESIDUAL_DECOMPOSITION/scripts/axm_residual_decomposition.py"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "F1 flag harmless: sorted(folio_lines[folio].keys()) (entry_reset_mechanism.py:308) only builds a list of lines; every statistic is a per-line aggregate (zones 331-342, opener tokens[0]/tokens[1] 378-387). Replication with file order gives identical axm_return_rate and occupancy for all 65 folios",
+      "S2 (measured): AXM return rate and AXM self-transition are both functions of folio AXM occupancy. rho(occupancy, axm_self)=0.943, rho(occupancy, axm_return)=0.871, rho(axm_return, axm_self)=0.841 (reproduces); partial rho(axm_return, axm_self | occupancy)=0.085, p=0.50",
+      "S4 (measured): unclassified tokens are dropped before lines are built (entry_reset_mechanism.py:290-292), so the 'opener' is the first classified token: in 931/2129 lines (43.7%) with >=4 classified tokens it is not the line-initial token, and 'entry transition 0->1' joins non-adjacent tokens",
+      "PVAL: custom spearman_r p-value is wrong (entry_reset_mechanism.py:111-114 with _betainc 118-146); registered p<0.0001 survives here (true p ~1e-18 and ~1e-5)"
+    ],
+    "evidence": "Read-only replication s3b8_entry.py (current library): 65 folios, rho(axm_return, axm_self)=0.841 reproduces exactly.",
+    "effect": "No order fault; registered numbers compute as stated. Semantically the rho=0.841 is AXM occupancy measured twice (partial 0.085), and 'opener' is not the line-initial token in 44% of lines.",
+    "registered_value_at_risk": "Interpretation of rho=0.841 ('opener routing is the folio's dynamical character'); 'opener' semantics",
+    "confidence": "high"
+  },
+  {
+    "row": "C1165",
+    "source_scripts": ["phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py (test5 822-918, build_baseline 446-464)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "F1 flag harmless (entry_reset_mechanism.py:308; per-line aggregates; measured identical under file order)",
+      "S2 (measured): DV axm_self and predictor axm_return_rate share AXM occupancy (partial rho 0.085 given occupancy); the C1035 baseline does not contain occupancy, so dR2=0.111 is largely composition",
+      "Collinearity: routing_concentration = max - mean of the 6-state target fractions (entry_reset_mechanism.py:415-417) equals axm_return_rate - 1/6 whenever AXM is the top target, hence identical dR2/F; the joint top-3 model contains two copies of one variable",
+      "S4: opener / entry transition over classified tokens only (entry_reset_mechanism.py:290-292, 378-387)"
+    ],
+    "evidence": "F-tests use scipy f.cdf (entry_reset_mechanism.py:162-168), so registered F and p are computed correctly.",
+    "effect": "No mechanical fault affects dR2=0.111, F=30.95, LOO values. The 'residual reopened' reading rests on a predictor that is mostly AXM occupancy.",
+    "registered_value_at_risk": "Interpretation of dR2=0.111 / LOO 0.543->0.696 as a new mechanism",
+    "confidence": "high"
+  },
+  {
+    "row": "C1162",
+    "source_scripts": ["phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py (test1 469-545)"],
+    "verdict": "AFFECTED",
+    "faults": [
+      "PVAL (confirmed): spearman_r returns 1 - _betainc(...) and _betainc returns 1 - front*f with a wrong odd-term index (entry_reset_mechanism.py:111-114, 118-146). Extracted via ast and tested against scipy: rho=-0.012 n=65 -> script p=0.019 vs scipy 0.92; rho=-0.195 -> 0.061 vs 0.119; rho=-0.118 -> 0.101 vs 0.35",
+      "F1 flag harmless (entry_reset_mechanism.py:308; per-line opener aggregates; measured identical under file order)",
+      "S4: opener = first classified token, not the line-initial token in 43.7% of lines (entry_reset_mechanism.py:290-292, 381)",
+      "S3: hand-set |rho|>=0.30 criterion"
+    ],
+    "evidence": "results/entry_reset_mechanism.json test1: FREQUENT rho=-0.013 p=0.021; ENERGY rho=-0.195 p=0.061; entropy rho=-0.116 p=0.101.",
+    "effect": "Registered p-values are wrong (true: ENERGY ~0.12, role entropy ~0.36, FREQUENT ~0.92, AUXILIARY ~0.55). The null conclusion is unchanged and becomes stronger. R2=0.128 (OLS) is unaffected.",
+    "registered_value_at_risk": "ENERGY p=0.061; role entropy p=0.101; per-role p table (all wrong); conclusion unchanged",
+    "confidence": "high"
+  },
+  {
+    "row": "C1164",
+    "source_scripts": ["phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py (test4 721-817, partial_corr_spearman 198-206)"],
+    "verdict": "AFFECTED",
+    "faults": [
+      "PVAL (confirmed): partial Spearman p comes from the broken spearman_r (entry_reset_mechanism.py:111-146) and uses n-2 df after residualising on 13 covariates (198-206, 784-786)",
+      "F1 flag harmless (entry_reset_mechanism.py:308)",
+      "S2: opener features include axm_return_rate, which shares AXM occupancy with the DV (see C1163)",
+      "S4: opener = first classified token (43.7% of lines differ from the line-initial token)"
+    ],
+    "evidence": "partial rho=-0.2928, n=65: registered p=0.013; t-distribution p with n-2 df = 0.018; with covariate-adjusted df (65-2-13=50) = 0.035.",
+    "effect": "Registered p=0.013 understated; corrected ~0.035. 'Entry divergence retains independent signal' still holds at 0.05, marginally. Shrinkage 0.406 and the OLS/F/LOO numbers (scipy F) are unaffected.",
+    "registered_value_at_risk": "partial rho p=0.013 (true ~0.035)",
+    "confidence": "high"
+  },
+  {
+    "row": "C913",
+    "source_scripts": [
+      "phases/RI_EXTENSION_MAPPING/scripts/01_extension_distribution.py (-> results/extension_distribution.json)",
+      "phases/RI_EXTENSION_MAPPING/scripts/02_non_containment_cases.py (non-containment breakdown, '<3% true divergence')"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "Flagged 03_firstline_ri_structure.py (min over string line ids, line 52) does not feed C913's numbers",
+      "S3: no null for containment. 90.9% is not compared with random strings or shuffled MIDDLEs against a PP inventory that includes many 2-char B MIDDLEs (01:36-52); matcher genericity (C2052)",
+      "S2-type artifact: prefix/suffix position comes from the matcher's tie-break, which tests startswith before endswith for each base (01:40-51), so the 53/47 split and per-character position preferences depend partly on match order",
+      "S4: 02 reads the raw file with only the H filter (02:33-35), so it includes labels and '*' tokens, and it uses an any-substring criterion (02:37-43). 01 uses tx.currier_a() (labels and '*' excluded) and prefix/suffix-only matching. The '<3% true divergence' explanation (asterisk tokens, 'ho') therefore describes a different population and criterion than the 9.1% it explains"
+    ],
+    "evidence": "01 has no line ordering; results/extension_distribution.json matches the registered 90.9%, 71.6%, 375/332.",
+    "effect": "No F1/F2/F3/F5 fault in the producing script. Semantic: containment rate lacks a null; position split partly algorithmic; the non-containment explanation mixes populations.",
+    "registered_value_at_risk": "90.9% containment as evidence of derivation (no null); 53/47 position split; '<3% true divergence'",
+    "confidence": "high"
+  },
+  {
+    "row": "C915",
+    "source_scripts": ["phases/RI_EXTENSION_MAPPING/scripts/03_firstline_ri_structure.py (-> results/firstline_ri_structure.json)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "F1 confirmed in source but harmless to the registered values: first_line_num = min(lines.keys()) over string ids (03:52) picks line '10' for paragraphs spanning lines 9->10. Measured: 61/345 paragraphs get the wrong first line, which shifts PURE_PP/MIXED (186/134 -> 171/149), but the pure-RI set is unchanged (single-line paragraphs)",
+      "S3: no length-matched baseline. A short or single-line paragraph is more likely to be pure-RI by chance, and the 83% Section P figure is not compared with Section P's share of single-line paragraphs",
+      "Bookkeeping: claim file says H 3/24, T 1/24; results JSON says H 4, P 20, no T"
+    ],
+    "evidence": "Read-only replication s3b8_c915.py (current library): text-min and file-order first lines both give 25 pure-RI first lines (P 20, H 4, T 1), 24 single-line, mean paragraph position 7.56; registered 24/345, 20 P, 23/24 single-line, mean 7.7 (library drift of one paragraph).",
+    "effect": "Registered pure-RI counts, section shares, single-line share and paragraph position are identical under correct line order.",
+    "registered_value_at_risk": "none from F1; section breakdown text (H 3 / T 1) disagrees with its own JSON",
+    "confidence": "high"
+  },
+  {
+    "row": "C916",
+    "source_scripts": [
+      "Synthesis row: numbers come from 01_extension_distribution.py (C913) and C914 (label enrichment)",
+      "'225 dual-use PP roots' and '408 PP in both A and B': producing script not located in phases/RI_EXTENSION_MAPPING"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "Flagged 03_firstline_ri_structure.py (03:52) feeds no C916 number",
+      "Inherits C913's semantic issues (no containment null; matcher tie-break)",
+      "Provenance gap: the 225/408 figures have no script in the phase folder"
+    ],
+    "evidence": "Grep of phase scripts for dual-use / RI-base counting found nothing in RI_EXTENSION_MAPPING.",
+    "effect": "No mechanical fault reaches C916's cited numbers; part of its evidence is unsourced.",
+    "registered_value_at_risk": "225 dual-use roots / 408 shared MIDDLEs (unsourced)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1189",
+    "source_scripts": ["phases/SISTER_ENTRY_DIVERGENCE_EXTENSION/scripts/sister_entry_divergence_extension.py (-> results/sister_entry_divergence_extension.json)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "F1 flag harmless: sorted(folio_lines[folio].keys()) (356) only builds a list; zones and opener features are per-line (380-430). Same construction as Phase 415, measured order-invariant",
+      "S4 (measured): unclassified tokens dropped (332-334); the line_initial flag is stored but never used (350); the opener is tokens[0] of classified tokens (417). Sister type of this 'opener' differs from the true line-initial token's in 417/2129 lines (19.6%), so opener_ch_frac is mis-measured for about a fifth of lines; measurement error attenuates toward the registered null",
+      "S2: baseline B3 predictors (role entropy, prefix entropy, init-spec fraction, axm_return_rate) are computed from the same entry transitions that form the target jsd_entry (379-404 vs 414-454)",
+      "S3: opener_ch_frac imputed 0.5 when a folio has no ch/sh openers (463)",
+      "PVAL bug present in spearman_r (97-160) but used only for the T4 descriptive rho (753-755), not for registered values"
+    ],
+    "evidence": "Registered dLOO=-0.020 comes from nested LOFO OLS (217-250); F-tests use scipy (180-188).",
+    "effect": "No mechanical fault changes dLOO-R2=-0.020. The null is for a mis-defined predictor (first classified token, not the line-initial token).",
+    "registered_value_at_risk": "SISTER_ENTRY_LEVER_ABSENT is a null on an attenuated predictor; 'boundary architecture structurally complete' reading",
+    "confidence": "high"
+  },
+  {
+    "row": "C1188",
+    "source_scripts": ["phases/SISTER_ENTRY_DIVERGENCE_EXTENSION/scripts/sister_entry_divergence_extension.py"],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "F1 flag harmless (356; per-line aggregates)",
+      "S4 (measured): opener_ch_frac is defined in the claim as 'among line-initial tokens' but computed on the first classified token; sister type differs from the true line-initial token in 19.6% of lines (332-334, 350, 417-430)",
+      "S2: B3 controls are derived from the same entry transitions as jsd_entry",
+      "S3: 0.5 imputation for folios without ch/sh openers (463)"
+    ],
+    "evidence": "R2 cascade, F=0.12 p=0.73 (scipy F), LOFO dLOO, beta sign and collinearity R2 are all computed without the broken spearman_r.",
+    "effect": "Registered numbers compute as stated. The predictor is mis-measured, which biases toward the null.",
+    "registered_value_at_risk": "Null verdict (dLOO=-0.020, dR2=0.0006) on a mis-defined opener variable",
+    "confidence": "high"
+  },
+  {
+    "row": "C756",
+    "source_scripts": ["phases/AZC_REASSESSMENT/scripts/t7_coverage_optimization.py (-> results/t7_coverage_optimization.json)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "No F1/F2/F3/F5: library loader, no line order, no raw-file read",
+      "F4/S3 (confirmed broken baseline): synthetic folios sample MIDDLE types uniformly from all A types (t7:101-111) and ignore token frequency, so the Zipfian real data must overlap more. The z=1144 is real-vs-wrong-null; its sd is the spread of a 100-trial mean (t7:137)",
+      "S3: hub binomial (t7:232-247) tests hubs' PP share against the type-level PP rate (0.399), not a frequency-matched rate. Hubs are by definition the most frequent A MIDDLEs and frequent MIDDLEs are almost all in B, so p=1e-10 is built in",
+      "Minor: 'hub' threshold is >= n//2 = 57 of 114 (t7:232-233), described as '>50%'"
+    ],
+    "evidence": "results/t7_coverage_optimization.json matches the registered 0.246 / 0.022 / z=1144 / 25 hubs, 100% PP.",
+    "effect": "No mechanical data fault. The demotion's broken-baseline diagnosis is confirmed. The 'hub-MIDDLE observation survives as descriptive' statement is fine as a count, but its binomial p is not a valid test.",
+    "registered_value_at_risk": "11x / z=1144 (already demoted); hub binomial p<0.0001 (frequency-confounded)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1388",
+    "source_scripts": [
+      "phases/O_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_o01_containment_enrichment.py / p_o13 (STAGING 2.49x, THERMAL 0.105x)",
+      "p_o09_axm_dwell_anticorrelation.py (rho=-0.614)",
+      "p_o10_kernel_interleaving.py / p_o18_kernel_interleaver.py (52.1%)",
+      "p_o22_ol_compositional_reading.py (ol 7.68x)",
+      "p_o21_temporal_ordering.py (48.6%)",
+      "p_o20_density_axm_anticorrelation.py (claim-file rho=-0.431)",
+      "p_o11_cycling_correlation.py (claim-file falsified item: cycling rho=-0.107, rank 14/20)"
+    ],
+    "verdict": "AFFECTED",
+    "faults": [
+      "F1 (confirmed, secondary leg only): p_o11 builds paragraphs by gallows-initial over text-sorted lines (p_o11:115-131) and counts Mode switches between consecutive body lines in that order (179-189). Paragraph membership and adjacency are both wrong for any folio with >=10 lines",
+      "F1 (confirmed, JSON-only value): p_o09 Test 5 paragraph-level rho=-0.313 uses the same text-sorted gallows paragraphing (p_o09:270-285)",
+      "F1 flags harmless for headline values: p_o09:130 (folio AXM self-transition is within-line, 142-147), p_o10:75-76 (within-line positions 98-126), p_o07:72 (within-line bigrams), p_o04:310 (sorts section names)",
+      "PVAL: normal_cdf in p_o09:27-32 and p_o11:27-32 omits the exp(-x^2/2) factor, so p is wrong (P-O9 reports p=0.113 for rho=-0.614)",
+      "S2: category signatures and '100% compound determinism' are built in. CategoryClassifier assigns one category per MIDDLE from the human gloss or a plurality vote of atom glosses (scripts/voynich.py:1568-1597, 1612-1614). Each MIDDLE maps to one category at 100% purity by construction, and o-initial category enrichment is computed from the glosses of the same atoms",
+      "S2: anti-AXM rho uses o-containing tokens, which are AXM-depleted (0.719x), so it partly restates occupancy (not measured here; C1384's analogue drops to partial rho 0.019 given occupancy)",
+      "S3: kernel-interleaving 52.1% has no within-line shuffle null; thresholds 60%/45% are hand-set"
+    ],
+    "evidence": "Read-only replication of p_o11 (s3b8_po11.py, current library): text order -> 53 paragraphs, rho(o-density, cycling)=+0.450; file order -> 44 paragraphs, rho=+0.292 (p=0.054, o rank ~8). The registered -0.107 does not reproduce under either order with the current library (BFolioDecoder suffix_mode has drifted), so the size of the F1 effect on the registered number cannot be measured; that it changes the statistic is confirmed.",
+    "effect": "Headline row values (2.49x, 0.105x, rho=-0.614, 52.1%, 7.68x, 48.6%) are order-free or within-line and not affected by F1. The claim file's falsified 'cycling' leg (rho=-0.107, rank 14/20) is computed on mis-built paragraphs in mis-ordered lines. Its pass/fail could change the 8/23 tally; in the current library the corrected value still fails the pre-set criterion.",
+    "registered_value_at_risk": "claim-file 'cycling rho=-0.107, rank #14/20' (and 8/23 tally if it flipped); P-O9 paragraph rho=-0.313 (JSON); P-O9 p=0.113 (PVAL)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1389",
+    "source_scripts": [
+      "phases/C_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_c01 (MONITORING 12.237x), p_c05 (93.5% AXM), p_c10 (CHSH+c 23.09x), p_c11 (c->h cross-token 0), p_c12 (ACTOR timing 31.6%), p_c13-p_c19 (compound tests)"
+    ],
+    "verdict": "NOT AFFECTED",
+    "faults": [
+      "F1 flags harmless: p_c11:67 and p_c12:82/138/180 sort (folio, line) keys only to iterate. All pairs are within one line's token list (p_c11:69-75; p_c12:84-97, 140-152) and positions are within-line (p_c12:70-73)",
+      "S2 (measured): 'ACTOR timing' is composition. post-change is defined against the token's own macro state (p_c12:85-91); c-initial tokens are 93.5% AXM and AXM tokens have a 28.3% post-change rate. Read-only replication: c-initial 31.6% (reproduces) vs state-matched expectation 32.5% (pooled baseline 46.2% reproduces)",
+      "S2: '100% compound determinism across 61 c-MIDDLEs' and '6/6 compositional convergence' are built in: CategoryClassifier maps each MIDDLE to one category from its gloss or atom-gloss vote (scripts/voynich.py:1568-1597), so purity is 100% by construction and gloss-category agreement is circular",
+      "S4 (minor): tokens without a MIDDLE are dropped before within-line adjacency (p_c11:52-53; p_c12:50-51)"
+    ],
+    "evidence": "s3b8_pc12.py: post-change by state AXM 0.283, FQ 0.765, FL_HAZ 0.886, CC 0.954, AXm 0.980; c-initial n=269.",
+    "effect": "No mechanical fault in the registered numbers. The SOLID-upgrade evidence (timing, determinism, convergence) is composition and construction.",
+    "registered_value_at_risk": "ACTOR timing 31.6% as evidence (state-matched expectation 32.5%); 100% compound determinism; 6/6 convergence",
+    "confidence": "high"
+  },
+  {
+    "row": "C1155",
+    "source_scripts": [
+      "phases/PARAGRAPH_KERNEL_DYNAMICS/scripts/paragraph_kernel_dynamics.py (-> results/paragraph_kernel_dynamics.json)",
+      "upstream axm_self: phases/AXM_RESIDUAL_DECOMPOSITION/results/axm_residual_decomposition.json"
+    ],
+    "verdict": "AFFECTED",
+    "faults": [
+      "F1 (confirmed): per-line kernel fractions are ordered by sorted(par['lines'].keys()) (paragraph_kernel_dynamics.py:330) before the trajectory slope = Spearman(list index, h_frac) (503-507, 663-666). Paragraphs are segmented correctly in file order (237-293), but lines inside a paragraph spanning 9->10 are scrambled",
+      "PVAL (confirmed): spearman_r returns p = _betainc(...) (93-96) and _betainc returns 1 - front*f with a wrong odd-term index (100-129), which yields roughly 1 - p. Tested against scipy: rho=0.842 n=65 -> script p=1.000 vs 1e-18; rho=-0.293 -> 0.987 vs 0.018. Every bivariate and within-section p in the phase is near 1 whatever the rho",
+      "Hidden signal: T1 per-kernel SD(h) vs AXM rho=-0.419 (n=53) is reported p=0.998; the true t-distribution p is 0.0018. Section-controlled partial was computed only for the composite"
+    ],
+    "evidence": "Read-only replication s3b8_c1155.py (current library): 44/250 qualifying paragraphs have text order != file order. T2 rho: text -0.063 / file +0.121 (registered +0.122). T4 slope-variance dR2: text 0.0026 / file 0.0018 (registered 0.0014). Both nulls. True p for the registered rhos: T1 composite 0.18, T2 0.34, T3 0.33, T5 B 0.57, H 0.78, S 0.85.",
+    "effect": "The T2/T4 slope-variance numbers change with correct line order but stay null; T4 F-tests use scipy and are valid. The registered 'all p > 0.89' and 'all p > 0.85' are artifacts of the inverted p-function. The composite-heterogeneity null stands (p~0.18), but SD(h) correlates with AXM self-transition at p~0.002 (bivariate, possibly section-confounded), which the claim does not report.",
+    "registered_value_at_risk": "trajectory slope variance dR2=0.0014 and T2 rho=0.122 (order-dependent); 'all p > 0.89', 'within-section all p > 0.85' (wrong p-function); 'bivariate correlations are null' (SD(h) rho=-0.419, p~0.002)",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,269 @@
+[
+ {
+  "row": "C676",
+  "source_scripts": ["phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py (Tests 7-9; values match results/line_token_trajectory.json: PREFIX chi2 92.86 p 3.7e-9, qo rho -0.0852)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flags harmless: line ids are ordered with line_sort_key (numeric, letter suffix after its number; lines 72-80, 214); flagged sorts at 296/308 order REGIME names and MIDDLE strings",
+   "S1 (p-values overstated): PREFIX/suffix chi-square pools token counts by folio-position quartile (lines 460-470, 549-558), treating tokens as independent although they are clustered in lines and folios; per-line Spearman (lines 488-503, 568-583) uses analytic p over lines pooled across folios",
+   "S4 (minor, shared): lines keyed by (folio, line) only (line 195) merge tokens of different placements that share a line number (14 B folios, 118 keys, 1,590 tokens: P1-P4 blocks of f75v/f86v3, circle text C/C1/C2 on f85r2/f86v4, marginal X/N/Y/M words)"
+  ],
+  "evidence": "line_token_trajectory.py:214 sorted(..., key=line_sort_key); :470 chi2_contingency on token counts; :500 safe_spearmanr(line_pos, line_fracs). PHASE_796 (C2111 note in the claim file) re-ran the aggregate against a within-folio permutation null: bare +0.092, qo -0.086, both p 0.001.",
+  "effect": "Line order and positions are correct. The analytic p-values (3.7e-9, 1.7e-7, 3.1e-5) are anti-conservative, but the direction of the bare and qo trends replicates under a within-folio permutation null (PHASE_796).",
+  "registered_value_at_risk": "Registered p-values only (chi2 p 3.7e-9 / 1.7e-7; per-prefix and per-suffix rho p); not the trend directions",
+  "confidence": "high"
+ },
+ {
+  "row": "C681",
+  "source_scripts": ["phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py (Test 15; results/line_profile_classification.json: 2,322 pairs, 24/27 features)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flags harmless: lines ordered by line_sort_key (line 215) and pairs taken on folio_idx (lines 757-770); flagged sorts at 170/442/758 order folio names, REGIME names and integer folio_idx",
+   "S4 (measured): (folio, line) keying (line 168) merges placements into single 'lines' (P1-P4 blocks, circle text, marginal words) at low line numbers; these long merged lines sit next to each other and inflate the lag-1 line_length coupling",
+   "S1: lag-1 OLS (lines 786-808) pools pairs across folios with no folio term, so it cannot separate folio-mediated from line-to-line coupling; the row's 'folio-mediated, not sequential' reading is imported from C674, not tested here; analytic F-test treats line pairs as independent",
+   "S3: verdict by hand-set count threshold (>=10 features = SEQUENTIALLY_COUPLED, lines 829-834)"
+  ],
+  "evidence": "Recomputed line_length lag-1 dR2: 0.0977 with all placements (reproduces registered 0.098) vs 0.0595 keeping only each folio's main placement (2,208 pairs). Helper: s3b1_c681_len.py.",
+  "effect": "Line order is correct. Placement merging accounts for about 40% of the top lag-1 contributor (line_length dR2 0.098 -> 0.060). The verdict (24/27 significant, threshold 10) is very unlikely to flip.",
+  "registered_value_at_risk": "line_length_z dR2=0.098 (about 0.06 without merged lines); feature count 24/27 and verdict not expected to change",
+  "confidence": "high"
+ },
+ {
+  "row": "C677",
+  "source_scripts": ["phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py (Test 10; unique tokens rho -0.196 p 3.2e-22)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flags harmless (numeric line_sort_key at line 214; flagged sorts are REGIME/MIDDLE names)",
+   "S4 (measured): (folio, line) keying (line 195) merges different placements that share a line number; the merged lines are long and concentrated at low line numbers, which strengthens 'lines get shorter late'",
+   "S1: analytic Spearman p over 2,401 lines pooled across 79 folios (line 711); lines within a folio are not independent (C679/C681)"
+  ],
+  "evidence": "Recomputed unique-token rho: -0.1960 with original keys (reproduces registered value) vs -0.1587 keeping each folio's main placement only (2,285 lines), -0.1578 with placement 'P' only. Helper: s3b1_merge_effect.py.",
+  "effect": "Positions are correct. About 19% of the unique-token and line-length trend comes from merged placement lines. The direction survives (rho about -0.16), but the analytic p is overstated.",
+  "registered_value_at_risk": "unique tokens rho=-0.196 (about -0.159), unique MIDDLEs rho=-0.174 and Q1/Q4 means similarly inflated; p<1e-21 overstated",
+  "confidence": "high"
+ },
+ {
+  "row": "C678",
+  "source_scripts": ["phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py (Tests 11-12; best KMeans sil 0.0995, k=5)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flags harmless; clustering and PCA do not depend on line order",
+   "S3: 'no discrete types' is decided by a hand-set silhouette cutoff of 0.15 (lines 389, 396) with no shuffle or continuum null and no power check (compare the C1229/C1231 lesson: silhouette needs a shuffle null)",
+   "S4 (minor): placement-merged (folio, line) keys (line 168) create a few very long 'lines' (e.g. f85r2 line 1 = 54 tokens of C1/P/C2 text; f86v4 lines 1-4 with circle text). These are candidates for the 2,400-vs-1 UPGMA outlier"
+  ],
+  "evidence": "line_profile_classification.py:389-399 (best_sil > 0.15 rule); is_degenerate at 383-386.",
+  "effect": "The negative verdict rests on an arbitrary cutoff rather than a matched null. The silhouette values themselves do not depend on line order.",
+  "registered_value_at_risk": "Verdict CONTINUOUS (threshold-based); sil values unaffected by F1",
+  "confidence": "medium"
+ },
+ {
+  "row": "C675",
+  "source_scripts": ["phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py (Test 6; JSD Q1-Q4 0.0813, 4/135 sig)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flags harmless (numeric line_sort_key; flagged sorts are REGIME/MIDDLE names)",
+   "S3 (measured): each MIDDLE's position distribution is KS-tested against Uniform(0,1) (line 378), but the pooled token-position distribution is itself non-uniform (lines shorten late; norm_pos is discrete). The right reference is the pooled distribution of all MIDDLE tokens",
+   "S3: quartile JSDs and the drift ratio 1.078 are reported without a sampling-floor null (lines 327-340); raw JSD over 1,320 sparse MIDDLE types is dominated by finite-sample noise"
+  ],
+  "evidence": "Helper s3b1_c675_ks.py (current parser): all MIDDLE tokens vs uniform D=0.037, p=1e-27. Significant MIDDLEs at Bonferroni: 2/126 vs uniform, 1/126 vs the pooled token reference (ed only).",
+  "effect": "The wrong reference inflates the count of 'positionally biased' MIDDLEs. Correcting it lowers the count, which strengthens the row's 'minimal drift' reading. The JSD ratio has no null, so it is uninterpretable as drift.",
+  "registered_value_at_risk": "4/135 positionally biased (edy n=1742 flagged 'neutral' is the signature of the wrong reference); JSD ratio 1.078 uncalibrated",
+  "confidence": "high"
+ },
+ {
+  "row": "C679",
+  "source_scripts": ["phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py (Test 13; adjacent 0.6746 vs random 0.641, permuted 0.646, 2,322 pairs)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flags harmless: adjacency uses folio_idx from the numeric line_sort_key (lines 215-218, 593-602)",
+   "S1 (interpretation): the within-folio vector shuffle (lines 620-636) also destroys smooth positional trends (C680), so the +0.031 includes positional drift shared by neighbours, not only line-to-line coupling. No lag-2 or position-preserving control",
+   "S4 (minor, unmeasured): placement-merged long lines sit adjacent at low line numbers (similar line_length_z), which slightly inflates adjacent similarity",
+   "Reproducibility: np.random used unseeded (lines 608, 630)"
+  ],
+  "evidence": "line_profile_classification.py:628-634 shuffles feature vectors within folio; :608 np.random.choice without a seed.",
+  "effect": "Adjacency is correct. The small excess may be partly positional drift and partly merged lines; not measured.",
+  "registered_value_at_risk": "difference +0.031 (small; partly attributable to drift/merges), p<0.001",
+  "confidence": "medium"
+ },
+ {
+  "row": "C680",
+  "source_scripts": ["phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py (Test 14; line_length_z rho -0.195, dR2 0.040)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flags harmless (numeric line_sort_key at line 215)",
+   "S4 (measured): placement-merged (folio, line) keys (line 168) inflate early line length",
+   "S1: per-feature Spearman (line 668) and partial-R2 F-test (lines 695-716) treat 2,401 lines as independent"
+  ],
+  "evidence": "Recomputed line-length rho vs norm_pos: -0.1951 original (reproduces) vs -0.1598 main placement only. Helper: s3b1_merge_effect.py.",
+  "effect": "Positions are correct. The strongest feature, line_length_z (rho -0.195), drops to about -0.160 without merged lines. Its dR2 0.040 is inflated by a similar share. Small-dR2 features near p 0.02-0.03 have overstated significance.",
+  "registered_value_at_risk": "line_length_z rho=-0.195 / dR2=0.040; borderline features (pfx_ol p 0.031, QO_frac p 0.026)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1237",
+  "source_scripts": [
+   "phases/CONTROL_LOOP_ARCHITECTURE/scripts/stop_vs_ending_test.py (Tests A/B/C/E; results/stop_vs_ending.json: last 367 / non-last 1632 lines, 0.78x, 7.3 vs 10.0)",
+   "phases/CONTROL_LOOP_ARCHITECTURE/scripts/loop_deep_analysis.py (Test 2 quintile slope -0.82)",
+   "scripts/voynich.py BFolioDecoder.analyze_folio_lines / analyze_folio_paragraphs (lines 4106-4135, 4297-4354)",
+   "-am 5.19x / 29.25x: in no saved script output (stop_vs_ending.json test_b top_enriched is empty, stop_vs_ending_test.py:325-327); only in the hand-compiled results/control_loop_architecture.json:141-142"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1-variant in the canonical decoder: analyze_folio_lines sorts line ids with key (0,int(id)) else (1,str(id)) (voynich.py:4128-4135). Letter ids (13 lines in 11 B folios, 110 tokens: f75v 4a, f85r1 29a, f85r2 5a, f86v5 9a/18a, f95v2 2a, f103v 28a/36a, f105r 9a, f108v 24a, f112v 44a, f115r 36a, f116r 43a) are moved to the end of the folio. Paragraph segmentation then appends them to the folio's last paragraph, changing last-line and paragraph-final tokens there",
+   "S3 (decisive for the headline): '-am 5.19x at paragraph-final token' uses an all-token base rate. Against line-final tokens (the matched position), paragraph-final -am is depleted. The row's own last-line comparison says the same (-am 0.53x)",
+   "S4: lines keyed by t.line only (voynich.py:4122-4125) merge placements; header = folio line '1' only (voynich.py:3990), so the first lines of paragraphs 2+ count as 'body'",
+   "S3: STOP-trend verdict by hand-set slope cutoffs of +/-2 pp (loop_deep_analysis.py:196-201); no null for 'last lines shorter' (a paragraph's last line ends mid-line by layout)"
+  ],
+  "evidence": "Helper s3b1_decoder_order.py: decoder as shipped reproduces the row (367/1632 lines, -am 0.532x, -aiin 2.223x, 7.29 vs 10.01). Numeric fix: 370/1634, -am 0.46x, STOP 0.882->0.855, para-final am 31->29/584. Placement-split lines: 621 paragraphs, -aiin 1.90x, 6.97 vs 9.45. Helper s3b1_c1237_am.py: -am rate all tokens 1.01%, line-final 7.93%, paragraph-final 5.31% = 5.24x vs all tokens (the registered 5.19x) but 0.67x vs line-final.",
+  "effect": "The F1-variant effect is minor (3 of 367 last lines; -am last-line ratio 0.53 -> 0.46). The placement merge moves -aiin 2.22 -> 1.90. The 'paragraph termination signal' headline does not survive a line-final baseline: -am at paragraph end is a line-final effect (7.8x vs all tokens) and is depleted relative to other line ends.",
+  "registered_value_at_risk": "-am 5.19x paragraph-final (baseline artefact); -aiin 2.22x (1.90 with lines split); -am 0.53x (0.46); 7.3 vs 10.0",
+  "confidence": "high"
+ },
+ {
+  "row": "C1233",
+  "source_scripts": [
+   "phases/CONTROL_LOOP_ARCHITECTURE/scripts/cycle_tensor_analysis.py (three-way chi2 23.56, 1,611 transitions)",
+   "phases/CONTROL_LOOP_ARCHITECTURE/scripts/loop_deep_analysis.py (Tests 4-5: entropy 97.8%, run lengths)",
+   "scripts/voynich.py BFolioDecoder.analyze_folio_paragraphs"
+  ],
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1-variant in the decoder (voynich.py:4128-4135): letter-id lines are moved to the folio end. Their real adjacencies are lost and a spurious last-paragraph adjacency is created (11 folios)",
+   "S1/claim substitution: the three-way chi2 (cycle_tensor_analysis.py:135-166) tests whether three derived transition variables (FL step, mode pair, channel switch) are mutually independent. That is not a test of lag dependence between lines, and there is no within-paragraph shuffle null for 'cross-line sequencing is unstructured'",
+   "S3: 'entropy 97.8% of maximum' compares H(next|prev) with 1 bit (loop_deep_analysis.py:383-391) instead of the marginal entropy, so the ratio moves with base rates. The geometric run-length expectation 1/(1-p) ignores truncation in short paragraphs and uses a hand-set +/-0.3 tolerance (lines 420-429)",
+   "S4: header = folio line '1' only (voynich.py:3990); placement-merged lines (voynich.py:4122-4125)",
+   "Status note: suffix mode A/B is the C1231 centroid construct (C1229/C1231 now Tier 3). With the current parser the same code gives H=0.74 bits and P(A|A)=0.82 vs P(A|B)=0.64 (chi2 about 42), unlike the registered-parser 43.8%/39.8%"
+  ],
+  "evidence": "Helper s3b1_decoder_order.py: mode-transition counts change by 1 per cell with the numeric fix (AB 198->199, BA 186->185, BB 105->104); H 0.7400 -> 0.7408.",
+  "effect": "The measured F1-variant effect is negligible (about 3 of 1,611 transitions). The independence verdict is weak for semantic reasons (wrong test and baseline for a lag claim) and does not reproduce under the current mode parser.",
+  "registered_value_at_risk": "entropy 97.8%, run lengths 1.61/2.01 vs 1.76/2.32, three-way chi2 23.56: F1 changes negligible; the inferential reading is unsupported",
+  "confidence": "high"
+ },
+ {
+  "row": "C1238",
+  "source_scripts": ["phases/CONTROL_LOOP_ARCHITECTURE/scripts/loop_deep_analysis.py (Test 3: e<k 64.6%, e<h 71.6%, h<k 28.3%)", "scripts/voynich.py BFolioDecoder (token kernels = k/h/e in MIDDLE, line 3491)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1-variant in the decoder is irrelevant here: the statistic is within-line, so line order is unused (numeric fix leaves e<k at 65.86% exactly)",
+   "S3 (measured, decisive for the h-after-k leg): the effect is scored against a fixed 50% (F4 flag). The script's 'shuffle test' shuffles range(10), not the data (loop_deep_analysis.py:266-274). The matched null is a within-line token shuffle, which carries each line's kernel-token frequencies",
+   "Asymmetric tie handling: when one token carries both kernels, first_e == first_k is scored as 'k before e' and first_h == first_k as 'k before h' (lines 236-255). Ties are 20% (e,k) and 29% (h,k) of lines"
+  ],
+  "evidence": "Helper s3b1_c1238.py (current library, 200 within-line shuffles): e before k 65.9% obs vs null 56.1% [54.1, 58.1]; e before h 69.1% vs 64.0% [61.5, 66.4]; h before k 26.6% vs 26.6% [24.8, 28.7].",
+  "effect": "e-first survives as an excess of about +10 pp (not +14.6 pp over 50%), e-before-h about +5 pp. 'h typically appears after k' (28.3%) equals the shuffle null: frequency plus tie scoring. The e->k->h order's k->h leg has no support.",
+  "registered_value_at_risk": "+14.6 pp effect (about +10 pp vs matched null); h<k 28.3% (null 26.6%); the 'cool->process->monitor' sequence",
+  "confidence": "high"
+ },
+ {
+  "row": "C1157",
+  "source_scripts": ["phases/LINE_TRANSITION_DYNAMICS/scripts/line_transition_dynamics.py (Test 4; results/line_transition_dynamics.json: dR2 0.0845, F 14.15, LOO 0.433->0.512, rho -0.732, n=70)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless: sorted(folio_lines[folio].keys()) (line 322) orders line ids as text, but only lists the lines; zones are within-line and boundary divergence is a per-folio aggregate (lines 779-814), so order is never used",
+   "S3/S2 (measured, decisive): per-folio boundary divergence (JSD of flattened 6x6 zone matrices, lines 805-812) is mostly a sample-size and composition floor. Folios with few lines and less AXM dominance have larger JSD whether or not position matters, so the predictor shares its basis with the outcome (axm_self) and with folio size",
+   "S4: unclassified tokens (31%) dropped before forming transitions (lines 303-306); (folio, line) keys merge placements (line 308)",
+   "S3: pass gate dR2 > 0.03 hand-set (line 876)"
+  ],
+  "evidence": "Helpers s3b1_ltd.py / s3b1_c1157_reg.py (data reproduce rho -0.732 and dR2 0.0845 exactly). With zone labels shuffled within lines per folio (300 draws): null-mean BD 0.330 vs observed 0.350; rho(null BD, axm_self) -0.707; rho(BD - null, axm_self) -0.119; rho(BD, n_lines) -0.78. In the C1035 regression: null-mean BD alone dR2 0.0635 (F 10.0, p 0.0025, LOO 0.483); position-specific excess dR2 0.0227 (F 3.23, p 0.077, LOO 0.435 vs baseline 0.433).",
+  "effect": "About 75% of the registered increment and nearly all of the rho with AXM self is reproduced by the zone-shuffle null. The position-specific part fails the row's own gate (dR2 0.023 < 0.03, p 0.077) and gives no out-of-sample gain.",
+  "registered_value_at_risk": "dR2=0.0845, F=14.15, p=0.0004, LOO 0.512, rho=-0.732; 'C1035 residual partially reopened'",
+  "confidence": "high"
+ },
+ {
+  "row": "C1156",
+  "source_scripts": ["phases/LINE_TRANSITION_DYNAMICS/scripts/line_transition_dynamics.py (Tests 1-2; JSD 0.2243/0.2175/0.3332, null means 0.168/0.169/0.231, AXM self 0.730/0.704/0.633)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless (line 322 text-sorted keys; zones are within-line, order never used)",
+   "S4 (measured): tokens without a class are dropped before zones and transitions are formed (lines 303-306). ENTRY is the first two classified tokens, not the line opener and second word, and interior 'transitions' bridge dropped tokens",
+   "S1: the within-line zone-label shuffle (lines 398-420) also removes position-specific class composition. The joint-cell JSD over flattened 49x49 counts therefore mixes known positional unigram differences (line-initial/final class preferences) with transition structure; 'transitions are position-structured' is not separated from 'opener/closer classes differ'",
+   "S3: AXM self-transition gradient and spectral-gap shift have no null; the verdict uses hand-set 0.03 deltas (lines 509-511)",
+   "S4: (folio, line) keys merge placements (line 308)"
+  ],
+  "evidence": "Helper s3b1_ltd.py: of the 2,362 lines used, 46.3% have an unclassified first token and 42.3% an unclassified last token; 20.8% of the 13,645 transitions span at least one dropped token.",
+  "effect": "Not an ordering fault. The zones are not the line-edge positions the row names (in about half the lines ENTRY/EXIT are interior pairs), and the null does not control positional class composition. The JSD excess is real against its null, but its reading as position-specific transition dynamics is not established.",
+  "registered_value_at_risk": "Interpretation of JSD 0.224/0.218/0.333 as transition structure; AXM self 0.730->0.633 gradient (no null)",
+  "confidence": "medium"
+ },
+ {
+  "row": "C2089",
+  "source_scripts": ["phases/PHASE_771_LABEL_O_AND_DRAWING_BREAKS/scripts/run771.py + stats771.py + zl771.py (ZL 3b, file order)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F3 flag false: run771.py:34 lists interlinear_full_words.txt only in INPUTS for checksums. The data are ZL (single transcription, zl771.load in file order with <%>/<$> paragraph marks). The interlinear file is read only in the H-track sensitivity, with transcriber == 'H' (stats771.py:129-133)",
+   "No line sorting; edges and breaks are taken within each ZL line (stats771.py:345-382)"
+  ],
+  "evidence": "zl771.py:50-71 (records in file order); stats771.py:133 r['transcriber'] != 'H' filter.",
+  "effect": "None found.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C2088",
+  "source_scripts": ["phases/PHASE_771_LABEL_O_AND_DRAWING_BREAKS/scripts/run771.py + stats771.py + zl771.py (Arm L, ZL 3b)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F3 flag false (same as C2089: INPUTS checksum list; H-track variant filters transcriber == 'H' at stats771.py:133)",
+   "No order-dependent use of lines; references are counts by length stratum (stats771.py:75-104)"
+  ],
+  "evidence": "stats771.py:123-148 label_o_items; references_by_length counts per word.",
+  "effect": "None found.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1006",
+  "source_scripts": ["phases/REGIME_DWELL_ARCHITECTURE/scripts/dwell_architecture.py (T5-T7; results/dwell_architecture.json T5b: KS D 0.0197 p 0.0739)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless: sorted(lines_dict.items()) (line 532) text-sorts line ids, but runs and transitions are within-line and the simulation matches line lengths only; order is unused",
+   "S3 (decisive, post-hoc reading): 'null reproduces' is decided by KS p > 0.05 (line 866), a non-rejection on discrete, heavily tied run lengths (conservative p). The same output shows the null failing: empirical mean AXM run 2.536 lies outside the simulated 95% interval 2.415-2.511, and 4/10 hazard points lie outside the simulated 95% band",
+   "S1: simulated lines start from the stationary distribution (line 772), not the empirical line-initial state distribution, although line-initial composition differs (C1156)",
+   "S4: unclassified tokens dropped before forming runs (lines 94-113), so runs merge across dropped tokens; (folio, line) keys merge placements (line 89)"
+  ],
+  "evidence": "dwell_architecture.json T5b: empirical_mean 2.5358, simulated_mean_95ci [2.4149, 2.5108], hazard_outside_95ci '4/10', ks_p 0.0739.",
+  "effect": "No ordering effect. The registered 'topology artifact' conclusion rests on a marginal KS non-rejection that the run's own mean and hazard-band checks contradict.",
+  "registered_value_at_risk": "'First-order Markov null reproduces AXM dwell (KS p=0.074)'; 'no temporal memory beyond first-order'",
+  "confidence": "high"
+ },
+ {
+  "row": "C2080",
+  "source_scripts": ["phases/PHASE_757_NAIBBE_RIVAL_PANEL/scripts/naibbe_harness.py (load_skeleton, noise_model) + panel_run.py + panel_stats.py"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1 flag harmless: line 395 sorts the glyph alphabet",
+   "Line order correct: skeleton keys in file (insertion) order (naibbe_harness.py:141-153); H track via Transcript().currier_b",
+   "S4 (minor): (folio, line) keys over P* placements merge the P1-P4 blocks of f75v and f86v3 (11 keys, 246 tokens of 2,299 lines). Applied to B and to the poured Naibbe ciphertext alike"
+  ],
+  "evidence": "naibbe_harness.py:148 key = (t.folio, t.line) with placement.startswith('P'); helper s3b1_merge_effect.py counts the merged P keys.",
+  "effect": "Negligible against margins of 64/64 variants (D2 0.228 vs <= 0.009).",
+  "registered_value_at_risk": "none material",
+  "confidence": "high"
+ },
+ {
+  "row": "C2097",
+  "source_scripts": ["phases/PHASE_779_MINIMAL_DEVICE/scripts/run779.py + mind779.py, skeleton from phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/grille778.py:55-75"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F3 flag false: run779.py:52 lists interlinear_full_words.txt only in INPUTS for checksums. Data come through Transcript().currier_b (H track) in grille778.skeleton",
+   "Line order correct (file-order keys); paragraph-first taken from Token.par_initial (== '1') of each line's first token",
+   "S4 (minor): the same P1-P4 merges in f75v/f86v3 (11 keys, 246 tokens) affect the page x line-type stock and the P2 paragraph palette on two folios"
+  ],
+  "evidence": "grille778.py:61-75; mind779.py:56 G8.skeleton().",
+  "effect": "Negligible.",
+  "registered_value_at_risk": "none material",
+  "confidence": "high"
+ },
+ {
+  "row": "C2105",
+  "source_scripts": ["phases/PHASE_789_LINE_ABOVE_INTERIOR/scripts/run789.py + ls789.py (ZL loader) + phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py load_h (H track)"],
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F3 flag false: run789.py:31 INPUTS checksum list. ls786.load_h filters transcriber == 'H' and P placements (ls786.py:77)",
+   "Line adjacency correct on both tracks: H keyed (folio, placement, line_number) in file order with no sort (ls786.py:73-97); ZL read in file order (ls789.py:54-80). No ZL P lines carry &/~ locus marks or non-numeric loci, so the regex drops none"
+  ],
+  "evidence": "ls786.py:79 key = (folio, placement, line_number), order list; paragraph start on par_initial == '1' / par_final == '1' (first/last token of the paragraph in the raw columns).",
+  "effect": "None found.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ }
+]

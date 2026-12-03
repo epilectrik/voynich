@@ -1,0 +1,182 @@
+[
+  {
+    "row": "C1362",
+    "source_scripts": ["phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py (T5; results/line_micro_grammar.json matches the row exactly)"],
+    "verdict": "AFFECTED",
+    "faults": ["S2", "S3", "S4"],
+    "evidence": "F1 flag (line_micro_grammar.py:145-146 sorted line keys) is harmless: all_lines is only used line by line (no cross-line adjacency, positions are within-line). Semantic: T5 (:683-702) fits M2 and the quintile-conditioned M2p on the same 1,890 lines whose per-quintile class and transition statistics are then the evaluation targets (:775-893); no hold-out, one synthetic draw of 1,000 lines per model (:749-755), no replicate variance. Transitions are between consecutive CLASSIFIED tokens (:684, :699-701), so 19.3% of 'transitions' (2,417 of 12,547) skip one or more unclassified tokens. Re-run of T5 logic (helper s3b6_lmg2.py, reproduces the registered numbers exactly at seed 42): fitting on half the folios and scoring on the other half, M2p wins 4/5 in all four runs (two splits x two seeds) and LOSES metric b, per-quintile transition JSD (M2p 0.289-0.298 vs M2 0.273-0.281). In-sample with seed 43 the class-KL ratio is 0.086/0.082 = 1.05x instead of the registered 2.4x, AXM-self error 4.7x instead of 1.8x.",
+    "effect": "The 5/5 win is in-sample: the model with five times the transition parameters is scored on the data it was fitted to, on the variable it conditions on. Out of sample the transition-JSD win reverses (overfitting), and the improvement factors are single-draw values that move by a factor of two or more between seeds. Position conditioning still helps the per-quintile class distribution and positional-entropy metrics out of sample.",
+    "registered_value_at_risk": "'M2p wins 5/5 metrics'; 'class KL 2.4x better, transition JSD 1.7x, positional entropy 1.6x, AXM self 1.8x, specialist accuracy 2.5x'; 'position is M2's primary blind spot'",
+    "confidence": "high"
+  },
+  {
+    "row": "C1358",
+    "source_scripts": ["phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py (T1)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "F1 flag (:145-146) harmless: quintile = within-line token index over within-line length (:104-106, :171-183); line order never used. Token-level chi-square with analytic p (:195-213) was checked against a within-line shuffle of the classified tokens over their own positions (helper s3b6_lmg2.py, 400 permutations): under that null on average 0.085 classes reach analytic p<0.001 (max 2); all 24 registered specialists were never matched or exceeded (perm p < 0.0025). Minor: 'max entropy 2.322' is not the null expectation (quintile totals are unequal), and 'specialist' is a significance count that grows with class frequency, not an effect-size class.",
+    "effect": "None on the registered count; 24/48 specialists survive the within-line null.",
+    "registered_value_at_risk": "none (24/48 specialists; class 40 entropy 1.377)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1360",
+    "source_scripts": ["phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py (T3)"],
+    "verdict": "AFFECTED",
+    "faults": ["S4", "S2", "S3"],
+    "evidence": "F1 flag harmless (T3 uses adjacent tokens within a line, :470-484). Semantic: FORBIDDEN_MIDDLE_PAIRS (:63-70) are the 17 C109 / phase18a TOKEN pairs (phases/15-20_kernel_grammar/phase18a_forbidden_inventory.json: source 'shey', target 'aiin', ...), but :475-481 compares them with Morphology MIDDLEs. Five of the 18 element strings never occur as a MIDDLE (chedy, chey, chol, shedy, shey parse as ch/sh + e/ol + suffix: MIDDLE counts 0 vs word counts 491/250/99/416/204), so 11 of the 17 pairs cannot be matched at all; only 6 pairs are matchable. At the word level (the C109 definition) the 17 pairs occur 0 times adjacently in the same 20,676 transitions. The 11 registered 'violations' (today 12: dy->aiin 10, ar->dal 1, he->or 1, parser drift) are MIDDLE-string coincidences, e.g. MIDDLE 'dy' followed by MIDDLE 'aiin', not the token pair dy->aiin. Rate has no expected count (naive independence expectation for the 6 matchable MIDDLE pairs is 23.2 hits). KS is against U[0,1] (:500-512) although the reference positions are not uniform (all transitions by quintile 5,022/4,186/4,135/4,186/3,147), and with n=11 it has essentially no power. Helper s3b6_lmg.py.",
+    "effect": "'Nearly absolutely obeyed at the MIDDLE level' and '0.053% vs ~35%' are built in for 11/17 pairs by the unit mismatch; the 11 events are not violations of the registered token pairs (those occur 0 times); 'dispersed / uniform across line positions' is a non-detection on 11 points against the wrong reference.",
+    "registered_value_at_risk": "'11 violations in 20,676 transitions 0.053%'; '10/11 are dy->aiin'; 'forbidden pairs nearly absolute at MIDDLE level'; 'KS=0.232 p>=0.05, hazard avoidance uniform across line positions'",
+    "confidence": "high"
+  },
+  {
+    "row": "C1359",
+    "source_scripts": ["phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py (T2)"],
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3 (noted, does not change the reading)", "S4 (noted, measured: no material change)"],
+    "evidence": "F1 flag harmless (per-line transitions). S3: pairwise JSDs of flattened joint (src, tgt) distributions (:341-366) are compared across quintiles with very different counts (Q4 617 transitions vs 2,731-3,233); under the script's own count-preserving label shuffle the expected JSD is 0.249 for Q0-Q4 and 0.129 for Q0-Q1 (natural-log units), i.e. about 70% and 88% of the registered 0.355 and 0.147 are finite-sample floor. In excess over that floor the ordering is intact (Q0-Q4 +0.106, Q1-Q4 +0.098, Q2-Q4 +0.077, Q3-Q4 +0.047, others +0.004 to +0.034) and the distance-JSD rank correlation gives an exact label-permutation (Mantel) p of 4/120 = 0.033 on both raw and excess JSD, close to the registered analytic 0.045. The mean-JSD perm test (:399-417) keeps quintile counts, so it is valid. S4: 19.3% of class 'transitions' skip unclassified tokens (:309, :314-316); restricted to truly adjacent pairs the pattern is unchanged (AXM self 0.745 -> 0.550; Q4-pair excess largest). Helpers s3b6_lmg.py, s3b6_misc.py.",
+    "effect": "None on the direction: the line-end restructuring survives the count-matched floor and the adjacency restriction. Raw JSD magnitudes (and ratios such as '2.2x') are mostly the sample-size floor and should not be read as effect sizes.",
+    "registered_value_at_risk": "magnitudes only: 'Q0-Q4 JSD=0.355 vs Q0-Q1=0.147'",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1361",
+    "source_scripts": ["phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py (T4)"],
+    "verdict": "AFFECTED",
+    "faults": ["S3", "S4"],
+    "evidence": "F1 flag harmless. S3: the threshold is 0.001 / n_bigram_types (:587) where n_bigram_types = 1,556 counts every observed type, but only the 329 types with n>=10 are tested (:591); alpha 0.001 instead of 0.05. Same data, same chi-square (helper s3b6_lmg2.py): significant at 0.05/329 = 11 bigrams (registered rule: 1); BH-FDR 0.05: 18; with the expected profile taken from the SOURCE class's own position profile (controls the class-marginal effect the claim invokes) still 5 at 0.05/329 (BH 6), and 38 bigrams at nominal p<0.05 vs 16.4 expected. Chi-square with expected counts below 1 in Q4 for n<20 makes individual p values unreliable in both directions (the one registered motif, 9->23, has n=17). S4: 19.3% of bigrams are not adjacent (classified tokens only); adjacent-only gives 1 at the registered rule, 8 at 0.05/260.",
+    "effect": "'1/1556' is a product of an ultra-conservative rule whose denominator includes 1,227 untested types; at standard Bonferroni over the tested types there are 11 position-locked bigrams, 5 of them beyond the source class's own position profile. 'No positional motifs / grammar same everywhere / gradient arises only from class frequencies' is not established (the last clause was never tested).",
+    "registered_value_at_risk": "'1/1556 class bigrams significant after Bonferroni'; 'class-class transitions not locked to positions; grammar same everywhere; positional gradient arises from shifting class FREQUENCIES not position-specific rules'",
+    "confidence": "medium"
+  },
+  {
+    "row": "C704",
+    "source_scripts": ["phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py (T3.1; results/folio_level_filtering.json: mean 35.27, 20-88, record mean 5.02)"],
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3 (noted)"],
+    "evidence": "F1 flag (:171) is a false positive: it sorts B folio NAMES by their number of lines to pick the largest folio; no line ids are ordered. The pools (:114-129) are sets, order-free. RecordAnalyzer.analyze_folio sorts (folio, line) as text, but only set unions and per-record counts are taken. Semantic: the '7.0x record-level' ratio compares the union over a folio's ~13 records with a single record (:207-222), which is larger by construction; no size-matched or saturation test supports 'folio = complete PP specification'.",
+    "effect": "None on the measured pool sizes; the 7.0x ratio and the 'complete specification' reading are mechanical / untested.",
+    "registered_value_at_risk": "interpretation only ('7.0x record-level'; 'folio = complete PP specification')",
+    "confidence": "high"
+  },
+  {
+    "row": "C709",
+    "source_scripts": ["phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py (T3.6)"],
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3 (noted)"],
+    "evidence": "F1 flag (:171) false positive (folio names sorted by size). Semantic: 'viable' = usability > 0.01 (:574), a hand-set threshold below the lowest nonzero usability of any folio (0.024, T3.4), so '100% viable, no dead zones' only restates that no folio has zero usability; section T has 3 folios.",
+    "effect": "None on the reported means (H 0.085, P 0.182, T 0.293); 'all sections 100% viable' is guaranteed by the threshold.",
+    "registered_value_at_risk": "interpretation only ('all sections 100% viable; no dead zones')",
+    "confidence": "high"
+  },
+  {
+    "row": "C706",
+    "source_scripts": ["phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py (T3.3)"],
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3 (noted)", "S4 (noted)"],
+    "evidence": "F1 flag (:171) false positive. b_folio_lines keyed by token.line (:166-168), used only as per-line sets (:325-327). Semantic notes: the 13.7% is the mean over 114 A folios x 5 'representative' B folios (largest + first folio of each REGIME list, :171-183: f26v, f26r, f103r, f31r, f39r), not over B; the comparison '78% record-level' is C693's share of pairings with >50% empty lines (8 records x 4 B folios), a different statistic and sample; no pool-size-matched null.",
+    "effect": "None on the value as computed; the record-vs-folio contrast mixes two statistics and is expected from pool size alone.",
+    "registered_value_at_risk": "interpretation only ('13.7% empty lines vs 78% record-level')",
+    "confidence": "medium"
+  },
+  {
+    "row": "C707",
+    "source_scripts": ["phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py (T3.4)"],
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3 (noted)"],
+    "evidence": "F1 flag (:171) false positive. Usability (:387-421) = legality x role coverage x (1 - empty rate) is a hand-built composite; the best value 0.343 is legality alone (role coverage 1, empty 0), i.e. the share of B token types legal under the pool, which grows with pool size; pass rule 'range < 50x and best > 0.3' (:455) is invented.",
+    "effect": "None on the computed values; the record-level contrast (266x vs 14.3x) is largely a pool-size effect.",
+    "registered_value_at_risk": "interpretation only",
+    "confidence": "high"
+  },
+  {
+    "row": "C1295",
+    "source_scripts": ["phases/PARAGRAPH_TERMINATION_TRIGGER/scripts/paragraph_termination_trigger.py (T1-T7; results/paragraph_termination_trigger.json: 537 paragraphs, 257 with 3+ body lines)"],
+    "verdict": "AFFECTED",
+    "faults": ["F1"],
+    "evidence": "paragraph_termination_trigger.py:317 line_nums = sorted(lines_dict.keys()) (line ids as text), :320-328 paragraphs split at par_initial over that order; every test reads 'last body line', 'last 2 lines', consecutive deltas or body length from these units. Rebuilt with the script's own functions (helper s3b6_ptt.py, today's parser): text order reproduces 537 / 257; only 80 of the 257 analysed paragraphs are a real paragraph in real order, and 51 of their 257 'last body lines' are not paragraph-final. In file order: 273 paragraphs with 3+ body lines. Same parser, text -> file order: T1 Fisher p 0.609 -> 0.167; T2 0.195 -> 0.505; T3 perm p 0.184 -> 0.047; T4 within-folio rho +0.010 -> -0.124 (p 0.89 -> 0.085); T5 chi2 0.21 (p 0.64) -> 6.51 (p 0.011; Mode A share 0.707 in the last two lines vs 0.776 earlier); T6 perm p 0.54 -> 0.15; T7 0.65 -> 0.77. The T1 ke_ratio test (not length-controlled, not counted) is p 0.0057 registered, 0.0007 in file order. Note: today's parser does not reproduce the registered text-order values (e.g. T1 0.236 registered vs 0.609 now; T5 Mode A share 0.376 vs 0.74), so the comparison isolates order under one parser.",
+    "effect": "The registered p values were computed on glued paragraphs. In file order nothing passes the 0.00625 Bonferroni rule, so the headline count survives, but T5 (Mode A share falls into the paragraph end, p 0.011, the direction C2111 reports) and T3 (p 0.047) move to nominal significance and T4 to rho -0.12; 'memoryless / no line-level feature predicts termination' is weaker than registered.",
+    "registered_value_at_risk": "'7/7 FAIL': thermal level Fisher p=0.236, B-track p=0.178, thermal step perm p=0.822, budget rho=-0.007 p=0.930, mode gate chi2=1.19 p=0.276, category shift perm p=0.400, F-test p=0.365; 'N=257 paragraphs 3+ body lines'",
+    "confidence": "high"
+  },
+  {
+    "row": "C1296",
+    "source_scripts": ["phases/PARAGRAPH_TERMINATION_TRIGGER/scripts/paragraph_termination_trigger.py (T8)"],
+    "verdict": "AFFECTED",
+    "faults": ["S2", "F1 (data affected, verdict not changed)"],
+    "evidence": "F1 as in C1295 (:317): the 'tail' (:1011, last two body lines) is taken from glued paragraphs. In file order (helper s3b6_ptt.py) T8 still gives chi2 108.3, perm p 0.001 (text order today 125.7; registered 139.1 under the older parser). S2: the clusters are built from the tail tokens' PREFIX-domain and MIDDLE-family fractions (k-family, e-family, :1021-1030) and the 8 categories are glosses of the same tail tokens' MIDDLEs (k = heat and e = cool both map to THERMAL, :94-101, :144-160), so cluster x category association is partly built in; the label permutation (:1074-1094) does not remove that. Clustering on the tail and then reading the category profile of the NON-tail body lines of the same paragraphs (5+ body lines) gives chi2 131.5, perm p 0.002 in file order (178.0 in text order), as strong as the tail's own 121.9. The 3 'types' themselves (C1232 K-means k=3, silhouette 0.236) have no shuffle null.",
+    "effect": "The divergence is not a property of the tail: it is paragraph-wide composition (and part-whole on the tail). 'Different operational themes produce different shutdown signatures' and 'tail FORM covaries with category' are not supported as tail-specific findings.",
+    "registered_value_at_risk": "'3 tail product types have distinct 8-category profiles chi2=139.1 p<1e-22 perm p=0.001'; 'tail FORM covaries with category but tail TIMING does not'",
+    "confidence": "high"
+  },
+  {
+    "row": "C898",
+    "source_scripts": ["phases/A_PP_INTERNAL_STRUCTURE/scripts/01_pp_positional_preferences.py (pp_positional_preferences.json)", "phases/A_PP_INTERNAL_STRUCTURE/scripts/02_pp_network_topology.py (pp_network_topology.json)", "phases/A_PP_INTERNAL_STRUCTURE/scripts/06_pp_gradient_analysis.py (PCA note)"],
+    "verdict": "AFFECTED",
+    "faults": ["S1", "S3", "S4"],
+    "evidence": "The flagged scripts 11-14 are not sources of this row; 01 and 02 have no F1/F2/F3/F5 (lines keyed (folio, line), positions within line, file order). S4: 'PP' is tokens whose prefix is not in {po,do,so,to,ko,qo,ch,sh} (01:28, :60; 02:26, :52): 54.5% of A tokens, overlapping only 5,494 of the 10,172 tokens whose MIDDLE is in the library PP set. S1: 01:212 KS of normalized positions i/(n-1) against U[0,1]; positions sit on a lattice with both line ends always occupied, so ALL A tokens give the same shape (deciles 14.4/8.1/10.5/7.2/6.3/13.2/7.6/7.7/10.0/14.9, KS p 7e-181); the 'INITIAL 13.9% / MIDDLE valley / FINAL 18.9%, bimodal' profile is that lattice. Against the right reference (two-sample KS, 'PP' vs all tokens) the subset still differs (D 0.059, p 1.8e-12): a late shift (mean 0.538 vs 0.500). Per-MIDDLE t-tests use 0.5 as reference (01:102) although the subset mean is 0.538. S3: 02:210-218 'CV > 1.5 = scale-free hub-dominated' with no null; recomputed CV 1.78, and reshuffling the same MIDDLE tokens across lines (frequencies and line sizes kept) gives CV 1.85 (range 1.78-1.90, 20 reps). Helper s3b6_app.py.",
+    "effect": "'Bimodal with EARLY and LATE peaks' and 'refines C234 aggregate position-freedom' rest on the wrong null (the aggregate shows the same shape); a positional difference of the subset survives against all tokens (p 1.8e-12), mostly a late shift carried by m, am, d, dy. The hub / scale-free reading (CV 1.69) is entirely MIDDLE frequency: the observed CV is at or below the frequency-preserving null. The population is not PP.",
+    "registered_value_at_risk": "'hub network CV=1.69' (hub-dominated, scale-free); 'bimodal position distribution with EARLY and LATE peaks'; 'refines C234'; 'PP' label",
+    "confidence": "high"
+  },
+  {
+    "row": "C899",
+    "source_scripts": ["phases/A_PP_INTERNAL_STRUCTURE/scripts/08_a_b_positional_mapping.py (a_b_positional_mapping.json: r 0.654, 40 MIDDLEs, 92.5%)", "phases/A_PP_INTERNAL_STRUCTURE/scripts/09_positional_correspondence_level.py (positional_correspondence_level.json: folio r 0.149, 7.3%)"],
+    "verdict": "AFFECTED",
+    "faults": ["S3", "S4"],
+    "evidence": "Flagged scripts 11-14 are not sources; 08 and 09 have no F1/F2/F3/F5 (lines keyed (folio, line), tokens in file order, positions within line). S3 (a): 08:212-222 'zone preservation 92.5% vs 33% by chance' with binomtest(p=1/3); the MIDDLE means cluster in the middle zone in both systems (today A 30 M / 5 L, B 31 M / 4 L of 35), so chance agreement from the marginals is 77.6% and a pairing permutation gives a null mean of 77.5% (observed 91.4%, p 0.007). S3 (b): 09:145-162 compares the corpus r (MIDDLE means over hundreds of tokens) with per-folio r on MIDDLE means from as few as 3 tokens; resampling each folio's tokens from the corpus A positions (so every folio follows the corpus profile exactly) gives an expected mean folio r of 0.154 (95% 0.06-0.25) against the observed 0.149-0.166. S4: A side restricted to the prefix-filter 'PP' (08:30, :70), not PP MIDDLEs. Helper s3b6_app.py (35 shared MIDDLEs today vs 40 registered: parser drift; r 0.674).",
+    "effect": "The corpus correlation (r 0.65) stands. The 33% baseline overstates zone preservation (true excess 91% vs 78%, still significant). The aggregation-level claim fails: a low folio-level r is exactly what sampling noise produces if every folio followed the corpus pattern, so 'corpus-level grammar property, not folio-level mapping' and 'only 7.3% of folios significant' carry no evidence either way.",
+    "registered_value_at_risk": "'zone preservation 92.5% vs 33% by chance'; 'corpus-level grammar property, not folio-level mapping' (folio mean r 0.149, 7.3% significant)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1169",
+    "source_scripts": ["phases/RESIDUAL_FREEDOM_CHARACTERIZATION/scripts/residual_freedom_characterization.py (named; results/residual_freedom_characterization.json)"],
+    "verdict": "AFFECTED",
+    "faults": ["computational (broken Spearman p)", "S2", "S4"],
+    "evidence": "F1 flag (:343-347 sorted line keys) harmless: folio_line_lists are used per line (zone transitions :405-416, opener/closer :445-456, kernel fractions :373-382). Confirmed bug: spearman_r's p (:118-121) uses _betainc (:125-153), a continued fraction without the x > (a+1)/(a+b+2) symmetry switch, so p is wrong for all but large |rho| (n=65: rho 0.01 -> p 0.016; rho 0.10 -> 0.101; true 0.94 and 0.43). JSON values reproduce the bug exactly: gatekeeper_exit_frac rho 0.133 p 0.097 (true 0.29); k_frac rho -0.031 p 0.047 (true 0.81); e_frac rho -0.239 p 0.035 (true 0.056). The registered 'uncorrected significant 10/23' is 0/23 with correct p; Holm 0/23 unchanged. JSON reports any_clamped_significant = true (bug) while the claim file says 'C458 clamped dims significant: No'. S2: the model's X_base contains REGIME (and section) dummies (:515-528), so OLS residuals have zero mean within every regime by construction; 'Kruskal-Wallis regime p=0.998' (:916-925) is built in. S4 (inherited model features): unclassified tokens are dropped before lines are built (:290-292), so 'opener', 'closer' and zone transitions are first/last/adjacent CLASSIFIED tokens. T3 order: folio_sort_key (:616-621) parses 'f85r1' as 851 and 'f86v3' as 863, placing up to 9 multi-part folios (f85r1, f85r2, f86v3-6, f95r1, f95r2, f95v1 in folio_data) after f116. Helper s3b6_c1169.py. The same _betainc / p line is in 7 other phase scripts (SISTER_ENTRY_DIVERGENCE_EXTENSION, LINK_FUNCTIONAL_ARCHITECTURE, EXIT_DIVERGENCE_SYMMETRY, ENTRY_RESET_MECHANISM, BOUNDARY_DIVERGENCE_DECOMPOSITION, LINE_TRANSITION_DYNAMICS, PARAGRAPH_KERNEL_DYNAMICS).",
+    "effect": "The closure verdict does not depend on the bug (correct p values are larger; still 0 Holm-significant, RF null unchanged), but the claim file's T1 numbers (10 uncorrected, e_frac p 0.035, mean_word_length p 0.036) are wrong, the KW 'no regime structure' is guaranteed by the model, and the lag-1 order is wrong for the multi-part folios. '~27% genuine design freedom' remains an absence-of-evidence reading at n=65.",
+    "registered_value_at_risk": "'KW regime p=0.998'; claim-file 'Uncorrected significant (p<0.05) 10', 'e_frac rho=-0.239 p=0.035'; 'C458 symmetric' (JSON flags clamped significant via the bug); lag-1 AC=0.102 p=0.378 (order of multi-part folios)",
+    "confidence": "high"
+  },
+  {
+    "row": "C2111",
+    "source_scripts": ["phases/PHASE_796_GRADIENT_ORDER_RETEST/scripts/order796.py", "phases/PHASE_796_GRADIENT_ORDER_RETEST/scripts/run796.py"],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "Both flagged lines (order796.py:120 and :125) sort with key = line_key(order) (:90-95), which is the numeric key m795._line_key ((int, suffix)) for the deciding arms ('registered' and 'current', ARMS :72-76); the text key is used only in the 'registered_text' arm that replicates the original evidence. Numeric order equals file order in 81 of 82 B folios (helper s3b6_misc.py). Exception, minor: f66r reuses line ids across placement blocks M (1-34), R (1-32) and W (1), so any (folio, line) grouping, including this one, merges an M line with the R line of the same number on that folio.",
+    "effect": "None from F1. The f66r merge affects one folio of 82 and applies equally to the other (folio, line)-keyed scripts in this batch.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C420",
+    "source_scripts": ["phases/exploration/first_token_analysis.py (first_token_data.json)", "phases/exploration/first_token_morphology.py (first_token_morphology_results.json)", "phases/exploration/first_token_position.py (first_token_position_results.json)"],
+    "verdict": "AFFECTED",
+    "faults": ["S1", "S4"],
+    "evidence": "F3: first_token_analysis.py and first_token_position.py read via the Script Explorer TranscriptionLoader (path C:/git/voynich, another checkout); the run predates the 2026-01-16 transcriber fix, but all 48 registered first tokens equal the H-track first token of the first line (48/48, helper s3b6_c420.py), so F3 did not change the data. The other F3/F1/F5-flagged exploration scripts (check_*, grammar_ht_*, ht_*, HT_A_*, minimal_*, prefix_family_tests, cluster_line_position, azc_*) are not sources of this row. Semantic: the only comparison is the 2nd (and 3rd) token of line 1 on the same 48 folios (first_token_position.py:87-115, :246-256), and 'C+vowel' is the first two letters (po/ko/to/fo/...), i.e. gallows + o. Across all Currier A (114 folios, H track): C+vowel at the folio-first token 47/114 = 41.2%; at the first token of other paragraphs 33/171 = 19.3%; first token of other lines 4.2%; second token of line 1 1.8%; all other positions 2.1%; 285 C+vowel tokens occur outside the folio-first position. Folio-first vs other paragraph-first: Fisher OR 2.9, p 8e-5.",
+    "effect": "'Otherwise illegal ... do not occur elsewhere in the registry' is false: these forms occur 285 times elsewhere, concentrated at paragraph starts (the paragraph-initial gallows effect). The folio-first enrichment survives against the correct reference (other paragraph-first tokens, 41% vs 19%), but most of the contrast the row reports (47.9% vs 0.0% at position 2) is a paragraph-start effect, not a folio-boundary exception.",
+    "registered_value_at_risk": "'permits otherwise illegal C+vowel variants'; claim file 'which do not occur elsewhere in the registry', 'C+vowel in position 2/3: 0.0%'",
+    "confidence": "high"
+  },
+  {
+    "row": "C2087",
+    "source_scripts": ["phases/PHASE_770_E_DIAL_PROCESS/scripts/cal770.py", "phases/PHASE_770_E_DIAL_PROCESS/scripts/ed770.py", "phases/PHASE_770_E_DIAL_PROCESS/scripts/run_b770.py (and the PHASE_770 calibration family)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "cal770.py:109 sorts by (page index, S[k]['line']) where S = ed770.page_structure (ed770.py:166-180) and S[k]['line'] is an integer index of the line's first appearance in recs; recs come from ed769._assemble in manuscript (file) order (ed769.py:63-86). cal770.py:358 sorts pages by the integer L_seq. ed770.py:271 sorted(lst) sorts (int index, key) tuples. No text-ordered line ids anywhere in the flagged paths.",
+    "effect": "None.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C2102",
+    "source_scripts": ["phases/PHASE_787_LINE_START_MECHANISM/scripts/run787.py", "phases/PHASE_787_LINE_START_MECHANISM/scripts/ls787.py", "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py (loaders)"],
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "The F3 flag matches run787.py:30, where data/transcriptions/interlinear_full_words.txt is only a path in the LOCKED list passed to git diff for the lock check. The H loader (ls786.py:70-97, via L6.load_h) reads the raw file with csv.DictReader (quoted headers handled) and keeps only transcriber == 'H' and P placements (:77); lines are kept in first-appearance (file) order (:79-84). ZL (confirmatory) is read from ZL_official.txt (:42-67).",
+    "effect": "None.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  }
+]

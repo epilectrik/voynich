@@ -1,0 +1,760 @@
+[
+ {
+  "row": "C1381",
+  "tier": 2,
+  "citations": 24,
+  "title": "**o-Initial MIDDLE Enrichment in AZC** (AZC 22.4% vs B 11.8%, ratio=1.9x, chi2=281.3 p<0.0001; B-shared 13.5% vs B-exclusive 9.8%; Section C",
+  "claim_file": "context/CLAIMS/C1381_o_initial_middle_azc_enrichment.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 78,
+       "call": "sorted",
+       "code": "lines_sorted = sorted(set(lines))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/translate_f103r.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_num in sorted(lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1382",
+  "tier": 2,
+  "citations": 22,
+  "title": "**k/a Atom-Initial Suffix Mode Polarization** (k-initial 0.583x depleted in Mode B vs Mode A, chi2=245 p<0.0001, all 5 sections consistent; ",
+  "claim_file": "context/CLAIMS/C1382_k_a_atom_suffix_mode_polarization.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 78,
+       "call": "sorted",
+       "code": "lines_sorted = sorted(set(lines))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/translate_f103r.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_num in sorted(lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1384",
+  "tier": 2,
+  "citations": 22,
+  "title": "**k-Initial MIDDLE Fraction Predicts AXM Self-Transition** (rho=+0.620 p<0.0001 72 folios; k is ONLY positive atom-initial; a=-0.503 o=-0.42",
+  "claim_file": "context/CLAIMS/C1384_k_initial_axm_dwell_correlation.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 78,
+       "call": "sorted",
+       "code": "lines_sorted = sorted(set(lines))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/translate_f103r.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_num in sorted(lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1383",
+  "tier": 2,
+  "citations": 14,
+  "title": "**n-Terminal MIDDLE Boundary Avoidance** (depleted at mode transitions 0.81x p<0.0001; depleted at line-final 0.694x p=0.000005; 4/5 section",
+  "claim_file": "context/CLAIMS/C1383_n_terminal_boundary_avoidance.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 78,
+       "call": "sorted",
+       "code": "lines_sorted = sorted(set(lines))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/translate_f103r.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 262,
+       "call": "sorted",
+       "code": "for line_num in sorted(lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1163",
+  "tier": 2,
+  "citations": 21,
+  "title": "**AXM Return Rate Dominates Entry Mechanism** (rho=0.841 with AXM self; rho=-0.510 with entry div; R\u00b2=0.318 on entry div; routing not identi",
+  "claim_file": "context/CLAIMS/C1163_axm_return_rate_dominates_entry_mechanism.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1165",
+  "tier": 2,
+  "citations": 19,
+  "title": "**AXM Return Rate Extends Residual Beyond Entry Divergence** (dR\u00b2=0.111, F=30.95, p<0.000001, LOO 0.543\u21920.696; total bundle dR\u00b2=0.180 vs C10",
+  "claim_file": "context/CLAIMS/C1165_axm_return_rate_extends_residual.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1162",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Opener Role Does Not Predict Entry Divergence** (R\u00b2=0.128; no role |rho|\u22650.30; role entropy uncorrelated; entry mechanism operates below r",
+  "claim_file": "context/CLAIMS/C1162_opener_role_does_not_predict_entry_divergence.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1164",
+  "tier": 2,
+  "citations": 5,
+  "title": "**Opener Routing Partially Mediates Entry Divergence** (shrinkage=0.406; entry div retains signal partial rho=-0.293 p=0.013; opener feature",
+  "claim_file": "context/CLAIMS/C1164_opener_routing_partially_mediates_entry_divergence.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ENTRY_RESET_MECHANISM/scripts/entry_reset_mechanism.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C913",
+  "tier": 2,
+  "citations": 30,
+  "title": "**RI Derivational Morphology** (90.9% of RI MIDDLEs contain PP as substring; extensions 71.6% single-char; 53% suffix, 47% prefix; position ",
+  "claim_file": "context/CLAIMS/C913_ri_derivational_morphology.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/RI_EXTENSION_MAPPING/scripts/03_firstline_ri_structure.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 52,
+       "call": "min",
+       "code": "first_line_num = min(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C915",
+  "tier": 2,
+  "citations": 10,
+  "title": "**Section P Pure-RI Entries** (83% of pure-RI first-line paragraphs in Section P; 23/24 single-line; mean para 7.7; da/ot/sa prefixes NOT ct",
+  "claim_file": "context/CLAIMS/C915_section_p_pure_ri_entries.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/RI_EXTENSION_MAPPING/scripts/03_firstline_ri_structure.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 52,
+       "call": "min",
+       "code": "first_line_num = min(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C916",
+  "tier": 2,
+  "citations": 10,
+  "title": "**RI Instance Identification System** (RI functions as instance identification via PP+extension derivation; PP=category, RI=specific instanc",
+  "claim_file": "context/CLAIMS/C916_ri_instance_identification_system.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/RI_EXTENSION_MAPPING/scripts/03_firstline_ri_structure.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 52,
+       "call": "min",
+       "code": "first_line_num = min(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1189",
+  "tier": 2,
+  "citations": 10,
+  "title": "**Sister Is Proxy Not Lever** (C1186 correlation mediated by C1163-C1165 opener-routing features; boundary architecture structurally complet",
+  "claim_file": "context/CLAIMS/C1189_sister_proxy_not_lever.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SISTER_ENTRY_DIVERGENCE_EXTENSION/scripts/sister_entry_divergence_extension.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 356,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1188",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Sister Entry Divergence Absent** (\u0394LOO-R\u00b2=-0.020; dR\u00b2=0.0006 F=0.12 p=0.73; coefficient sign wrong; all sections negative)",
+  "claim_file": "context/CLAIMS/C1188_sister_entry_divergence_absent.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SISTER_ENTRY_DIVERGENCE_EXTENSION/scripts/sister_entry_divergence_extension.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 356,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C756",
+  "tier": 3,
+  "citations": 30,
+  "title": "Originally \"Coverage Optimization Confirmed\" Tier 2. 11\u00d7 pairwise similarity (z=1144) likely has broken-baseline issue (random PP vocab does",
+  "claim_file": "context/CLAIMS/C756_coverage_optimization_confirmed.md",
+  "scripts_named_in_claim_file": [
+   "t7_coverage_optimization.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/AZC_REASSESSMENT/scripts/t7_coverage_optimization.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 1,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1388",
+  "tier": 2,
+  "citations": 61,
+  "title": "**o-Atom Arrangement Domain Marker** (o=arrange/ordnen; STAGING 2.49x OPERATION 1.78x THERMAL 0.105x depleted; #1 anti-AXM (rho=-0.614) #1 k",
+  "claim_file": "context/CLAIMS/C1388_o_atom_apparatus_management_profile.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/O_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_o04_k_o_complementarity.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 310,
+       "call": "sorted",
+       "code": "for section in sorted(section_lines.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/O_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_o07_bigram_chaining.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 72,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/O_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_o09_axm_dwell_anticorrelation.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 130,
+       "call": "sorted",
+       "code": "for line_id in sorted(lines.keys()):"
+      },
+      {
+       "line": 271,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/O_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_o10_kernel_interleaving.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "for folio in sorted(line_data.keys()):"
+      },
+      {
+       "line": 76,
+       "call": "sorted",
+       "code": "for line_id in sorted(line_data[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/O_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_o11_cycling_correlation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 117,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1389",
+  "tier": 2,
+  "citations": 14,
+  "title": "c-atom main-loop modifier profile",
+  "claim_file": "context/CLAIMS/C1389_c_atom_main_loop_modifier_profile.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/C_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_c11_forward_bigram.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 67,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/C_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_c12_alternative_discrimination.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 82,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      },
+      {
+       "line": 138,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      },
+      {
+       "line": 180,
+       "call": "sorted",
+       "code": "for line_key in sorted(line_tokens.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1155",
+  "tier": 2,
+  "citations": 8,
+  "title": "**Paragraph Kernel Dynamics Do Not Mediate the AXM Residual** (kernel heterogeneity dR\u00b2=0.0012, trajectory slope variance dR\u00b2=0.0014, type e",
+  "claim_file": "context/CLAIMS/C1155_paragraph_kernel_dynamics_do_not_mediate_residual.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PARAGRAPH_KERNEL_DYNAMICS/scripts/paragraph_kernel_dynamics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 330,
+       "call": "sorted",
+       "code": "for line_key in sorted(par['lines'].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ }
+]

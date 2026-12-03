@@ -37,6 +37,12 @@ QUOTE_STRIP = re.compile(r"""strip\(\s*['"]\\?"['"]\s*\)|replace\(\s*['"]\\?"['"
 RAW = re.compile(r"interlinear_full_words|interlinear_full|interlinear\.txt")
 HFILTER = re.compile(r"""transcriber['"]?\]?\s*[!=]=\s*['"]H['"]|==\s*['"]H['"]|['"]H['"]\s*==|\bh_only\b|\.currier_[ab]\(|Transcript\(\)|transcriber.*\bH\b""")
 F4_RE = re.compile(r"random expectation|vs\.? ?50 ?%|50% random|chance\s*=\s*0\.5|expected\s*=\s*0\.5|baseline\s*=\s*0\.5|>\s*0\.5\s*#.*(chance|random)", re.I)
+# F5 (stage 3): a column name the raw transcript does not have, read with a silent default. The raw file's columns are
+# word, complex_word, folio, section, quire, panel, language, hand, misc, d.hand, placement, line_number, transcriber,
+# line_initial, line_final, par_initial, par_final. row.get('line', '') returns '' for every token (the C1379 fault).
+RAW_COLS = {'word', 'complex_word', 'folio', 'section', 'quire', 'panel', 'language', 'hand', 'misc', 'd.hand',
+            'placement', 'line_number', 'transcriber', 'line_initial', 'line_final', 'par_initial', 'par_final'}
+F5_RE = re.compile(r"""\brow\.get\(\s*['"]([A-Za-z_.]+)['"]""")
 
 
 def call_name(node):
@@ -97,6 +103,12 @@ def scan_file(path):
     for m in F4_RE.finditer(src):
         ln = src[:m.start()].count('\n') + 1
         res['F4'].append({'line': ln, 'text': src.split('\n')[ln - 1].strip()[:160]})
+    res['F5'] = []
+    if RAW.search(src):
+        for m in F5_RE.finditer(src):
+            if m.group(1) not in RAW_COLS:
+                ln = src[:m.start()].count('\n') + 1
+                res['F5'].append({'line': ln, 'column': m.group(1), 'code': src.split('\n')[ln - 1].strip()[:160]})
     return res
 
 
@@ -181,12 +193,16 @@ def citation_counts(rows):
 
 
 def main():
+    import sys
+    sfx = '_s3' if '--stage3' in sys.argv else ''   # stage 3 adds F5; stage-1/2 outputs are kept as they were
     OUT.mkdir(parents=True, exist_ok=True)
     scan = {}
     for p in targets():
         rel = p.relative_to(ROOT).as_posix()
         r = scan_file(p)
-        if r['F1'] or r['F2'] or r['F3'] or r['F4']:
+        if not sfx:
+            r.pop('F5', None)
+        if r['F1'] or r['F2'] or r['F3'] or r['F4'] or r.get('F5'):
             scan[rel] = r
     n_files = sum(1 for _ in targets())
     rows = live_rows()
@@ -222,20 +238,23 @@ def main():
                 flags['F3'] += 1
             if r['F4']:
                 flags['F4'] += 1
+            if r.get('F5'):
+                flags['F5'] += 1
             detail.append({'script': rel, 'link': how, 'F1': f1, 'F1_file_converts': r['file_converts_line'],
-                           'F2': len(r['F2']), 'F3': r['F3'], 'F4': len(r['F4'])})
-        strong = any(d['link'] == 'named' and (d['F1'] and not d['F1_file_converts'] or d['F2'] or d['F3'])
+                           'F2': len(r['F2']), 'F3': r['F3'], 'F4': len(r['F4']), 'F5': len(r.get('F5', []))})
+        strong = any(d['link'] == 'named' and (d['F1'] and not d['F1_file_converts'] or d['F2'] or d['F3'] or d['F5'])
                      for d in detail)
         cands.append({'row': n, 'tier': rows[n]['tier'], 'title': rows[n]['title'], 'citations': cites.get(n, 0),
-                      'flags': dict(flags), 'strong': strong, 'scripts': detail})
+                      'flags': dict(flags), 'strong': strong, 'scripts': detail,
+                      'named_scripts': sorted(L['scripts'])})
     cands.sort(key=lambda c: (-int(c['strong']), -c['citations'], c['row']))
 
-    (OUT / 'static_scan.json').write_text(json.dumps({'n_files_scanned': n_files, 'flagged': scan}, indent=1),
-                                          encoding='utf-8')
-    (OUT / 'row_map.json').write_text(json.dumps({n: {'scripts': sorted(v['scripts']), 'phases': sorted(v['phases'])}
-                                                  for n, v in links.items()}, indent=1), encoding='utf-8')
-    (OUT / 'candidates.json').write_text(json.dumps(cands, indent=1), encoding='utf-8')
-    with open(OUT / 'candidates.tsv', 'w', encoding='utf-8') as f:
+    (OUT / f'static_scan{sfx}.json').write_text(json.dumps({'n_files_scanned': n_files, 'flagged': scan}, indent=1),
+                                                encoding='utf-8')
+    (OUT / f'row_map{sfx}.json').write_text(json.dumps({n: {'scripts': sorted(v['scripts']), 'phases': sorted(v['phases'])}
+                                                        for n, v in links.items()}, indent=1), encoding='utf-8')
+    (OUT / f'candidates{sfx}.json').write_text(json.dumps(cands, indent=1), encoding='utf-8')
+    with open(OUT / f'candidates{sfx}.tsv', 'w', encoding='utf-8') as f:
         f.write('row\ttier\tcitations\tstrong\tflags\tscripts\ttitle\n')
         for c in cands:
             f.write(f"C{c['row']}\t{c['tier']}\t{c['citations']}\t{int(c['strong'])}\t"
@@ -252,7 +271,9 @@ def main():
             fc['F3_files'] += 1
         if r['F4']:
             fc['F4_files'] += 1
-    live = {n for n, v in rows.items() if v['tier'] <= 2}
+        if r.get('F5'):
+            fc['F5_files'] += 1
+    live ={n for n, v in rows.items() if v['tier'] <= 2}
     linked = {n for n in links if n in live}
     print('scripts scanned', n_files, '| flagged', len(scan), dict(fc))
     print('live T0-2 rows', len(live), '| rows linked to any script/phase', len(linked))

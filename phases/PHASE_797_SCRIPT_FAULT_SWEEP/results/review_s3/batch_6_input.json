@@ -1,0 +1,1444 @@
+[
+ {
+  "row": "C1362",
+  "tier": 2,
+  "citations": 15,
+  "title": "**Position-Conditioned Generative Improvement** (M2p quintile-conditioned wins 5/5 metrics vs stationary M2; class KL 2.4x better, transitio",
+  "claim_file": "context/CLAIMS/C1362_position_conditioned_generative_improvement.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 146,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1358",
+  "tier": 2,
+  "citations": 13,
+  "title": "**Class Positional Specialization** (24/48 classes are positional specialists at quintile level p<0.001; FL_SAFE classes 38,40 peak Q4 entro",
+  "claim_file": "context/CLAIMS/C1358_class_positional_specialization.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 146,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1360",
+  "tier": 2,
+  "citations": 12,
+  "title": "**Forbidden Transition Violations Dispersed and Rare** (11 violations in 20,676 transitions 0.053% rate; KS=0.232 p>=0.05 vs uniform; 10/11 ",
+  "claim_file": "context/CLAIMS/C1360_forbidden_transition_dispersed.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 146,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1359",
+  "tier": 2,
+  "citations": 11,
+  "title": "**Transition Gradient Resolution** (49x49 matrix changes monotonically across 5 quintiles rho=0.639 p=0.045; Q0-Q4 JSD=0.355 vs Q0-Q1=0.147;",
+  "claim_file": "context/CLAIMS/C1359_transition_gradient_resolution.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 146,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1361",
+  "tier": 2,
+  "citations": 8,
+  "title": "**No Positional Motifs** (1/1556 class bigrams significant after Bonferroni; class-class transitions not locked to positions; grammar same e",
+  "claim_file": "context/CLAIMS/C1361_no_positional_motifs.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINE_MICRO_GRAMMAR/scripts/line_micro_grammar.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 146,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C704",
+  "tier": 2,
+  "citations": 3,
+  "title": "**Folio PP Pool Size** (mean 35.3 MIDDLEs per folio, 7.0x record-level; range 20-88; folio = complete PP specification)",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 171,
+       "call": "sorted",
+       "code": "b_folios_by_size = sorted(b_folio_lines.keys(), key=lambda f: len(b_folio_lines[f]), reverse=True)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C709",
+  "tier": 2,
+  "citations": 1,
+  "title": "**Section Invariance** (all sections H/P/T 100% viable; P=0.182, T=0.293 higher than H=0.085; no dead zones)",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 171,
+       "call": "sorted",
+       "code": "b_folios_by_size = sorted(b_folio_lines.keys(), key=lambda f: len(b_folio_lines[f]), reverse=True)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C706",
+  "tier": 2,
+  "citations": 0,
+  "title": "**B Line Viability Under Folio Filtering** (13.7% empty lines vs 78% record-level; 76.3% pairings have <=20% empty)",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 171,
+       "call": "sorted",
+       "code": "b_folios_by_size = sorted(b_folio_lines.keys(), key=lambda f: len(b_folio_lines[f]), reverse=True)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C707",
+  "tier": 2,
+  "citations": 0,
+  "title": "**Folio Usability Dynamic Range** (14.3x range vs 266x record-level; best=0.343 vs 0.107; worst nonzero=0.024)",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 171,
+       "call": "sorted",
+       "code": "b_folios_by_size = sorted(b_folio_lines.keys(), key=lambda f: len(b_folio_lines[f]), reverse=True)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1295",
+  "tier": 2,
+  "citations": 22,
+  "title": "**Paragraph Termination is Memoryless** (7/7 trigger hypotheses FAIL at Bonferroni p<0.00625: thermal level Fisher p=0.236, B-track Fisher p",
+  "claim_file": "context/CLAIMS/C1295_paragraph_termination_memoryless.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PARAGRAPH_TERMINATION_TRIGGER/scripts/paragraph_termination_trigger.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 317,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1296",
+  "tier": 2,
+  "citations": 12,
+  "title": "**Tail Type Category Divergence** (3 tail product types C1232 have distinct 8-category profiles chi2=139.1 p<1e-22 perm p=0.001; Cluster 0 T",
+  "claim_file": "context/CLAIMS/C1296_tail_type_category_divergence.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PARAGRAPH_TERMINATION_TRIGGER/scripts/paragraph_termination_trigger.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 317,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C898",
+  "tier": 2,
+  "citations": 17,
+  "title": "A PP Internal Structure (positional preferences p<0.0001; hub network CV=1.69; refines C234 aggregate position-freedom)",
+  "claim_file": "context/CLAIMS/C898_a_pp_internal_structure.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/11_fl_structural_progression.py",
+    "link": "phase",
+    "F1": 4,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 213,
+       "call": "sorted",
+       "code": "for ord_num in sorted(line_in_para_stages.keys()):"
+      },
+      {
+       "line": 109,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(all_lines)"
+      },
+      {
+       "line": 300,
+       "call": "max",
+       "code": "max_line = max(line_ordinals_in_para.get((folio, para, l), 0)"
+      },
+      {
+       "line": 98,
+       "call": "sorted",
+       "code": "lines = sorted(set(t['line'] for t in tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/12_convergence_level_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 181,
+       "call": "sorted",
+       "code": "for line_ord, tokens in sorted(lines.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/13_paragraph_line_role_analysis.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 129,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_roles.keys())[:10]:  # First 10 lines"
+      },
+      {
+       "line": 147,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_roles.keys())[:8]:  # Use first 8 lines"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/14_paragraph_fl_analysis.py",
+    "link": "phase",
+    "F1": 4,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 104,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_rate.keys())[:10]:"
+      },
+      {
+       "line": 114,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_rate.keys())[:8]:"
+      },
+      {
+       "line": 133,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_counts.keys())[:8]:"
+      },
+      {
+       "line": 153,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_counts.keys())[:8]:"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C899",
+  "tier": 2,
+  "citations": 8,
+  "title": "A-B Within-Line Positional Correspondence (shared MIDDLEs have consistent within-line positions across systems r=0.654 p<0.0001; corpus-leve",
+  "claim_file": "context/CLAIMS/C899_ab_positional_correspondence.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/11_fl_structural_progression.py",
+    "link": "phase",
+    "F1": 4,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 213,
+       "call": "sorted",
+       "code": "for ord_num in sorted(line_in_para_stages.keys()):"
+      },
+      {
+       "line": 109,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(all_lines)"
+      },
+      {
+       "line": 300,
+       "call": "max",
+       "code": "max_line = max(line_ordinals_in_para.get((folio, para, l), 0)"
+      },
+      {
+       "line": 98,
+       "call": "sorted",
+       "code": "lines = sorted(set(t['line'] for t in tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/12_convergence_level_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 181,
+       "call": "sorted",
+       "code": "for line_ord, tokens in sorted(lines.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/13_paragraph_line_role_analysis.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 129,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_roles.keys())[:10]:  # First 10 lines"
+      },
+      {
+       "line": 147,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_roles.keys())[:8]:  # Use first 8 lines"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/A_PP_INTERNAL_STRUCTURE/scripts/14_paragraph_fl_analysis.py",
+    "link": "phase",
+    "F1": 4,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 104,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_rate.keys())[:10]:"
+      },
+      {
+       "line": 114,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_rate.keys())[:8]:"
+      },
+      {
+       "line": 133,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_counts.keys())[:8]:"
+      },
+      {
+       "line": 153,
+       "call": "sorted",
+       "code": "for line_ord in sorted(line_fl_counts.keys())[:8]:"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1169",
+  "tier": 2,
+  "citations": 79,
+  "title": "**AXM Residual Closed \u2014 ~27% Is Genuine Design Freedom** (23 candidates: 0 Holm-sig; RF CV R\u00b2=-0.14 perm p=0.375; lag-1 AC=0.102 p=0.378; KW",
+  "claim_file": "context/CLAIMS/C1169_axm_residual_closed_genuine_design_freedom.md",
+  "scripts_named_in_claim_file": [
+   "residual_freedom_characterization.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/RESIDUAL_FREEDOM_CHARACTERIZATION/scripts/residual_freedom_characterization.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 344,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2111",
+  "tier": 2,
+  "citations": 87,
+  "title": "**With line ids in numeric order and exact permutation nulls, C1259's and C1260's verdicts are re-decided: terminal-heavy lines thin out thr",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_796_GRADIENT_ORDER_RETEST/scripts/order796.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 120,
+       "call": "sort",
+       "code": "ftoks.sort(key=lambda t: key(t['line']))           # stable: token order within a line is kept"
+      },
+      {
+       "line": 125,
+       "call": "sorted",
+       "code": "for ln in sorted(lines_dict.keys(), key=key):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C420",
+  "tier": 2,
+  "citations": 16,
+  "title": "Folio-initial position permits otherwise illegal C+vowel variants (ko-, po-, to-)",
+  "claim_file": "context/CLAIMS/C420_folio_initial_exception.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/exploration/azc_b_pattern_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 218,
+       "call": "sorted",
+       "code": "line_tokens = sorted(line_tokens, key=lambda x: x['position'])"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/azc_prefix_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 173,
+       "call": "sorted",
+       "code": "line_tokens = sorted(line_tokens, key=lambda x: x['position'])"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/check_passing_first_tokens.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/check_pchor_folios.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/check_pchor_frequency.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/check_pos23_failures.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/check_positions_123.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/cluster_line_position.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 206,
+       "call": "sorted",
+       "code": "for ln in sorted(line_dist.keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/compare_pchor_content.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/first_token_analysis.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/first_token_morphology.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/first_token_position.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 2,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/grammar_ht_state_transition.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 66,
+       "call": "sort_values",
+       "code": "df_sorted = df_b.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 85,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_sorted.groupby(['folio', 'line_number']):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/grammar_ht_trigger_analysis.py",
+    "link": "phase",
+    "F1": 12,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 144,
+       "call": "sort_values",
+       "code": "df_sorted = df.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 152,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_sorted.groupby(['folio', 'line_number']):"
+      },
+      {
+       "line": 224,
+       "call": "sort_values",
+       "code": "df_sorted = df.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 234,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_sorted.groupby(['folio', 'line_number']):"
+      },
+      {
+       "line": 320,
+       "call": "sort_values",
+       "code": "df_sorted = df.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 328,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_sorted.groupby(['folio', 'line_number']):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/grammar_ht_trigger_v2.py",
+    "link": "phase",
+    "F1": 16,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 151,
+       "call": "sort_values",
+       "code": "df_sorted = df.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 159,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_sorted.groupby(['folio', 'line_number']):"
+      },
+      {
+       "line": 228,
+       "call": "sort_values",
+       "code": "df_sorted = df.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 234,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_sorted.groupby(['folio', 'line_number']):"
+      },
+      {
+       "line": 288,
+       "call": "sort_values",
+       "code": "df_sorted = df.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 293,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_sorted.groupby(['folio', 'line_number']):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/ht_a_analysis.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 390,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_a.groupby(['folio', 'line_number']):"
+      },
+      {
+       "line": 134,
+       "call": "groupby",
+       "code": "for (folio, line), group in df.groupby(['folio', 'line_number']):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/HT_A_structure_extended.py",
+    "link": "phase",
+    "F1": 4,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 83,
+       "call": "sort_values",
+       "code": "line_data = folio_data[folio_data['line_number'] == line].sort_values('line_initial')"
+      },
+      {
+       "line": 150,
+       "call": "sort_values",
+       "code": "line_data = folio_data[folio_data['line_number'] == line].sort_values('line_initial')"
+      },
+      {
+       "line": 190,
+       "call": "sort_values",
+       "code": "line_data = folio_data[folio_data['line_number'] == line].sort_values('line_initial')"
+      },
+      {
+       "line": 299,
+       "call": "sort_values",
+       "code": "line_data = folio_data[folio_data['line_number'] == line].sort_values('line_initial')"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/HT_A_structure_final.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 114,
+       "call": "sort_values",
+       "code": "df_a = df_a.sort_values(['folio', 'line_number', 'line_initial'])"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/HT_A_structure_test.py",
+    "link": "phase",
+    "F1": 5,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 125,
+       "call": "sort_values",
+       "code": "df_a = df_a.sort_values(['folio', 'line_number', 'line_initial'])"
+      },
+      {
+       "line": 230,
+       "call": "sort_values",
+       "code": "line_data = folio_data[folio_data['line_number'] == line].sort_values('line_initial')"
+      },
+      {
+       "line": 305,
+       "call": "sort_values",
+       "code": "line_data = folio_data[folio_data['line_number'] == line].sort_values('line_initial')"
+      },
+      {
+       "line": 447,
+       "call": "sort_values",
+       "code": "line_data = folio_data[folio_data['line_number'] == line].sort_values('line_initial')"
+      },
+      {
+       "line": 215,
+       "call": "groupby",
+       "code": "line_stats = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/ht_d_deep_dive.py",
+    "link": "phase",
+    "F1": 5,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 41,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_a.groupby(['folio', 'line_number']):"
+      },
+      {
+       "line": 188,
+       "call": "groupby",
+       "code": "for (folio, line), group in df_a.groupby(['folio', 'line_number']):"
+      },
+      {
+       "line": 230,
+       "call": "sort_values",
+       "code": "folio_data = df_a[df_a['folio'] == top_folio].sort_values(['line_number', 'line_initial'], ascending=[True, False])"
+      },
+      {
+       "line": 113,
+       "call": "sort_values",
+       "code": "words = line_tokens.sort_values('line_initial', ascending=False)['word'].tolist()"
+      },
+      {
+       "line": 234,
+       "call": "sort_values",
+       "code": "words = line.sort_values('line_initial', ascending=False)['word'].tolist()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/ht_line_type_analysis.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 360,
+       "call": "sorted",
+       "code": "for ht_pref, feat in sorted(line_type_features.items(), key=lambda x: -x[1]['n_lines']):"
+      },
+      {
+       "line": 450,
+       "call": "sorted",
+       "code": "for ht_pref, feat in sorted(line_type_features.items(), key=lambda x: -x[1]['n_lines']):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/ht_predictive_test.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 211,
+       "call": "sort_values",
+       "code": "df_filtered = df_filtered.sort_values(['folio', 'line_number', 'line_initial'],"
+      },
+      {
+       "line": 215,
+       "call": "groupby",
+       "code": "for (folio, line_num), group in df_filtered.groupby(['folio', 'line_number']):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/ht_training_final.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 224,
+       "call": "groupby",
+       "code": "line_ht_a = df_a.groupby(['folio', 'line_number']).agg("
+      },
+      {
+       "line": 231,
+       "call": "groupby",
+       "code": "line_ht_b = df_b.groupby(['folio', 'line_number']).agg("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/ht_training_hypothesis.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 189,
+       "call": "groupby",
+       "code": "line_stats_a = df_a.groupby(['folio', 'line_number']).agg("
+      },
+      {
+       "line": 276,
+       "call": "groupby",
+       "code": "line_rep = df_a.groupby(['folio', 'line_number']).apply(count_repetitions).reset_index()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/exploration/minimal_relator_tests.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 1,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": [
+      {
+       "line": 48,
+       "column": "line",
+       "code": "line_num = row.get('line', '')"
+      }
+     ]
+    }
+   },
+   {
+    "script": "phases/exploration/minimal_vs_data_analysis.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 2,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": [
+      {
+       "line": 63,
+       "column": "line",
+       "code": "'line': row.get('line', ''),"
+      },
+      {
+       "line": 64,
+       "column": "wid",
+       "code": "'position': row.get('wid', ''),  # word position in line"
+      }
+     ]
+    }
+   },
+   {
+    "script": "phases/exploration/prefix_family_tests.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 1,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": [
+      {
+       "line": 67,
+       "column": "line",
+       "code": "'line': row.get('line', ''),"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2087",
+  "tier": 2,
+  "citations": 10,
+  "title": "**The e-dial's folio component survives removal of the preceding token's two-glyph ending; its shape over the page, its sharing with other s",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_770_E_DIAL_PROCESS/scripts/cal770.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 109,
+       "call": "sort",
+       "code": "keys.sort(key=lambda k: (fid[k[0]], S[k]['line']))"
+      },
+      {
+       "line": 358,
+       "call": "sorted",
+       "code": "pages = sorted(pages, key=lambda i: A.L_seq[self.page_lines[i][0]])"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2102",
+  "tier": 2,
+  "citations": 5,
+  "title": "**The line-start avoidance (C2101) is not shown to be made by moved line breaks or by a glyph put in front of the first word; in Currier B, ",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_787_LINE_START_MECHANISM/scripts/run787.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ }
+]

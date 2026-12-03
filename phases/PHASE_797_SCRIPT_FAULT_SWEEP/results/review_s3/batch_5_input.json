@@ -1,0 +1,2496 @@
+[
+ {
+  "row": "C1309",
+  "tier": 2,
+  "citations": 35,
+  "title": "**Mode Category Specialization** (A=THERMAL 32.5% MONITORING 2.6x; B=STAGING 1.37x TRANSITION 1.64x FLOW 1.22x; complementarity is mode-leve",
+  "claim_file": "context/CLAIMS/C1309_mode_category_specialization.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 362,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 218,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1308",
+  "tier": 2,
+  "citations": 21,
+  "title": "**Within-Paragraph Category Coherence** (within-para A-B JSD=0.141 < cross-para JSD=0.170 p=7.4e-6; both modes share paragraph's category ke",
+  "claim_file": "context/CLAIMS/C1308_within_paragraph_category_coherence.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 362,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 218,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1312",
+  "tier": 2,
+  "citations": 18,
+  "title": "**No Cross-Line Sequential Category Coupling** (zig-zag WEAKER than null Z=-3.39 perm p=0.999; no A->B prediction V=0.170 p=0.146; no cross-",
+  "claim_file": "context/CLAIMS/C1312_no_cross_line_sequential_coupling.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 362,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 218,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1311",
+  "tier": 2,
+  "citations": 9,
+  "title": "**B-to-A Thermal Feedback Signal** (ke_ratio->MARKING rho=-0.198 p=0.0006; ke_ratio->THERMAL rho=+0.176 p=0.002; effect sizes small-to-moder",
+  "claim_file": "context/CLAIMS/C1311_b_to_a_thermal_feedback.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 362,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 218,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1310",
+  "tier": 2,
+  "citations": 8,
+  "title": "**Positional Category Alignment** (same-position same-category rate 21.4% vs 16.9% chance = 1.27x enrichment; perm p=0.001; NMI 0.042-0.063 ",
+  "claim_file": "context/CLAIMS/C1310_positional_category_alignment.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/cross_mode_category_coupling.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 362,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CROSS_MODE_CATEGORY_COUPLING/scripts/parallel_track_probe.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 218,
+       "call": "sorted",
+       "code": "for (folio, line), toks in sorted(line_groups.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C991",
+  "tier": 2,
+  "citations": 7,
+  "title": "**Radial Depth Dominates Line-Level Energy** (depth\u2192E \u03c1=-0.517, p=10\u207b\u00b9\u2076\u2074; R3 deepest 1.74, C shallowest 1.45; escape\u2192E \u03c1=+0.100; geometric c",
+  "claim_file": "context/CLAIMS/C991_radial_depth_energy_predictor.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t2_hazard_association.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 133,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t4_regime_convergence.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 121,
+       "call": "sorted",
+       "code": "folio_ordered_lines[folio] = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t5_kernel_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 164,
+       "call": "sorted",
+       "code": "folio_ordered = {f: sorted(lines) for f, lines in folio_lines.items()}"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C990",
+  "tier": 2,
+  "citations": 6,
+  "title": "**B Operates at Elevated Constraint Tension** (E=-0.011, shift -0.016 below random, p=10\u207b\u00b9\u2070\u00b9; EN density \u03c1=+0.216; QO > CHSH; R4 lowest; B d",
+  "claim_file": "context/CLAIMS/C990_elevated_constraint_tension.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t2_hazard_association.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 133,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t4_regime_convergence.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 121,
+       "call": "sorted",
+       "code": "folio_ordered_lines[folio] = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t5_kernel_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 164,
+       "call": "sorted",
+       "code": "folio_ordered = {f: sorted(lines) for f, lines in folio_lines.items()}"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C993",
+  "tier": 2,
+  "citations": 5,
+  "title": "**REGIME_4 Uniquely Converges in Energy** (trend \u03c1=-0.90, p=0.037; var Q5/Q1=0.28; all other REGIMEs flat; lowest mean E=-0.014; precision =",
+  "claim_file": "context/CLAIMS/C993_regime4_energy_convergence.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t2_hazard_association.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 133,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t4_regime_convergence.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 121,
+       "call": "sorted",
+       "code": "folio_ordered_lines[folio] = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t5_kernel_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 164,
+       "call": "sorted",
+       "code": "folio_ordered = {f: sorted(lines) for f, lines in folio_lines.items()}"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C992",
+  "tier": 2,
+  "citations": 3,
+  "title": "**e-Kernel Is the Compatibility Kernel** (e\u2192E \u03c1=+0.309, p=2\u00d710\u207b\u2075\u2074; k \u03c1=+0.103; h \u03c1=+0.054; high-e lines E=+0.001 vs low-e E=-0.018; confirms",
+  "claim_file": "context/CLAIMS/C992_e_kernel_compatibility.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t2_hazard_association.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 133,
+       "call": "sorted",
+       "code": "sorted_lines = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t4_regime_convergence.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 121,
+       "call": "sorted",
+       "code": "folio_ordered_lines[folio] = sorted(lines)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONSTRAINT_ENERGY_FUNCTIONAL/scripts/t5_kernel_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 164,
+       "call": "sorted",
+       "code": "folio_ordered = {f: sorted(lines) for f, lines in folio_lines.items()}"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1256",
+  "tier": 2,
+  "citations": 24,
+  "title": "**Opener Mode Selection** (opener MIDDLE selects line suffix mode A/B; Cramer's V=0.30 1.76x p=0.000; does NOT predict kernel profile p=0.09",
+  "claim_file": "context/CLAIMS/C1256_opener_mode_selection.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/paragraph_continuation_test.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 95,
+       "call": "sort",
+       "code": "ftoks.sort(key=lambda t: t['line'])"
+      },
+      {
+       "line": 99,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/parallel_mode_tracks_test.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 140,
+       "call": "sort",
+       "code": "ftoks.sort(key=lambda t: t['line'])"
+      },
+      {
+       "line": 144,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/sequential_content_prediction.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 86,
+       "call": "sort",
+       "code": "ftoks.sort(key=lambda t: (t['line'],))"
+      },
+      {
+       "line": 92,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1257",
+  "tier": 2,
+  "citations": 6,
+  "title": "**Consecutive Paragraph Vocabulary Coupling** (consecutive paragraphs share elevated MIDDLE vocabulary Jaccard 0.226 vs 0.199 p=0.000; but N",
+  "claim_file": "context/CLAIMS/C1257_consecutive_paragraph_vocabulary.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/paragraph_continuation_test.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 95,
+       "call": "sort",
+       "code": "ftoks.sort(key=lambda t: t['line'])"
+      },
+      {
+       "line": 99,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/parallel_mode_tracks_test.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 140,
+       "call": "sort",
+       "code": "ftoks.sort(key=lambda t: t['line'])"
+      },
+      {
+       "line": 144,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/SEQUENTIAL_CONTENT_PREDICTION/scripts/sequential_content_prediction.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 86,
+       "call": "sort",
+       "code": "ftoks.sort(key=lambda t: (t['line'],))"
+      },
+      {
+       "line": 92,
+       "call": "sorted",
+       "code": "line_nums = sorted(lines_dict.keys())"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C889",
+  "tier": 2,
+  "citations": 18,
+  "title": "ct-ho Reserved PP Vocabulary (MIDDLEs h/hy/ho 98-100% ct-prefixed; extends C837 to PP level)",
+  "claim_file": "context/CLAIMS/C889_ct_ho_reserved_vocabulary.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/01_position_vs_cluster.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "'lines': sorted(set(tok.line for tok in current_para_tokens))"
+      },
+      {
+       "line": 64,
+       "call": "sorted",
+       "code": "'lines': sorted(set(tok.line for tok in current_para_tokens))"
+      },
+      {
+       "line": 54,
+       "call": "sorted",
+       "code": "'lines': sorted(set(tok.line for tok in current_para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/03_ri_morphology.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 69,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/04_linker_targets.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 46,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in tokens))"
+      },
+      {
+       "line": 82,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/05_sequential_coherence.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 64,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      },
+      {
+       "line": 118,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/07_opening_type_characterization.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 71,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/08_continuation_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 167,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/09_final_paragraph_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 113,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/10_crossfolio_vocabulary_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 114,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/11_al_prefix_link_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 81,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/12_ri_type_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 84,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/13_ol_ri_analysis.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 90,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      },
+      {
+       "line": 201,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/14_b_folio_convergence.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 106,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/16_adjacent_vocabulary_bridge.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 81,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/18_first_vs_last_without_ri.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 73,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/19_backward_reference_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 81,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/21_crossfolio_continuity.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 85,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/22_pp_profile_by_subtype.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 82,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/23_section_subtype_interaction.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 82,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/24_section_h_crossref_mechanism.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 106,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C887",
+  "tier": 2,
+  "citations": 7,
+  "title": "WITHOUT-RI Backward Reference (1.23x backward/forward asymmetry; highest overlap 0.228 when following WITH-RI)",
+  "claim_file": "context/CLAIMS/C887_without_ri_backward_reference.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/01_position_vs_cluster.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 75,
+       "call": "sorted",
+       "code": "'lines': sorted(set(tok.line for tok in current_para_tokens))"
+      },
+      {
+       "line": 64,
+       "call": "sorted",
+       "code": "'lines': sorted(set(tok.line for tok in current_para_tokens))"
+      },
+      {
+       "line": 54,
+       "call": "sorted",
+       "code": "'lines': sorted(set(tok.line for tok in current_para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/03_ri_morphology.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 69,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/04_linker_targets.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 46,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in tokens))"
+      },
+      {
+       "line": 82,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/05_sequential_coherence.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 64,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      },
+      {
+       "line": 118,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/07_opening_type_characterization.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 71,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/08_continuation_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 167,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/09_final_paragraph_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 113,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/10_crossfolio_vocabulary_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 114,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/11_al_prefix_link_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 81,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/12_ri_type_composition.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 84,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/13_ol_ri_analysis.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 90,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      },
+      {
+       "line": 201,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/14_b_folio_convergence.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 106,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/16_adjacent_vocabulary_bridge.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 81,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/18_first_vs_last_without_ri.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 73,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/19_backward_reference_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 81,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/21_crossfolio_continuity.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 85,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/22_pp_profile_by_subtype.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 82,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/23_section_subtype_interaction.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 82,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CURRIER_A_STRUCTURE_V2/scripts/24_section_h_crossref_mechanism.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 106,
+       "call": "sorted",
+       "code": "lines = sorted(set(t.line for t in para_tokens))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C549",
+  "tier": 2,
+  "citations": 84,
+  "title": "**qo/ch-sh Interleaving Significance** (56.3% vs 50.6% expected; z=10.27, p<0.001; grammatical preference for alternation; REGIME_3 highest ",
+  "claim_file": "context/CLAIMS/C549_interleaving_significance.md",
+  "scripts_named_in_claim_file": [
+   "interleaving_significance.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CLASS_SEMANTIC_VALIDATION/scripts/interleaving_significance.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 4,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CLASS_SEMANTIC_VALIDATION/scripts/class9_chaining_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 325,
+       "call": "sorted",
+       "code": "for key, toks in sorted(line_tokens.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CLASS_SEMANTIC_VALIDATION/scripts/ol_function_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 322,
+       "call": "sorted",
+       "code": "for key, toks in sorted(line_tokens.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CLASS_SEMANTIC_VALIDATION/scripts/regime3_daiin_anomaly.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 311,
+       "call": "sorted",
+       "code": "for key, toks in sorted(line_tokens.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C384",
+  "tier": 2,
+  "citations": 161,
+  "title": "NO TOKEN-LEVEL OR CONTEXT-FREE A-B LOOKUP",
+  "claim_file": "context/CLAIMS/C384_no_entry_coupling.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/animal_pp_detail.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 83,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/azc_zone_trace.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 83,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply(lambda x: set(x.dropna())).reset_index()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/beste_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 162,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/capon_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 282,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/chicken_reverse.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 213,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/chicken_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 227,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/combined_trace.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 103,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply(lambda x: set(x.dropna())).reset_index()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/direct_pp_check.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 102,
+       "call": "sorted",
+       "code": "print(f\"  PP tokens: {sorted(line_pp)[:10]}\")"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/earthworm_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 239,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/f95v1_trace.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 89,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/frog_identification.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 120,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/honey_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 320,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/identify_animals.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 108,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/multidim_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 336,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number']).apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/rdr_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 169,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/record_convergence.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 71,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/record_structure_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 71,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/reverse_trace_control.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 77,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply(lambda x: set(x.dropna())).reset_index()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/reverse_trace_strict.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 120,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply(lambda x: set(x.dropna())).reset_index()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/reverse_trace_test.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 124,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply(lambda x: set(x.dropna())).reset_index()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/reverse_trace_v2.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 76,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply(lambda x: set(x.dropna())).reset_index()"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/rose_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 201,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/rose_triangulation_v2.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 110,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/scharlach_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 156,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/test1_regime_vocabulary.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 142,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/test2_conjunction_narrowing.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 264,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/test3_rose_water.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 222,
+       "call": "groupby",
+       "code": "a_entries = df_a.groupby(['folio', 'line_number'])['middle'].apply("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/thyme_identification.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 176,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/ANIMAL_PRECISION_CORRELATION/scripts/thyme_triangulation.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 89,
+       "call": "groupby",
+       "code": "a_records = df_a.groupby(['folio', 'line_number']).agg({"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2085",
+  "tier": 2,
+  "citations": 16,
+  "title": "**Currier B's unit inventory is too large for writing one spelling per syllable with a space after each (PHASE_767; negative knowledge; pre-",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_767_TOKEN_UNIT_TEST/scripts/tu767.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 406,
+       "call": "sorted",
+       "code": "c = sorted(Counter(t for ln in win for t in ln).values(), reverse=True)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1363",
+  "tier": 2,
+  "citations": 10,
+  "title": "**Gradient Steepness Universal** (within-line AXM self gradient 0.737\u21920.549 does not vary by folio; slope variance does not exceed permutati",
+  "claim_file": "context/CLAIMS/C1363_gradient_steepness_universal.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/GRADIENT_STEEPNESS/scripts/gradient_steepness.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 334,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2095",
+  "tier": 2,
+  "citations": 5,
+  "title": "**No one-letter-per-word payload at Currier B's first or second glyph unit: second unit NONE, first unit residual band (PHASE_777; negative ",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_777_PAYLOAD_CHANNEL/scripts/run777.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,885 @@
+[
+ {
+  "row": "C676",
+  "tier": 2,
+  "citations": 33,
+  "title": "**Morphological Parameterization Trajectory** (PREFIX chi2 p=3.7e-9 suffix p=1.7e-7; qo PREFIX rho=-0.085 bare suffix rho=+0.095; morphologi",
+  "claim_file": "context/CLAIMS/C676_morphological_parameterization_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "line_token_trajectory.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py",
+    "link": "named",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "regimes = sorted(set(r['regime'] for r in line_records if r['regime'] != 'UNKNOWN'))"
+      },
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "all_middles_ever = sorted(set(m for rec in line_records for m in rec['middles']))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 170,
+       "call": "sorted",
+       "code": "valid_folios = sorted(f for f, lines in folio_lines_raw.items()"
+      },
+      {
+       "line": 442,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_data))"
+      },
+      {
+       "line": 758,
+       "call": "sorted",
+       "code": "folio_data = sorted("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C681",
+  "tier": 2,
+  "citations": 24,
+  "title": "**Sequential Coupling Verdict** (24/27 features lag-1 sig; SEQUENTIALLY_COUPLED but folio-mediated not sequential; top: line_length dR2=0.09",
+  "claim_file": "context/CLAIMS/C681_sequential_coupling_verdict.md",
+  "scripts_named_in_claim_file": [
+   "line_profile_classification.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py",
+    "link": "named",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 170,
+       "call": "sorted",
+       "code": "valid_folios = sorted(f for f, lines in folio_lines_raw.items()"
+      },
+      {
+       "line": 442,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_data))"
+      },
+      {
+       "line": 758,
+       "call": "sorted",
+       "code": "folio_data = sorted("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "regimes = sorted(set(r['regime'] for r in line_records if r['regime'] != 'UNKNOWN'))"
+      },
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "all_middles_ever = sorted(set(m for rec in line_records for m in rec['middles']))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C677",
+  "tier": 2,
+  "citations": 14,
+  "title": "**Line Complexity Trajectory** (unique tokens rho=-0.196 p<1e-21; unique MIDDLEs rho=-0.174; mean token len rho=-0.093; TTR flat 0.962; line",
+  "claim_file": "context/CLAIMS/C677_line_complexity_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "line_token_trajectory.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py",
+    "link": "named",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "regimes = sorted(set(r['regime'] for r in line_records if r['regime'] != 'UNKNOWN'))"
+      },
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "all_middles_ever = sorted(set(m for rec in line_records for m in rec['middles']))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 170,
+       "call": "sorted",
+       "code": "valid_folios = sorted(f for f, lines in folio_lines_raw.items()"
+      },
+      {
+       "line": 442,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_data))"
+      },
+      {
+       "line": 758,
+       "call": "sorted",
+       "code": "folio_data = sorted("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C678",
+  "tier": 2,
+  "citations": 7,
+  "title": "**Line Profile Classification** (continuous; best KMeans sil=0.100 no discrete types; PC1=morphological complexity 12.1%; PC2=monitoring int",
+  "claim_file": "context/CLAIMS/C678_line_profile_classification.md",
+  "scripts_named_in_claim_file": [
+   "line_profile_classification.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py",
+    "link": "named",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 170,
+       "call": "sorted",
+       "code": "valid_folios = sorted(f for f, lines in folio_lines_raw.items()"
+      },
+      {
+       "line": 442,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_data))"
+      },
+      {
+       "line": 758,
+       "call": "sorted",
+       "code": "folio_data = sorted("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "regimes = sorted(set(r['regime'] for r in line_records if r['regime'] != 'UNKNOWN'))"
+      },
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "all_middles_ever = sorted(set(m for rec in line_records for m in rec['middles']))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C675",
+  "tier": 2,
+  "citations": 6,
+  "title": "**MIDDLE Vocabulary Trajectory** (minimal drift; JSD Q1-Q4=0.081 ratio=1.078; 4/135 MIDDLEs positionally biased after Bonferroni; token iden",
+  "claim_file": "context/CLAIMS/C675_middle_vocabulary_trajectory.md",
+  "scripts_named_in_claim_file": [
+   "line_token_trajectory.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py",
+    "link": "named",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "regimes = sorted(set(r['regime'] for r in line_records if r['regime'] != 'UNKNOWN'))"
+      },
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "all_middles_ever = sorted(set(m for rec in line_records for m in rec['middles']))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py",
+    "link": "phase",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 170,
+       "call": "sorted",
+       "code": "valid_folios = sorted(f for f, lines in folio_lines_raw.items()"
+      },
+      {
+       "line": 442,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_data))"
+      },
+      {
+       "line": 758,
+       "call": "sorted",
+       "code": "folio_data = sorted("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C679",
+  "tier": 2,
+  "citations": 5,
+  "title": "**Line Type Sequencing** (weak coupling; adjacent cosine sim=0.675 vs random=0.641 diff=+0.031 p<0.001; 3.1% similarity elevation for consec",
+  "claim_file": "context/CLAIMS/C679_line_type_sequencing.md",
+  "scripts_named_in_claim_file": [
+   "line_profile_classification.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py",
+    "link": "named",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 170,
+       "call": "sorted",
+       "code": "valid_folios = sorted(f for f, lines in folio_lines_raw.items()"
+      },
+      {
+       "line": 442,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_data))"
+      },
+      {
+       "line": 758,
+       "call": "sorted",
+       "code": "folio_data = sorted("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "regimes = sorted(set(r['regime'] for r in line_records if r['regime'] != 'UNKNOWN'))"
+      },
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "all_middles_ever = sorted(set(m for rec in line_records for m in rec['middles']))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C680",
+  "tier": 2,
+  "citations": 3,
+  "title": "**Positional Feature Prediction** (11/27 features position-correlated; 9/27 add beyond REGIME; line_length dR2=0.040 strongest; 16/27 positi",
+  "claim_file": "context/CLAIMS/C680_positional_feature_prediction.md",
+  "scripts_named_in_claim_file": [
+   "line_profile_classification.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_profile_classification.py",
+    "link": "named",
+    "F1": 3,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 170,
+       "call": "sorted",
+       "code": "valid_folios = sorted(f for f, lines in folio_lines_raw.items()"
+      },
+      {
+       "line": 442,
+       "call": "sorted",
+       "code": "regimes = sorted(set(d['regime'] for d in line_data))"
+      },
+      {
+       "line": 758,
+       "call": "sorted",
+       "code": "folio_data = sorted("
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/B_LINE_SEQUENTIAL_STRUCTURE/scripts/line_token_trajectory.py",
+    "link": "phase",
+    "F1": 2,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 296,
+       "call": "sorted",
+       "code": "regimes = sorted(set(r['regime'] for r in line_records if r['regime'] != 'UNKNOWN'))"
+      },
+      {
+       "line": 308,
+       "call": "sorted",
+       "code": "all_middles_ever = sorted(set(m for rec in line_records for m in rec['middles']))"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1237",
+  "tier": 2,
+  "citations": 35,
+  "title": "**Paragraph Termination by -am** (-am 5.19x at paragraph-final; terminal suffixes are batch-close not termination; last lines shorter 7.3 vs",
+  "claim_file": "context/CLAIMS/C1237_paragraph_termination_am.md",
+  "scripts_named_in_claim_file": [
+   "loop_deep_analysis.py",
+   "stop_vs_ending_test.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/loop_deep_analysis.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 1,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/extension_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 399,
+       "call": "max",
+       "code": "pos = ti / max(line_a.token_count - 1, 1)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1233",
+  "tier": 2,
+  "citations": 28,
+  "title": "**Cross-Line Independence** (cross-line FL regression, mode alternation, and channel switching are near-random entropy 97.8%, mutual info <1",
+  "claim_file": "context/CLAIMS/C1233_cross_line_independence.md",
+  "scripts_named_in_claim_file": [
+   "cycle_tensor_analysis.py",
+   "loop_deep_analysis.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/loop_deep_analysis.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 1,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/extension_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 399,
+       "call": "max",
+       "code": "pos = ti / max(line_a.token_count - 1, 1)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1238",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Kernel Initiation Order** (first-occurrence ordering e->k->h cool->process->monitor; e before k 64.6%, h before k only 28.3%; refines C873",
+  "claim_file": "context/CLAIMS/C1238_kernel_initiation_order.md",
+  "scripts_named_in_claim_file": [
+   "loop_deep_analysis.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/loop_deep_analysis.py",
+    "link": "named",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 1,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   },
+   {
+    "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/extension_analysis.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 399,
+       "call": "max",
+       "code": "pos = ti / max(line_a.token_count - 1, 1)"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1157",
+  "tier": 2,
+  "citations": 19,
+  "title": "**Boundary Divergence Mediates the AXM Residual** (per-folio boundary divergence adds dR\u00b2=0.0845, F=14.15, p=0.0004 to C1035 baseline; LOO i",
+  "claim_file": "context/CLAIMS/C1157_boundary_divergence_mediates_axm_residual.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINE_TRANSITION_DYNAMICS/scripts/line_transition_dynamics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 322,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1156",
+  "tier": 2,
+  "citations": 17,
+  "title": "**Line Position Structures Class Transitions** (49\u00d749 matrix differs by ENTRY/INTERIOR/EXIT zone; JSD 0.22-0.33, all p<0.001; AXM self-trans",
+  "claim_file": "context/CLAIMS/C1156_line_position_structures_transitions.md",
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/LINE_TRANSITION_DYNAMICS/scripts/line_transition_dynamics.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 322,
+       "call": "sorted",
+       "code": "for line_key in sorted(folio_lines[folio].keys()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2089",
+  "tier": 2,
+  "citations": 9,
+  "title": "**Words beside a drawing break inside a line are unresolved between mid-line and line-edge profiles; descriptively, line-final -m follows th",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_771_LABEL_O_AND_DRAWING_BREAKS/scripts/run771.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2088",
+  "tier": 2,
+  "citations": 6,
+  "title": "**Label o-words fit no mixture of three length-matched paragraph-text references, and \"o added to an ordinary word\" gets no weight (PHASE_77",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_771_LABEL_O_AND_DRAWING_BREAKS/scripts/run771.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C1006",
+  "tier": 2,
+  "citations": 19,
+  "title": "**Macro-State Dwell Non-Geometricity is Topology Artifact** (first-order Markov null reproduces AXM dwell KS D=0.020 p=0.074; simulated data",
+  "claim_file": "context/CLAIMS/C1006_dwell_topology_artifact.md",
+  "scripts_named_in_claim_file": [
+   "dwell_architecture.py"
+  ],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/REGIME_DWELL_ARCHITECTURE/scripts/dwell_architecture.py",
+    "link": "named",
+    "F1": 1,
+    "F1_file_converts": true,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 532,
+       "call": "sorted",
+       "code": "for line_key, tokens in sorted(lines_dict.items()):"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2080",
+  "tier": 2,
+  "citations": 40,
+  "title": "**The Naibbe cipher as published is EXCLUDED as a generator of Currier B (PHASE_757; adversarial-external, pre-registered and lean-audited b",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_757_NAIBBE_RIVAL_PANEL/scripts/naibbe_harness.py",
+    "link": "phase",
+    "F1": 1,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": false,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [
+      {
+       "line": 395,
+       "call": "sorted",
+       "code": "self.alpha = sorted({c for ln in B for w in ln if w for c in w})"
+      }
+     ],
+     "F2": [],
+     "F3": false,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2097",
+  "tier": 2,
+  "citations": 13,
+  "title": "**A sampler of Currier B's page \u00d7 line-type composition, line-position vocabulary and two-unit junction routing is outside B on D5, and B li",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_779_MINIMAL_DEVICE/scripts/run779.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ },
+ {
+  "row": "C2105",
+  "tier": 2,
+  "citations": 8,
+  "title": "**The line-start avoidance (C2101) holds among first words that the line interior uses as they stand; a glyph put in front on a clash is NOT",
+  "claim_file": null,
+  "scripts_named_in_claim_file": [],
+  "flagged_scripts_linked": [
+   {
+    "script": "phases/PHASE_789_LINE_ABOVE_INTERIOR/scripts/run789.py",
+    "link": "phase",
+    "F1": 0,
+    "F1_file_converts": false,
+    "F2": 0,
+    "F3": true,
+    "F4": 0,
+    "F5": 0,
+    "flagged_lines": {
+     "F1": [],
+     "F2": [],
+     "F3": true,
+     "F5": []
+    }
+   }
+  ]
+ }
+]
