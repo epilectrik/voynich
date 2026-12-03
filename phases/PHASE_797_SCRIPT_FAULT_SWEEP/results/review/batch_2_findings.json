@@ -1,0 +1,182 @@
+[
+ {
+  "row": "C1425",
+  "script": "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py",
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "line_architecture.py:224 'for key, toks in lines.items():' (T1); flagged sorts at :717 and :1002 are inside T7/T10 only",
+  "effect": "T1 computes per-line lengths, section and header/body means over an unordered dict of lines; line order is never used. The flagged sorts are in T7 and T10, which do not feed this row.",
+  "registered_value_at_risk": "none (mean 9.54, median 10, CV 0.340, header/body 1.097x)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1430",
+  "script": "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py",
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "line_architecture.py:846-856 T8 'for i, t in enumerate(toks): ... norm_pos = i / (n - 1)' over lines.items()",
+  "effect": "Self-information by within-line quintile uses token order inside each line (transcript order, built at :202-203) and corpus unigram counts; cross-line order is not used.",
+  "registered_value_at_risk": "none (Q0 10.29 ... Q4 10.11 bits)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1429",
+  "script": "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S3"],
+  "evidence": "line_architecture.py:717 'for (folio, line_num), toks in sorted(lines.items()):' then :722 'folio_lines[folio].sort(key=lambda x: int(x[0]) if x[0].isdigit() else 0)'; :814 \"'INDEPENDENT' if cat_mi < 0.05 and boundary_mi < 0.05\"; :792 len_corr on raw adjacent pairs",
+  "effect": "The text sort is re-sorted numerically (stable), so adjacency is correct except that the 13 letter-id B lines (e.g. f75v 4a, f86v5 9a/18a) get key 0 and move to the front of their folio; measured: 32 of 2,338 consecutive pairs (1.4%) differ from file order (includes f66r, whose file order is non-monotone). That cannot move MI at the reported precision materially. Separate fault (S3): MI values are judged against fixed thresholds (0.05/0.10 bits) with no within-folio shuffle; the suffix-mode MI 0.003 and category MIs 0.025-0.032 are close to plug-in bias for 4x4/~8x8 tables at N=2,338. The row's 'line length correlation 0.406 is entirely folio-mediated' is asserted, not computed: no folio detrending or within-folio shuffle exists in the script (its own falsification criterion 2 was never run).",
+  "registered_value_at_risk": "'line length correlation=0.406 entirely folio-mediated' (untested); MIs as 'independence' evidence lack a null",
+  "confidence": "high"
+ },
+ {
+  "row": "C1427",
+  "script": "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py",
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "line_architecture.py:366 T3 'final_tokens = [toks[-1] for toks in lines.values() if toks]'; suffix -m/-am enrichment from T10 :1074-1089 uses 'for key, toks in lines.items()' (not the sorted folio_lines)",
+  "effect": "Line-final profile, terminal-atom quintiles (T4) and suffix-final enrichment are per-line/per-token aggregates; the T10 sort at :1002 feeds only the cross-line entropy figures, which this row does not cite.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1426",
+  "script": "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py",
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "line_architecture.py:297 T2 'initial_tokens = [toks[0] for toks in lines.values() if toks]'",
+  "effect": "Line-initial enrichment is order-free across lines; toks[0] is the first token in transcript order.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1428",
+  "script": "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py",
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "line_architecture.py:449-457 T4 'for key, toks in lines.items(): ... norm_pos = i / (n - 1); q = min(int(norm_pos * 5), 4)'",
+  "effect": "Within-line quintile profiles use within-line token order only; no cross-line order is used. (Descriptive gradients, no null; not one of S1-S4.)",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1118",
+  "script": "phases/READING_DIRECTION_TEST/scripts/reading_direction_test.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S3"],
+  "evidence": "reading_direction_test.py:132 'sorted_keys = sorted(lines.keys())' used only to iterate lines; T1 :182-200 counts within-line MIDDLE bigrams; :203-216 'forbidden if count(A->B)=0 AND out_degree>10 AND in_degree>10'",
+  "effect": "Within-line bigram counts are order-free across lines, so the text sort is harmless. The statistic itself is the known sparsity-denominator fault: zero-count pairs with no expected-count null, and 'bidirectional' zeros are expected for rare pairs. Already demoted 2->3 by PHASE_748 for exactly this; nothing new.",
+  "registered_value_at_risk": "75.2% (1244/1655) bidirectional, already demoted to Tier 3",
+  "confidence": "high"
+ },
+ {
+  "row": "C1117",
+  "script": "phases/READING_DIRECTION_TEST/scripts/reading_direction_test.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1", "S2", "S4"],
+  "evidence": "reading_direction_test.py:132 sorted_keys (iteration only); T7 :1019 '# For simplicity, group all lines of a folio and use line position' + :1032 'line_items.sort(key=lambda x: (int(x[0]) if x[0].isdigit() else 999, x[0]))'; T3 :613-614 'prep_prefixes = {po, pch, tch, so, dch}', 'closure_prefixes = {ar, al, or, ol, ot}'; T2 null :441 'rng.shuffle(toks)'",
+  "effect": "F1: T1-T6 are within-line; T7 re-sorts numerically (letter ids sent to folio end), so the text sort does not reach any vote. Semantic: (S4) T7 treats the whole folio as the 'paragraph body' and the folio's first line as the header, and its LTR vote rests on Spearman over 5 quintile points with p=0.188 (results JSON), i.e. a non-significant gradient counted as a vote. (S2) T3's prep/closure PREFIX sets are the prefixes already known to sit initial/final under LTR (C1426/C1001), and RTL positions are 1-LTR, so 'LTR 7 vs RTL 0' is built in by the choice of sets. (S1) T2: see C1119. The 'LTR 5, RTL 0, NEUTRAL 2' tally rests on these.",
+  "registered_value_at_risk": "battery tally LTR 5/RTL 0/NEUTRAL 2 (T3, T6, T7 votes are by construction or non-significant); T2 z=17.0",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1119",
+  "script": "phases/READING_DIRECTION_TEST/scripts/reading_direction_test.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1"],
+  "evidence": "reading_direction_test.py:410 'forward_pairs.append((comp_val, toks[i + 1][cls]))' (i < n-1), :412 'backward_pairs.append((comp_val, toks[i - 1][cls]))' (i > 0); null :436-449 full within-line shuffle 'rng.shuffle(toks)'",
+  "effect": "Within-line pairs; line order irrelevant, so no F1 effect. S1: the forward set's sources exclude line-final tokens and the backward set's exclude line-initial tokens, and line-initial MIDDLEs are rarer and more diverse (C1426/C1430). Plug-in MI is sensitive to that diversity, so the asymmetry can come from line-edge composition. The full within-line shuffle destroys positional composition as well as order, so z=17 tests 'structure vs none', not 'direction vs line-edge position'. A position-preserving null (e.g. shuffle among tokens at the same position class across lines) is needed before reading +0.070 bits as reading direction.",
+  "registered_value_at_risk": "asymmetry +0.070 bits z=17.0 as direction evidence; 'genuine sequential component 100%'",
+  "confidence": "medium"
+ },
+ {
+  "row": "C2077",
+  "script": "phases/SELF_CITATION_HEAD_TO_HEAD/scripts/p2_battery.py",
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "p2_battery.py:40 'folio_lines.setdefault(t.folio, OrderedDict()).setdefault(t.line, []).append(w)'; :43 'ALPHA = sorted({c ... for c in w})'",
+  "effect": "False positive: the flagged sort is the glyph alphabet for the mutation kernel. Lines are kept in transcript file order via OrderedDict, so K2's adjacent-vs-nonadjacent copy gap and the generator's line-above copying use true line order. Battery criterion (B inside the generator ensemble's central 95%) with M2 and within-folio scramble controls is at an appropriate level.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C2077",
+  "script": "phases/SELF_CITATION_HEAD_TO_HEAD/scripts/p1b_refine.py",
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "evidence": "p1b_refine.py:31 OrderedDict per folio/line in transcript order; :33 'ALPHA = sorted({c ...})'",
+  "effect": "False positive: alphabet sort only; line order is file order. This is the fitting stage, and the fitted generator is scored in p2_battery.py.",
+  "registered_value_at_risk": "none",
+  "confidence": "high"
+ },
+ {
+  "row": "C1245",
+  "script": "phases/EN_CROSS_LANE_PAIRING/scripts/cross_lane_pairing.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S3", "S2", "S1"],
+  "evidence": "cross_lane_pairing.py:250 'for k in sorted(line_groups.keys()):' (builds per-line sequences; pairs are within-line, :256-262); T2 :405 'rho, p_val = sp_stats.spearmanr(freqs, entropies)' on plug-in entropies; T3 :459 'mask_e = (qo_e > 0) | (chsh_e > 0)'; T1 :171 'exp = row_totals[r] * col_totals[c] / n' + :180 fisher_exact on pooled pairs",
+  "effect": "F1: the sorted order only orders whole-line sequences; every pair is inside one line, so nothing is order-dependent. Semantic: (S3) 'rare=selective, rho=0.665' correlates plug-in partner entropy with N; plug-in entropy rises mechanically with N (max log2 N; ked N=26 cannot exceed 4.70 bits), and there is no N-matched draw from the CHSH marginal. (S2) the within-e-subset rho=-0.262 'complementary' is computed after selecting pairs with at least one e>0, which removes the (0,0) cell and induces a negative correlation under independence (Berkson); it needs the same mask applied to a shuffled pairing. (S1) the Fisher enrichments and the e-match OR=2.625 use corpus-wide expectations over non-independent pairs, with no within-folio null, though the row itself reports k-edy is 86% REGIME_1 (composition).",
+  "registered_value_at_risk": "rho=0.665 selectivity-frequency; 1.773-bit entropy range; within-e-subset rho=-0.262; OR=2.625; 4 Bonferroni pairs",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1246",
+  "script": "phases/EN_CROSS_LANE_PAIRING/scripts/cross_lane_pairing.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1", "S2", "S3"],
+  "evidence": "cross_lane_pairing.py:707 'for key in sorted(all_line_tokens.keys()):' then :732 'para_starts_s = sorted(set(para_starts), key=to_int)' and :741 'if ln > start_line and ln < end_line:'; T6 permutation :827-837 'labeled_pairs ... random.shuffle(shuf_labels)'; :809 'mi_a = mutual_info(cont_a)'",
+  "effect": "F1: paragraph membership is decided by integer comparison, so the text sort does not misassign lines; residual: letter ids map to -1, and 3 B paragraph starts have letter ids (f75v 4a, f105r 9a, f115r 36a), so those 3 paragraphs merge into their predecessors (minor; only paragraphs with >=8 body lines and silhouette>=0.3 are used). Semantic: (S1) the claim file says 'shuffle mode labels across lines', but the code shuffles labels across individual pairs; pairs in one line share a label and labels are clustered by paragraph, so z=4.60 is anti-conservative. (S2) mode labels are k-means clusters of the same lines' suffix profiles, and MIDDLE choice co-varies with suffix at token level, so part of the A/B pair-distribution difference is built in by the labelling (cf. PHASE_796: C1228 'mixture' was token-level PREFIX-suffix pairing). (S3) 'Mode A MI=1.425 vs Mode B MI=0.978' compares plug-in MIs at N=546 vs 756 pairs over hundreds of cells; plug-in bias falls with N, so the smaller set gets the larger MI with no shuffle or N-matched baseline.",
+  "registered_value_at_risk": "JSD z=4.60; Mode A MI 1.425 vs Mode B 0.978; mode-enriched pair lists",
+  "confidence": "medium"
+ },
+ {
+  "row": "C481",
+  "script": "phases/CLASS_COSURVIVAL_TEST/scripts/compute_survivor_sets.py",
+  "verdict": "WRONG SCRIPT LINK",
+  "faults": [],
+  "evidence": "C481 claim file: 'Source: Phase SSD (2026-01-12)'; this script is 'the project's own follow-up code' whose c481_verified:false output was the retraction basis. compute_survivor_sets.py:88 'for (folio, line), group in df_a.groupby([folio, line_number]):' builds a MIDDLE set per record",
+  "effect": "The row is retracted (Tier 1 falsified) and this script is the audit re-test, not the source. Even as the re-test it is order-free: the groupby only forms per-record sets, and the collision count does not depend on order; H filter present (:72), pandas parses the quoted header correctly.",
+  "registered_value_at_risk": "none (row retracted; 1579 records / 1203 unique sets unaffected)",
+  "confidence": "high"
+ },
+ {
+  "row": "C477",
+  "script": "phases/HT_VARIANCE_DECOMPOSITION/ht_variance_decomposition.py",
+  "verdict": "AFFECTED",
+  "faults": ["F3", "S1", "S2"],
+  "evidence": "ht_variance_decomposition.py:131-142 'reader = csv.DictReader(f, delimiter=\\t)' ... 'folio_total_tokens[folio] += 1' ... 'if is_ht_token(word):' with no transcriber filter; :163-167 same for (folio, line) co-occurrence; :199 'tail_middles = set(...)' from the inflated counts; :379 'r, p = stats.pearsonr(X[:, i], y)'",
+  "effect": "Every transcriber track is counted. Measured on the 30 AZC folios: rows/H rows = 2.0-2.4x on most zodiac folios vs 2.7-3.9x on A/C folios (3-6 transcribers per folio), and f116v enters with 2 tokens and no H tokens at all. HT density (non-decomposable tokens / all) and tail pressure (rare MIDDLE types, defined from the inflated counts) both absorb variant readings unevenly by section, so the r=0.504 correlation over 30 folios is computed on the wrong data and may be partly a transcriber-coverage/section effect. Also: (S1) a parametric Pearson p over 30 folios that split into two sections with different HT levels, with no section-permutation null; (S2) HT tokens and tail MIDDLEs are both outputs of the same crude decomposer (tokens failing PREFIX/SUFFIX match are HT; partial failures yield odd MIDDLEs), so a folio with unusual spellings raises both. (Header lookup falls back from '\"word\"' to 'word', which DictReader handles; not F2.)",
+  "registered_value_at_risk": "r=0.504, p=0.0045, R2=0.28, ablation 68.2%, N=30 folios",
+  "confidence": "high"
+ },
+ {
+  "row": "C1242",
+  "script": "phases/EN_LANE_CROSS_PREDICTION/scripts/lane_cross_prediction.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S1"],
+  "evidence": "lane_cross_prediction.py:282 'sequences = [line_groups[k] for k in sorted(line_groups.keys()) if ...]' (whole-line sequences; pairs within-line :137-141); permutation null :150-160 'random.shuffle(shuf_first)' across all pairs corpus-wide",
+  "effect": "F1: pairs and both nulls work within lines; the order of lines only changes which random draw each line gets. Semantic (S1): z_perm=13.42 'GENUINE co-occurrence' permutes one column across all 5,591 pairs corpus-wide, so it does not separate line-level pairing from folio/section vocabulary composition (C531; C1245 itself finds k-edy 86% REGIME_1); a within-folio permutation is the matching null. Also: the row's 'cross-line atom MI z=0.37 / MIDDLE z=2.98' comes from an exploratory '_tmp_crossline_en.py' that is not in the repo, so its line ordering cannot be audited.",
+  "registered_value_at_risk": "z_perm=13.42 as line-level co-occurrence; cross-line z=0.37 (unauditable source)",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1031",
+  "script": "phases/FL_CROSS_LINE_CONTINUITY/scripts/fl_cross_line.py",
+  "verdict": "AFFECTED",
+  "faults": ["F1", "S2", "S3", "S1"],
+  "evidence": "fl_cross_line.py:106 'sorted_lines = sorted(lines_dict.items(), key=lambda x: str(x[0]))' then :116 'if is_gallows and current:' splits paragraphs over that order; :159-163 pairs para[i], para[i+1]; :253-256 'shuf_first = np.random.permutation(first_stages)' / 'null_mean_gaps.append(float(np.mean(shuf_first - last_stages)))'; :411 'within_same = 68.2'",
+  "effect": "Lines are sorted as text (1,10,11,...,19,2,20,...) before paragraphs are cut at gallows-initial lines and adjacent pairs are formed. Measured on the B corpus (before the FL-presence filter): 342 of 1,829 within-paragraph adjacent pairs (18.7%) are not true neighbouring lines, and 276 of 591 'paragraphs' (46.7%) splice lines from different true paragraphs. Every registered number is computed on these pairs; non-adjacent pairs dilute any carryover toward zero, which favours the registered independence. Also: (S2) 'observed gap equals the null gap exactly' is an identity, since permuting first_stages cannot change its mean; (S3) the 68.2%->27.9% SAME and 4.5%->44.3% backward contrasts compare to a hard-coded within-line C786 value, not the cross-line expectation under the shuffle; (S1) 'mean-stage rho=0.063 is folio-mediated' is asserted, and the permutation is corpus-wide over pairs, not within folio. Note C2111 (PHASE_796) re-tested carryover in numeric order: not detected but below power.",
+  "registered_value_at_risk": "endpoint rho 0.032 broad / 0.003 narrow (p 0.216/0.963); N=1,446/230 pairs; SAME 27.9%, backward 44.3%; mean-stage rho 0.063 (p=0.017); 'gap equals null'",
+  "confidence": "high"
+ },
+ {
+  "row": "C847",
+  "script": "phases/PARAGRAPH_INTERNAL_PROFILING/scripts/01_a_size_density_profile.py",
+  "verdict": "NOT AFFECTED",
+  "faults": ["S2"],
+  "evidence": "01_a_size_density_profile.py:78-79 'min(line_counts)' / 'max(line_counts)' over integer counts; upstream 00_build_paragraph_inventory.py:38-41 'for token in tokens: if token.par_initial or token.folio != current_folio:' (file order, no sort)",
+  "effect": "False positive: min/max over integer line counts. Paragraphs are built upstream by walking tokens in transcript order and splitting at par_initial, so line_count is correct (342 paragraphs = 86+142+86+28 as registered). Semantic (S2): folio_position is derived from the same segmentation whose size is compared. An 'only' paragraph is by definition the whole folio (hence 11.79 lines), and 'middle' paragraphs exist only on folios with 3+ paragraphs (hence small). The position-size contrast is largely built in; the A vs B d=0.110 comes from another script.",
+  "registered_value_at_risk": "'only' = 11.79 lines and the position contrast (interpretation, not value)",
+  "confidence": "high"
+ }
+]

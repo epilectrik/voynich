@@ -1,0 +1,10345 @@
+{
+ "074": {
+  "scripts": [],
+  "phases": []
+ },
+ "1000": {
+  "scripts": [],
+  "phases": [
+   "HUB_ROLE_DECOMPOSITION"
+  ]
+ },
+ "1001": {
+  "scripts": [],
+  "phases": [
+   "PP_INFORMATION_DECOMPOSITION"
+  ]
+ },
+ "1002": {
+  "scripts": [],
+  "phases": [
+   "SUFFIX_POSITIONAL_STATE_MAPPING"
+  ]
+ },
+ "1003": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_MIDDLE_SUFFIX_SYNERGY"
+  ]
+ },
+ "1004": {
+  "scripts": [],
+  "phases": [
+   "FULL_TOKEN_TRANSITION_DEPTH"
+  ]
+ },
+ "1005": {
+  "scripts": [
+   "bubble_point_test.py"
+  ],
+  "phases": [
+   "BUBBLE_POINT_OSCILLATION_TEST"
+  ]
+ },
+ "1006": {
+  "scripts": [
+   "dwell_architecture.py"
+  ],
+  "phases": [
+   "REGIME_DWELL_ARCHITECTURE"
+  ]
+ },
+ "1007": {
+  "scripts": [
+   "dwell_architecture.py",
+   "gatekeeper_analysis.py"
+  ],
+  "phases": [
+   "AXM_GATEKEEPER_INVESTIGATION",
+   "REGIME_DWELL_ARCHITECTURE"
+  ]
+ },
+ "1008": {
+  "scripts": [
+   "gatekeeper_analysis.py"
+  ],
+  "phases": [
+   "AXM_GATEKEEPER_INVESTIGATION"
+  ]
+ },
+ "1009": {
+  "scripts": [
+   "gatekeeper_analysis.py"
+  ],
+  "phases": [
+   "AXM_GATEKEEPER_INVESTIGATION"
+  ]
+ },
+ "1010": {
+  "scripts": [
+   "automaton_necessity.py"
+  ],
+  "phases": [
+   "MACRO_AUTOMATON_NECESSITY"
+  ]
+ },
+ "1011": {
+  "scripts": [
+   "geometric_footprint.py"
+  ],
+  "phases": [
+   "GEOMETRIC_MACRO_STATE_FOOTPRINT"
+  ]
+ },
+ "1012": {
+  "scripts": [
+   "prefix_enforcement.py",
+   "voynich.py"
+  ],
+  "phases": [
+   "PREFIX_MACRO_STATE_ENFORCEMENT"
+  ]
+ },
+ "1013": {
+  "scripts": [
+   "bridge_selection.py",
+   "voynich.py"
+  ],
+  "phases": [
+   "BRIDGE_MIDDLE_SELECTION_MECHANISM",
+   "PREFIX_MIDDLE_SELECTIVITY"
+  ]
+ },
+ "1014": {
+  "scripts": [
+   "survivor_geometry.py"
+  ],
+  "phases": [
+   "CLASS_COSURVIVAL_TEST",
+   "SURVIVOR_SET_GEOMETRY_ALIGNMENT"
+  ]
+ },
+ "1015": {
+  "scripts": [
+   "prefix_composition_routing.py",
+   "voynich.py"
+  ],
+  "phases": [
+   "PREFIX_COMPOSITION_STATE_ROUTING"
+  ]
+ },
+ "1016": {
+  "scripts": [
+   "folio_macro_decomposition.py"
+  ],
+  "phases": [
+   "FOLIO_MACRO_AUTOMATON_DECOMPOSITION"
+  ]
+ },
+ "1017": {
+  "scripts": [
+   "macro_dynamics_decomposition.py",
+   "voynich.py"
+  ],
+  "phases": [
+   "MACRO_DYNAMICS_VARIANCE_DECOMPOSITION"
+  ]
+ },
+ "1018": {
+  "scripts": [
+   "archetype_anatomy.py"
+  ],
+  "phases": [
+   "ARCHETYPE_GEOMETRIC_ANATOMY"
+  ]
+ },
+ "1019": {
+  "scripts": [
+   "tensor_decomposition.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_TENSOR_DECOMPOSITION"
+  ]
+ },
+ "1020": {
+  "scripts": [
+   "tensor_archetype_geometry.py"
+  ],
+  "phases": [
+   "TENSOR_ARCHETYPE_GEOMETRY"
+  ]
+ },
+ "1021": {
+  "scripts": [
+   "cp_factor_characterization.py"
+  ],
+  "phases": [
+   "CP_FACTOR_CHARACTERIZATION"
+  ]
+ },
+ "1022": {
+  "scripts": [
+   "paragraph_macro_dynamics.py"
+  ],
+  "phases": [
+   "PARAGRAPH_MACRO_DYNAMICS"
+  ]
+ },
+ "1023": {
+  "scripts": [
+   "structural_necessity_ablation.py"
+  ],
+  "phases": [
+   "STRUCTURAL_NECESSITY_ABLATION"
+  ]
+ },
+ "1024": {
+  "scripts": [
+   "structural_directionality.py"
+  ],
+  "phases": [
+   "STRUCTURAL_DIRECTIONALITY"
+  ]
+ },
+ "1025": {
+  "scripts": [
+   "generative_sufficiency.py"
+  ],
+  "phases": [
+   "GENERATIVE_SUFFICIENCY"
+  ]
+ },
+ "1026": {
+  "scripts": [
+   "grammar_component_necessity.py"
+  ],
+  "phases": [
+   "GRAMMAR_COMPONENT_NECESSITY"
+  ]
+ },
+ "1027": {
+  "scripts": [
+   "hazard_violation_archaeology.py"
+  ],
+  "phases": [
+   "HAZARD_VIOLATION_ARCHAEOLOGY"
+  ]
+ },
+ "1028": {
+  "scripts": [
+   "vocabulary_curation_rule.py"
+  ],
+  "phases": [
+   "VOCABULARY_CURATION_RULE"
+  ]
+ },
+ "1029": {
+  "scripts": [
+   "section_grammar_variation.py"
+  ],
+  "phases": [
+   "SECTION_GRAMMAR_VARIATION"
+  ]
+ },
+ "1030": {
+  "scripts": [
+   "section_grammar_variation.py"
+  ],
+  "phases": [
+   "SECTION_GRAMMAR_VARIATION"
+  ]
+ },
+ "1031": {
+  "scripts": [
+   "fl_cross_line.py"
+  ],
+  "phases": [
+   "FL_CROSS_LINE_CONTINUITY"
+  ]
+ },
+ "1032": {
+  "scripts": [
+   "b5_diagnosis.py",
+   "b5_fix.py"
+  ],
+  "phases": [
+   "PREFIX_ASYMMETRY_CORRECTION"
+  ]
+ },
+ "1033": {
+  "scripts": [
+   "c2_diagnosis.py",
+   "c2_fix.py",
+   "generative_sufficiency.py"
+  ],
+  "phases": [
+   "C2_CC_SUFFIX_FREE"
+  ]
+ },
+ "1034": {
+  "scripts": [
+   "m5_comprehensive.py",
+   "prefix_factored_design.py",
+   "symmetric_forbidden.py"
+  ],
+  "phases": [
+   "PREFIX_FACTORED_DESIGN"
+  ]
+ },
+ "1035": {
+  "scripts": [
+   "axm_residual_decomposition.py"
+  ],
+  "phases": [
+   "AXM_RESIDUAL_DECOMPOSITION"
+  ]
+ },
+ "1036": {
+  "scripts": [
+   "exit_pathway_profiling.py"
+  ],
+  "phases": [
+   "EXIT_PATHWAY_PROFILING"
+  ]
+ },
+ "1037": {
+  "scripts": [
+   "axm_class_composition.py"
+  ],
+  "phases": [
+   "AXM_CLASS_COMPOSITION"
+  ]
+ },
+ "1038": {
+  "scripts": [
+   "axm_run_microsequence.py"
+  ],
+  "phases": [
+   "AXM_RUN_MICROSEQUENCE"
+  ]
+ },
+ "1039": {
+  "scripts": [],
+  "phases": [
+   "A_PARAGRAPH_COMBINATORICS"
+  ]
+ },
+ "1040": {
+  "scripts": [],
+  "phases": [
+   "A_PARAGRAPH_COMBINATORICS"
+  ]
+ },
+ "1041": {
+  "scripts": [],
+  "phases": [
+   "A_PARAGRAPH_COMBINATORICS"
+  ]
+ },
+ "1042": {
+  "scripts": [
+   "section_line_grammar.py"
+  ],
+  "phases": [
+   "SECTION_PARAMETERIZED_LINE_GRAMMAR"
+  ]
+ },
+ "1043": {
+  "scripts": [
+   "section_line_grammar.py"
+  ],
+  "phases": [
+   "SECTION_PARAMETERIZED_LINE_GRAMMAR"
+  ]
+ },
+ "1044": {
+  "scripts": [
+   "section_line_grammar.py"
+  ],
+  "phases": [
+   "SECTION_PARAMETERIZED_LINE_GRAMMAR"
+  ]
+ },
+ "1045": {
+  "scripts": [
+   "section_line_grammar.py"
+  ],
+  "phases": [
+   "SECTION_PARAMETERIZED_LINE_GRAMMAR"
+  ]
+ },
+ "1046": {
+  "scripts": [
+   "section_line_grammar.py"
+  ],
+  "phases": [
+   "SECTION_PARAMETERIZED_LINE_GRAMMAR"
+  ]
+ },
+ "1047": {
+  "scripts": [
+   "section_residual_decomposition.py"
+  ],
+  "phases": [
+   "SECTION_RESIDUAL_DECOMPOSITION"
+  ]
+ },
+ "1048": {
+  "scripts": [
+   "section_residual_decomposition.py"
+  ],
+  "phases": [
+   "SECTION_RESIDUAL_DECOMPOSITION"
+  ]
+ },
+ "1049": {
+  "scripts": [
+   "ab_section_correspondence.py"
+  ],
+  "phases": [
+   "A_B_SECTION_CORRESPONDENCE"
+  ]
+ },
+ "1050": {
+  "scripts": [
+   "ab_section_correspondence.py"
+  ],
+  "phases": [
+   "A_B_SECTION_CORRESPONDENCE"
+  ]
+ },
+ "1051": {
+  "scripts": [
+   "ab_section_correspondence.py"
+  ],
+  "phases": [
+   "A_B_SECTION_CORRESPONDENCE"
+  ]
+ },
+ "1052": {
+  "scripts": [
+   "paragraph_gradient_combinatorics.py"
+  ],
+  "phases": [
+   "PARAGRAPH_GRADIENT_COMBINATORICS"
+  ]
+ },
+ "1053": {
+  "scripts": [
+   "paragraph_gradient_combinatorics.py"
+  ],
+  "phases": [
+   "PARAGRAPH_GRADIENT_COMBINATORICS"
+  ]
+ },
+ "1054": {
+  "scripts": [
+   "affordance_bin_paragraph_dynamics.py"
+  ],
+  "phases": [
+   "AFFORDANCE_BIN_PARAGRAPH_DYNAMICS"
+  ]
+ },
+ "1055": {
+  "scripts": [
+   "section_specific_m2.py"
+  ],
+  "phases": [
+   "SECTION_SPECIFIC_M2"
+  ]
+ },
+ "1056": {
+  "scripts": [
+   "brunschwig_midprocess_absence.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_MIDPROCESS_ABSENCE"
+  ]
+ },
+ "1057": {
+  "scripts": [
+   "rupescissa_reverse_test.py"
+  ],
+  "phases": [
+   "RUPESCISSA_REVERSE_TEST"
+  ]
+ },
+ "1058": {
+  "scripts": [
+   "morphological_deep_structure.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_DEEP_STRUCTURE"
+  ]
+ },
+ "1059": {
+  "scripts": [
+   "morphological_deep_structure.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_DEEP_STRUCTURE"
+  ]
+ },
+ "1060": {
+  "scripts": [
+   "morphological_deep_structure.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_DEEP_STRUCTURE"
+  ]
+ },
+ "1061": {
+  "scripts": [
+   "morphological_deep_structure.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_DEEP_STRUCTURE"
+  ]
+ },
+ "1062": {
+  "scripts": [
+   "morphological_deep_structure.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_DEEP_STRUCTURE"
+  ]
+ },
+ "1063": {
+  "scripts": [
+   "morphological_joint_space.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_JOINT_SPACE_ARCHITECTURE"
+  ]
+ },
+ "1064": {
+  "scripts": [
+   "morphological_joint_space.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_JOINT_SPACE_ARCHITECTURE"
+  ]
+ },
+ "1065": {
+  "scripts": [
+   "morphological_joint_space.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_JOINT_SPACE_ARCHITECTURE"
+  ]
+ },
+ "1066": {
+  "scripts": [
+   "morphological_joint_space.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_JOINT_SPACE_ARCHITECTURE"
+  ]
+ },
+ "1067": {
+  "scripts": [
+   "morphological_joint_space.py"
+  ],
+  "phases": [
+   "MORPHOLOGICAL_JOINT_SPACE_ARCHITECTURE"
+  ]
+ },
+ "1068": {
+  "scripts": [
+   "multi_layer_compatibility.py"
+  ],
+  "phases": [
+   "C475_AUDIT",
+   "MULTI_LAYER_COMPATIBILITY_ARCHITECTURE"
+  ]
+ },
+ "1069": {
+  "scripts": [],
+  "phases": [
+   "MULTI_LAYER_COMPATIBILITY_ARCHITECTURE"
+  ]
+ },
+ "1070": {
+  "scripts": [],
+  "phases": [
+   "MULTI_LAYER_COMPATIBILITY_ARCHITECTURE"
+  ]
+ },
+ "1071": {
+  "scripts": [],
+  "phases": [
+   "MULTI_LAYER_COMPATIBILITY_ARCHITECTURE"
+  ]
+ },
+ "1072": {
+  "scripts": [],
+  "phases": [
+   "MULTI_LAYER_COMPATIBILITY_ARCHITECTURE"
+  ]
+ },
+ "1073": {
+  "scripts": [],
+  "phases": [
+   "TERMINAL_COMPATIBILITY_GEOGRAPHY"
+  ]
+ },
+ "1074": {
+  "scripts": [],
+  "phases": [
+   "TERMINAL_COMPATIBILITY_GEOGRAPHY"
+  ]
+ },
+ "1075": {
+  "scripts": [],
+  "phases": [
+   "TERMINAL_COMPATIBILITY_GEOGRAPHY"
+  ]
+ },
+ "1076": {
+  "scripts": [],
+  "phases": [
+   "TERMINAL_COMPATIBILITY_GEOGRAPHY"
+  ]
+ },
+ "1077": {
+  "scripts": [],
+  "phases": [
+   "TERMINAL_COMPATIBILITY_GEOGRAPHY"
+  ]
+ },
+ "1078": {
+  "scripts": [],
+  "phases": [
+   "HT_INTERACTION_ARCHITECTURE"
+  ]
+ },
+ "1079": {
+  "scripts": [],
+  "phases": [
+   "HT_INTERACTION_ARCHITECTURE"
+  ]
+ },
+ "1080": {
+  "scripts": [],
+  "phases": [
+   "HT_INTERACTION_ARCHITECTURE"
+  ]
+ },
+ "1081": {
+  "scripts": [],
+  "phases": [
+   "HT_INTERACTION_ARCHITECTURE"
+  ]
+ },
+ "1082": {
+  "scripts": [],
+  "phases": [
+   "HT_INTERACTION_ARCHITECTURE"
+  ]
+ },
+ "1083": {
+  "scripts": [],
+  "phases": [
+   "HT_INTERACTION_ARCHITECTURE"
+  ]
+ },
+ "1084": {
+  "scripts": [
+   "galenic_tests.py"
+  ],
+  "phases": [
+   "GALENIC_PARALLEL_TESTS"
+  ]
+ },
+ "1085": {
+  "scripts": [
+   "bio_domain_tests.py"
+  ],
+  "phases": [
+   "BIO_DOMAIN_DISTINCTIVENESS"
+  ]
+ },
+ "1086": {
+  "scripts": [
+   "bio_domain_tests.py"
+  ],
+  "phases": [
+   "BIO_DOMAIN_DISTINCTIVENESS"
+  ]
+ },
+ "1087": {
+  "scripts": [
+   "bio_domain_tests.py"
+  ],
+  "phases": [
+   "BIO_DOMAIN_DISTINCTIVENESS"
+  ]
+ },
+ "1099": {
+  "scripts": [
+   "bridge_backbone_survey.py"
+  ],
+  "phases": [
+   "BRIDGE_BACKBONE_MANUSCRIPT_SURVEY"
+  ]
+ },
+ "109": {
+  "scripts": [
+   "phase18_failure_typology.py"
+  ],
+  "phases": []
+ },
+ "1102": {
+  "scripts": [
+   "bridge_backbone_survey.py"
+  ],
+  "phases": [
+   "BRIDGE_BACKBONE_MANUSCRIPT_SURVEY"
+  ]
+ },
+ "1103": {
+  "scripts": [
+   "section_bridge_dynamics.py"
+  ],
+  "phases": [
+   "SECTION_BRIDGE_DYNAMICS"
+  ]
+ },
+ "1104": {
+  "scripts": [
+   "section_bridge_dynamics.py"
+  ],
+  "phases": [
+   "SECTION_BRIDGE_DYNAMICS"
+  ]
+ },
+ "1105": {
+  "scripts": [
+   "section_bridge_dynamics.py"
+  ],
+  "phases": [
+   "SECTION_BRIDGE_DYNAMICS"
+  ]
+ },
+ "1106": {
+  "scripts": [
+   "stars_recipe_characterization.py"
+  ],
+  "phases": [
+   "STARS_RECIPE_CHARACTERIZATION"
+  ]
+ },
+ "1107": {
+  "scripts": [
+   "stars_recipe_characterization.py"
+  ],
+  "phases": [
+   "STARS_RECIPE_CHARACTERIZATION"
+  ]
+ },
+ "1108": {
+  "scripts": [
+   "stars_recipe_characterization.py"
+  ],
+  "phases": [
+   "STARS_RECIPE_CHARACTERIZATION"
+  ]
+ },
+ "1111": {
+  "scripts": [
+   "stars_paradox_resolution.py"
+  ],
+  "phases": [
+   "STARS_PARADOX_RESOLUTION"
+  ]
+ },
+ "1112": {
+  "scripts": [],
+  "phases": []
+ },
+ "1116": {
+  "scripts": [
+   "section_incompatibility_test.py"
+  ],
+  "phases": [
+   "SECTION_INCOMPATIBILITY_TEST"
+  ]
+ },
+ "1117": {
+  "scripts": [
+   "reading_direction_test.py"
+  ],
+  "phases": [
+   "READING_DIRECTION_TEST"
+  ]
+ },
+ "1118": {
+  "scripts": [
+   "reading_direction_test.py"
+  ],
+  "phases": [
+   "READING_DIRECTION_TEST"
+  ]
+ },
+ "1119": {
+  "scripts": [
+   "reading_direction_test.py"
+  ],
+  "phases": [
+   "READING_DIRECTION_TEST"
+  ]
+ },
+ "1120": {
+  "scripts": [
+   "lifecycle_domain_test.py"
+  ],
+  "phases": [
+   "LIFECYCLE_DOMAIN_TEST"
+  ]
+ },
+ "1121": {
+  "scripts": [
+   "lifecycle_domain_test.py"
+  ],
+  "phases": [
+   "LIFECYCLE_DOMAIN_TEST"
+  ]
+ },
+ "1124": {
+  "scripts": [],
+  "phases": [
+   "BRIDGE_MIDDLE_SELECTION_MECHANISM"
+  ]
+ },
+ "1125": {
+  "scripts": [],
+  "phases": []
+ },
+ "1126": {
+  "scripts": [],
+  "phases": []
+ },
+ "1127": {
+  "scripts": [],
+  "phases": []
+ },
+ "1128": {
+  "scripts": [],
+  "phases": []
+ },
+ "1129": {
+  "scripts": [
+   "ptext_rosettes_integration.py"
+  ],
+  "phases": [
+   "ROSETTES_SYSTEM_REVALIDATION"
+  ]
+ },
+ "1130": {
+  "scripts": [],
+  "phases": []
+ },
+ "1131": {
+  "scripts": [],
+  "phases": []
+ },
+ "1132": {
+  "scripts": [],
+  "phases": []
+ },
+ "1133": {
+  "scripts": [],
+  "phases": []
+ },
+ "1134": {
+  "scripts": [],
+  "phases": []
+ },
+ "1135": {
+  "scripts": [],
+  "phases": []
+ },
+ "1136": {
+  "scripts": [],
+  "phases": []
+ },
+ "1137": {
+  "scripts": [],
+  "phases": []
+ },
+ "1138": {
+  "scripts": [],
+  "phases": []
+ },
+ "1139": {
+  "scripts": [],
+  "phases": []
+ },
+ "1140": {
+  "scripts": [],
+  "phases": []
+ },
+ "1141": {
+  "scripts": [],
+  "phases": []
+ },
+ "1142": {
+  "scripts": [],
+  "phases": []
+ },
+ "1143": {
+  "scripts": [],
+  "phases": []
+ },
+ "1144": {
+  "scripts": [],
+  "phases": []
+ },
+ "1145": {
+  "scripts": [],
+  "phases": []
+ },
+ "1146": {
+  "scripts": [],
+  "phases": []
+ },
+ "1147": {
+  "scripts": [],
+  "phases": []
+ },
+ "1148": {
+  "scripts": [],
+  "phases": []
+ },
+ "1149": {
+  "scripts": [],
+  "phases": []
+ },
+ "1150": {
+  "scripts": [],
+  "phases": []
+ },
+ "1151": {
+  "scripts": [],
+  "phases": []
+ },
+ "1152": {
+  "scripts": [],
+  "phases": [
+   "SECTION_CONDITIONED_GENERATIVE_FIDELITY"
+  ]
+ },
+ "1153": {
+  "scripts": [],
+  "phases": [
+   "SECTION_CONDITIONED_GENERATIVE_FIDELITY"
+  ]
+ },
+ "1154": {
+  "scripts": [],
+  "phases": [
+   "SECTION_CONDITIONED_GENERATIVE_FIDELITY"
+  ]
+ },
+ "1155": {
+  "scripts": [],
+  "phases": [
+   "PARAGRAPH_KERNEL_DYNAMICS"
+  ]
+ },
+ "1156": {
+  "scripts": [],
+  "phases": [
+   "LINE_TRANSITION_DYNAMICS"
+  ]
+ },
+ "1157": {
+  "scripts": [],
+  "phases": [
+   "LINE_TRANSITION_DYNAMICS"
+  ]
+ },
+ "1158": {
+  "scripts": [],
+  "phases": [
+   "BOUNDARY_DIVERGENCE_DECOMPOSITION"
+  ]
+ },
+ "1159": {
+  "scripts": [],
+  "phases": [
+   "BOUNDARY_DIVERGENCE_DECOMPOSITION"
+  ]
+ },
+ "1160": {
+  "scripts": [],
+  "phases": [
+   "BOUNDARY_DIVERGENCE_DECOMPOSITION"
+  ]
+ },
+ "1161": {
+  "scripts": [],
+  "phases": [
+   "BOUNDARY_DIVERGENCE_DECOMPOSITION"
+  ]
+ },
+ "1162": {
+  "scripts": [],
+  "phases": [
+   "ENTRY_RESET_MECHANISM"
+  ]
+ },
+ "1163": {
+  "scripts": [],
+  "phases": [
+   "ENTRY_RESET_MECHANISM"
+  ]
+ },
+ "1164": {
+  "scripts": [],
+  "phases": [
+   "ENTRY_RESET_MECHANISM"
+  ]
+ },
+ "1165": {
+  "scripts": [],
+  "phases": [
+   "ENTRY_RESET_MECHANISM"
+  ]
+ },
+ "1166": {
+  "scripts": [
+   "exit_divergence_symmetry.py"
+  ],
+  "phases": [
+   "EXIT_DIVERGENCE_SYMMETRY"
+  ]
+ },
+ "1167": {
+  "scripts": [
+   "exit_divergence_symmetry.py"
+  ],
+  "phases": [
+   "EXIT_DIVERGENCE_SYMMETRY"
+  ]
+ },
+ "1168": {
+  "scripts": [
+   "exit_divergence_symmetry.py"
+  ],
+  "phases": [
+   "EXIT_DIVERGENCE_SYMMETRY"
+  ]
+ },
+ "1169": {
+  "scripts": [
+   "residual_freedom_characterization.py"
+  ],
+  "phases": [
+   "RESIDUAL_FREEDOM_CHARACTERIZATION"
+  ]
+ },
+ "1170": {
+  "scripts": [
+   "link_functional_architecture.py"
+  ],
+  "phases": [
+   "LINK_FUNCTIONAL_ARCHITECTURE"
+  ]
+ },
+ "1171": {
+  "scripts": [
+   "link_functional_architecture.py"
+  ],
+  "phases": [
+   "LINK_FUNCTIONAL_ARCHITECTURE"
+  ]
+ },
+ "1172": {
+  "scripts": [
+   "link_functional_architecture.py"
+  ],
+  "phases": [
+   "LINK_FUNCTIONAL_ARCHITECTURE"
+  ]
+ },
+ "1173": {
+  "scripts": [
+   "link_functional_architecture.py"
+  ],
+  "phases": [
+   "LINK_FUNCTIONAL_ARCHITECTURE"
+  ]
+ },
+ "1174": {
+  "scripts": [
+   "link_functional_architecture.py"
+  ],
+  "phases": [
+   "LINK_FUNCTIONAL_ARCHITECTURE"
+  ]
+ },
+ "1175": {
+  "scripts": [
+   "dark_pipeline_combinatorics.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_COMBINATORICS"
+  ]
+ },
+ "1176": {
+  "scripts": [
+   "dark_pipeline_combinatorics.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_COMBINATORICS"
+  ]
+ },
+ "1177": {
+  "scripts": [
+   "dark_pipeline_combinatorics.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_COMBINATORICS"
+  ]
+ },
+ "1178": {
+  "scripts": [
+   "dark_pipeline_combinatorics.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_COMBINATORICS"
+  ]
+ },
+ "1179": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1180": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1181": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1182": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1183": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1184": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1185": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1186": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1187": {
+  "scripts": [
+   "sister_pair_mechanism.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_MECHANISM"
+  ]
+ },
+ "1188": {
+  "scripts": [],
+  "phases": [
+   "SISTER_ENTRY_DIVERGENCE_EXTENSION"
+  ]
+ },
+ "1189": {
+  "scripts": [],
+  "phases": [
+   "SISTER_ENTRY_DIVERGENCE_EXTENSION"
+  ]
+ },
+ "1190": {
+  "scripts": [
+   "behavioral_prediction_v2.py",
+   "crossword_validation.py",
+   "grammatical_role_test.py"
+  ],
+  "phases": [
+   "COMPOUND_DECOMPOSITION",
+   "CROSSWORD_GLOSS_VALIDATION"
+  ]
+ },
+ "1191": {
+  "scripts": [
+   "crossword_refined.py",
+   "crossword_validation.py",
+   "grammatical_role_test.py"
+  ],
+  "phases": [
+   "CROSSWORD_GLOSS_VALIDATION"
+  ]
+ },
+ "1192": {
+  "scripts": [
+   "positional_atomicity_test.py"
+  ],
+  "phases": [
+   "POSITIONAL_ATOMICITY"
+  ]
+ },
+ "1193": {
+  "scripts": [
+   "positional_atomicity_test.py"
+  ],
+  "phases": [
+   "POSITIONAL_ATOMICITY"
+  ]
+ },
+ "1194": {
+  "scripts": [
+   "positional_atomicity_test.py"
+  ],
+  "phases": [
+   "POSITIONAL_ATOMICITY"
+  ]
+ },
+ "1195": {
+  "scripts": [
+   "generate_autogloss.py",
+   "spotcheck_report.py"
+  ],
+  "phases": [
+   "ATOM_GLOSS_AUDIT"
+  ]
+ },
+ "1196": {
+  "scripts": [
+   "generate_autogloss.py"
+  ],
+  "phases": [
+   "ATOM_GLOSS_AUDIT"
+  ]
+ },
+ "1197": {
+  "scripts": [
+   "atom_extensibility_test.py"
+  ],
+  "phases": [
+   "ATOM_EXTENSIBILITY"
+  ]
+ },
+ "1198": {
+  "scripts": [
+   "atom_extensibility_test.py"
+  ],
+  "phases": [
+   "ATOM_EXTENSIBILITY"
+  ]
+ },
+ "1199": {
+  "scripts": [
+   "atom_extensibility_test.py"
+  ],
+  "phases": [
+   "ATOM_EXTENSIBILITY"
+  ]
+ },
+ "1200": {
+  "scripts": [
+   "order_carryover_test.py"
+  ],
+  "phases": [
+   "ATOM_EXTENSIBILITY"
+  ]
+ },
+ "1201": {
+  "scripts": [
+   "h_kernel_transition_test.py"
+  ],
+  "phases": [
+   "ENERGY_MODE_TRANSITION"
+  ]
+ },
+ "1202": {
+  "scripts": [
+   "h_kernel_transition_test.py"
+  ],
+  "phases": [
+   "ENERGY_MODE_TRANSITION"
+  ]
+ },
+ "1203": {
+  "scripts": [
+   "ch_sh_middle_exploration.py"
+  ],
+  "phases": [
+   "ENERGY_MODE_TRANSITION"
+  ]
+ },
+ "1204": {
+  "scripts": [
+   "i_atom_test.py"
+  ],
+  "phases": [
+   "I_ATOM_CHARACTERIZATION"
+  ]
+ },
+ "1205": {
+  "scripts": [
+   "i_atom_test.py"
+  ],
+  "phases": [
+   "I_ATOM_CHARACTERIZATION"
+  ]
+ },
+ "1206": {
+  "scripts": [
+   "c965_prefix_retest.py",
+   "i_atom_test.py"
+  ],
+  "phases": [
+   "GRADIENT_DECOMPOSITION",
+   "I_ATOM_CHARACTERIZATION"
+  ]
+ },
+ "1207": {
+  "scripts": [
+   "atom_census_test.py"
+  ],
+  "phases": [
+   "ATOM_BEHAVIORAL_CENSUS"
+  ]
+ },
+ "1208": {
+  "scripts": [
+   "atom_census_test.py"
+  ],
+  "phases": [
+   "ATOM_BEHAVIORAL_CENSUS"
+  ]
+ },
+ "1209": {
+  "scripts": [
+   "atom_census_test.py"
+  ],
+  "phases": [
+   "ATOM_BEHAVIORAL_CENSUS"
+  ]
+ },
+ "1210": {
+  "scripts": [
+   "slot_interaction_test.py"
+  ],
+  "phases": [
+   "MIDDLE_SLOT_INTERACTION"
+  ]
+ },
+ "1211": {
+  "scripts": [
+   "slot_interaction_test.py"
+  ],
+  "phases": [
+   "MIDDLE_SLOT_INTERACTION"
+  ]
+ },
+ "1212": {
+  "scripts": [
+   "chaining_test.py"
+  ],
+  "phases": [
+   "CROSS_TOKEN_CHAINING"
+  ]
+ },
+ "1213": {
+  "scripts": [
+   "chaining_test.py"
+  ],
+  "phases": [
+   "CROSS_TOKEN_CHAINING"
+  ]
+ },
+ "1214": {
+  "scripts": [
+   "line_modes_test.py"
+  ],
+  "phases": [
+   "LINE_COMPOSITIONAL_MODES"
+  ]
+ },
+ "1215": {
+  "scripts": [
+   "compound_slot_test.py"
+  ],
+  "phases": [
+   "COMPOUND_SLOT_GRAMMAR"
+  ]
+ },
+ "1216": {
+  "scripts": [
+   "compound_slot_test.py"
+  ],
+  "phases": [
+   "COMPOUND_SLOT_GRAMMAR"
+  ]
+ },
+ "1217": {
+  "scripts": [
+   "atom_profiles.py"
+  ],
+  "phases": [
+   "ATOM_PROFILE_SYNTHESIS"
+  ]
+ },
+ "1218": {
+  "scripts": [
+   "prefix_atom_test.py"
+  ],
+  "phases": [
+   "PREFIX_ATOM_ROLES"
+  ]
+ },
+ "1219": {
+  "scripts": [
+   "prefix_atom_test.py"
+  ],
+  "phases": [
+   "PREFIX_ATOM_ROLES"
+  ]
+ },
+ "121": {
+  "scripts": [],
+  "phases": []
+ },
+ "1220": {
+  "scripts": [
+   "prefix_atom_test.py"
+  ],
+  "phases": [
+   "PREFIX_ATOM_ROLES"
+  ]
+ },
+ "1221": {
+  "scripts": [
+   "prefix_atom_test.py"
+  ],
+  "phases": [
+   "PREFIX_ATOM_ROLES"
+  ]
+ },
+ "1222": {
+  "scripts": [
+   "modern_distillation_comparison.py"
+  ],
+  "phases": [
+   "MODERN_DISTILLATION_DIMENSIONAL_COMPARISON"
+  ]
+ },
+ "1223": {
+  "scripts": [
+   "midprocess_subtype_test.py"
+  ],
+  "phases": [
+   "MODERN_DISTILLATION_DIMENSIONAL_COMPARISON"
+  ]
+ },
+ "1224": {
+  "scripts": [
+   "plant_profile_matching.py"
+  ],
+  "phases": [
+   "PLANT_DISTILLATION_PROFILE_MATCHING"
+  ]
+ },
+ "1225": {
+  "scripts": [
+   "ke_thermal_test.py"
+  ],
+  "phases": [
+   "KE_THERMAL_CYCLING_VALIDATION",
+   "PHASE_758_ERUN_GLYPH_GATE"
+  ]
+ },
+ "1226": {
+  "scripts": [
+   "ek_corrective_test.py",
+   "ke_thermal_test.py"
+  ],
+  "phases": [
+   "KE_THERMAL_CYCLING_VALIDATION"
+  ]
+ },
+ "1227": {
+  "scripts": [
+   "apparatus_transition_detection.py"
+  ],
+  "phases": [
+   "APPARATUS_TRANSITION_DETECTION"
+  ]
+ },
+ "1228": {
+  "scripts": [
+   "apparatus_transition_detection.py"
+  ],
+  "phases": [
+   "APPARATUS_TRANSITION_DETECTION"
+  ]
+ },
+ "1229": {
+  "scripts": [
+   "apparatus_transition_detection.py",
+   "fractional_line_test.py"
+  ],
+  "phases": [
+   "APPARATUS_TRANSITION_DETECTION"
+  ]
+ },
+ "1230": {
+  "scripts": [
+   "extraction_cycling_test.py"
+  ],
+  "phases": [
+   "EXTRACTION_CYCLING_VALIDATION"
+  ]
+ },
+ "1231": {
+  "scripts": [
+   "extraction_cycling_test.py"
+  ],
+  "phases": [
+   "EXTRACTION_CYCLING_VALIDATION"
+  ]
+ },
+ "1232": {
+  "scripts": [
+   "extraction_cycling_test.py"
+  ],
+  "phases": [
+   "EXTRACTION_CYCLING_VALIDATION"
+  ]
+ },
+ "1233": {
+  "scripts": [
+   "cycle_tensor_analysis.py",
+   "loop_deep_analysis.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_ARCHITECTURE"
+  ]
+ },
+ "1234": {
+  "scripts": [
+   "extension_analysis.py",
+   "iteration_atom_analysis.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_ARCHITECTURE"
+  ]
+ },
+ "1235": {
+  "scripts": [
+   "decision_point_analysis.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_ARCHITECTURE"
+  ]
+ },
+ "1236": {
+  "scripts": [
+   "suffix_scope_analysis.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_ARCHITECTURE"
+  ]
+ },
+ "1237": {
+  "scripts": [
+   "loop_deep_analysis.py",
+   "stop_vs_ending_test.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_ARCHITECTURE"
+  ]
+ },
+ "1238": {
+  "scripts": [
+   "loop_deep_analysis.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_ARCHITECTURE"
+  ]
+ },
+ "1239": {
+  "scripts": [
+   "termination_analysis.py"
+  ],
+  "phases": [
+   "PARAGRAPH_TERMINATION_MECHANICS"
+  ]
+ },
+ "1240": {
+  "scripts": [
+   "termination_analysis.py"
+  ],
+  "phases": [
+   "PARAGRAPH_TERMINATION_MECHANICS"
+  ]
+ },
+ "1241": {
+  "scripts": [
+   "termination_analysis.py"
+  ],
+  "phases": [
+   "PARAGRAPH_TERMINATION_MECHANICS"
+  ]
+ },
+ "1242": {
+  "scripts": [
+   "_tmp_crossline_en.py",
+   "lane_cross_prediction.py"
+  ],
+  "phases": [
+   "EN_LANE_CROSS_PREDICTION"
+  ]
+ },
+ "1243": {
+  "scripts": [
+   "_tmp_ch_sh_pivot.py"
+  ],
+  "phases": [
+   "EN_LANE_CROSS_PREDICTION"
+  ]
+ },
+ "1244": {
+  "scripts": [
+   "_tmp_iin_ain_order.py",
+   "_tmp_sh_loop_or_advance.py"
+  ],
+  "phases": [
+   "EN_LANE_CROSS_PREDICTION"
+  ]
+ },
+ "1245": {
+  "scripts": [
+   "cross_lane_pairing.py"
+  ],
+  "phases": [
+   "EN_CROSS_LANE_PAIRING"
+  ]
+ },
+ "1246": {
+  "scripts": [
+   "cross_lane_pairing.py"
+  ],
+  "phases": [
+   "EN_CROSS_LANE_PAIRING"
+  ]
+ },
+ "1247": {
+  "scripts": [
+   "apparatus_profiles.py"
+  ],
+  "phases": [
+   "APPARATUS_VOCABULARY_CLASSIFICATION"
+  ]
+ },
+ "1248": {
+  "scripts": [
+   "apparatus_profiles.py"
+  ],
+  "phases": [
+   "APPARATUS_VOCABULARY_CLASSIFICATION"
+  ]
+ },
+ "1249": {
+  "scripts": [
+   "apparatus_profiles.py"
+  ],
+  "phases": [
+   "APPARATUS_VOCABULARY_CLASSIFICATION"
+  ]
+ },
+ "124": {
+  "scripts": [],
+  "phases": []
+ },
+ "1250": {
+  "scripts": [
+   "gloss_scale_validation.py"
+  ],
+  "phases": [
+   "GLOSS_SCALE_VALIDATION"
+  ]
+ },
+ "1251": {
+  "scripts": [
+   "atom_gloss_validation.py"
+  ],
+  "phases": [
+   "GLOSS_SCALE_VALIDATION"
+  ]
+ },
+ "1252": {
+  "scripts": [
+   "paragraph_operational_classification.py"
+  ],
+  "phases": [
+   "PARAGRAPH_OPERATIONAL_CLASSIFICATION"
+  ]
+ },
+ "1253": {
+  "scripts": [
+   "paragraph_operational_classification.py"
+  ],
+  "phases": [
+   "PARAGRAPH_OPERATIONAL_CLASSIFICATION"
+  ]
+ },
+ "1254": {
+  "scripts": [
+   "dark_pipeline_characterization.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_CHARACTERIZATION"
+  ]
+ },
+ "1255": {
+  "scripts": [
+   "category_section_vocabulary.py"
+  ],
+  "phases": [
+   "CATEGORY_SECTION_VOCABULARY"
+  ]
+ },
+ "1256": {
+  "scripts": [],
+  "phases": [
+   "SEQUENTIAL_CONTENT_PREDICTION"
+  ]
+ },
+ "1257": {
+  "scripts": [],
+  "phases": [
+   "SEQUENTIAL_CONTENT_PREDICTION"
+  ]
+ },
+ "1261": {
+  "scripts": [],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1262": {
+  "scripts": [],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1263": {
+  "scripts": [],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1264": {
+  "scripts": [],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1265": {
+  "scripts": [
+   "atom_profiles.py"
+  ],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1266": {
+  "scripts": [],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1267": {
+  "scripts": [],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1268": {
+  "scripts": [],
+  "phases": [
+   "A_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1269": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1270": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1271": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1272": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1273": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1274": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1275": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1276": {
+  "scripts": [],
+  "phases": [
+   "AZC_CATEGORY_SCATTERSHOT"
+  ]
+ },
+ "1277": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1278": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1279": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1280": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1281": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1282": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1283": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1284": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_B_EXECUTION"
+  ]
+ },
+ "1285": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_MECHANISM_DECOMPOSITION"
+  ]
+ },
+ "1286": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_MECHANISM_DECOMPOSITION"
+  ]
+ },
+ "1287": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_MECHANISM_DECOMPOSITION"
+  ]
+ },
+ "1288": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_MECHANISM_DECOMPOSITION"
+  ]
+ },
+ "1289": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_MECHANISM_DECOMPOSITION"
+  ]
+ },
+ "1290": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_MECHANISM_DECOMPOSITION"
+  ]
+ },
+ "1291": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_REGIME_INTEGRATION"
+  ]
+ },
+ "1292": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_REGIME_INTEGRATION"
+  ]
+ },
+ "1293": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_REGIME_INTEGRATION"
+  ]
+ },
+ "1294": {
+  "scripts": [],
+  "phases": [
+   "CATEGORY_REGIME_INTEGRATION"
+  ]
+ },
+ "1295": {
+  "scripts": [],
+  "phases": [
+   "PARAGRAPH_TERMINATION_TRIGGER"
+  ]
+ },
+ "1296": {
+  "scripts": [],
+  "phases": [
+   "PARAGRAPH_TERMINATION_TRIGGER"
+  ]
+ },
+ "1297": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_CATEGORY_ANATOMY"
+  ]
+ },
+ "1298": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_CATEGORY_ANATOMY"
+  ]
+ },
+ "1299": {
+  "scripts": [
+   "_tmp_chsh_divergence.py"
+  ],
+  "phases": [
+   "PREFIX_CATEGORY_ANATOMY"
+  ]
+ },
+ "1300": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_CATEGORY_ANATOMY"
+  ]
+ },
+ "1301": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_CATEGORY_ANATOMY"
+  ]
+ },
+ "1302": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_CATEGORY_ANATOMY"
+  ]
+ },
+ "1303": {
+  "scripts": [],
+  "phases": [
+   "SISTER_CATEGORY_MECHANISM"
+  ]
+ },
+ "1304": {
+  "scripts": [],
+  "phases": [
+   "SISTER_CATEGORY_MECHANISM"
+  ]
+ },
+ "1305": {
+  "scripts": [],
+  "phases": [
+   "SISTER_CATEGORY_MECHANISM"
+  ]
+ },
+ "1306": {
+  "scripts": [],
+  "phases": [
+   "SISTER_CATEGORY_MECHANISM"
+  ]
+ },
+ "1307": {
+  "scripts": [],
+  "phases": [
+   "SISTER_CATEGORY_MECHANISM"
+  ]
+ },
+ "1308": {
+  "scripts": [],
+  "phases": [
+   "CROSS_MODE_CATEGORY_COUPLING"
+  ]
+ },
+ "1309": {
+  "scripts": [],
+  "phases": [
+   "CROSS_MODE_CATEGORY_COUPLING"
+  ]
+ },
+ "1310": {
+  "scripts": [],
+  "phases": [
+   "CROSS_MODE_CATEGORY_COUPLING"
+  ]
+ },
+ "1311": {
+  "scripts": [],
+  "phases": [
+   "CROSS_MODE_CATEGORY_COUPLING"
+  ]
+ },
+ "1312": {
+  "scripts": [],
+  "phases": [
+   "CROSS_MODE_CATEGORY_COUPLING"
+  ]
+ },
+ "1313": {
+  "scripts": [],
+  "phases": [
+   "DISTILLATION_TERMINOLOGY_MAPPING"
+  ]
+ },
+ "1315": {
+  "scripts": [],
+  "phases": [
+   "DISTILLATION_TERMINOLOGY_MAPPING"
+  ]
+ },
+ "1316": {
+  "scripts": [],
+  "phases": [
+   "DISTILLATION_TERMINOLOGY_MAPPING"
+  ]
+ },
+ "1317": {
+  "scripts": [],
+  "phases": [
+   "TEXT_BLOCK_PARALLEL_OPERATORS"
+  ]
+ },
+ "1318": {
+  "scripts": [],
+  "phases": [
+   "TEXT_BLOCK_PARALLEL_OPERATORS"
+  ]
+ },
+ "1319": {
+  "scripts": [],
+  "phases": [
+   "TEXT_BLOCK_PARALLEL_OPERATORS"
+  ]
+ },
+ "1320": {
+  "scripts": [],
+  "phases": [
+   "TEXT_BLOCK_PARALLEL_OPERATORS"
+  ]
+ },
+ "1321": {
+  "scripts": [],
+  "phases": [
+   "BLOCK_GALLOWS_ORDERING"
+  ]
+ },
+ "1322": {
+  "scripts": [],
+  "phases": [
+   "BLOCK_GALLOWS_ORDERING"
+  ]
+ },
+ "1323": {
+  "scripts": [],
+  "phases": [
+   "BLOCK_EXECUTION_CYCLE"
+  ]
+ },
+ "1324": {
+  "scripts": [],
+  "phases": [
+   "BLOCK_EXECUTION_CYCLE"
+  ]
+ },
+ "1325": {
+  "scripts": [],
+  "phases": [
+   "BLOCK_EXECUTION_CYCLE"
+  ]
+ },
+ "1326": {
+  "scripts": [],
+  "phases": [
+   "BLOCK_EXECUTION_CYCLE"
+  ]
+ },
+ "1327": {
+  "scripts": [],
+  "phases": [
+   "SECTION_S_BLOCK_ARCHITECTURE"
+  ]
+ },
+ "1328": {
+  "scripts": [],
+  "phases": [
+   "SECTION_S_BLOCK_ARCHITECTURE"
+  ]
+ },
+ "1329": {
+  "scripts": [],
+  "phases": [
+   "SECTION_S_BLOCK_ARCHITECTURE"
+  ]
+ },
+ "1330": {
+  "scripts": [
+   "block_vocabulary_drift.py"
+  ],
+  "phases": [
+   "BLOCK_VOCABULARY_DRIFT"
+  ]
+ },
+ "1331": {
+  "scripts": [
+   "block_vocabulary_drift.py"
+  ],
+  "phases": [
+   "BLOCK_VOCABULARY_DRIFT"
+  ]
+ },
+ "1332": {
+  "scripts": [
+   "multiplexed_procedure_test.py"
+  ],
+  "phases": [
+   "MULTIPLEXED_PROCEDURE_TEST"
+  ]
+ },
+ "1333": {
+  "scripts": [
+   "multiplexed_procedure_test.py"
+  ],
+  "phases": [
+   "MULTIPLEXED_PROCEDURE_TEST"
+  ]
+ },
+ "1334": {
+  "scripts": [
+   "a_paragraph_category_architecture.py"
+  ],
+  "phases": [
+   "A_PARAGRAPH_CATEGORY_ARCHITECTURE"
+  ]
+ },
+ "1335": {
+  "scripts": [
+   "a_paragraph_category_architecture.py"
+  ],
+  "phases": [
+   "A_PARAGRAPH_CATEGORY_ARCHITECTURE"
+  ]
+ },
+ "1336": {
+  "scripts": [
+   "a_paragraph_category_architecture.py"
+  ],
+  "phases": [
+   "A_PARAGRAPH_CATEGORY_ARCHITECTURE"
+  ]
+ },
+ "1337": {
+  "scripts": [
+   "a_paragraph_category_architecture.py"
+  ],
+  "phases": [
+   "A_PARAGRAPH_CATEGORY_ARCHITECTURE"
+  ]
+ },
+ "1338": {
+  "scripts": [
+   "suffix_mode_assignment.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_ASSIGNMENT"
+  ]
+ },
+ "1339": {
+  "scripts": [
+   "suffix_mode_assignment.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_ASSIGNMENT"
+  ]
+ },
+ "1340": {
+  "scripts": [
+   "suffix_mode_assignment.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_ASSIGNMENT"
+  ]
+ },
+ "1341": {
+  "scripts": [
+   "suffix_mode_assignment.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_ASSIGNMENT"
+  ]
+ },
+ "1342": {
+  "scripts": [
+   "suffix_mode_context.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CONTEXT"
+  ]
+ },
+ "1343": {
+  "scripts": [
+   "suffix_mode_context.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CONTEXT"
+  ]
+ },
+ "1344": {
+  "scripts": [
+   "suffix_mode_context.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CONTEXT"
+  ]
+ },
+ "1345": {
+  "scripts": [
+   "suffix_mode_context.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CONTEXT"
+  ]
+ },
+ "1346": {
+  "scripts": [
+   "suffix_mode_context.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CONTEXT"
+  ]
+ },
+ "1347": {
+  "scripts": [
+   "a_b_category_flow.py"
+  ],
+  "phases": [
+   "A_B_CATEGORY_FLOW"
+  ]
+ },
+ "1348": {
+  "scripts": [
+   "a_b_category_flow.py"
+  ],
+  "phases": [
+   "A_B_CATEGORY_FLOW"
+  ]
+ },
+ "1349": {
+  "scripts": [
+   "a_b_category_flow.py"
+  ],
+  "phases": [
+   "A_B_CATEGORY_FLOW"
+  ]
+ },
+ "1350": {
+  "scripts": [
+   "dark_pipeline_structure.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_STRUCTURE"
+  ]
+ },
+ "1351": {
+  "scripts": [
+   "dark_pipeline_structure.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_STRUCTURE"
+  ]
+ },
+ "1352": {
+  "scripts": [
+   "dark_pipeline_structure.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_STRUCTURE"
+  ]
+ },
+ "1353": {
+  "scripts": [
+   "dark_pipeline_structure.py"
+  ],
+  "phases": [
+   "DARK_PIPELINE_STRUCTURE"
+  ]
+ },
+ "1354": {
+  "scripts": [
+   "layered_grammar_test.py"
+  ],
+  "phases": [
+   "LAYERED_GRAMMAR_TEST"
+  ]
+ },
+ "1355": {
+  "scripts": [
+   "layered_grammar_test.py"
+  ],
+  "phases": [
+   "LAYERED_GRAMMAR_TEST"
+  ]
+ },
+ "1356": {
+  "scripts": [
+   "layered_grammar_test.py"
+  ],
+  "phases": [
+   "LAYERED_GRAMMAR_TEST"
+  ]
+ },
+ "1357": {
+  "scripts": [
+   "layered_grammar_test.py"
+  ],
+  "phases": [
+   "LAYERED_GRAMMAR_TEST"
+  ]
+ },
+ "1358": {
+  "scripts": [],
+  "phases": [
+   "LINE_MICRO_GRAMMAR"
+  ]
+ },
+ "1359": {
+  "scripts": [],
+  "phases": [
+   "LINE_MICRO_GRAMMAR"
+  ]
+ },
+ "1360": {
+  "scripts": [],
+  "phases": [
+   "LINE_MICRO_GRAMMAR"
+  ]
+ },
+ "1361": {
+  "scripts": [],
+  "phases": [
+   "LINE_MICRO_GRAMMAR"
+  ]
+ },
+ "1362": {
+  "scripts": [],
+  "phases": [
+   "LINE_MICRO_GRAMMAR"
+  ]
+ },
+ "1363": {
+  "scripts": [],
+  "phases": [
+   "GRADIENT_STEEPNESS"
+  ]
+ },
+ "1364": {
+  "scripts": [
+   "position_conditioned_generation.py"
+  ],
+  "phases": [
+   "POSITION_CONDITIONED_GENERATION"
+  ]
+ },
+ "1365": {
+  "scripts": [
+   "corrected_evaluation.py"
+  ],
+  "phases": [
+   "CORRECTED_EVALUATION"
+  ]
+ },
+ "1366": {
+  "scripts": [
+   "generative_gap_characterization.py"
+  ],
+  "phases": [
+   "GENERATIVE_GAP_CHARACTERIZATION"
+  ]
+ },
+ "1367": {
+  "scripts": [
+   "folio_accent_vector.py"
+  ],
+  "phases": [
+   "FOLIO_ACCENT_VECTOR"
+  ]
+ },
+ "1368": {
+  "scripts": [
+   "accent_pc23_decomposition.py"
+  ],
+  "phases": [
+   "ACCENT_PC23_DECOMPOSITION"
+  ]
+ },
+ "1369": {
+  "scripts": [
+   "accent_spatial_structure.py"
+  ],
+  "phases": [
+   "ACCENT_SPATIAL_STRUCTURE"
+  ]
+ },
+ "1370": {
+  "scripts": [
+   "category_pipeline_trace.py"
+  ],
+  "phases": [
+   "CATEGORY_PIPELINE_TRACE"
+  ]
+ },
+ "1371": {
+  "scripts": [
+   "position_conditioned_category_grammar.py"
+  ],
+  "phases": [
+   "POSITION_CONDITIONED_CATEGORY_GRAMMAR"
+  ]
+ },
+ "1372": {
+  "scripts": [
+   "thermodynamic_arc_validation.py"
+  ],
+  "phases": [
+   "THERMODYNAMIC_ARC_VALIDATION"
+  ]
+ },
+ "1373": {
+  "scripts": [
+   "prefix_category_position_decomposition.py"
+  ],
+  "phases": [
+   "PREFIX_CATEGORY_POSITION_DECOMPOSITION"
+  ]
+ },
+ "1374": {
+  "scripts": [
+   "within_prefix_middle_position.py"
+  ],
+  "phases": [
+   "WITHIN_PREFIX_MIDDLE_POSITION"
+  ]
+ },
+ "1375": {
+  "scripts": [
+   "full_decode.py",
+   "hebrew_cipher_cross_validation.py"
+  ],
+  "phases": [
+   "HEBREW_CIPHER_CROSS_VALIDATION"
+  ]
+ },
+ "1376": {
+  "scripts": [
+   "eva_char_asymmetry_decomposition.py"
+  ],
+  "phases": [
+   "EVA_CHAR_ASYMMETRY_DECOMPOSITION"
+  ]
+ },
+ "1377": {
+  "scripts": [
+   "puff_voynich_structural_revisit.py"
+  ],
+  "phases": [
+   "PUFF_VOYNICH_STRUCTURAL_REVISIT"
+  ]
+ },
+ "1378": {
+  "scripts": [
+   "paragraph_material_test.py"
+  ],
+  "phases": [
+   "PARAGRAPH_MATERIAL_DIFFERENTIATION"
+  ]
+ },
+ "1379": {
+  "scripts": [
+   "parallel_monitoring_test.py",
+   "suffix_mode_channel_test.py"
+  ],
+  "phases": [
+   "PARALLEL_MONITORING_TRACKS"
+  ]
+ },
+ "1380": {
+  "scripts": [
+   "design_freedom_apparatus_test.py"
+  ],
+  "phases": [
+   "PARALLEL_MONITORING_TRACKS"
+  ]
+ },
+ "1381": {
+  "scripts": [],
+  "phases": [
+   "GLOSS_PREDICTION_TESTS"
+  ]
+ },
+ "1382": {
+  "scripts": [],
+  "phases": [
+   "GLOSS_PREDICTION_TESTS"
+  ]
+ },
+ "1383": {
+  "scripts": [],
+  "phases": [
+   "GLOSS_PREDICTION_TESTS"
+  ]
+ },
+ "1384": {
+  "scripts": [],
+  "phases": [
+   "GLOSS_PREDICTION_TESTS"
+  ]
+ },
+ "1385": {
+  "scripts": [
+   "chsh_l_lane_check.py",
+   "p_l11_kernel_contact.py",
+   "p_l15_state_condition_marker.py"
+  ],
+  "phases": [
+   "L_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1386": {
+  "scripts": [
+   "p_l15_state_condition_marker.py"
+  ],
+  "phases": [
+   "L_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1387": {
+  "scripts": [
+   "p_r05_bigram_chaining.py",
+   "p_r06_flhaz_deep_dive.py",
+   "p_r10_cycling_correlation.py"
+  ],
+  "phases": [
+   "R_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1388": {
+  "scripts": [],
+  "phases": [
+   "O_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1389": {
+  "scripts": [],
+  "phases": [
+   "C_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1390": {
+  "scripts": [],
+  "phases": [
+   "P_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1391": {
+  "scripts": [
+   "p_s01_category_profile.py",
+   "p_s12_compositional_convergence.py"
+  ],
+  "phases": [
+   "PARALLEL_MONITORING_TRACKS",
+   "S_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1392": {
+  "scripts": [
+   "p_f01_category_profile.py",
+   "p_f12_compositional_convergence.py"
+  ],
+  "phases": [
+   "F_ATOM_SEMANTIC_DEEP_DIVE"
+  ]
+ },
+ "1393": {
+  "scripts": [
+   "atom_position_preferences.py",
+   "channel_slot_grammar.py",
+   "composition_grammar_accuracy.py",
+   "compound_head_test.py",
+   "free_atom_position_test.py",
+   "terminal_head_carryover.py"
+  ],
+  "phases": [
+   "GLOSS_PREDICTION_TESTS",
+   "MODIFIER_STACKING_ORDER",
+   "SUFFIX_BOUNDARY_TEST"
+  ]
+ },
+ "1394": {
+  "scripts": [
+   "e_versatility_test.py",
+   "fusion_vs_adjacency.py",
+   "h_terminal_analysis.py",
+   "headless_compounds.py",
+   "instruction_map.py",
+   "modifier_order_semantics.py",
+   "modifier_stack_test.py",
+   "pair_locked_atoms.py",
+   "suffix_boundary_test.py"
+  ],
+  "phases": [
+   "INSTRUCTION_ENCODING_MAP",
+   "SUFFIX_BOUNDARY_TEST"
+  ]
+ },
+ "1395": {
+  "scripts": [
+   "a_exclusive_frames_and_terminals.py",
+   "a_exclusive_slot_grammar.py",
+   "a_record_b_folio_prediction.py",
+   "a_record_head_coherence.py",
+   "a_situation_description_tests.py",
+   "cross_system_head_stability.py",
+   "headless_head_recovery.py"
+  ],
+  "phases": [
+   "INSTRUCTION_ENCODING_MAP"
+  ]
+ },
+ "1396": {
+  "scripts": [
+   "prep_prefix_profiling.py"
+  ],
+  "phases": [
+   "PREP_PREFIX_PROFILING"
+  ]
+ },
+ "1397": {
+  "scripts": [
+   "headless_compound_grammar.py"
+  ],
+  "phases": [
+   "HEADLESS_COMPOUND_GRAMMAR"
+  ]
+ },
+ "1398": {
+  "scripts": [
+   "paragraph_program_typing.py"
+  ],
+  "phases": [
+   "PARAGRAPH_PROGRAM_TYPING"
+  ]
+ },
+ "1399": {
+  "scripts": [
+   "paragraph_ordering.py"
+  ],
+  "phases": [
+   "PARAGRAPH_ORDERING_WITHIN_FOLIOS"
+  ]
+ },
+ "1400": {
+  "scripts": [
+   "state_dependent_ordering.py",
+   "thermal_disambiguation.py"
+  ],
+  "phases": [
+   "PARAGRAPH_STATE_DEPENDENT_ORDERING"
+  ]
+ },
+ "1401": {
+  "scripts": [
+   "state_c_revisit.py"
+  ],
+  "phases": [
+   "STATE_C_CONVERGENCE_REVISIT"
+  ]
+ },
+ "1402": {
+  "scripts": [
+   "state_c_revisit.py"
+  ],
+  "phases": [
+   "STATE_C_CONVERGENCE_REVISIT"
+  ]
+ },
+ "1403": {
+  "scripts": [
+   "state_c_revisit.py"
+  ],
+  "phases": [
+   "STATE_C_CONVERGENCE_REVISIT"
+  ]
+ },
+ "1404": {
+  "scripts": [
+   "section_paragraph_drivers.py",
+   "voynich.py"
+  ],
+  "phases": [
+   "SECTION_PARAGRAPH_AXM_DRIVERS"
+  ]
+ },
+ "1405": {
+  "scripts": [
+   "section_paragraph_drivers.py"
+  ],
+  "phases": [
+   "SECTION_PARAGRAPH_AXM_DRIVERS"
+  ]
+ },
+ "1406": {
+  "scripts": [
+   "section_paragraph_drivers.py"
+  ],
+  "phases": [
+   "SECTION_PARAGRAPH_AXM_DRIVERS"
+  ]
+ },
+ "1407": {
+  "scripts": [
+   "section_paragraph_drivers.py"
+  ],
+  "phases": [
+   "SECTION_PARAGRAPH_AXM_DRIVERS"
+  ]
+ },
+ "1408": {
+  "scripts": [
+   "suffix_atom_decomposition.py"
+  ],
+  "phases": [
+   "SUFFIX_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1409": {
+  "scripts": [
+   "suffix_atom_decomposition.py"
+  ],
+  "phases": [
+   "SUFFIX_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1410": {
+  "scripts": [
+   "suffix_atom_decomposition.py"
+  ],
+  "phases": [
+   "SUFFIX_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1411": {
+  "scripts": [
+   "cross_slot_interaction.py"
+  ],
+  "phases": [
+   "CROSS_SLOT_INTERACTION"
+  ]
+ },
+ "1412": {
+  "scripts": [
+   "cross_slot_interaction.py"
+  ],
+  "phases": [
+   "CROSS_SLOT_INTERACTION"
+  ]
+ },
+ "1413": {
+  "scripts": [
+   "cross_slot_interaction.py"
+  ],
+  "phases": [
+   "CROSS_SLOT_INTERACTION"
+  ]
+ },
+ "1414": {
+  "scripts": [
+   "cross_slot_interaction.py"
+  ],
+  "phases": [
+   "CROSS_SLOT_INTERACTION"
+  ]
+ },
+ "1415": {
+  "scripts": [
+   "cross_slot_interaction.py"
+  ],
+  "phases": [
+   "CROSS_SLOT_INTERACTION"
+  ]
+ },
+ "1416": {
+  "scripts": [
+   "articulator_deep_dive.py"
+  ],
+  "phases": [
+   "ARTICULATOR_DEEP_DIVE"
+  ]
+ },
+ "1417": {
+  "scripts": [
+   "articulator_deep_dive.py"
+  ],
+  "phases": [
+   "ARTICULATOR_DEEP_DIVE"
+  ]
+ },
+ "1418": {
+  "scripts": [
+   "articulator_deep_dive.py"
+  ],
+  "phases": [
+   "ARTICULATOR_DEEP_DIVE"
+  ]
+ },
+ "1419": {
+  "scripts": [
+   "articulator_deep_dive.py"
+  ],
+  "phases": [
+   "ARTICULATOR_DEEP_DIVE"
+  ]
+ },
+ "1420": {
+  "scripts": [
+   "articulator_deep_dive.py"
+  ],
+  "phases": [
+   "ARTICULATOR_DEEP_DIVE"
+  ]
+ },
+ "1421": {
+  "scripts": [
+   "articulator_deep_dive.py"
+  ],
+  "phases": [
+   "ARTICULATOR_DEEP_DIVE"
+  ]
+ },
+ "1422": {
+  "scripts": [
+   "suffix_mode_mechanism.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CYCLING_MECHANISM"
+  ]
+ },
+ "1423": {
+  "scripts": [
+   "suffix_mode_mechanism.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CYCLING_MECHANISM"
+  ]
+ },
+ "1424": {
+  "scripts": [
+   "suffix_mode_mechanism.py"
+  ],
+  "phases": [
+   "SUFFIX_MODE_CYCLING_MECHANISM"
+  ]
+ },
+ "1425": {
+  "scripts": [
+   "line_architecture.py"
+  ],
+  "phases": [
+   "LINE_LEVEL_ARCHITECTURE"
+  ]
+ },
+ "1426": {
+  "scripts": [
+   "line_architecture.py",
+   "voynich.py"
+  ],
+  "phases": [
+   "LINE_LEVEL_ARCHITECTURE"
+  ]
+ },
+ "1427": {
+  "scripts": [
+   "line_architecture.py"
+  ],
+  "phases": [
+   "LINE_LEVEL_ARCHITECTURE"
+  ]
+ },
+ "1428": {
+  "scripts": [
+   "line_architecture.py"
+  ],
+  "phases": [
+   "LINE_LEVEL_ARCHITECTURE"
+  ]
+ },
+ "1429": {
+  "scripts": [
+   "line_architecture.py"
+  ],
+  "phases": [
+   "LINE_LEVEL_ARCHITECTURE"
+  ]
+ },
+ "1430": {
+  "scripts": [
+   "line_architecture.py"
+  ],
+  "phases": [
+   "LINE_LEVEL_ARCHITECTURE"
+  ]
+ },
+ "1431": {
+  "scripts": [
+   "paragraph_axm_residual.py"
+  ],
+  "phases": [
+   "PARAGRAPH_AXM_RESIDUAL"
+  ]
+ },
+ "1432": {
+  "scripts": [
+   "paragraph_axm_residual.py"
+  ],
+  "phases": [
+   "PARAGRAPH_AXM_RESIDUAL"
+  ]
+ },
+ "1433": {
+  "scripts": [
+   "paragraph_axm_residual.py"
+  ],
+  "phases": [
+   "PARAGRAPH_AXM_RESIDUAL"
+  ]
+ },
+ "1434": {
+  "scripts": [
+   "m_terminal_analysis.py"
+  ],
+  "phases": [
+   "M_TERMINAL_ANOMALY"
+  ]
+ },
+ "1435": {
+  "scripts": [
+   "m_terminal_analysis.py"
+  ],
+  "phases": [
+   "M_TERMINAL_ANOMALY"
+  ]
+ },
+ "1436": {
+  "scripts": [
+   "m_terminal_analysis.py"
+  ],
+  "phases": [
+   "M_TERMINAL_ANOMALY"
+  ]
+ },
+ "1437": {
+  "scripts": [
+   "m_terminal_analysis.py"
+  ],
+  "phases": [
+   "M_TERMINAL_ANOMALY"
+  ]
+ },
+ "1438": {
+  "scripts": [
+   "m_terminal_analysis.py"
+  ],
+  "phases": [
+   "M_TERMINAL_ANOMALY"
+  ]
+ },
+ "1439": {
+  "scripts": [
+   "m_terminal_analysis.py"
+  ],
+  "phases": [
+   "M_TERMINAL_ANOMALY"
+  ]
+ },
+ "1440": {
+  "scripts": [
+   "two_level_closure.py"
+  ],
+  "phases": [
+   "TWO_LEVEL_CLOSURE"
+  ]
+ },
+ "1441": {
+  "scripts": [
+   "two_level_closure.py"
+  ],
+  "phases": [
+   "TWO_LEVEL_CLOSURE"
+  ]
+ },
+ "1442": {
+  "scripts": [
+   "two_level_closure.py"
+  ],
+  "phases": [
+   "TWO_LEVEL_CLOSURE"
+  ]
+ },
+ "1443": {
+  "scripts": [
+   "two_level_closure.py"
+  ],
+  "phases": [
+   "TWO_LEVEL_CLOSURE"
+  ]
+ },
+ "1444": {
+  "scripts": [
+   "two_level_closure.py"
+  ],
+  "phases": [
+   "TWO_LEVEL_CLOSURE"
+  ]
+ },
+ "1445": {
+  "scripts": [
+   "two_level_closure.py"
+  ],
+  "phases": [
+   "TWO_LEVEL_CLOSURE"
+  ]
+ },
+ "1446": {
+  "scripts": [
+   "hazard_atom_decomposition.py"
+  ],
+  "phases": [
+   "HAZARD_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1447": {
+  "scripts": [
+   "hazard_atom_decomposition.py"
+  ],
+  "phases": [
+   "HAZARD_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1448": {
+  "scripts": [
+   "hazard_atom_decomposition.py"
+  ],
+  "phases": [
+   "HAZARD_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1449": {
+  "scripts": [
+   "hazard_atom_decomposition.py"
+  ],
+  "phases": [
+   "HAZARD_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1450": {
+  "scripts": [
+   "hazard_atom_decomposition.py"
+  ],
+  "phases": [
+   "HAZARD_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1451": {
+  "scripts": [
+   "hazard_atom_decomposition.py"
+  ],
+  "phases": [
+   "HAZARD_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1452": {
+  "scripts": [
+   "i_modifier_hazard.py"
+  ],
+  "phases": [
+   "I_MODIFIER_HAZARD"
+  ]
+ },
+ "1453": {
+  "scripts": [
+   "i_modifier_hazard.py"
+  ],
+  "phases": [
+   "I_MODIFIER_HAZARD"
+  ]
+ },
+ "1454": {
+  "scripts": [
+   "i_modifier_hazard.py"
+  ],
+  "phases": [
+   "I_MODIFIER_HAZARD"
+  ]
+ },
+ "1455": {
+  "scripts": [
+   "i_modifier_hazard.py"
+  ],
+  "phases": [
+   "I_MODIFIER_HAZARD"
+  ]
+ },
+ "1456": {
+  "scripts": [
+   "i_modifier_hazard.py"
+  ],
+  "phases": [
+   "I_MODIFIER_HAZARD"
+  ]
+ },
+ "1457": {
+  "scripts": [
+   "ey_safe_pathway.py"
+  ],
+  "phases": [
+   "EY_SAFE_PATHWAY"
+  ]
+ },
+ "1458": {
+  "scripts": [
+   "ey_safe_pathway.py"
+  ],
+  "phases": [
+   "EY_SAFE_PATHWAY"
+  ]
+ },
+ "1459": {
+  "scripts": [
+   "ey_safe_pathway.py"
+  ],
+  "phases": [
+   "EY_SAFE_PATHWAY"
+  ]
+ },
+ "1460": {
+  "scripts": [
+   "ey_safe_pathway.py"
+  ],
+  "phases": [
+   "EY_SAFE_PATHWAY"
+  ]
+ },
+ "1461": {
+  "scripts": [
+   "ey_safe_pathway.py"
+  ],
+  "phases": [
+   "EY_SAFE_PATHWAY"
+  ]
+ },
+ "1462": {
+  "scripts": [
+   "ey_safe_pathway.py"
+  ],
+  "phases": [
+   "EY_SAFE_PATHWAY"
+  ]
+ },
+ "1463": {
+  "scripts": [
+   "line_zone_frame_hazard.py"
+  ],
+  "phases": [
+   "LINE_ZONE_FRAME_HAZARD"
+  ]
+ },
+ "1464": {
+  "scripts": [
+   "line_zone_frame_hazard.py"
+  ],
+  "phases": [
+   "LINE_ZONE_FRAME_HAZARD"
+  ]
+ },
+ "1465": {
+  "scripts": [
+   "line_zone_frame_hazard.py"
+  ],
+  "phases": [
+   "LINE_ZONE_FRAME_HAZARD"
+  ]
+ },
+ "1466": {
+  "scripts": [
+   "line_zone_frame_hazard.py"
+  ],
+  "phases": [
+   "LINE_ZONE_FRAME_HAZARD"
+  ]
+ },
+ "1467": {
+  "scripts": [
+   "paragraph_hazard_gradient.py"
+  ],
+  "phases": [
+   "PARAGRAPH_HAZARD_GRADIENT"
+  ]
+ },
+ "1468": {
+  "scripts": [
+   "paragraph_hazard_gradient.py"
+  ],
+  "phases": [
+   "PARAGRAPH_HAZARD_GRADIENT"
+  ]
+ },
+ "1469": {
+  "scripts": [
+   "paragraph_hazard_gradient.py"
+  ],
+  "phases": [
+   "PARAGRAPH_HAZARD_GRADIENT"
+  ]
+ },
+ "1470": {
+  "scripts": [
+   "cross_line_hazard.py"
+  ],
+  "phases": [
+   "CROSS_LINE_HAZARD"
+  ]
+ },
+ "1471": {
+  "scripts": [
+   "cross_line_hazard.py"
+  ],
+  "phases": [
+   "CROSS_LINE_HAZARD"
+  ]
+ },
+ "1472": {
+  "scripts": [
+   "modifier_stacking_order.py"
+  ],
+  "phases": [
+   "MODIFIER_STACKING_ORDER"
+  ]
+ },
+ "1473": {
+  "scripts": [
+   "modifier_functional_grouping.py"
+  ],
+  "phases": [
+   "MODIFIER_FUNCTIONAL_GROUPING"
+  ]
+ },
+ "1474": {
+  "scripts": [
+   "modifier_functional_grouping.py"
+  ],
+  "phases": [
+   "MODIFIER_FUNCTIONAL_GROUPING"
+  ]
+ },
+ "1475": {
+  "scripts": [],
+  "phases": [
+   "HEAD_DOMAIN_DIFFERENTIATION"
+  ]
+ },
+ "1476": {
+  "scripts": [],
+  "phases": [
+   "HEAD_DOMAIN_DIFFERENTIATION"
+  ]
+ },
+ "1477": {
+  "scripts": [],
+  "phases": [
+   "HEAD_DOMAIN_DIFFERENTIATION"
+  ]
+ },
+ "1478": {
+  "scripts": [],
+  "phases": [
+   "HEAD_DOMAIN_DIFFERENTIATION"
+  ]
+ },
+ "1479": {
+  "scripts": [],
+  "phases": [
+   "HEAD_DOMAIN_DIFFERENTIATION"
+  ]
+ },
+ "1480": {
+  "scripts": [],
+  "phases": [
+   "I_MODIFIER_PARADOX"
+  ]
+ },
+ "1481": {
+  "scripts": [],
+  "phases": [
+   "I_MODIFIER_PARADOX"
+  ]
+ },
+ "1482": {
+  "scripts": [],
+  "phases": [
+   "I_MODIFIER_PARADOX"
+  ]
+ },
+ "1483": {
+  "scripts": [],
+  "phases": [
+   "TERM_FUNCTIONAL_TAXONOMY"
+  ]
+ },
+ "1484": {
+  "scripts": [],
+  "phases": [
+   "TERM_FUNCTIONAL_TAXONOMY"
+  ]
+ },
+ "1485": {
+  "scripts": [],
+  "phases": [
+   "TERM_FUNCTIONAL_TAXONOMY"
+  ]
+ },
+ "1486": {
+  "scripts": [],
+  "phases": [
+   "TERM_FUNCTIONAL_TAXONOMY"
+  ]
+ },
+ "1487": {
+  "scripts": [],
+  "phases": [
+   "TERM_FUNCTIONAL_TAXONOMY"
+  ]
+ },
+ "1488": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_COMPOUND_SUBGRAMMAR"
+  ]
+ },
+ "1489": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_COMPOUND_SUBGRAMMAR"
+  ]
+ },
+ "1490": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_COMPOUND_SUBGRAMMAR"
+  ]
+ },
+ "1491": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_COMPOUND_SUBGRAMMAR"
+  ]
+ },
+ "1492": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_COMPOUND_SUBGRAMMAR"
+  ]
+ },
+ "1493": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_COMPOUND_SUBGRAMMAR"
+  ]
+ },
+ "1494": {
+  "scripts": [],
+  "phases": [
+   "DISPLACED_HEAD_GRAMMAR"
+  ]
+ },
+ "1495": {
+  "scripts": [],
+  "phases": [
+   "DISPLACED_HEAD_GRAMMAR"
+  ]
+ },
+ "1496": {
+  "scripts": [],
+  "phases": [
+   "DISPLACED_HEAD_GRAMMAR"
+  ]
+ },
+ "1497": {
+  "scripts": [],
+  "phases": [
+   "DISPLACED_HEAD_GRAMMAR"
+  ]
+ },
+ "1498": {
+  "scripts": [],
+  "phases": [
+   "DISPLACED_HEAD_GRAMMAR"
+  ]
+ },
+ "1499": {
+  "scripts": [],
+  "phases": [
+   "CROSS_LAYER_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1500": {
+  "scripts": [],
+  "phases": [
+   "CROSS_LAYER_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1501": {
+  "scripts": [],
+  "phases": [
+   "CROSS_LAYER_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1502": {
+  "scripts": [],
+  "phases": [
+   "CROSS_LAYER_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1503": {
+  "scripts": [],
+  "phases": [
+   "CROSS_LAYER_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1504": {
+  "scripts": [],
+  "phases": [
+   "CROSS_LAYER_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1505": {
+  "scripts": [],
+  "phases": [
+   "CROSS_LAYER_ATOM_DECOMPOSITION"
+  ]
+ },
+ "1506": {
+  "scripts": [],
+  "phases": [
+   "BRIDGE_ATOM_STABILITY"
+  ]
+ },
+ "1507": {
+  "scripts": [],
+  "phases": [
+   "BRIDGE_ATOM_STABILITY"
+  ]
+ },
+ "1508": {
+  "scripts": [],
+  "phases": [
+   "BRIDGE_ATOM_STABILITY"
+  ]
+ },
+ "1509": {
+  "scripts": [],
+  "phases": [
+   "BRIDGE_ATOM_STABILITY"
+  ]
+ },
+ "1510": {
+  "scripts": [],
+  "phases": [
+   "SUFFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1511": {
+  "scripts": [],
+  "phases": [
+   "SUFFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1512": {
+  "scripts": [],
+  "phases": [
+   "SUFFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1513": {
+  "scripts": [],
+  "phases": [
+   "SUFFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1514": {
+  "scripts": [],
+  "phases": [
+   "SUFFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1515": {
+  "scripts": [],
+  "phases": [
+   "SUFFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1516": {
+  "scripts": [],
+  "phases": [
+   "AZC_ZONE_ATOMIZATION"
+  ]
+ },
+ "1517": {
+  "scripts": [],
+  "phases": [
+   "AZC_ZONE_ATOMIZATION"
+  ]
+ },
+ "1518": {
+  "scripts": [],
+  "phases": [
+   "AZC_ZONE_ATOMIZATION"
+  ]
+ },
+ "1519": {
+  "scripts": [],
+  "phases": [
+   "AZC_ZONE_ATOMIZATION"
+  ]
+ },
+ "1520": {
+  "scripts": [],
+  "phases": [
+   "AZC_ZONE_ATOMIZATION"
+  ]
+ },
+ "1521": {
+  "scripts": [],
+  "phases": [
+   "AZC_ZONE_ATOMIZATION"
+  ]
+ },
+ "1522": {
+  "scripts": [],
+  "phases": [
+   "AZC_ZONE_ATOMIZATION"
+  ]
+ },
+ "1523": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_CROSS_SYSTEM"
+  ]
+ },
+ "1524": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_CROSS_SYSTEM"
+  ]
+ },
+ "1525": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_CROSS_SYSTEM"
+  ]
+ },
+ "1526": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_CROSS_SYSTEM"
+  ]
+ },
+ "1527": {
+  "scripts": [],
+  "phases": [
+   "HEADLESS_CROSS_SYSTEM"
+  ]
+ },
+ "1528": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_CLASS_ATOMIZATION"
+  ]
+ },
+ "1529": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_CLASS_ATOMIZATION"
+  ]
+ },
+ "1530": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_CLASS_ATOMIZATION"
+  ]
+ },
+ "1531": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_CLASS_ATOMIZATION"
+  ]
+ },
+ "1532": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_CLASS_ATOMIZATION"
+  ]
+ },
+ "1533": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_CLASS_ATOMIZATION"
+  ]
+ },
+ "1534": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1535": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1536": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1537": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1538": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1539": {
+  "scripts": [],
+  "phases": [
+   "PREFIX_ATOM_TAXONOMY"
+  ]
+ },
+ "1540": {
+  "scripts": [],
+  "phases": []
+ },
+ "1541": {
+  "scripts": [],
+  "phases": []
+ },
+ "1542": {
+  "scripts": [],
+  "phases": []
+ },
+ "1543": {
+  "scripts": [],
+  "phases": []
+ },
+ "1544": {
+  "scripts": [],
+  "phases": []
+ },
+ "1545": {
+  "scripts": [],
+  "phases": []
+ },
+ "1546": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_PREFIX_INTEGRATION"
+  ]
+ },
+ "1547": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_PREFIX_INTEGRATION"
+  ]
+ },
+ "1548": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_PREFIX_INTEGRATION"
+  ]
+ },
+ "1549": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_PREFIX_INTEGRATION"
+  ]
+ },
+ "1550": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_PREFIX_INTEGRATION"
+  ]
+ },
+ "1551": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_PREFIX_INTEGRATION"
+  ]
+ },
+ "1552": {
+  "scripts": [],
+  "phases": [
+   "HAZARD_PREFIX_INTEGRATION"
+  ]
+ },
+ "1553": {
+  "scripts": [],
+  "phases": [
+   "PHANTOM_MIDDLE_MECHANISM"
+  ]
+ },
+ "1554": {
+  "scripts": [],
+  "phases": [
+   "PHANTOM_MIDDLE_MECHANISM"
+  ]
+ },
+ "1555": {
+  "scripts": [],
+  "phases": [
+   "PHANTOM_MIDDLE_MECHANISM"
+  ]
+ },
+ "1556": {
+  "scripts": [],
+  "phases": [
+   "O_DOMAIN_DEEP_DIVE"
+  ]
+ },
+ "1557": {
+  "scripts": [],
+  "phases": [
+   "O_DOMAIN_DEEP_DIVE"
+  ]
+ },
+ "1558": {
+  "scripts": [],
+  "phases": [
+   "O_DOMAIN_DEEP_DIVE"
+  ]
+ },
+ "1559": {
+  "scripts": [],
+  "phases": [
+   "O_DOMAIN_DEEP_DIVE"
+  ]
+ },
+ "1560": {
+  "scripts": [],
+  "phases": [
+   "O_DOMAIN_DEEP_DIVE"
+  ]
+ },
+ "1561": {
+  "scripts": [],
+  "phases": [
+   "O_DOMAIN_DEEP_DIVE"
+  ]
+ },
+ "1562": {
+  "scripts": [],
+  "phases": [
+   "ATOM_ARCHITECTURE_CLEANUP"
+  ]
+ },
+ "1563": {
+  "scripts": [],
+  "phases": [
+   "ATOM_ARCHITECTURE_CLEANUP"
+  ]
+ },
+ "1564": {
+  "scripts": [],
+  "phases": [
+   "ATOM_ARCHITECTURE_CLEANUP"
+  ]
+ },
+ "1565": {
+  "scripts": [],
+  "phases": [
+   "ATOM_ARCHITECTURE_CLEANUP"
+  ]
+ },
+ "1566": {
+  "scripts": [],
+  "phases": [
+   "ATOM_ARCHITECTURE_CLEANUP"
+  ]
+ },
+ "1567": {
+  "scripts": [],
+  "phases": [
+   "WITHIN_DOMAIN_COMPOSITIONAL_CONTROL"
+  ]
+ },
+ "1568": {
+  "scripts": [],
+  "phases": [
+   "WITHIN_DOMAIN_COMPOSITIONAL_CONTROL"
+  ]
+ },
+ "1569": {
+  "scripts": [],
+  "phases": [
+   "WITHIN_DOMAIN_COMPOSITIONAL_CONTROL"
+  ]
+ },
+ "1570": {
+  "scripts": [],
+  "phases": [
+   "WITHIN_DOMAIN_COMPOSITIONAL_CONTROL"
+  ]
+ },
+ "1571": {
+  "scripts": [],
+  "phases": [
+   "WITHIN_DOMAIN_COMPOSITIONAL_CONTROL"
+  ]
+ },
+ "1572": {
+  "scripts": [
+   "t1_variance_decomposition.py"
+  ],
+  "phases": [
+   "HIERARCHICAL_TRACE_ATTRIBUTION"
+  ]
+ },
+ "1573": {
+  "scripts": [
+   "t2_paragraph_distributions.py",
+   "t3_line_distributions.py"
+  ],
+  "phases": [
+   "HIERARCHICAL_TRACE_ATTRIBUTION"
+  ]
+ },
+ "1574": {
+  "scripts": [
+   "t4_headless_ecology.py"
+  ],
+  "phases": [
+   "HIERARCHICAL_TRACE_ATTRIBUTION"
+  ]
+ },
+ "1575": {
+  "scripts": [
+   "t4_token_trace_executor.py",
+   "t5_trace_validation.py"
+  ],
+  "phases": [
+   "SECTION_TEMPLATE_TRACE_EXECUTOR"
+  ]
+ },
+ "1576": {
+  "scripts": [],
+  "phases": [
+   "SECTION_TEMPLATE_TRACE_EXECUTOR"
+  ]
+ },
+ "1577": {
+  "scripts": [
+   "t5_trace_validation.py"
+  ],
+  "phases": [
+   "SECTION_TEMPLATE_TRACE_EXECUTOR"
+  ]
+ },
+ "1578": {
+  "scripts": [],
+  "phases": [
+   "SECTION_TEMPLATE_TRACE_EXECUTOR"
+  ]
+ },
+ "1579": {
+  "scripts": [
+   "t7_closure_cts_redesign.py",
+   "t8_revised_trace_executor.py",
+   "t9_revised_validation.py"
+  ],
+  "phases": [
+   "SECTION_TEMPLATE_TRACE_EXECUTOR"
+  ]
+ },
+ "1580": {
+  "scripts": [],
+  "phases": [
+   "SECTION_TEMPLATE_TRACE_EXECUTOR"
+  ]
+ },
+ "1581": {
+  "scripts": [
+   "t5_plant_behavior_validation.py",
+   "t6_synthesis.py"
+  ],
+  "phases": [
+   "VIRTUAL_APPARATUS_COUPLING"
+  ]
+ },
+ "1582": {
+  "scripts": [
+   "t5_plant_behavior_validation.py"
+  ],
+  "phases": [
+   "VIRTUAL_APPARATUS_COUPLING"
+  ]
+ },
+ "1583": {
+  "scripts": [
+   "t5_plant_behavior_validation.py"
+  ],
+  "phases": [
+   "VIRTUAL_APPARATUS_COUPLING"
+  ]
+ },
+ "1584": {
+  "scripts": [
+   "t5_plant_behavior_validation.py"
+  ],
+  "phases": [
+   "VIRTUAL_APPARATUS_COUPLING"
+  ]
+ },
+ "1585": {
+  "scripts": [
+   "t5_plant_behavior_validation.py"
+  ],
+  "phases": [
+   "VIRTUAL_APPARATUS_COUPLING"
+  ]
+ },
+ "1586": {
+  "scripts": [
+   "t5_plant_behavior_validation.py"
+  ],
+  "phases": [
+   "VIRTUAL_APPARATUS_COUPLING"
+  ]
+ },
+ "1587": {
+  "scripts": [
+   "t5_plant_behavior_validation.py",
+   "t6_synthesis.py"
+  ],
+  "phases": [
+   "VIRTUAL_APPARATUS_COUPLING"
+  ]
+ },
+ "171": {
+  "scripts": [],
+  "phases": [
+   "INTEGRATED_PROCESS_TEST"
+  ]
+ },
+ "1735": {
+  "scripts": [],
+  "phases": [
+   "BRUNSCHWIG_1512_BLIND_PREDICTION"
+  ]
+ },
+ "1736": {
+  "scripts": [],
+  "phases": [
+   "BRUNSCHWIG_1512_BLIND_PREDICTION"
+  ]
+ },
+ "1737": {
+  "scripts": [],
+  "phases": [
+   "APPARATUS_BUNDLE_ALIGNMENT"
+  ]
+ },
+ "1738": {
+  "scripts": [],
+  "phases": [
+   "APPARATUS_BUNDLE_ALIGNMENT"
+  ]
+ },
+ "1739": {
+  "scripts": [],
+  "phases": [
+   "BRUNSCHWIG_CLOSURE_RESPONSE_ALIGNMENT"
+  ]
+ },
+ "1740": {
+  "scripts": [],
+  "phases": [
+   "BRUNSCHWIG_CLOSURE_RESPONSE_ALIGNMENT"
+  ]
+ },
+ "1741": {
+  "scripts": [],
+  "phases": [
+   "SAFETY_STYLE_MODERATION"
+  ]
+ },
+ "1742": {
+  "scripts": [],
+  "phases": [
+   "SAFETY_STYLE_MODERATION"
+  ]
+ },
+ "1743": {
+  "scripts": [],
+  "phases": [
+   "SAFETY_STYLE_MODERATION"
+  ]
+ },
+ "1908": {
+  "scripts": [
+   "s1_zodiac_atom_profiles.py",
+   "s2_id_swap_analysis.py"
+  ],
+  "phases": [
+   "AZC_ATOM_SEASONAL"
+  ]
+ },
+ "1961": {
+  "scripts": [
+   "s5_chsh_qo_lane_test.py",
+   "s6_position_resolve_and_permute.py",
+   "s7_section_regime_controls.py"
+  ],
+  "phases": [
+   "PHASE_648_VESSEL_4AXIS_RECIPE"
+  ]
+ },
+ "1962": {
+  "scripts": [
+   "s1_profile_o_prefixes.py",
+   "s3_recipe_text_by_prefix_group.py",
+   "s4_retest_refined_definitions.py",
+   "s6_position_resolve_and_permute.py"
+  ],
+  "phases": [
+   "PHASE_648_VESSEL_4AXIS_RECIPE"
+  ]
+ },
+ "1963": {
+  "scripts": [
+   "s4_channel_run_analysis.py",
+   "s8_prefix_ordering_generalization.py"
+  ],
+  "phases": [
+   "PHASE_649_O_PREFIX_VALIDATION"
+  ]
+ },
+ "1964": {
+  "scripts": [
+   "s4_channel_run_analysis.py"
+  ],
+  "phases": [
+   "PHASE_649_O_PREFIX_VALIDATION"
+  ]
+ },
+ "1965": {
+  "scripts": [
+   "s2_qok_runs_with_gaps.py",
+   "s3_closed_cycle_filter.py",
+   "s4_line_window_closed_cycles.py"
+  ],
+  "phases": [
+   "PHASE_650_CYCLE_COUNTING_IDIOM"
+  ]
+ },
+ "1966": {
+  "scripts": [
+   "s1_ht_density_v1.py",
+   "s2_ht_density_v2.py"
+  ],
+  "phases": [
+   "PHASE_651_HT_DENSITY_VALIDATION"
+  ]
+ },
+ "1967": {
+  "scripts": [
+   "s1_block_pure_signatures.py"
+  ],
+  "phases": [
+   "PHASE_652_BLOCK_PURE_SIGNATURES"
+  ]
+ },
+ "1968": {
+  "scripts": [
+   "s1_header_body_ht_gap.py",
+   "s2_token_pool_control.py"
+  ],
+  "phases": [
+   "PHASE_655_HEADER_BODY_HT_GAP"
+  ]
+ },
+ "1969": {
+  "scripts": [],
+  "phases": [
+   "PHASE_659_WINDOW_DENSITY_SPECIFICITY"
+  ]
+ },
+ "2077": {
+  "scripts": [
+   "p0_preflight_audits.py",
+   "p0b_strict_adjacency_verification.py",
+   "p1_generator_fit.py",
+   "p1b_refine.py",
+   "p2_battery.py"
+  ],
+  "phases": [
+   "SELF_CITATION_HEAD_TO_HEAD"
+  ]
+ },
+ "229": {
+  "scripts": [],
+  "phases": []
+ },
+ "267": {
+  "scripts": [],
+  "phases": []
+ },
+ "301": {
+  "scripts": [],
+  "phases": []
+ },
+ "357": {
+  "scripts": [],
+  "phases": []
+ },
+ "382": {
+  "scripts": [],
+  "phases": []
+ },
+ "383": {
+  "scripts": [],
+  "phases": []
+ },
+ "384": {
+  "scripts": [],
+  "phases": [
+   "ANIMAL_PRECISION_CORRELATION"
+  ]
+ },
+ "404": {
+  "scripts": [],
+  "phases": []
+ },
+ "408": {
+  "scripts": [],
+  "phases": []
+ },
+ "411": {
+  "scripts": [],
+  "phases": []
+ },
+ "412": {
+  "scripts": [
+   "c412_verification.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "413": {
+  "scripts": [],
+  "phases": []
+ },
+ "420": {
+  "scripts": [],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "424": {
+  "scripts": [
+   "cluster_characterization.py",
+   "cluster_deep_dive.py",
+   "cluster_extended_analysis.py",
+   "cluster_line_position.py",
+   "super_entry_grouping.py",
+   "super_entry_stress_tests.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "450": {
+  "scripts": [
+   "ht_distribution_analysis.py",
+   "ht_folio_features.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "451": {
+  "scripts": [
+   "ht_distribution_analysis.py",
+   "ht_folio_features.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "452": {
+  "scripts": [
+   "ht_cross_system_analysis.py",
+   "ht_folio_features.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "453": {
+  "scripts": [
+   "ht_adjacency_analysis.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "454": {
+  "scripts": [
+   "apparatus_topology_tests_v2.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "455": {
+  "scripts": [
+   "azc_topology_test.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "456": {
+  "scripts": [
+   "azc_topology_test.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "457": {
+  "scripts": [
+   "ht_azc_placement_test.py",
+   "sweep_c457_c904_within_folio.py"
+  ],
+  "phases": [
+   "PHASE_742_AZC_C759_AUDIT",
+   "exploration"
+  ]
+ },
+ "458": {
+  "scripts": [
+   "b_design_space_cartography.py",
+   "p0_preflight_audits.py"
+  ],
+  "phases": [
+   "SELF_CITATION_HEAD_TO_HEAD",
+   "exploration"
+  ]
+ },
+ "459": {
+  "scripts": [
+   "anomalous_folio_investigation.py",
+   "ht_compensation_analysis.py",
+   "ht_temporal_dynamics.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "460": {
+  "scripts": [
+   "azc_entry_orientation_trace.py"
+  ],
+  "phases": [
+   "exploration"
+  ]
+ },
+ "461": {
+  "scripts": [
+   "perturbation_analysis.py"
+  ],
+  "phases": [
+   "perturbation_space"
+  ]
+ },
+ "462": {
+  "scripts": [
+   "universal_middle_properties.py"
+  ],
+  "phases": [
+   "perturbation_space"
+  ]
+ },
+ "477": {
+  "scripts": [
+   "ht_variance_decomposition.py"
+  ],
+  "phases": [
+   "HT_VARIANCE_DECOMPOSITION"
+  ]
+ },
+ "479": {
+  "scripts": [],
+  "phases": [
+   "BATCH_SWEEP_2026_01_12"
+  ]
+ },
+ "480": {
+  "scripts": [],
+  "phases": []
+ },
+ "481": {
+  "scripts": [
+   "compute_survivor_sets.py"
+  ],
+  "phases": [
+   "C481_AUDIT",
+   "CLASS_COSURVIVAL_TEST"
+  ]
+ },
+ "482": {
+  "scripts": [],
+  "phases": []
+ },
+ "483": {
+  "scripts": [],
+  "phases": []
+ },
+ "484": {
+  "scripts": [],
+  "phases": []
+ },
+ "485": {
+  "scripts": [
+   "counterfactual_grammar.py"
+  ],
+  "phases": []
+ },
+ "486": {
+  "scripts": [
+   "b_to_a_inference.py"
+  ],
+  "phases": []
+ },
+ "487": {
+  "scripts": [
+   "memory_optimality.py"
+  ],
+  "phases": []
+ },
+ "488": {
+  "scripts": [
+   "operator_strategies.py"
+  ],
+  "phases": []
+ },
+ "489": {
+  "scripts": [
+   "ht_backpressure.py"
+  ],
+  "phases": []
+ },
+ "490": {
+  "scripts": [],
+  "phases": []
+ },
+ "492": {
+  "scripts": [],
+  "phases": []
+ },
+ "493": {
+  "scripts": [
+   "grammar_compliance_test.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_TEMPLATE_FIT"
+  ]
+ },
+ "494": {
+  "scripts": [
+   "precision_variant_test.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_TEMPLATE_FIT"
+  ]
+ },
+ "539": {
+  "scripts": [
+   "action_sequence_mapping.py",
+   "late_prefix_analysis.py",
+   "late_provenance_check.py",
+   "prefix_semantic_analysis.py"
+  ],
+  "phases": []
+ },
+ "540": {
+  "scripts": [
+   "temp_verify.py"
+  ],
+  "phases": [
+   "INSTRUCTION_CLASS_CHARACTERIZATION"
+  ]
+ },
+ "541": {
+  "scripts": [
+   "class_hazard_proximity.py"
+  ],
+  "phases": [
+   "INSTRUCTION_CLASS_CHARACTERIZATION"
+  ]
+ },
+ "542": {
+  "scripts": [
+   "class_hazard_proximity.py"
+  ],
+  "phases": [
+   "INSTRUCTION_CLASS_CHARACTERIZATION"
+  ]
+ },
+ "543": {
+  "scripts": [
+   "class_position_analysis.py"
+  ],
+  "phases": [
+   "INSTRUCTION_CLASS_CHARACTERIZATION"
+  ]
+ },
+ "544": {
+  "scripts": [
+   "class_cooccurrence_analysis.py"
+  ],
+  "phases": [
+   "INSTRUCTION_CLASS_CHARACTERIZATION"
+  ]
+ },
+ "545": {
+  "scripts": [
+   "class_regime_correlation.py"
+  ],
+  "phases": [
+   "INSTRUCTION_CLASS_CHARACTERIZATION"
+  ]
+ },
+ "546": {
+  "scripts": [
+   "class_hazard_proximity.py"
+  ],
+  "phases": [
+   "INSTRUCTION_CLASS_CHARACTERIZATION"
+  ]
+ },
+ "547": {
+  "scripts": [
+   "qo_chain_thermal_test.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "548": {
+  "scripts": [
+   "folio_envelope_test.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "549": {
+  "scripts": [
+   "interleaving_significance.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "550": {
+  "scripts": [
+   "fq_upstream_reverify.py",
+   "role_transition_matrix.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION",
+   "FQ_ANATOMY"
+  ]
+ },
+ "551": {
+  "scripts": [
+   "class_regime_universality.py",
+   "fq_upstream_reverify.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION",
+   "FQ_ANATOMY"
+  ]
+ },
+ "552": {
+  "scripts": [
+   "fq_upstream_reverify.py",
+   "section_specialists.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION",
+   "FQ_ANATOMY"
+  ]
+ },
+ "553": {
+  "scripts": [
+   "bio_regime_correlation.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "554": {
+  "scripts": [
+   "hazard_class_cooccurrence.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "555": {
+  "scripts": [
+   "class33_anomaly.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "556": {
+  "scripts": [
+   "fq_upstream_reverify.py",
+   "line_initial_patterns.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION",
+   "FQ_ANATOMY"
+  ]
+ },
+ "557": {
+  "scripts": [
+   "daiin_opener_function.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "558": {
+  "scripts": [
+   "singleton_class_analysis.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "560": {
+  "scripts": [
+   "class17_analysis.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "561": {
+  "scripts": [
+   "class9_chaining_analysis.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "562": {
+  "scripts": [
+   "flow_role_analysis.py"
+  ],
+  "phases": [
+   "CLASS_SEMANTIC_VALIDATION"
+  ]
+ },
+ "563": {
+  "scripts": [
+   "ax_census_reconciliation.py"
+  ],
+  "phases": [
+   "AUXILIARY_STRATIFICATION"
+  ]
+ },
+ "564": {
+  "scripts": [],
+  "phases": [
+   "AUXILIARY_STRATIFICATION"
+  ]
+ },
+ "565": {
+  "scripts": [],
+  "phases": [
+   "AUXILIARY_STRATIFICATION"
+  ]
+ },
+ "566": {
+  "scripts": [],
+  "phases": [
+   "AUXILIARY_STRATIFICATION"
+  ]
+ },
+ "567": {
+  "scripts": [],
+  "phases": [
+   "AX_FUNCTIONAL_ANATOMY"
+  ]
+ },
+ "568": {
+  "scripts": [],
+  "phases": [
+   "AX_FUNCTIONAL_ANATOMY"
+  ]
+ },
+ "569": {
+  "scripts": [],
+  "phases": [
+   "AX_FUNCTIONAL_ANATOMY"
+  ]
+ },
+ "570": {
+  "scripts": [],
+  "phases": [
+   "AX_FUNCTIONAL_ANATOMY"
+  ]
+ },
+ "571": {
+  "scripts": [],
+  "phases": [
+   "AX_FUNCTIONAL_ANATOMY"
+  ]
+ },
+ "572": {
+  "scripts": [],
+  "phases": [
+   "AX_CLASS_BEHAVIOR"
+  ]
+ },
+ "573": {
+  "scripts": [
+   "en_census_and_inventory.py"
+  ],
+  "phases": []
+ },
+ "574": {
+  "scripts": [
+   "en_subfamily_test.py"
+  ],
+  "phases": []
+ },
+ "575": {
+  "scripts": [
+   "en_census_and_inventory.py"
+  ],
+  "phases": []
+ },
+ "576": {
+  "scripts": [
+   "en_census_and_inventory.py"
+  ],
+  "phases": []
+ },
+ "577": {
+  "scripts": [
+   "en_interleaving_anatomy.py"
+  ],
+  "phases": []
+ },
+ "578": {
+  "scripts": [
+   "en_census_and_inventory.py"
+  ],
+  "phases": []
+ },
+ "579": {
+  "scripts": [
+   "en_interleaving_anatomy.py"
+  ],
+  "phases": []
+ },
+ "580": {
+  "scripts": [
+   "en_interleaving_anatomy.py"
+  ],
+  "phases": []
+ },
+ "581": {
+  "scripts": [
+   "sr_census_and_inventory.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "582": {
+  "scripts": [
+   "sr_census_and_inventory.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "583": {
+  "scripts": [
+   "sr_census_and_inventory.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "584": {
+  "scripts": [
+   "sr_census_and_inventory.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "585": {
+  "scripts": [
+   "sr_census_and_inventory.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "586": {
+  "scripts": [
+   "sr_hazard_anatomy.py",
+   "sr_internal_structure.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "587": {
+  "scripts": [
+   "sr_internal_structure.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "588": {
+  "scripts": [
+   "sr_suffix_analysis.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "589": {
+  "scripts": [
+   "sr_internal_structure.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "590": {
+  "scripts": [
+   "sr_feature_matrix.py",
+   "sr_internal_structure.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "591": {
+  "scripts": [
+   "sr_synthesis.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "592": {
+  "scripts": [
+   "sr_census_and_inventory.py"
+  ],
+  "phases": [
+   "SMALL_ROLE_ANATOMY"
+  ]
+ },
+ "593": {
+  "scripts": [
+   "fq_structural_anatomy.py"
+  ],
+  "phases": [
+   "FQ_ANATOMY"
+  ]
+ },
+ "594": {
+  "scripts": [
+   "fq_structural_anatomy.py"
+  ],
+  "phases": [
+   "FQ_ANATOMY"
+  ]
+ },
+ "595": {
+  "scripts": [
+   "fq_transition_context.py"
+  ],
+  "phases": [
+   "FQ_ANATOMY"
+  ]
+ },
+ "596": {
+  "scripts": [
+   "fq_transition_context.py"
+  ],
+  "phases": [
+   "FQ_ANATOMY"
+  ]
+ },
+ "597": {
+  "scripts": [
+   "fq_transition_context.py"
+  ],
+  "phases": [
+   "FQ_ANATOMY"
+  ]
+ },
+ "598": {
+  "scripts": [
+   "sub_role_transitions.py"
+  ],
+  "phases": [
+   "SUB_ROLE_INTERACTION"
+  ]
+ },
+ "599": {
+  "scripts": [
+   "sub_role_conditioning.py"
+  ],
+  "phases": [
+   "SUB_ROLE_INTERACTION"
+  ]
+ },
+ "600": {
+  "scripts": [
+   "sub_role_conditioning.py"
+  ],
+  "phases": [
+   "SUB_ROLE_INTERACTION"
+  ]
+ },
+ "601": {
+  "scripts": [
+   "sub_role_conditioning.py"
+  ],
+  "phases": [
+   "SUB_ROLE_INTERACTION"
+  ]
+ },
+ "602": {
+  "scripts": [
+   "sub_role_conditioning.py"
+  ],
+  "phases": [
+   "SUB_ROLE_INTERACTION"
+  ]
+ },
+ "603": {
+  "scripts": [
+   "en_subfamily_selection.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_DECOMPOSITION"
+  ]
+ },
+ "604": {
+  "scripts": [
+   "sister_pair_decomposition.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_DECOMPOSITION"
+  ]
+ },
+ "605": {
+  "scripts": [
+   "sister_pair_decomposition.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_DECOMPOSITION"
+  ]
+ },
+ "606": {
+  "scripts": [],
+  "phases": []
+ },
+ "607": {
+  "scripts": [],
+  "phases": []
+ },
+ "608": {
+  "scripts": [],
+  "phases": []
+ },
+ "609": {
+  "scripts": [],
+  "phases": []
+ },
+ "610": {
+  "scripts": [],
+  "phases": []
+ },
+ "611": {
+  "scripts": [],
+  "phases": []
+ },
+ "612": {
+  "scripts": [],
+  "phases": []
+ },
+ "613": {
+  "scripts": [],
+  "phases": []
+ },
+ "614": {
+  "scripts": [],
+  "phases": []
+ },
+ "615": {
+  "scripts": [],
+  "phases": []
+ },
+ "616": {
+  "scripts": [],
+  "phases": []
+ },
+ "617": {
+  "scripts": [],
+  "phases": []
+ },
+ "618": {
+  "scripts": [],
+  "phases": []
+ },
+ "619": {
+  "scripts": [],
+  "phases": []
+ },
+ "620": {
+  "scripts": [],
+  "phases": []
+ },
+ "621": {
+  "scripts": [],
+  "phases": []
+ },
+ "622": {
+  "scripts": [],
+  "phases": []
+ },
+ "623": {
+  "scripts": [],
+  "phases": []
+ },
+ "624": {
+  "scripts": [],
+  "phases": []
+ },
+ "625": {
+  "scripts": [],
+  "phases": []
+ },
+ "626": {
+  "scripts": [],
+  "phases": []
+ },
+ "627": {
+  "scripts": [],
+  "phases": []
+ },
+ "628": {
+  "scripts": [],
+  "phases": []
+ },
+ "629": {
+  "scripts": [],
+  "phases": []
+ },
+ "630": {
+  "scripts": [],
+  "phases": []
+ },
+ "631": {
+  "scripts": [],
+  "phases": []
+ },
+ "632": {
+  "scripts": [],
+  "phases": []
+ },
+ "633": {
+  "scripts": [],
+  "phases": []
+ },
+ "634": {
+  "scripts": [],
+  "phases": []
+ },
+ "635": {
+  "scripts": [],
+  "phases": []
+ },
+ "636": {
+  "scripts": [],
+  "phases": []
+ },
+ "637": {
+  "scripts": [
+   "middle_sister_preference.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_CHOICE_DYNAMICS"
+  ]
+ },
+ "638": {
+  "scripts": [
+   "quire_sister_consistency.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_CHOICE_DYNAMICS"
+  ]
+ },
+ "639": {
+  "scripts": [
+   "choice_variance_decomposition.py"
+  ],
+  "phases": [
+   "SISTER_PAIR_CHOICE_DYNAMICS"
+  ]
+ },
+ "640": {
+  "scripts": [
+   "pp_role_foundation.py"
+  ],
+  "phases": [
+   "A_TO_B_ROLE_PROJECTION"
+  ]
+ },
+ "641": {
+  "scripts": [
+   "population_profiles.py"
+  ],
+  "phases": [
+   "A_TO_B_ROLE_PROJECTION"
+  ]
+ },
+ "642": {
+  "scripts": [
+   "lattice_material_test.py"
+  ],
+  "phases": [
+   "A_TO_B_ROLE_PROJECTION"
+  ]
+ },
+ "643": {
+  "scripts": [
+   "change_hold_validation.py"
+  ],
+  "phases": [
+   "LANE_CHANGE_HOLD_ANALYSIS"
+  ]
+ },
+ "644": {
+  "scripts": [
+   "change_hold_validation.py"
+  ],
+  "phases": [
+   "LANE_CHANGE_HOLD_ANALYSIS"
+  ]
+ },
+ "645": {
+  "scripts": [
+   "change_hold_validation.py"
+  ],
+  "phases": [
+   "LANE_CHANGE_HOLD_ANALYSIS"
+  ]
+ },
+ "646": {
+  "scripts": [
+   "lane_pp_discrimination.py"
+  ],
+  "phases": [
+   "LANE_CHANGE_HOLD_ANALYSIS"
+  ]
+ },
+ "647": {
+  "scripts": [
+   "change_hold_validation.py"
+  ],
+  "phases": [
+   "LANE_CHANGE_HOLD_ANALYSIS"
+  ]
+ },
+ "648": {
+  "scripts": [
+   "lane_monitoring_correlates.py"
+  ],
+  "phases": [
+   "LANE_FUNCTIONAL_PROFILING"
+  ]
+ },
+ "649": {
+  "scripts": [
+   "lane_monitoring_correlates.py"
+  ],
+  "phases": [
+   "LANE_FUNCTIONAL_PROFILING"
+  ]
+ },
+ "650": {
+  "scripts": [
+   "lane_oscillation_dynamics.py"
+  ],
+  "phases": [
+   "LANE_FUNCTIONAL_PROFILING"
+  ]
+ },
+ "651": {
+  "scripts": [
+   "lane_oscillation_dynamics.py"
+  ],
+  "phases": [
+   "LANE_FUNCTIONAL_PROFILING"
+  ]
+ },
+ "652": {
+  "scripts": [
+   "pp_lane_vocabulary_architecture.py"
+  ],
+  "phases": [
+   "PP_LANE_PIPELINE"
+  ]
+ },
+ "653": {
+  "scripts": [
+   "pp_lane_vocabulary_architecture.py"
+  ],
+  "phases": [
+   "PP_LANE_PIPELINE"
+  ]
+ },
+ "654": {
+  "scripts": [
+   "pp_pipeline_lane_prediction.py"
+  ],
+  "phases": [
+   "PP_LANE_PIPELINE"
+  ]
+ },
+ "655": {
+  "scripts": [
+   "pp_pipeline_lane_prediction.py"
+  ],
+  "phases": [
+   "PP_LANE_PIPELINE"
+  ]
+ },
+ "656": {
+  "scripts": [
+   "pp_cooccurrence_clustering.py"
+  ],
+  "phases": [
+   "PP_POOL_CLASSIFICATION"
+  ]
+ },
+ "657": {
+  "scripts": [
+   "pp_pool_validation.py"
+  ],
+  "phases": [
+   "PP_POOL_CLASSIFICATION"
+  ]
+ },
+ "658": {
+  "scripts": [
+   "pp_cooccurrence_clustering.py"
+  ],
+  "phases": [
+   "PP_POOL_CLASSIFICATION"
+  ]
+ },
+ "659": {
+  "scripts": [
+   "pp_pool_validation.py"
+  ],
+  "phases": [
+   "PP_POOL_CLASSIFICATION"
+  ]
+ },
+ "660": {
+  "scripts": [
+   "prefix_middle_inventory.py"
+  ],
+  "phases": [
+   "PREFIX_MIDDLE_SELECTIVITY"
+  ]
+ },
+ "661": {
+  "scripts": [
+   "prefix_middle_interaction.py"
+  ],
+  "phases": [
+   "PREFIX_MIDDLE_SELECTIVITY"
+  ]
+ },
+ "662": {
+  "scripts": [
+   "prefix_middle_interaction.py"
+  ],
+  "phases": [
+   "PREFIX_MIDDLE_SELECTIVITY"
+  ]
+ },
+ "663": {
+  "scripts": [
+   "prefix_middle_interaction.py"
+  ],
+  "phases": [
+   "PREFIX_MIDDLE_SELECTIVITY"
+  ]
+ },
+ "664": {
+  "scripts": [
+   "folio_temporal_metrics.py"
+  ],
+  "phases": [
+   "B_FOLIO_TEMPORAL_PROFILE"
+  ]
+ },
+ "665": {
+  "scripts": [
+   "folio_temporal_metrics.py"
+  ],
+  "phases": [
+   "B_FOLIO_TEMPORAL_PROFILE"
+  ]
+ },
+ "666": {
+  "scripts": [
+   "folio_temporal_metrics.py"
+  ],
+  "phases": [
+   "B_FOLIO_TEMPORAL_PROFILE"
+  ]
+ },
+ "667": {
+  "scripts": [
+   "folio_temporal_dynamics.py"
+  ],
+  "phases": [
+   "B_FOLIO_TEMPORAL_PROFILE"
+  ]
+ },
+ "668": {
+  "scripts": [
+   "folio_temporal_dynamics.py"
+  ],
+  "phases": [
+   "B_FOLIO_TEMPORAL_PROFILE"
+  ]
+ },
+ "669": {
+  "scripts": [
+   "folio_temporal_dynamics.py"
+  ],
+  "phases": [
+   "B_FOLIO_TEMPORAL_PROFILE"
+  ]
+ },
+ "670": {
+  "scripts": [
+   "line_sequential_coupling.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "671": {
+  "scripts": [
+   "line_sequential_coupling.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "672": {
+  "scripts": [
+   "line_sequential_coupling.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "673": {
+  "scripts": [
+   "line_sequential_coupling.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "674": {
+  "scripts": [
+   "line_sequential_coupling.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "675": {
+  "scripts": [
+   "line_token_trajectory.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "676": {
+  "scripts": [
+   "line_token_trajectory.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "677": {
+  "scripts": [
+   "line_token_trajectory.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "678": {
+  "scripts": [
+   "line_profile_classification.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "679": {
+  "scripts": [
+   "line_profile_classification.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "680": {
+  "scripts": [
+   "line_profile_classification.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "681": {
+  "scripts": [
+   "line_profile_classification.py"
+  ],
+  "phases": [
+   "B_LINE_SEQUENTIAL_STRUCTURE"
+  ]
+ },
+ "682": {
+  "scripts": [
+   "survivor_population_profile.py",
+   "voynich.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "683": {
+  "scripts": [
+   "survivor_population_profile.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "684": {
+  "scripts": [
+   "survivor_population_profile.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "685": {
+  "scripts": [
+   "survivor_population_profile.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "686": {
+  "scripts": [
+   "structural_reshape_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "687": {
+  "scripts": [
+   "structural_reshape_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "688": {
+  "scripts": [
+   "structural_reshape_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "689": {
+  "scripts": [
+   "structural_reshape_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "690": {
+  "scripts": [
+   "instance_trace_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "691": {
+  "scripts": [
+   "instance_trace_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "692": {
+  "scripts": [
+   "instance_trace_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "693": {
+  "scripts": [
+   "instance_trace_analysis.py"
+  ],
+  "phases": [
+   "A_RECORD_B_FILTERING"
+  ]
+ },
+ "703": {
+  "scripts": [
+   "vocabulary_coherence.py"
+  ],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "705": {
+  "scripts": [
+   "folio_level_filtering.py"
+  ],
+  "phases": [
+   "FOLIO_LEVEL_FILTERING"
+  ]
+ },
+ "708": {
+  "scripts": [
+   "folio_level_filtering.py"
+  ],
+  "phases": [
+   "FOLIO_LEVEL_FILTERING"
+  ]
+ },
+ "722": {
+  "scripts": [
+   "legality_gradient.py"
+  ],
+  "phases": [
+   "B_LEGALITY_GRADIENT"
+  ]
+ },
+ "723": {
+  "scripts": [
+   "legality_gradient.py"
+  ],
+  "phases": [
+   "B_LEGALITY_GRADIENT"
+  ]
+ },
+ "724": {
+  "scripts": [
+   "legality_gradient.py"
+  ],
+  "phases": [
+   "B_LEGALITY_GRADIENT"
+  ]
+ },
+ "725": {
+  "scripts": [
+   "legality_gradient.py"
+  ],
+  "phases": [
+   "B_LEGALITY_GRADIENT"
+  ]
+ },
+ "726": {
+  "scripts": [
+   "legality_gradient.py"
+  ],
+  "phases": [
+   "B_LEGALITY_GRADIENT"
+  ]
+ },
+ "727": {
+  "scripts": [
+   "legality_gradient.py"
+  ],
+  "phases": [
+   "B_LEGALITY_GRADIENT"
+  ]
+ },
+ "728": {
+  "scripts": [
+   "pp_cooccurrence_tests.py"
+  ],
+  "phases": [
+   "PP_LINE_LEVEL_STRUCTURE"
+  ]
+ },
+ "729": {
+  "scripts": [
+   "pp_cooccurrence_tests.py"
+  ],
+  "phases": [
+   "PP_LINE_LEVEL_STRUCTURE"
+  ]
+ },
+ "730": {
+  "scripts": [
+   "pp_dimension_tests.py"
+  ],
+  "phases": [
+   "PP_LINE_LEVEL_STRUCTURE"
+  ]
+ },
+ "731": {
+  "scripts": [
+   "pp_dimension_tests.py"
+  ],
+  "phases": [
+   "PP_LINE_LEVEL_STRUCTURE"
+  ]
+ },
+ "732": {
+  "scripts": [
+   "pp_dimension_tests.py"
+  ],
+  "phases": [
+   "PP_LINE_LEVEL_STRUCTURE"
+  ]
+ },
+ "733": {
+  "scripts": [
+   "pp_whole_token_test.py"
+  ],
+  "phases": [
+   "PP_LINE_LEVEL_STRUCTURE"
+  ]
+ },
+ "734": {
+  "scripts": [
+   "ab_specificity.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "735": {
+  "scripts": [
+   "ab_specificity.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "736": {
+  "scripts": [
+   "ab_specificity.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "737": {
+  "scripts": [
+   "ab_specificity.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "738": {
+  "scripts": [
+   "ab_specificity.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "739": {
+  "scripts": [
+   "ab_specificity.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "740": {
+  "scripts": [
+   "ht_un_identity.py"
+  ],
+  "phases": [
+   "HT_RECONCILIATION"
+  ]
+ },
+ "741": {
+  "scripts": [
+   "ht_c475_compliance.py"
+  ],
+  "phases": [
+   "HT_RECONCILIATION"
+  ]
+ },
+ "742": {
+  "scripts": [
+   "ht_c475_compliance.py"
+  ],
+  "phases": [
+   "HT_RECONCILIATION"
+  ]
+ },
+ "743": {
+  "scripts": [
+   "ht_lane_participation.py"
+  ],
+  "phases": [
+   "HT_RECONCILIATION"
+  ]
+ },
+ "744": {
+  "scripts": [
+   "ht_lane_participation.py"
+  ],
+  "phases": [
+   "HT_RECONCILIATION"
+  ]
+ },
+ "745": {
+  "scripts": [
+   "ht_coverage_impact.py"
+  ],
+  "phases": [
+   "HT_RECONCILIATION"
+  ]
+ },
+ "746": {
+  "scripts": [
+   "ht_coverage_impact.py"
+  ],
+  "phases": [
+   "HT_RECONCILIATION"
+  ]
+ },
+ "747": {
+  "scripts": [],
+  "phases": [
+   "B_LINE_POSITION_HT"
+  ]
+ },
+ "748": {
+  "scripts": [],
+  "phases": [
+   "B_LINE_POSITION_HT"
+  ]
+ },
+ "749": {
+  "scripts": [],
+  "phases": [
+   "B_LINE_POSITION_HT"
+  ]
+ },
+ "750": {
+  "scripts": [],
+  "phases": [
+   "B_LINE_POSITION_HT"
+  ]
+ },
+ "751": {
+  "scripts": [
+   "section_coverage.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "752": {
+  "scripts": [
+   "section_coverage.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "753": {
+  "scripts": [
+   "t1_size_controlled_specificity.py",
+   "t2_rare_vocabulary_fidelity.py",
+   "t3_material_class_alignment.py",
+   "t5_operating_unit_discovery.py"
+  ],
+  "phases": [
+   "AZC_REASSESSMENT"
+  ]
+ },
+ "754": {
+  "scripts": [
+   "t4_exclusion_asymmetry.py"
+  ],
+  "phases": [
+   "AZC_REASSESSMENT"
+  ]
+ },
+ "755": {
+  "scripts": [
+   "t6_null_model_comparison.py"
+  ],
+  "phases": [
+   "AZC_REASSESSMENT",
+   "BATCH_SWEEP_2026_01_12",
+   "C476_AUDIT"
+  ]
+ },
+ "756": {
+  "scripts": [
+   "t7_coverage_optimization.py"
+  ],
+  "phases": [
+   "AZC_REASSESSMENT",
+   "BATCH_SWEEP_2026_01_12"
+  ]
+ },
+ "757": {
+  "scripts": [
+   "t1_azc_role_coverage.py"
+  ],
+  "phases": [
+   "AZC_FOLIO_DIFFERENTIATION"
+  ]
+ },
+ "758": {
+  "scripts": [
+   "t5_ptext_diagram_relation.py"
+  ],
+  "phases": [
+   "AZC_FOLIO_DIFFERENTIATION"
+  ]
+ },
+ "759": {
+  "scripts": [
+   "t4_position_vocabulary.py"
+  ],
+  "phases": [
+   "AZC_FOLIO_DIFFERENTIATION",
+   "PHASE_742_AZC_C759_AUDIT"
+  ]
+ },
+ "760": {
+  "scripts": [
+   "t3_azc_specialization.py"
+  ],
+  "phases": [
+   "AZC_FOLIO_DIFFERENTIATION"
+  ]
+ },
+ "761": {
+  "scripts": [
+   "t7_family_b_coverage.py"
+  ],
+  "phases": [
+   "AZC_FOLIO_DIFFERENTIATION"
+  ]
+ },
+ "762": {
+  "scripts": [],
+  "phases": [
+   "AZC_FOLIO_DIFFERENTIATION"
+  ]
+ },
+ "763": {
+  "scripts": [],
+  "phases": [
+   "AZC_FOLIO_DIFFERENTIATION",
+   "PHASE_784_SINGLE_GLYPH_ORDER"
+  ]
+ },
+ "764": {
+  "scripts": [],
+  "phases": [
+   "F57V_COORDINATE_RING",
+   "PHASE_784_SINGLE_GLYPH_ORDER"
+  ]
+ },
+ "765": {
+  "scripts": [],
+  "phases": [
+   "AZC_B_CONSTRAINT_MECHANISM"
+  ]
+ },
+ "766": {
+  "scripts": [
+   "t4_classified_compound.py"
+  ],
+  "phases": [
+   "COMPOUND_MIDDLE_ARCHITECTURE"
+  ]
+ },
+ "767": {
+  "scripts": [
+   "t6_class_compound_profile.py"
+  ],
+  "phases": [
+   "COMPOUND_MIDDLE_ARCHITECTURE"
+  ]
+ },
+ "768": {
+  "scripts": [
+   "t7_role_compound_correlation.py"
+  ],
+  "phases": [
+   "COMPOUND_MIDDLE_ARCHITECTURE"
+  ]
+ },
+ "769": {
+  "scripts": [
+   "t5_compound_predictors.py"
+  ],
+  "phases": [
+   "COMPOUND_MIDDLE_ARCHITECTURE"
+  ]
+ },
+ "770": {
+  "scripts": [
+   "t1_fl_inventory.py",
+   "t3_fl_primitive_substrate.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "771": {
+  "scripts": [
+   "t1_fl_inventory.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "772": {
+  "scripts": [
+   "t3_fl_primitive_substrate.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "773": {
+  "scripts": [
+   "t2_fl_behavior.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "774": {
+  "scripts": [
+   "t4_fl_hazard_relationship.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "775": {
+  "scripts": [
+   "t4_fl_hazard_relationship.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "776": {
+  "scripts": [
+   "t4_fl_hazard_relationship.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "777": {
+  "scripts": [
+   "t5_fl_index_test.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "778": {
+  "scripts": [
+   "t6_en_kernel_profile.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "779": {
+  "scripts": [
+   "t6_en_kernel_profile.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "780": {
+  "scripts": [
+   "t7_role_kernel_taxonomy.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "781": {
+  "scripts": [
+   "t7_role_kernel_taxonomy.py"
+  ],
+  "phases": [
+   "FL_PRIMITIVE_ARCHITECTURE"
+  ]
+ },
+ "782": {
+  "scripts": [
+   "t1_cc_paradox.py"
+  ],
+  "phases": [
+   "CONTROL_TOPOLOGY_ANALYSIS"
+  ]
+ },
+ "783": {
+  "scripts": [
+   "p0_preflight_audits.py",
+   "p0b_strict_adjacency_verification.py",
+   "t2_forbidden_pair_pattern.py"
+  ],
+  "phases": [
+   "CONTROL_TOPOLOGY_ANALYSIS",
+   "SELF_CITATION_HEAD_TO_HEAD"
+  ]
+ },
+ "784": {
+  "scripts": [
+   "t2_forbidden_pair_pattern.py"
+  ],
+  "phases": [
+   "CONTROL_TOPOLOGY_ANALYSIS"
+  ]
+ },
+ "785": {
+  "scripts": [
+   "t3_fq_escape_destination.py"
+  ],
+  "phases": [
+   "CONTROL_TOPOLOGY_ANALYSIS"
+  ]
+ },
+ "786": {
+  "scripts": [
+   "t4_fl_state_transitions.py"
+  ],
+  "phases": [
+   "CONTROL_TOPOLOGY_ANALYSIS"
+  ]
+ },
+ "787": {
+  "scripts": [
+   "t4_fl_state_transitions.py"
+  ],
+  "phases": [
+   "CONTROL_TOPOLOGY_ANALYSIS"
+  ]
+ },
+ "788": {
+  "scripts": [
+   "t1_cc_token_inventory.py"
+  ],
+  "phases": [
+   "CC_MECHANICS_DEEP_DIVE"
+  ]
+ },
+ "789": {
+  "scripts": [
+   "t2_cc_predecessor_analysis.py",
+   "t3_cc_successor_analysis.py"
+  ],
+  "phases": [
+   "CC_MECHANICS_DEEP_DIVE"
+  ]
+ },
+ "790": {
+  "scripts": [
+   "t4_cc_positional_profile.py"
+  ],
+  "phases": [
+   "CC_MECHANICS_DEEP_DIVE"
+  ]
+ },
+ "791": {
+  "scripts": [
+   "t3_cc_successor_analysis.py"
+  ],
+  "phases": [
+   "CC_MECHANICS_DEEP_DIVE"
+  ]
+ },
+ "792": {
+  "scripts": [
+   "b_exclusive_breakdown.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "793": {
+  "scripts": [
+   "f42r_investigation.py",
+   "residual_a_characterization.py"
+  ],
+  "phases": [
+   "A_B_FOLIO_SPECIFICITY"
+  ]
+ },
+ "794": {
+  "scripts": [
+   "line1_a_context.py",
+   "line1_mechanism.py"
+  ],
+  "phases": [
+   "B_LINE_POSITION_HT"
+  ]
+ },
+ "795": {
+  "scripts": [
+   "line1_a_context.py"
+  ],
+  "phases": [
+   "B_LINE_POSITION_HT"
+  ]
+ },
+ "796": {
+  "scripts": [
+   "t3_regime_ht_patterns.py",
+   "t4_escape_ht_mechanism.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "797": {
+  "scripts": [
+   "t1_azc_ht_baseline.py",
+   "t4_escape_ht_mechanism.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "798": {
+  "scripts": [
+   "t4_escape_ht_mechanism.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "799": {
+  "scripts": [
+   "t2_line1_azc_modulation.py",
+   "t3_regime_ht_patterns.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "800": {
+  "scripts": [
+   "t5_body_ht_escape.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "801": {
+  "scripts": [
+   "t6_body_ht_middles.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "802": {
+  "scripts": [
+   "t7_body_ht_positions.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "803": {
+  "scripts": [
+   "t7_body_ht_positions.py"
+  ],
+  "phases": [
+   "PP_HT_AZC_INTERACTION"
+  ]
+ },
+ "804": {
+  "scripts": [
+   "t1_link_transition_grammar.py"
+  ],
+  "phases": [
+   "LINK_OPERATOR_ARCHITECTURE"
+  ]
+ },
+ "805": {
+  "scripts": [
+   "t2_link_position_distribution.py"
+  ],
+  "phases": [
+   "LINK_OPERATOR_ARCHITECTURE"
+  ]
+ },
+ "806": {
+  "scripts": [
+   "t3_link_ht_cooccurrence.py"
+  ],
+  "phases": [
+   "LINK_OPERATOR_ARCHITECTURE"
+  ]
+ },
+ "807": {
+  "scripts": [
+   "t4_link_escape_path.py"
+  ],
+  "phases": [
+   "LINK_OPERATOR_ARCHITECTURE"
+  ]
+ },
+ "808": {
+  "scripts": [
+   "t5_link_morphology.py"
+  ],
+  "phases": [
+   "LINK_OPERATOR_ARCHITECTURE"
+  ]
+ },
+ "809": {
+  "scripts": [
+   "t6_link_kernel_contact.py"
+  ],
+  "phases": [
+   "LINK_OPERATOR_ARCHITECTURE"
+  ]
+ },
+ "810": {
+  "scripts": [
+   "t1_link_fl_interface.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_SYNTHESIS"
+  ]
+ },
+ "811": {
+  "scripts": [
+   "t2_loop_closure.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_SYNTHESIS"
+  ]
+ },
+ "812": {
+  "scripts": [
+   "t3_ht_c475_compliance.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_SYNTHESIS"
+  ]
+ },
+ "813": {
+  "scripts": [
+   "t4_line_phase_sequence.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_SYNTHESIS"
+  ]
+ },
+ "814": {
+  "scripts": [
+   "t5_folio_program_profiles.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_SYNTHESIS"
+  ]
+ },
+ "815": {
+  "scripts": [
+   "t6_sequence_prediction.py"
+  ],
+  "phases": [
+   "CONTROL_LOOP_SYNTHESIS"
+  ]
+ },
+ "816": {
+  "scripts": [
+   "t1_cc_positional_integration.py"
+  ],
+  "phases": [
+   "CC_CONTROL_LOOP_INTEGRATION"
+  ]
+ },
+ "817": {
+  "scripts": [
+   "t3_cc_lane_propagation.py"
+  ],
+  "phases": [
+   "CC_CONTROL_LOOP_INTEGRATION"
+  ]
+ },
+ "818": {
+  "scripts": [
+   "t4_cc_kernel_paradox.py"
+  ],
+  "phases": [
+   "CC_CONTROL_LOOP_INTEGRATION"
+  ]
+ },
+ "819": {
+  "scripts": [
+   "t5_cc_boundary_behavior.py"
+  ],
+  "phases": [
+   "CC_CONTROL_LOOP_INTEGRATION"
+  ]
+ },
+ "820": {
+  "scripts": [
+   "t6_cc_permeability_scope.py"
+  ],
+  "phases": [
+   "CC_CONTROL_LOOP_INTEGRATION"
+  ]
+ },
+ "821": {
+  "scripts": [],
+  "phases": [
+   "REGIME_LINE_SYNTAX_INTERACTION"
+  ]
+ },
+ "822": {
+  "scripts": [
+   "t1_cc_position_by_regime.py"
+  ],
+  "phases": [
+   "REGIME_LINE_SYNTAX_INTERACTION"
+  ]
+ },
+ "823": {
+  "scripts": [
+   "t4_bigram_by_regime.py"
+  ],
+  "phases": [
+   "REGIME_LINE_SYNTAX_INTERACTION"
+  ]
+ },
+ "824": {
+  "scripts": [
+   "t1_viability_profiles.py",
+   "t3_pp_breadth_prediction.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "825": {
+  "scripts": [
+   "t2_profile_clustering.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "826": {
+  "scripts": [
+   "t7_model_reconciliation.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "827": {
+  "scripts": [
+   "t6_aggregation_levels.py",
+   "t7_model_reconciliation.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "828": {
+  "scripts": [
+   "t9_repeat_function.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "829": {
+  "scripts": [
+   "t9_repeat_function.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "830": {
+  "scripts": [
+   "t9_repeat_function.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "831": {
+  "scripts": [
+   "t17_ri_repeater_position.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "832": {
+  "scripts": [
+   "t14_ri_initial_vs_final.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "833": {
+  "scripts": [
+   "t13_ri_position.py",
+   "t15_granularity_validation.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "834": {
+  "scripts": [
+   "t15_granularity_validation.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "835": {
+  "scripts": [
+   "linker_destination_characterization.py",
+   "linker_destination_followup.py",
+   "t18_ri_link_network.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "836": {
+  "scripts": [
+   "t18_ri_link_network.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "837": {
+  "scripts": [
+   "linker_destination_followup.py",
+   "t20_linker_morphology.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "838": {
+  "scripts": [
+   "t20_linker_morphology.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "839": {
+  "scripts": [
+   "t19_input_output_morphology.py"
+  ],
+  "phases": [
+   "A_RECORD_B_ROUTING_TOPOLOGY"
+  ]
+ },
+ "840": {
+  "scripts": [
+   "investigate_paragraphs_v2.py"
+  ],
+  "phases": [
+   "B_PARAGRAPH_STRUCTURE"
+  ]
+ },
+ "841": {
+  "scripts": [
+   "investigate_paragraphs_v2.py"
+  ],
+  "phases": [
+   "B_PARAGRAPH_STRUCTURE"
+  ]
+ },
+ "842": {
+  "scripts": [
+   "investigate_paragraphs_v2.py"
+  ],
+  "phases": [
+   "B_PARAGRAPH_STRUCTURE"
+  ]
+ },
+ "843": {
+  "scripts": [
+   "investigate_paragraphs_v2.py"
+  ],
+  "phases": [
+   "B_PARAGRAPH_STRUCTURE"
+  ]
+ },
+ "844": {
+  "scripts": [
+   "investigate_paragraphs_v2.py"
+  ],
+  "phases": [
+   "B_PARAGRAPH_STRUCTURE"
+  ]
+ },
+ "845": {
+  "scripts": [
+   "b_ht_linker_test.py"
+  ],
+  "phases": [
+   "B_PARAGRAPH_STRUCTURE"
+  ]
+ },
+ "846": {
+  "scripts": [
+   "paragraph_correspondence.py"
+  ],
+  "phases": [
+   "A_B_PARAGRAPH_CORRESPONDENCE"
+  ]
+ },
+ "847": {
+  "scripts": [
+   "01_a_size_density_profile.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "848": {
+  "scripts": [
+   "02_a_ri_profile.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "849": {
+  "scripts": [
+   "04_a_position_section_effects.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "850": {
+  "scripts": [
+   "11_paragraph_clustering.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "851": {
+  "scripts": [
+   "06_b_ht_variance.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "852": {
+  "scripts": [
+   "09_b_section_effects.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "853": {
+  "scripts": [
+   "11_paragraph_clustering.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "854": {
+  "scripts": [
+   "10_cross_system_summary.py"
+  ],
+  "phases": [
+   "PARAGRAPH_INTERNAL_PROFILING"
+  ]
+ },
+ "855": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "856": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "857": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "858": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "859": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "860": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "861": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "862": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "863": {
+  "scripts": [
+   "09_paragraph_character_probe.py"
+  ],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "864": {
+  "scripts": [
+   "10_gallows_initial_probe.py"
+  ],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "865": {
+  "scripts": [
+   "13_gallows_meaning_probe.py"
+  ],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "866": {
+  "scripts": [
+   "14_gallows_morphology_probe.py"
+  ],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "867": {
+  "scripts": [
+   "15_p_vs_t_comparison.py"
+  ],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "868": {
+  "scripts": [
+   "12_gallows_qo_ch_correlation.py"
+  ],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "869": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_PARAGRAPH_ARCHITECTURE"
+  ]
+ },
+ "870": {
+  "scripts": [
+   "02_line1_ht_identity.py"
+  ],
+  "phases": [
+   "HT_TOKEN_INVESTIGATION"
+  ]
+ },
+ "871": {
+  "scripts": [
+   "03_ht_c475_compliance.py"
+  ],
+  "phases": [
+   "HT_TOKEN_INVESTIGATION"
+  ]
+ },
+ "872": {
+  "scripts": [
+   "04_ht_synthesis.py"
+  ],
+  "phases": [
+   "HT_TOKEN_INVESTIGATION"
+  ]
+ },
+ "873": {
+  "scripts": [
+   "01_kernel_semantics.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "874": {
+  "scripts": [
+   "02_cc_token_semantics.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "875": {
+  "scripts": [
+   "03_escape_trigger_analysis.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "876": {
+  "scripts": [
+   "04_link_monitoring_model.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "877": {
+  "scripts": [
+   "05_state_transition_grammar.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "878": {
+  "scripts": [
+   "06_section_program_profiles.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "879": {
+  "scripts": [
+   "07_process_domain_test.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "880": {
+  "scripts": [
+   "08_integrated_model.py"
+  ],
+  "phases": [
+   "B_CONTROL_FLOW_SEMANTICS"
+  ]
+ },
+ "881": {
+  "scripts": [
+   "09_pp_triangulation_v3.py"
+  ],
+  "phases": [
+   "CURRIER_A_STRUCTURE_V2",
+   "MATERIAL_MAPPING_V2"
+  ]
+ },
+ "882": {
+  "scripts": [
+   "11_precision_analysis.py",
+   "12_all_categories_validation.py"
+  ],
+  "phases": [
+   "MATERIAL_MAPPING_V2"
+  ]
+ },
+ "883": {
+  "scripts": [
+   "12_all_categories_validation.py",
+   "13_failure_diagnosis.py"
+  ],
+  "phases": [
+   "MATERIAL_MAPPING_V2"
+  ]
+ },
+ "884": {
+  "scripts": [
+   "11_precision_analysis.py"
+  ],
+  "phases": [
+   "MATERIAL_MAPPING_V2"
+  ]
+ },
+ "885": {
+  "scripts": [
+   "99_definitive_test.py"
+  ],
+  "phases": [
+   "A_B_CORRESPONDENCE_SYSTEMATIC"
+  ]
+ },
+ "886": {
+  "scripts": [
+   "112_time_reversal_test.py"
+  ],
+  "phases": [
+   "A_B_CORRESPONDENCE_SYSTEMATIC"
+  ]
+ },
+ "887": {
+  "scripts": [],
+  "phases": [
+   "CURRIER_A_STRUCTURE_V2"
+  ]
+ },
+ "888": {
+  "scripts": [
+   "section_architecture_comparison.py"
+  ],
+  "phases": [
+   "CURRIER_A_STRUCTURE_V2"
+  ]
+ },
+ "889": {
+  "scripts": [],
+  "phases": [
+   "CURRIER_A_STRUCTURE_V2"
+  ]
+ },
+ "890": {
+  "scripts": [
+   "09_recovery_orthogonality.py"
+  ],
+  "phases": [
+   "REVERSE_BRUNSCHWIG_TEST"
+  ]
+ },
+ "891": {
+  "scripts": [
+   "10_role_orthogonality.py"
+  ],
+  "phases": [
+   "REVERSE_BRUNSCHWIG_TEST"
+  ]
+ },
+ "892": {
+  "scripts": [
+   "09_recovery_orthogonality.py"
+  ],
+  "phases": [
+   "REVERSE_BRUNSCHWIG_TEST"
+  ]
+ },
+ "893": {
+  "scripts": [
+   "brunschwig_operation_mapping.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS"
+  ]
+ },
+ "894": {
+  "scripts": [
+   "c894_reverification.py",
+   "paragraph_type_spatial_analysis.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS"
+  ]
+ },
+ "895": {
+  "scripts": [
+   "process_type_threshold_analysis.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS"
+  ]
+ },
+ "896": {
+  "scripts": [
+   "process_type_discrimination.py",
+   "process_type_threshold_analysis.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS"
+  ]
+ },
+ "897": {
+  "scripts": [
+   "check_am_ary_morphology.py",
+   "check_am_ary_roles.py",
+   "state_marker_hypothesis_test.py"
+  ],
+  "phases": []
+ },
+ "898": {
+  "scripts": [],
+  "phases": [
+   "A_PP_INTERNAL_STRUCTURE"
+  ]
+ },
+ "899": {
+  "scripts": [],
+  "phases": [
+   "A_PP_INTERNAL_STRUCTURE"
+  ]
+ },
+ "900": {
+  "scripts": [
+   "t27_f65v_investigation.py",
+   "t28_ptext_only_folios.py",
+   "t29_f65v_f66_context.py"
+  ],
+  "phases": [
+   "PTEXT_FOLIO_ANALYSIS"
+  ]
+ },
+ "901": {
+  "scripts": [],
+  "phases": []
+ },
+ "902": {
+  "scripts": [],
+  "phases": []
+ },
+ "903": {
+  "scripts": [],
+  "phases": []
+ },
+ "904": {
+  "scripts": [
+   "sweep_c457_c904_within_folio.py"
+  ],
+  "phases": [
+   "PHASE_742_AZC_C759_AUDIT"
+  ]
+ },
+ "905": {
+  "scripts": [
+   "07_folio_level_analysis.py",
+   "08_cross_folio_terminal_echo.py"
+  ],
+  "phases": [
+   "B_PARAGRAPH_POSITION_STRUCTURE"
+  ]
+ },
+ "906": {
+  "scripts": [],
+  "phases": [
+   "MIDDLE_COVERAGE_ANALYSIS"
+  ]
+ },
+ "907": {
+  "scripts": [],
+  "phases": [
+   "MIDDLE_COVERAGE_ANALYSIS"
+  ]
+ },
+ "908": {
+  "scripts": [],
+  "phases": [
+   "MIDDLE_SEMANTIC_MAPPING"
+  ]
+ },
+ "909": {
+  "scripts": [],
+  "phases": [
+   "MIDDLE_SEMANTIC_MAPPING"
+  ]
+ },
+ "910": {
+  "scripts": [],
+  "phases": [
+   "MIDDLE_SEMANTIC_MAPPING"
+  ]
+ },
+ "911": {
+  "scripts": [],
+  "phases": [
+   "MIDDLE_SEMANTIC_DEEPENING"
+  ]
+ },
+ "912": {
+  "scripts": [],
+  "phases": [
+   "MIDDLE_SEMANTIC_DEEPENING"
+  ]
+ },
+ "913": {
+  "scripts": [],
+  "phases": [
+   "RI_EXTENSION_MAPPING"
+  ]
+ },
+ "914": {
+  "scripts": [
+   "ri_label_analysis.py",
+   "what_does_ri_reference.py"
+  ],
+  "phases": [
+   "RI_EXTENSION_MAPPING"
+  ]
+ },
+ "915": {
+  "scripts": [],
+  "phases": [
+   "RI_EXTENSION_MAPPING"
+  ]
+ },
+ "916": {
+  "scripts": [],
+  "phases": [
+   "RI_EXTENSION_MAPPING"
+  ]
+ },
+ "917": {
+  "scripts": [],
+  "phases": []
+ },
+ "918": {
+  "scripts": [],
+  "phases": []
+ },
+ "919": {
+  "scripts": [],
+  "phases": []
+ },
+ "920": {
+  "scripts": [],
+  "phases": []
+ },
+ "921": {
+  "scripts": [],
+  "phases": []
+ },
+ "922": {
+  "scripts": [],
+  "phases": []
+ },
+ "923": {
+  "scripts": [
+   "t1_extension_validation.py",
+   "t3_crossfolio_consistency.py"
+  ],
+  "phases": [
+   "EXTENSION_DISTRIBUTION_PATTERNS",
+   "LABEL_INVESTIGATION"
+  ]
+ },
+ "924": {
+  "scripts": [],
+  "phases": []
+ },
+ "925": {
+  "scripts": [],
+  "phases": []
+ },
+ "926": {
+  "scripts": [],
+  "phases": []
+ },
+ "927": {
+  "scripts": [
+   "t2_label_ht_patterns.py"
+  ],
+  "phases": [
+   "LABEL_INVESTIGATION"
+  ]
+ },
+ "928": {
+  "scripts": [
+   "label_b_role_stats.py"
+  ],
+  "phases": [
+   "LABEL_INVESTIGATION"
+  ]
+ },
+ "929": {
+  "scripts": [],
+  "phases": []
+ },
+ "930": {
+  "scripts": [
+   "lk_apparatus_crossref.py",
+   "lk_deep_analysis.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_APPARATUS_MAPPING"
+  ]
+ },
+ "931": {
+  "scripts": [
+   "section_prefix_apparatus.py"
+  ],
+  "phases": [
+   "BRUNSCHWIG_APPARATUS_MAPPING"
+  ]
+ },
+ "932": {
+  "scripts": [
+   "line_role_gradient.py",
+   "spec_exec_vocabulary_test.py"
+  ],
+  "phases": [
+   "GRADIENT_DECOMPOSITION",
+   "PARAGRAPH_EXECUTION_SEQUENCE"
+  ]
+ },
+ "933": {
+  "scripts": [
+   "prep_verb_position_test.py"
+  ],
+  "phases": [
+   "GRADIENT_DECOMPOSITION",
+   "PARAGRAPH_EXECUTION_SEQUENCE"
+  ]
+ },
+ "934": {
+  "scripts": [
+   "c965_prefix_retest.py",
+   "parallel_startup_test.py"
+  ],
+  "phases": [
+   "GRADIENT_DECOMPOSITION",
+   "PARAGRAPH_EXECUTION_SEQUENCE"
+  ]
+ },
+ "935": {
+  "scripts": [
+   "ht_decomposition_test.py",
+   "line1_body_prediction.py"
+  ],
+  "phases": [
+   "PARAGRAPH_EXECUTION_SEQUENCE"
+  ]
+ },
+ "936": {
+  "scripts": [],
+  "phases": []
+ },
+ "937": {
+  "scripts": [],
+  "phases": []
+ },
+ "938": {
+  "scripts": [],
+  "phases": []
+ },
+ "939": {
+  "scripts": [],
+  "phases": []
+ },
+ "940": {
+  "scripts": [],
+  "phases": []
+ },
+ "941": {
+  "scripts": [],
+  "phases": []
+ },
+ "942": {
+  "scripts": [],
+  "phases": []
+ },
+ "943": {
+  "scripts": [],
+  "phases": []
+ },
+ "944": {
+  "scripts": [],
+  "phases": []
+ },
+ "945": {
+  "scripts": [],
+  "phases": []
+ },
+ "946": {
+  "scripts": [],
+  "phases": []
+ },
+ "947": {
+  "scripts": [],
+  "phases": []
+ },
+ "948": {
+  "scripts": [],
+  "phases": []
+ },
+ "949": {
+  "scripts": [
+   "01_variant_selection.py",
+   "06_section_t_diagnostic.py"
+  ],
+  "phases": [
+   "FL_RESOLUTION_TEST"
+  ]
+ },
+ "950": {
+  "scripts": [],
+  "phases": [
+   "FL_RESOLUTION_TEST"
+  ]
+ },
+ "951": {
+  "scripts": [
+   "02_link_complementarity.py"
+  ],
+  "phases": [
+   "FL_RESOLUTION_TEST"
+  ]
+ },
+ "952": {
+  "scripts": [
+   "03_suffix_profile.py"
+  ],
+  "phases": [
+   "FL_RESOLUTION_TEST"
+  ]
+ },
+ "953": {
+  "scripts": [
+   "05_ch_prefix_probe.py"
+  ],
+  "phases": [
+   "FL_RESOLUTION_TEST"
+  ]
+ },
+ "954": {
+  "scripts": [
+   "06_section_t_diagnostic.py"
+  ],
+  "phases": [
+   "FL_RESOLUTION_TEST"
+  ]
+ },
+ "955": {
+  "scripts": [
+   "test_fl_as_test_criteria.py",
+   "test_fl_overshoot.py",
+   "test_fl_prefix_across_lines.py",
+   "test_fl_prefix_retest.py",
+   "test_fl_prefix_routing.py",
+   "test_fl_repetition.py"
+  ],
+  "phases": [
+   "FL_RESOLUTION_TEST"
+  ]
+ },
+ "956": {
+  "scripts": [
+   "01_positional_token_exclusivity.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR"
+  ]
+ },
+ "958": {
+  "scripts": [
+   "03_line_length_determinants.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR"
+  ]
+ },
+ "959": {
+  "scripts": [
+   "04_opener_instruction_header.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR"
+  ]
+ },
+ "960": {
+  "scripts": [
+   "05_opener_closer_constraint_sets.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR"
+  ]
+ },
+ "961": {
+  "scripts": [
+   "06_within_zone_ordering.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR"
+  ]
+ },
+ "962": {
+  "scripts": [
+   "07_phase_interleaving.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR"
+  ]
+ },
+ "963": {
+  "scripts": [
+   "01_vocabulary_entropy_collapse.py",
+   "02_role_entropy_collapse.py",
+   "03_suffix_entropy_collapse.py",
+   "04_effective_instruction_set.py",
+   "05_ax_terminal_scaffold.py",
+   "06_ht_ax_substitution.py",
+   "07_kernel_diversity_collapse.py",
+   "08_paragraph_line_progression.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR",
+   "PARAGRAPH_STATE_COLLAPSE"
+  ]
+ },
+ "964": {
+  "scripts": [
+   "10_integrated_verdict.py"
+  ],
+  "phases": [
+   "LINE_CONTROL_BLOCK_GRAMMAR"
+  ]
+ },
+ "965": {
+  "scripts": [
+   "04_kernel_mediation_hazard_vs_safe.py",
+   "07_kernel_diversity_collapse.py",
+   "c965_prefix_retest.py"
+  ],
+  "phases": [
+   "GRADIENT_DECOMPOSITION",
+   "PARAGRAPH_STATE_COLLAPSE",
+   "RISK_PROFILE_MIGRATION"
+  ]
+ },
+ "966": {
+  "scripts": [],
+  "phases": [
+   "LANE_OSCILLATION_CONTROL_LAW"
+  ]
+ },
+ "967": {
+  "scripts": [
+   "t2_hazard_gate_estimation.py"
+  ],
+  "phases": [
+   "LANE_OSCILLATION_CONTROL_LAW"
+  ]
+ },
+ "968": {
+  "scripts": [
+   "t5_folio_drift_estimation.py"
+  ],
+  "phases": [
+   "LANE_OSCILLATION_CONTROL_LAW"
+  ]
+ },
+ "969": {
+  "scripts": [
+   "t8_higher_order_test.py",
+   "t9_alternation_corrected_simulation.py"
+  ],
+  "phases": [
+   "LANE_OSCILLATION_CONTROL_LAW"
+  ]
+ },
+ "970": {
+  "scripts": [
+   "t3_cc_routing_gate_estimation.py",
+   "t6_model_assembly_validation.py"
+  ],
+  "phases": [
+   "LANE_OSCILLATION_CONTROL_LAW"
+  ]
+ },
+ "971": {
+  "scripts": [
+   "t1_transition_structure.py"
+  ],
+  "phases": [
+   "FINGERPRINT_UNIQUENESS"
+  ]
+ },
+ "972": {
+  "scripts": [
+   "t2_markov_dynamics.py"
+  ],
+  "phases": [
+   "FINGERPRINT_UNIQUENESS"
+  ]
+ },
+ "973": {
+  "scripts": [
+   "t3_compositional_sparsity.py"
+  ],
+  "phases": [
+   "FINGERPRINT_UNIQUENESS"
+  ]
+ },
+ "974": {
+  "scripts": [
+   "t3_compositional_sparsity.py"
+  ],
+  "phases": [
+   "FINGERPRINT_UNIQUENESS"
+  ]
+ },
+ "975": {
+  "scripts": [
+   "t5_joint_fingerprint.py"
+  ],
+  "phases": [
+   "FINGERPRINT_UNIQUENESS"
+  ]
+ },
+ "976": {
+  "scripts": [],
+  "phases": [
+   "MINIMAL_STATE_AUTOMATON"
+  ]
+ },
+ "977": {
+  "scripts": [
+   "t3_constraint_preserving_merge.py"
+  ],
+  "phases": [
+   "MINIMAL_STATE_AUTOMATON"
+  ]
+ },
+ "978": {
+  "scripts": [
+   "t6_state_topology.py"
+  ],
+  "phases": [
+   "MINIMAL_STATE_AUTOMATON"
+  ]
+ },
+ "979": {
+  "scripts": [
+   "t8_regime_conditioned.py"
+  ],
+  "phases": [
+   "MINIMAL_STATE_AUTOMATON"
+  ]
+ },
+ "980": {
+  "scripts": [
+   "t2_spectral_analysis.py",
+   "t7_parameter_layer.py"
+  ],
+  "phases": [
+   "MINIMAL_STATE_AUTOMATON"
+  ]
+ },
+ "981": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "982": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "983": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "984": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "985": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "986": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "987": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "988": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "989": {
+  "scripts": [],
+  "phases": [
+   "DISCRIMINATION_SPACE_DERIVATION"
+  ]
+ },
+ "990": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_ENERGY_FUNCTIONAL"
+  ]
+ },
+ "991": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_ENERGY_FUNCTIONAL"
+  ]
+ },
+ "992": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_ENERGY_FUNCTIONAL"
+  ]
+ },
+ "993": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_ENERGY_FUNCTIONAL"
+  ]
+ },
+ "994": {
+  "scripts": [],
+  "phases": [
+   "B_EXCLUSIVE_GEOMETRIC_INTEGRATION"
+  ]
+ },
+ "995": {
+  "scripts": [
+   "bin_ablation.py",
+   "t1_hazard_exposure.py",
+   "t4_energy_recovery.py"
+  ],
+  "phases": [
+   "AFFORDANCE_STRESS_TEST",
+   "BIN_HAZARD_NECESSITY"
+  ]
+ },
+ "996": {
+  "scripts": [
+   "t1_hazard_exposure.py"
+  ],
+  "phases": [
+   "AFFORDANCE_STRESS_TEST",
+   "BIN_HAZARD_NECESSITY"
+  ]
+ },
+ "997": {
+  "scripts": [
+   "bin_ablation.py",
+   "safety_buffer_scan.py"
+  ],
+  "phases": [
+   "AFFORDANCE_STRESS_TEST",
+   "BIN_HAZARD_NECESSITY"
+  ]
+ },
+ "998": {
+  "scripts": [
+   "t1_thermal_simulation.py",
+   "t2_automaton_extraction.py",
+   "t3_voynich_comparison.py",
+   "t4_null_models.py"
+  ],
+  "phases": [
+   "THERMAL_PLANT_SIMULATION"
+  ]
+ },
+ "999": {
+  "scripts": [
+   "t1_discretization_scoring.py",
+   "t2_verdict.py"
+  ],
+  "phases": [
+   "CATEGORICAL_DISCRETIZATION_TEST"
+  ]
+ },
+ "079": {
+  "scripts": [],
+  "phases": []
+ },
+ "084": {
+  "scripts": [],
+  "phases": []
+ },
+ "115": {
+  "scripts": [],
+  "phases": []
+ },
+ "119": {
+  "scripts": [],
+  "phases": []
+ },
+ "120": {
+  "scripts": [],
+  "phases": []
+ },
+ "085": {
+  "scripts": [],
+  "phases": []
+ },
+ "090": {
+  "scripts": [],
+  "phases": []
+ },
+ "103": {
+  "scripts": [],
+  "phases": []
+ },
+ "104": {
+  "scripts": [],
+  "phases": []
+ },
+ "105": {
+  "scripts": [],
+  "phases": []
+ },
+ "107": {
+  "scripts": [],
+  "phases": []
+ },
+ "521": {
+  "scripts": [],
+  "phases": []
+ },
+ "522": {
+  "scripts": [],
+  "phases": []
+ },
+ "110": {
+  "scripts": [],
+  "phases": []
+ },
+ "111": {
+  "scripts": [],
+  "phases": []
+ },
+ "112": {
+  "scripts": [],
+  "phases": []
+ },
+ "130": {
+  "scripts": [],
+  "phases": []
+ },
+ "132": {
+  "scripts": [],
+  "phases": []
+ },
+ "137": {
+  "scripts": [],
+  "phases": []
+ },
+ "138": {
+  "scripts": [],
+  "phases": []
+ },
+ "139": {
+  "scripts": [],
+  "phases": []
+ },
+ "140": {
+  "scripts": [],
+  "phases": []
+ },
+ "126": {
+  "scripts": [],
+  "phases": []
+ },
+ "129": {
+  "scripts": [],
+  "phases": []
+ },
+ "141": {
+  "scripts": [],
+  "phases": []
+ },
+ "144": {
+  "scripts": [],
+  "phases": []
+ },
+ "153": {
+  "scripts": [],
+  "phases": []
+ },
+ "154": {
+  "scripts": [],
+  "phases": []
+ },
+ "155": {
+  "scripts": [],
+  "phases": []
+ },
+ "156": {
+  "scripts": [],
+  "phases": []
+ },
+ "157": {
+  "scripts": [],
+  "phases": []
+ },
+ "166": {
+  "scripts": [],
+  "phases": []
+ },
+ "167": {
+  "scripts": [],
+  "phases": []
+ },
+ "168": {
+  "scripts": [],
+  "phases": []
+ },
+ "169": {
+  "scripts": [],
+  "phases": []
+ },
+ "170": {
+  "scripts": [],
+  "phases": []
+ },
+ "178": {
+  "scripts": [],
+  "phases": []
+ },
+ "179": {
+  "scripts": [],
+  "phases": []
+ },
+ "180": {
+  "scripts": [],
+  "phases": []
+ },
+ "181": {
+  "scripts": [],
+  "phases": []
+ },
+ "182": {
+  "scripts": [],
+  "phases": []
+ },
+ "187": {
+  "scripts": [],
+  "phases": []
+ },
+ "188": {
+  "scripts": [],
+  "phases": []
+ },
+ "190": {
+  "scripts": [],
+  "phases": []
+ },
+ "196": {
+  "scripts": [],
+  "phases": []
+ },
+ "197": {
+  "scripts": [],
+  "phases": []
+ },
+ "199": {
+  "scripts": [],
+  "phases": []
+ },
+ "209": {
+  "scripts": [],
+  "phases": []
+ },
+ "215": {
+  "scripts": [],
+  "phases": []
+ },
+ "217": {
+  "scripts": [],
+  "phases": []
+ },
+ "221": {
+  "scripts": [],
+  "phases": []
+ },
+ "224": {
+  "scripts": [],
+  "phases": []
+ },
+ "239": {
+  "scripts": [],
+  "phases": []
+ },
+ "250": {
+  "scripts": [],
+  "phases": []
+ },
+ "266": {
+  "scripts": [],
+  "phases": []
+ },
+ "268": {
+  "scripts": [],
+  "phases": []
+ },
+ "272": {
+  "scripts": [],
+  "phases": []
+ },
+ "278": {
+  "scripts": [],
+  "phases": []
+ },
+ "281": {
+  "scripts": [],
+  "phases": []
+ },
+ "291": {
+  "scripts": [],
+  "phases": []
+ },
+ "292": {
+  "scripts": [],
+  "phases": []
+ },
+ "300": {
+  "scripts": [],
+  "phases": []
+ },
+ "306": {
+  "scripts": [],
+  "phases": []
+ },
+ "313": {
+  "scripts": [],
+  "phases": []
+ },
+ "317": {
+  "scripts": [],
+  "phases": []
+ },
+ "322": {
+  "scripts": [],
+  "phases": []
+ },
+ "323": {
+  "scripts": [],
+  "phases": []
+ },
+ "430": {
+  "scripts": [],
+  "phases": []
+ },
+ "431": {
+  "scripts": [],
+  "phases": []
+ },
+ "432": {
+  "scripts": [],
+  "phases": []
+ },
+ "436": {
+  "scripts": [],
+  "phases": []
+ },
+ "496": {
+  "scripts": [],
+  "phases": []
+ },
+ "328": {
+  "scripts": [],
+  "phases": []
+ },
+ "329": {
+  "scripts": [],
+  "phases": []
+ },
+ "330": {
+  "scripts": [],
+  "phases": []
+ },
+ "331": {
+  "scripts": [],
+  "phases": []
+ },
+ "345": {
+  "scripts": [],
+  "phases": []
+ },
+ "346": {
+  "scripts": [],
+  "phases": []
+ },
+ "421": {
+  "scripts": [],
+  "phases": []
+ },
+ "422": {
+  "scripts": [],
+  "phases": []
+ },
+ "423": {
+  "scripts": [],
+  "phases": []
+ },
+ "358": {
+  "scripts": [],
+  "phases": []
+ },
+ "360": {
+  "scripts": [],
+  "phases": []
+ },
+ "361": {
+  "scripts": [],
+  "phases": []
+ },
+ "367": {
+  "scripts": [],
+  "phases": []
+ },
+ "371": {
+  "scripts": [],
+  "phases": []
+ },
+ "372": {
+  "scripts": [],
+  "phases": []
+ },
+ "373": {
+  "scripts": [],
+  "phases": []
+ },
+ "375": {
+  "scripts": [],
+  "phases": []
+ },
+ "495": {
+  "scripts": [],
+  "phases": []
+ },
+ "385": {
+  "scripts": [],
+  "phases": []
+ },
+ "389": {
+  "scripts": [],
+  "phases": []
+ },
+ "391": {
+  "scripts": [],
+  "phases": []
+ },
+ "392": {
+  "scripts": [],
+  "phases": []
+ },
+ "393": {
+  "scripts": [],
+  "phases": []
+ },
+ "394": {
+  "scripts": [],
+  "phases": []
+ },
+ "395": {
+  "scripts": [],
+  "phases": []
+ },
+ "397": {
+  "scripts": [],
+  "phases": []
+ },
+ "400": {
+  "scripts": [],
+  "phases": []
+ },
+ "403": {
+  "scripts": [],
+  "phases": []
+ },
+ "405": {
+  "scripts": [],
+  "phases": []
+ },
+ "406": {
+  "scripts": [],
+  "phases": []
+ },
+ "414": {
+  "scripts": [],
+  "phases": []
+ },
+ "415": {
+  "scripts": [],
+  "phases": []
+ },
+ "416": {
+  "scripts": [],
+  "phases": []
+ },
+ "417": {
+  "scripts": [],
+  "phases": []
+ },
+ "418": {
+  "scripts": [],
+  "phases": []
+ },
+ "419": {
+  "scripts": [],
+  "phases": []
+ },
+ "407": {
+  "scripts": [],
+  "phases": []
+ },
+ "409": {
+  "scripts": [],
+  "phases": []
+ },
+ "410": {
+  "scripts": [],
+  "phases": []
+ },
+ "491": {
+  "scripts": [],
+  "phases": []
+ },
+ "497": {
+  "scripts": [],
+  "phases": []
+ },
+ "498": {
+  "scripts": [],
+  "phases": []
+ },
+ "499": {
+  "scripts": [],
+  "phases": []
+ },
+ "500": {
+  "scripts": [],
+  "phases": []
+ },
+ "501": {
+  "scripts": [],
+  "phases": []
+ },
+ "502": {
+  "scripts": [],
+  "phases": []
+ },
+ "503": {
+  "scripts": [],
+  "phases": []
+ },
+ "504": {
+  "scripts": [],
+  "phases": []
+ },
+ "505": {
+  "scripts": [],
+  "phases": []
+ },
+ "506": {
+  "scripts": [],
+  "phases": []
+ },
+ "507": {
+  "scripts": [],
+  "phases": []
+ },
+ "508": {
+  "scripts": [],
+  "phases": []
+ },
+ "509": {
+  "scripts": [],
+  "phases": []
+ },
+ "510": {
+  "scripts": [],
+  "phases": []
+ },
+ "511": {
+  "scripts": [],
+  "phases": []
+ },
+ "512": {
+  "scripts": [],
+  "phases": []
+ },
+ "513": {
+  "scripts": [],
+  "phases": []
+ },
+ "514": {
+  "scripts": [],
+  "phases": []
+ },
+ "515": {
+  "scripts": [],
+  "phases": []
+ },
+ "516": {
+  "scripts": [],
+  "phases": []
+ },
+ "517": {
+  "scripts": [],
+  "phases": []
+ },
+ "518": {
+  "scripts": [],
+  "phases": []
+ },
+ "519": {
+  "scripts": [],
+  "phases": []
+ },
+ "520": {
+  "scripts": [],
+  "phases": []
+ },
+ "523": {
+  "scripts": [],
+  "phases": []
+ },
+ "524": {
+  "scripts": [],
+  "phases": []
+ },
+ "525": {
+  "scripts": [],
+  "phases": []
+ },
+ "526": {
+  "scripts": [],
+  "phases": []
+ },
+ "527": {
+  "scripts": [],
+  "phases": []
+ },
+ "528": {
+  "scripts": [],
+  "phases": []
+ },
+ "529": {
+  "scripts": [],
+  "phases": []
+ },
+ "530": {
+  "scripts": [],
+  "phases": []
+ },
+ "531": {
+  "scripts": [],
+  "phases": []
+ },
+ "532": {
+  "scripts": [],
+  "phases": []
+ },
+ "533": {
+  "scripts": [],
+  "phases": []
+ },
+ "534": {
+  "scripts": [],
+  "phases": []
+ },
+ "535": {
+  "scripts": [],
+  "phases": []
+ },
+ "536": {
+  "scripts": [],
+  "phases": []
+ },
+ "537": {
+  "scripts": [],
+  "phases": []
+ },
+ "538": {
+  "scripts": [],
+  "phases": []
+ },
+ "694": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "695": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "696": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "697": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "698": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "699": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "700": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "701": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "702": {
+  "scripts": [],
+  "phases": [
+   "CONSTRAINT_BUNDLE_SEGMENTATION"
+  ]
+ },
+ "704": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_LEVEL_FILTERING"
+  ]
+ },
+ "706": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_LEVEL_FILTERING"
+  ]
+ },
+ "707": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_LEVEL_FILTERING"
+  ]
+ },
+ "709": {
+  "scripts": [],
+  "phases": [
+   "FOLIO_LEVEL_FILTERING"
+  ]
+ },
+ "710": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "711": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "712": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "713": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "714": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "715": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "716": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "717": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "718": {
+  "scripts": [],
+  "phases": [
+   "RI_FUNCTIONAL_IDENTITY"
+  ]
+ },
+ "719": {
+  "scripts": [],
+  "phases": [
+   "RI_BINDING_ANALYSIS"
+  ]
+ },
+ "720": {
+  "scripts": [],
+  "phases": [
+   "RI_BINDING_ANALYSIS"
+  ]
+ },
+ "721": {
+  "scripts": [],
+  "phases": [
+   "RI_BINDING_ANALYSIS"
+  ]
+ },
+ "1605": {
+  "scripts": [],
+  "phases": []
+ },
+ "1606": {
+  "scripts": [],
+  "phases": []
+ },
+ "1607": {
+  "scripts": [],
+  "phases": []
+ },
+ "1608": {
+  "scripts": [],
+  "phases": []
+ },
+ "1609": {
+  "scripts": [],
+  "phases": []
+ },
+ "1612": {
+  "scripts": [],
+  "phases": []
+ },
+ "1614": {
+  "scripts": [],
+  "phases": []
+ },
+ "1625": {
+  "scripts": [],
+  "phases": []
+ },
+ "1627": {
+  "scripts": [],
+  "phases": []
+ },
+ "1628": {
+  "scripts": [],
+  "phases": []
+ },
+ "1629": {
+  "scripts": [],
+  "phases": []
+ },
+ "1632": {
+  "scripts": [],
+  "phases": []
+ },
+ "1633": {
+  "scripts": [],
+  "phases": []
+ },
+ "1634": {
+  "scripts": [],
+  "phases": []
+ },
+ "1635": {
+  "scripts": [],
+  "phases": []
+ },
+ "1636": {
+  "scripts": [],
+  "phases": []
+ },
+ "1637": {
+  "scripts": [],
+  "phases": []
+ },
+ "1638": {
+  "scripts": [],
+  "phases": []
+ },
+ "1639": {
+  "scripts": [],
+  "phases": []
+ },
+ "1640": {
+  "scripts": [],
+  "phases": []
+ },
+ "1641": {
+  "scripts": [],
+  "phases": []
+ },
+ "1642": {
+  "scripts": [],
+  "phases": []
+ },
+ "1643": {
+  "scripts": [],
+  "phases": []
+ },
+ "1644": {
+  "scripts": [],
+  "phases": []
+ },
+ "1645": {
+  "scripts": [],
+  "phases": []
+ },
+ "1646": {
+  "scripts": [],
+  "phases": []
+ },
+ "1647": {
+  "scripts": [],
+  "phases": []
+ },
+ "1648": {
+  "scripts": [],
+  "phases": []
+ },
+ "1649": {
+  "scripts": [],
+  "phases": []
+ },
+ "1650": {
+  "scripts": [],
+  "phases": []
+ },
+ "1651": {
+  "scripts": [],
+  "phases": []
+ },
+ "1652": {
+  "scripts": [],
+  "phases": []
+ },
+ "1653": {
+  "scripts": [],
+  "phases": []
+ },
+ "1654": {
+  "scripts": [],
+  "phases": []
+ },
+ "1655": {
+  "scripts": [],
+  "phases": []
+ },
+ "1656": {
+  "scripts": [],
+  "phases": []
+ },
+ "1657": {
+  "scripts": [],
+  "phases": []
+ },
+ "1658": {
+  "scripts": [],
+  "phases": []
+ },
+ "1659": {
+  "scripts": [],
+  "phases": []
+ },
+ "1660": {
+  "scripts": [],
+  "phases": []
+ },
+ "1661": {
+  "scripts": [],
+  "phases": []
+ },
+ "1662": {
+  "scripts": [],
+  "phases": []
+ },
+ "1663": {
+  "scripts": [],
+  "phases": []
+ },
+ "1664": {
+  "scripts": [],
+  "phases": []
+ },
+ "1665": {
+  "scripts": [],
+  "phases": []
+ },
+ "1666": {
+  "scripts": [],
+  "phases": []
+ },
+ "1675": {
+  "scripts": [],
+  "phases": []
+ },
+ "1676": {
+  "scripts": [],
+  "phases": []
+ },
+ "1677": {
+  "scripts": [],
+  "phases": []
+ },
+ "1678": {
+  "scripts": [],
+  "phases": []
+ },
+ "1679": {
+  "scripts": [],
+  "phases": []
+ },
+ "1680": {
+  "scripts": [],
+  "phases": []
+ },
+ "1685": {
+  "scripts": [],
+  "phases": []
+ },
+ "1686": {
+  "scripts": [],
+  "phases": []
+ },
+ "1696": {
+  "scripts": [],
+  "phases": []
+ },
+ "1697": {
+  "scripts": [],
+  "phases": []
+ },
+ "1698": {
+  "scripts": [],
+  "phases": []
+ },
+ "1699": {
+  "scripts": [],
+  "phases": []
+ },
+ "1700": {
+  "scripts": [],
+  "phases": []
+ },
+ "1701": {
+  "scripts": [],
+  "phases": []
+ },
+ "1706": {
+  "scripts": [],
+  "phases": []
+ },
+ "1707": {
+  "scripts": [],
+  "phases": []
+ },
+ "1708": {
+  "scripts": [],
+  "phases": []
+ },
+ "1709": {
+  "scripts": [],
+  "phases": []
+ },
+ "1710": {
+  "scripts": [],
+  "phases": []
+ },
+ "1711": {
+  "scripts": [],
+  "phases": []
+ },
+ "1724": {
+  "scripts": [],
+  "phases": []
+ },
+ "1725": {
+  "scripts": [],
+  "phases": []
+ },
+ "1726": {
+  "scripts": [],
+  "phases": []
+ },
+ "1744": {
+  "scripts": [],
+  "phases": []
+ },
+ "1745": {
+  "scripts": [],
+  "phases": []
+ },
+ "1746": {
+  "scripts": [],
+  "phases": []
+ },
+ "1747": {
+  "scripts": [],
+  "phases": []
+ },
+ "1748": {
+  "scripts": [],
+  "phases": []
+ },
+ "1772": {
+  "scripts": [],
+  "phases": []
+ },
+ "1773": {
+  "scripts": [],
+  "phases": []
+ },
+ "1774": {
+  "scripts": [],
+  "phases": []
+ },
+ "1775": {
+  "scripts": [],
+  "phases": []
+ },
+ "1776": {
+  "scripts": [],
+  "phases": []
+ },
+ "1777": {
+  "scripts": [],
+  "phases": []
+ },
+ "1808": {
+  "scripts": [],
+  "phases": []
+ },
+ "1809": {
+  "scripts": [],
+  "phases": []
+ },
+ "1810": {
+  "scripts": [],
+  "phases": []
+ },
+ "1811": {
+  "scripts": [],
+  "phases": []
+ },
+ "1812": {
+  "scripts": [],
+  "phases": []
+ },
+ "1824": {
+  "scripts": [],
+  "phases": []
+ },
+ "1825": {
+  "scripts": [],
+  "phases": []
+ },
+ "1826": {
+  "scripts": [],
+  "phases": []
+ },
+ "1830": {
+  "scripts": [],
+  "phases": []
+ },
+ "1831": {
+  "scripts": [],
+  "phases": []
+ },
+ "1832": {
+  "scripts": [],
+  "phases": []
+ },
+ "1833": {
+  "scripts": [],
+  "phases": []
+ },
+ "1834": {
+  "scripts": [],
+  "phases": []
+ },
+ "1835": {
+  "scripts": [],
+  "phases": []
+ },
+ "1836": {
+  "scripts": [],
+  "phases": []
+ },
+ "1837": {
+  "scripts": [],
+  "phases": []
+ },
+ "1838": {
+  "scripts": [],
+  "phases": []
+ },
+ "1839": {
+  "scripts": [],
+  "phases": []
+ },
+ "1901": {
+  "scripts": [],
+  "phases": []
+ },
+ "1902": {
+  "scripts": [],
+  "phases": []
+ },
+ "1903": {
+  "scripts": [],
+  "phases": []
+ },
+ "1904": {
+  "scripts": [],
+  "phases": []
+ },
+ "1905": {
+  "scripts": [],
+  "phases": []
+ },
+ "1906": {
+  "scripts": [],
+  "phases": []
+ },
+ "1907": {
+  "scripts": [],
+  "phases": []
+ },
+ "1917": {
+  "scripts": [],
+  "phases": []
+ },
+ "1918": {
+  "scripts": [],
+  "phases": []
+ },
+ "1919": {
+  "scripts": [],
+  "phases": []
+ },
+ "1920": {
+  "scripts": [],
+  "phases": []
+ },
+ "1921": {
+  "scripts": [],
+  "phases": []
+ },
+ "1922": {
+  "scripts": [],
+  "phases": []
+ },
+ "1923": {
+  "scripts": [],
+  "phases": []
+ },
+ "1924": {
+  "scripts": [],
+  "phases": []
+ },
+ "1949": {
+  "scripts": [],
+  "phases": []
+ },
+ "1950": {
+  "scripts": [],
+  "phases": []
+ },
+ "1951": {
+  "scripts": [],
+  "phases": []
+ },
+ "1943": {
+  "scripts": [],
+  "phases": []
+ },
+ "1944": {
+  "scripts": [],
+  "phases": []
+ },
+ "1945": {
+  "scripts": [],
+  "phases": []
+ },
+ "1946": {
+  "scripts": [],
+  "phases": []
+ },
+ "1947": {
+  "scripts": [],
+  "phases": []
+ },
+ "1948": {
+  "scripts": [],
+  "phases": []
+ },
+ "1952": {
+  "scripts": [],
+  "phases": []
+ },
+ "1953": {
+  "scripts": [],
+  "phases": []
+ },
+ "1954": {
+  "scripts": [],
+  "phases": []
+ },
+ "1955": {
+  "scripts": [],
+  "phases": []
+ },
+ "1956": {
+  "scripts": [],
+  "phases": []
+ },
+ "1957": {
+  "scripts": [],
+  "phases": []
+ },
+ "1958": {
+  "scripts": [],
+  "phases": []
+ },
+ "1939": {
+  "scripts": [],
+  "phases": []
+ },
+ "1940": {
+  "scripts": [],
+  "phases": []
+ },
+ "1941": {
+  "scripts": [],
+  "phases": []
+ },
+ "1942": {
+  "scripts": [],
+  "phases": []
+ },
+ "1934": {
+  "scripts": [],
+  "phases": []
+ },
+ "1935": {
+  "scripts": [],
+  "phases": []
+ },
+ "1936": {
+  "scripts": [],
+  "phases": []
+ },
+ "1937": {
+  "scripts": [],
+  "phases": []
+ },
+ "1938": {
+  "scripts": [],
+  "phases": []
+ },
+ "1930": {
+  "scripts": [],
+  "phases": []
+ },
+ "1931": {
+  "scripts": [],
+  "phases": []
+ },
+ "1932": {
+  "scripts": [],
+  "phases": []
+ },
+ "1933": {
+  "scripts": [],
+  "phases": []
+ },
+ "1925": {
+  "scripts": [],
+  "phases": []
+ },
+ "1926": {
+  "scripts": [],
+  "phases": []
+ },
+ "1927": {
+  "scripts": [],
+  "phases": []
+ },
+ "1928": {
+  "scripts": [],
+  "phases": []
+ },
+ "1929": {
+  "scripts": [],
+  "phases": []
+ },
+ "1909": {
+  "scripts": [],
+  "phases": []
+ },
+ "1910": {
+  "scripts": [],
+  "phases": []
+ },
+ "1911": {
+  "scripts": [],
+  "phases": []
+ },
+ "1912": {
+  "scripts": [],
+  "phases": []
+ },
+ "1913": {
+  "scripts": [],
+  "phases": []
+ },
+ "1914": {
+  "scripts": [],
+  "phases": []
+ },
+ "1915": {
+  "scripts": [],
+  "phases": []
+ },
+ "1916": {
+  "scripts": [],
+  "phases": []
+ },
+ "1897": {
+  "scripts": [],
+  "phases": []
+ },
+ "1898": {
+  "scripts": [],
+  "phases": []
+ },
+ "1899": {
+  "scripts": [],
+  "phases": []
+ },
+ "1900": {
+  "scripts": [],
+  "phases": []
+ },
+ "1891": {
+  "scripts": [],
+  "phases": []
+ },
+ "1892": {
+  "scripts": [],
+  "phases": []
+ },
+ "1893": {
+  "scripts": [],
+  "phases": []
+ },
+ "1894": {
+  "scripts": [],
+  "phases": []
+ },
+ "1895": {
+  "scripts": [],
+  "phases": []
+ },
+ "1896": {
+  "scripts": [],
+  "phases": []
+ },
+ "1882": {
+  "scripts": [
+   "pl_channel_features.py"
+  ],
+  "phases": []
+ },
+ "1883": {
+  "scripts": [],
+  "phases": []
+ },
+ "1884": {
+  "scripts": [],
+  "phases": []
+ },
+ "1885": {
+  "scripts": [],
+  "phases": []
+ },
+ "1886": {
+  "scripts": [],
+  "phases": []
+ },
+ "1887": {
+  "scripts": [],
+  "phases": []
+ },
+ "1888": {
+  "scripts": [],
+  "phases": []
+ },
+ "1889": {
+  "scripts": [],
+  "phases": []
+ },
+ "1890": {
+  "scripts": [],
+  "phases": []
+ },
+ "1871": {
+  "scripts": [],
+  "phases": []
+ },
+ "1872": {
+  "scripts": [],
+  "phases": []
+ },
+ "1873": {
+  "scripts": [],
+  "phases": []
+ },
+ "1874": {
+  "scripts": [],
+  "phases": []
+ },
+ "1875": {
+  "scripts": [],
+  "phases": []
+ },
+ "1876": {
+  "scripts": [],
+  "phases": []
+ },
+ "1877": {
+  "scripts": [],
+  "phases": []
+ },
+ "1878": {
+  "scripts": [],
+  "phases": []
+ },
+ "1879": {
+  "scripts": [],
+  "phases": []
+ },
+ "1880": {
+  "scripts": [],
+  "phases": []
+ },
+ "1881": {
+  "scripts": [],
+  "phases": []
+ },
+ "1859": {
+  "scripts": [],
+  "phases": []
+ },
+ "1860": {
+  "scripts": [],
+  "phases": []
+ },
+ "1861": {
+  "scripts": [],
+  "phases": []
+ },
+ "1862": {
+  "scripts": [],
+  "phases": []
+ },
+ "1863": {
+  "scripts": [],
+  "phases": []
+ },
+ "1864": {
+  "scripts": [],
+  "phases": []
+ },
+ "1865": {
+  "scripts": [],
+  "phases": []
+ },
+ "1866": {
+  "scripts": [],
+  "phases": []
+ },
+ "1867": {
+  "scripts": [],
+  "phases": []
+ },
+ "1868": {
+  "scripts": [],
+  "phases": []
+ },
+ "1869": {
+  "scripts": [],
+  "phases": []
+ },
+ "1870": {
+  "scripts": [],
+  "phases": []
+ },
+ "1848": {
+  "scripts": [],
+  "phases": []
+ },
+ "1849": {
+  "scripts": [],
+  "phases": []
+ },
+ "1850": {
+  "scripts": [],
+  "phases": []
+ },
+ "1851": {
+  "scripts": [],
+  "phases": []
+ },
+ "1852": {
+  "scripts": [],
+  "phases": []
+ },
+ "1853": {
+  "scripts": [],
+  "phases": []
+ },
+ "1854": {
+  "scripts": [],
+  "phases": []
+ },
+ "1855": {
+  "scripts": [],
+  "phases": []
+ },
+ "1856": {
+  "scripts": [],
+  "phases": []
+ },
+ "1857": {
+  "scripts": [],
+  "phases": []
+ },
+ "1858": {
+  "scripts": [],
+  "phases": []
+ },
+ "1840": {
+  "scripts": [],
+  "phases": []
+ },
+ "1841": {
+  "scripts": [],
+  "phases": []
+ },
+ "1842": {
+  "scripts": [],
+  "phases": []
+ },
+ "1843": {
+  "scripts": [],
+  "phases": []
+ },
+ "1844": {
+  "scripts": [],
+  "phases": []
+ },
+ "1845": {
+  "scripts": [],
+  "phases": []
+ },
+ "1846": {
+  "scripts": [],
+  "phases": []
+ },
+ "1847": {
+  "scripts": [],
+  "phases": []
+ },
+ "1827": {
+  "scripts": [],
+  "phases": []
+ },
+ "1828": {
+  "scripts": [],
+  "phases": []
+ },
+ "1829": {
+  "scripts": [],
+  "phases": []
+ },
+ "1817": {
+  "scripts": [],
+  "phases": []
+ },
+ "1818": {
+  "scripts": [],
+  "phases": []
+ },
+ "1819": {
+  "scripts": [],
+  "phases": []
+ },
+ "1820": {
+  "scripts": [],
+  "phases": []
+ },
+ "1821": {
+  "scripts": [],
+  "phases": []
+ },
+ "1822": {
+  "scripts": [],
+  "phases": []
+ },
+ "1823": {
+  "scripts": [],
+  "phases": []
+ },
+ "1813": {
+  "scripts": [],
+  "phases": []
+ },
+ "1814": {
+  "scripts": [],
+  "phases": []
+ },
+ "1815": {
+  "scripts": [],
+  "phases": []
+ },
+ "1816": {
+  "scripts": [],
+  "phases": []
+ },
+ "1806": {
+  "scripts": [],
+  "phases": []
+ },
+ "1807": {
+  "scripts": [],
+  "phases": []
+ },
+ "1799": {
+  "scripts": [],
+  "phases": []
+ },
+ "1800": {
+  "scripts": [],
+  "phases": []
+ },
+ "1801": {
+  "scripts": [],
+  "phases": []
+ },
+ "1802": {
+  "scripts": [],
+  "phases": []
+ },
+ "1803": {
+  "scripts": [],
+  "phases": []
+ },
+ "1804": {
+  "scripts": [],
+  "phases": []
+ },
+ "1805": {
+  "scripts": [],
+  "phases": []
+ },
+ "1792": {
+  "scripts": [],
+  "phases": []
+ },
+ "1793": {
+  "scripts": [],
+  "phases": []
+ },
+ "1794": {
+  "scripts": [],
+  "phases": []
+ },
+ "1795": {
+  "scripts": [],
+  "phases": []
+ },
+ "1796": {
+  "scripts": [],
+  "phases": []
+ },
+ "1797": {
+  "scripts": [],
+  "phases": []
+ },
+ "1798": {
+  "scripts": [],
+  "phases": []
+ },
+ "1786": {
+  "scripts": [],
+  "phases": []
+ },
+ "1787": {
+  "scripts": [],
+  "phases": []
+ },
+ "1788": {
+  "scripts": [],
+  "phases": []
+ },
+ "1789": {
+  "scripts": [],
+  "phases": []
+ },
+ "1790": {
+  "scripts": [],
+  "phases": []
+ },
+ "1791": {
+  "scripts": [],
+  "phases": []
+ },
+ "1782": {
+  "scripts": [],
+  "phases": []
+ },
+ "1783": {
+  "scripts": [],
+  "phases": []
+ },
+ "1784": {
+  "scripts": [],
+  "phases": []
+ },
+ "1785": {
+  "scripts": [],
+  "phases": []
+ },
+ "1778": {
+  "scripts": [],
+  "phases": []
+ },
+ "1779": {
+  "scripts": [],
+  "phases": []
+ },
+ "1780": {
+  "scripts": [],
+  "phases": []
+ },
+ "1781": {
+  "scripts": [],
+  "phases": []
+ },
+ "1768": {
+  "scripts": [],
+  "phases": []
+ },
+ "1769": {
+  "scripts": [],
+  "phases": []
+ },
+ "1770": {
+  "scripts": [],
+  "phases": []
+ },
+ "1771": {
+  "scripts": [],
+  "phases": []
+ },
+ "1764": {
+  "scripts": [],
+  "phases": []
+ },
+ "1765": {
+  "scripts": [],
+  "phases": []
+ },
+ "1766": {
+  "scripts": [],
+  "phases": []
+ },
+ "1767": {
+  "scripts": [],
+  "phases": []
+ },
+ "1761": {
+  "scripts": [],
+  "phases": []
+ },
+ "1762": {
+  "scripts": [],
+  "phases": []
+ },
+ "1763": {
+  "scripts": [],
+  "phases": []
+ },
+ "1758": {
+  "scripts": [],
+  "phases": []
+ },
+ "1759": {
+  "scripts": [],
+  "phases": []
+ },
+ "1760": {
+  "scripts": [],
+  "phases": []
+ },
+ "1755": {
+  "scripts": [],
+  "phases": []
+ },
+ "1756": {
+  "scripts": [],
+  "phases": []
+ },
+ "1757": {
+  "scripts": [],
+  "phases": []
+ },
+ "1752": {
+  "scripts": [],
+  "phases": []
+ },
+ "1753": {
+  "scripts": [],
+  "phases": []
+ },
+ "1754": {
+  "scripts": [],
+  "phases": []
+ },
+ "1749": {
+  "scripts": [],
+  "phases": []
+ },
+ "1750": {
+  "scripts": [],
+  "phases": []
+ },
+ "1751": {
+  "scripts": [],
+  "phases": []
+ },
+ "1732": {
+  "scripts": [],
+  "phases": []
+ },
+ "1733": {
+  "scripts": [],
+  "phases": []
+ },
+ "1730": {
+  "scripts": [],
+  "phases": []
+ },
+ "1731": {
+  "scripts": [],
+  "phases": []
+ },
+ "1728": {
+  "scripts": [],
+  "phases": []
+ },
+ "1729": {
+  "scripts": [],
+  "phases": []
+ },
+ "1721": {
+  "scripts": [],
+  "phases": []
+ },
+ "1722": {
+  "scripts": [],
+  "phases": []
+ },
+ "1723": {
+  "scripts": [],
+  "phases": []
+ },
+ "1718": {
+  "scripts": [],
+  "phases": []
+ },
+ "1719": {
+  "scripts": [],
+  "phases": []
+ },
+ "1720": {
+  "scripts": [],
+  "phases": []
+ },
+ "1716": {
+  "scripts": [],
+  "phases": []
+ },
+ "1717": {
+  "scripts": [],
+  "phases": []
+ },
+ "1712": {
+  "scripts": [],
+  "phases": []
+ },
+ "1713": {
+  "scripts": [],
+  "phases": []
+ },
+ "1714": {
+  "scripts": [],
+  "phases": []
+ },
+ "1715": {
+  "scripts": [],
+  "phases": []
+ },
+ "1702": {
+  "scripts": [],
+  "phases": []
+ },
+ "1703": {
+  "scripts": [],
+  "phases": []
+ },
+ "1704": {
+  "scripts": [],
+  "phases": []
+ },
+ "1705": {
+  "scripts": [],
+  "phases": []
+ },
+ "1689": {
+  "scripts": [],
+  "phases": []
+ },
+ "1690": {
+  "scripts": [],
+  "phases": []
+ },
+ "1691": {
+  "scripts": [],
+  "phases": []
+ },
+ "1692": {
+  "scripts": [],
+  "phases": []
+ },
+ "1693": {
+  "scripts": [],
+  "phases": []
+ },
+ "1694": {
+  "scripts": [],
+  "phases": []
+ },
+ "1695": {
+  "scripts": [],
+  "phases": []
+ },
+ "1682": {
+  "scripts": [],
+  "phases": []
+ },
+ "1671": {
+  "scripts": [],
+  "phases": []
+ },
+ "1672": {
+  "scripts": [],
+  "phases": []
+ },
+ "1673": {
+  "scripts": [],
+  "phases": []
+ },
+ "1674": {
+  "scripts": [],
+  "phases": []
+ },
+ "1667": {
+  "scripts": [],
+  "phases": []
+ },
+ "1668": {
+  "scripts": [],
+  "phases": []
+ },
+ "1669": {
+  "scripts": [],
+  "phases": []
+ },
+ "1670": {
+  "scripts": [],
+  "phases": []
+ },
+ "1971": {
+  "scripts": [],
+  "phases": []
+ },
+ "1972": {
+  "scripts": [],
+  "phases": []
+ },
+ "1973": {
+  "scripts": [],
+  "phases": []
+ },
+ "1974": {
+  "scripts": [],
+  "phases": []
+ },
+ "1975": {
+  "scripts": [],
+  "phases": []
+ },
+ "1976": {
+  "scripts": [],
+  "phases": []
+ },
+ "1977": {
+  "scripts": [],
+  "phases": []
+ },
+ "1978": {
+  "scripts": [],
+  "phases": []
+ },
+ "1979": {
+  "scripts": [],
+  "phases": []
+ },
+ "1980": {
+  "scripts": [],
+  "phases": []
+ },
+ "1981": {
+  "scripts": [],
+  "phases": []
+ },
+ "1982": {
+  "scripts": [],
+  "phases": []
+ },
+ "1983": {
+  "scripts": [],
+  "phases": []
+ },
+ "1984": {
+  "scripts": [],
+  "phases": []
+ },
+ "1985": {
+  "scripts": [],
+  "phases": []
+ },
+ "1986": {
+  "scripts": [],
+  "phases": []
+ },
+ "1987": {
+  "scripts": [],
+  "phases": []
+ },
+ "1988": {
+  "scripts": [],
+  "phases": []
+ },
+ "1989": {
+  "scripts": [],
+  "phases": []
+ },
+ "1990": {
+  "scripts": [],
+  "phases": []
+ },
+ "1991": {
+  "scripts": [],
+  "phases": []
+ },
+ "1992": {
+  "scripts": [],
+  "phases": []
+ },
+ "1993": {
+  "scripts": [],
+  "phases": []
+ },
+ "1994": {
+  "scripts": [],
+  "phases": []
+ },
+ "1995": {
+  "scripts": [],
+  "phases": []
+ },
+ "1996": {
+  "scripts": [],
+  "phases": []
+ },
+ "1997": {
+  "scripts": [],
+  "phases": []
+ },
+ "1998": {
+  "scripts": [],
+  "phases": []
+ },
+ "1999": {
+  "scripts": [],
+  "phases": []
+ },
+ "2000": {
+  "scripts": [],
+  "phases": []
+ },
+ "2001": {
+  "scripts": [],
+  "phases": []
+ },
+ "2003": {
+  "scripts": [],
+  "phases": []
+ },
+ "2002": {
+  "scripts": [],
+  "phases": []
+ },
+ "2004": {
+  "scripts": [],
+  "phases": []
+ },
+ "2005": {
+  "scripts": [],
+  "phases": []
+ },
+ "2006": {
+  "scripts": [],
+  "phases": []
+ },
+ "2007": {
+  "scripts": [],
+  "phases": []
+ },
+ "2008": {
+  "scripts": [],
+  "phases": []
+ },
+ "2009": {
+  "scripts": [],
+  "phases": []
+ },
+ "2010": {
+  "scripts": [],
+  "phases": []
+ },
+ "2011": {
+  "scripts": [],
+  "phases": []
+ },
+ "2012": {
+  "scripts": [],
+  "phases": []
+ },
+ "2013": {
+  "scripts": [],
+  "phases": []
+ },
+ "2014": {
+  "scripts": [],
+  "phases": []
+ },
+ "2015": {
+  "scripts": [],
+  "phases": []
+ },
+ "2016": {
+  "scripts": [],
+  "phases": []
+ },
+ "2018": {
+  "scripts": [],
+  "phases": []
+ },
+ "2019": {
+  "scripts": [],
+  "phases": []
+ },
+ "2022": {
+  "scripts": [],
+  "phases": []
+ },
+ "2021": {
+  "scripts": [],
+  "phases": []
+ },
+ "2020": {
+  "scripts": [],
+  "phases": []
+ },
+ "2017": {
+  "scripts": [],
+  "phases": []
+ },
+ "2023": {
+  "scripts": [],
+  "phases": []
+ },
+ "2024": {
+  "scripts": [],
+  "phases": []
+ },
+ "2025": {
+  "scripts": [],
+  "phases": []
+ },
+ "2026": {
+  "scripts": [],
+  "phases": []
+ },
+ "2027": {
+  "scripts": [],
+  "phases": []
+ },
+ "2028": {
+  "scripts": [],
+  "phases": []
+ },
+ "2029": {
+  "scripts": [],
+  "phases": []
+ },
+ "2030": {
+  "scripts": [],
+  "phases": []
+ },
+ "2032": {
+  "scripts": [],
+  "phases": []
+ },
+ "2033": {
+  "scripts": [],
+  "phases": []
+ },
+ "2031": {
+  "scripts": [],
+  "phases": []
+ },
+ "2034": {
+  "scripts": [],
+  "phases": []
+ },
+ "2035": {
+  "scripts": [],
+  "phases": []
+ },
+ "2036": {
+  "scripts": [],
+  "phases": []
+ },
+ "2037": {
+  "scripts": [],
+  "phases": []
+ },
+ "2038": {
+  "scripts": [],
+  "phases": []
+ },
+ "2039": {
+  "scripts": [],
+  "phases": []
+ },
+ "2040": {
+  "scripts": [],
+  "phases": []
+ },
+ "2041": {
+  "scripts": [],
+  "phases": []
+ },
+ "2042": {
+  "scripts": [],
+  "phases": []
+ },
+ "2043": {
+  "scripts": [],
+  "phases": []
+ },
+ "2044": {
+  "scripts": [],
+  "phases": []
+ },
+ "2045": {
+  "scripts": [],
+  "phases": []
+ },
+ "2046": {
+  "scripts": [],
+  "phases": []
+ },
+ "2047": {
+  "scripts": [],
+  "phases": []
+ },
+ "2048": {
+  "scripts": [],
+  "phases": []
+ },
+ "2052": {
+  "scripts": [
+   "_theophilus_negative_control.py",
+   "pl_channel_features.py"
+  ],
+  "phases": []
+ },
+ "2053": {
+  "scripts": [
+   "_c2031_codicillus_cross_validation.py"
+  ],
+  "phases": [
+   "RECIPE_FOLIO_CORRESPONDENCE"
+  ]
+ },
+ "2054": {
+  "scripts": [],
+  "phases": []
+ },
+ "2055": {
+  "scripts": [
+   "markov_showdown.py"
+  ],
+  "phases": []
+ },
+ "2056": {
+  "scripts": [],
+  "phases": []
+ },
+ "2057": {
+  "scripts": [],
+  "phases": []
+ },
+ "2058": {
+  "scripts": [],
+  "phases": []
+ },
+ "2059": {
+  "scripts": [],
+  "phases": []
+ },
+ "2060": {
+  "scripts": [
+   "phase18_failure_typology.py"
+  ],
+  "phases": []
+ },
+ "2061": {
+  "scripts": [],
+  "phases": []
+ },
+ "2062": {
+  "scripts": [],
+  "phases": []
+ },
+ "2063": {
+  "scripts": [],
+  "phases": []
+ },
+ "2064": {
+  "scripts": [],
+  "phases": []
+ },
+ "2065": {
+  "scripts": [],
+  "phases": []
+ },
+ "2066": {
+  "scripts": [],
+  "phases": []
+ },
+ "2067": {
+  "scripts": [],
+  "phases": []
+ },
+ "2068": {
+  "scripts": [],
+  "phases": []
+ },
+ "2069": {
+  "scripts": [
+   "voynich.py"
+  ],
+  "phases": []
+ },
+ "2070": {
+  "scripts": [],
+  "phases": []
+ },
+ "2071": {
+  "scripts": [],
+  "phases": []
+ },
+ "2072": {
+  "scripts": [],
+  "phases": []
+ },
+ "2073": {
+  "scripts": [],
+  "phases": []
+ },
+ "2074": {
+  "scripts": [],
+  "phases": []
+ },
+ "2075": {
+  "scripts": [],
+  "phases": []
+ },
+ "2076": {
+  "scripts": [],
+  "phases": []
+ },
+ "2079": {
+  "scripts": [],
+  "phases": [
+   "PHASE_760_TABLE_WALK_SIGNATURE"
+  ]
+ },
+ "2080": {
+  "scripts": [],
+  "phases": [
+   "PHASE_757_NAIBBE_RIVAL_PANEL"
+  ]
+ },
+ "2081": {
+  "scripts": [],
+  "phases": [
+   "PHASE_756_C957_JOINT_NULL"
+  ]
+ },
+ "2082": {
+  "scripts": [],
+  "phases": [
+   "PHASE_763_KERNEL_GLYPH_RETEST"
+  ]
+ },
+ "2083": {
+  "scripts": [],
+  "phases": [
+   "PHASE_765_STEP_NOTATION_COMPARISON"
+  ]
+ },
+ "2084": {
+  "scripts": [],
+  "phases": [
+   "PHASE_766_LABEL_REFERENCE_CONSISTENCY"
+  ]
+ },
+ "2085": {
+  "scripts": [],
+  "phases": [
+   "PHASE_767_TOKEN_UNIT_TEST"
+  ]
+ },
+ "2086": {
+  "scripts": [],
+  "phases": [
+   "PHASE_769_E_DIAL_SETTING"
+  ]
+ },
+ "2087": {
+  "scripts": [],
+  "phases": [
+   "PHASE_770_E_DIAL_PROCESS"
+  ]
+ },
+ "2088": {
+  "scripts": [],
+  "phases": [
+   "PHASE_771_LABEL_O_AND_DRAWING_BREAKS"
+  ]
+ },
+ "2089": {
+  "scripts": [],
+  "phases": [
+   "PHASE_771_LABEL_O_AND_DRAWING_BREAKS"
+  ]
+ },
+ "2090": {
+  "scripts": [],
+  "phases": [
+   "PHASE_772_ZODIAC_LABEL_INVENTORY"
+  ]
+ },
+ "2091": {
+  "scripts": [],
+  "phases": [
+   "PHASE_774_VARIANT_MERGE"
+  ]
+ },
+ "2092": {
+  "scripts": [],
+  "phases": [
+   "PHASE_774_VARIANT_MERGE"
+  ]
+ },
+ "2093": {
+  "scripts": [],
+  "phases": [
+   "PHASE_775_BOUNDARY_KEY"
+  ]
+ },
+ "2094": {
+  "scripts": [],
+  "phases": [
+   "PHASE_776_EIGENSTRUCTURE_EF"
+  ]
+ },
+ "2095": {
+  "scripts": [],
+  "phases": [
+   "PHASE_777_PAYLOAD_CHANNEL"
+  ]
+ },
+ "2096": {
+  "scripts": [],
+  "phases": [
+   "PHASE_778_GRILLE_RIVAL_PANEL"
+  ]
+ },
+ "2097": {
+  "scripts": [],
+  "phases": [
+   "PHASE_779_MINIMAL_DEVICE"
+  ]
+ },
+ "2098": {
+  "scripts": [],
+  "phases": [
+   "PHASE_780_HERBAL_PICTURE_TEXT"
+  ]
+ },
+ "2099": {
+  "scripts": [],
+  "phases": [
+   "PHASE_783_DIAGRAM_SET_ALIGNMENT"
+  ]
+ },
+ "2100": {
+  "scripts": [],
+  "phases": [
+   "PHASE_785_ZODIAC_LABELS_DEGREE_TABLES"
+  ]
+ },
+ "2101": {
+  "scripts": [],
+  "phases": [
+   "PHASE_786_LINE_START_AVOIDANCE"
+  ]
+ },
+ "2102": {
+  "scripts": [],
+  "phases": [
+   "PHASE_787_LINE_START_MECHANISM"
+  ]
+ },
+ "2103": {
+  "scripts": [],
+  "phases": [
+   "PHASE_788_LINE_START_POSITION"
+  ]
+ },
+ "2104": {
+  "scripts": [],
+  "phases": [
+   "PHASE_788_LINE_START_POSITION"
+  ]
+ },
+ "2105": {
+  "scripts": [],
+  "phases": [
+   "PHASE_789_LINE_ABOVE_INTERIOR"
+  ]
+ },
+ "2106": {
+  "scripts": [],
+  "phases": [
+   "PHASE_791_A_JUNCTION_COUPLING"
+  ]
+ },
+ "2107": {
+  "scripts": [],
+  "phases": [
+   "PHASE_792_A_JUNCTION_WORD_PAIRS"
+  ]
+ },
+ "2108": {
+  "scripts": [],
+  "phases": [
+   "PHASE_793_JUNCTION_COUPLING_LANGUAGE_REFERENCE"
+  ]
+ },
+ "2109": {
+  "scripts": [],
+  "phases": [
+   "PHASE_794_A_B_PROFILE"
+  ]
+ },
+ "2110": {
+  "scripts": [],
+  "phases": [
+   "PHASE_795_SUFFIX_MODES_NULL"
+  ]
+ },
+ "2111": {
+  "scripts": [],
+  "phases": [
+   "PHASE_796_GRADIENT_ORDER_RETEST"
+  ]
+ }
+}

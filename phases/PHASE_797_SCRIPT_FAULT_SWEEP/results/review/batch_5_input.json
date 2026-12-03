@@ -1,0 +1,386 @@
+[
+ {
+  "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 246,
+     "call": "sorted",
+     "code": "sorted_line_nums = sorted(para['lines'].keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1341",
+    "tier": 2,
+    "citations": 26,
+    "title": "**Suffix Mode Is Emergent Property** (token-identity-predicted mode matches actual 80.0% accuracy; baseline 59.7% lift 1.34x; Mode A recall ",
+    "claim_file": "context/CLAIMS/C1341_mode_emergent_property.md"
+   },
+   {
+    "row": "C1338",
+    "tier": 2,
+    "citations": 20,
+    "title": "**MIDDLE Suffix Selectivity** (I(MIDDLE; suffix_cat) = 0.697 bits, 11.57x more than I(line_mode; suffix_cat) = 0.060; 60% of frequent MIDDLE",
+    "claim_file": "context/CLAIMS/C1338_middle_suffix_selectivity.md"
+   },
+   {
+    "row": "C1339",
+    "tier": 2,
+    "citations": 16,
+    "title": "**MIDDLE Mode Flexibility** (only 7.7% of frequent MIDDLEs mode-locked >80%; 34.6% flexible 40-60%; MIDDLEs freely appear in both modes; THE",
+    "claim_file": "context/CLAIMS/C1339_middle_mode_flexibility.md"
+   },
+   {
+    "row": "C1340",
+    "tier": 2,
+    "citations": 7,
+    "title": "**Suffix Stability Across Modes** (same MIDDLE carries same suffix regardless of mode; median cross-mode JSD 0.020; only 12.1% show signific",
+    "claim_file": "context/CLAIMS/C1340_suffix_stability_across_modes.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 243,
+     "call": "sort",
+     "code": "regime_folios.sort(key=lambda x: x[1]['n_lines'])"
+    },
+    {
+     "line": 274,
+     "call": "sorted",
+     "code": "for line_num in sorted(lines.keys()):"
+    },
+    {
+     "line": 422,
+     "call": "sorted",
+     "code": "for line_num in sorted(lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C693",
+    "tier": 2,
+    "citations": 11,
+    "title": "**Usability Gradient** (266x dynamic range; best=0.107 Max-classes; 78% pairings unusable >50% empty; single A record does NOT produce usabl",
+    "claim_file": "context/CLAIMS/C693_usability_gradient.md"
+   },
+   {
+    "row": "C690",
+    "tier": 2,
+    "citations": 5,
+    "title": "**Line-Level Legality Distribution** (25/32 pairings >50% empty lines; median record makes 74-100% empty; no positional effect rho=0.005 p=0",
+    "claim_file": "context/CLAIMS/C690_line_level_legality_distribution.md"
+   },
+   {
+    "row": "C691",
+    "tier": 2,
+    "citations": 4,
+    "title": "**Program Coherence Under Filtering** (0-20% operational completeness; work group survives best up to 87%; close group is bottleneck; max ga",
+    "claim_file": "context/CLAIMS/C691_program_coherence_under_filtering.md"
+   },
+   {
+    "row": "C692",
+    "tier": 2,
+    "citations": 2,
+    "title": "**Filtering Failure Mode Distribution** (94.7% MIDDLE miss, 3.6% PREFIX, 1.7% SUFFIX; consistent across all roles 91-97% MIDDLE; MIDDLE = ga",
+    "claim_file": "context/CLAIMS/C692_filtering_failure_mode_distribution.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/thermal_disambiguation.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 105,
+     "call": "sort",
+     "code": "folio_tokens[folio].sort(key=lambda t: (t.line, 0))"
+    },
+    {
+     "line": 156,
+     "call": "sorted",
+     "code": "lines = sorted(set(t.line for t in par['tokens']))"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1400",
+    "tier": 2,
+    "citations": 60,
+    "title": "paragraph state-independent ordering",
+    "claim_file": "context/CLAIMS/C1400_paragraph_state_independent_ordering.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/state_dependent_ordering.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 185,
+     "call": "sort",
+     "code": "folio_tokens[folio].sort(key=lambda t: (t.line, 0))"
+    },
+    {
+     "line": 228,
+     "call": "sorted",
+     "code": "lines = sorted(set(t.line for t in par['tokens']))"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1400",
+    "tier": 2,
+    "citations": 60,
+    "title": "paragraph state-independent ordering",
+    "claim_file": "context/CLAIMS/C1400_paragraph_state_independent_ordering.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/c894_reverification.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 69,
+     "call": "sorted",
+     "code": "for line_num in sorted(lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C894",
+    "tier": 3,
+    "citations": 13,
+    "title": "REGIME_4 Recovery Specialization Concentration (33% recovery-specialized folios in REGIME_4 vs 0-3% other REGIMEs; chi-sq=28.41 p=0.0001; va",
+    "claim_file": "context/CLAIMS/C894_regime4_recovery_concentration.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/paragraph_type_spatial_analysis.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 50,
+     "call": "sorted",
+     "code": "for line_num in sorted(lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C894",
+    "tier": 3,
+    "citations": 13,
+    "title": "REGIME_4 Recovery Specialization Concentration (33% recovery-specialized folios in REGIME_4 vs 0-3% other REGIMEs; chi-sq=28.41 p=0.0001; va",
+    "claim_file": "context/CLAIMS/C894_regime4_recovery_concentration.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/ENERGY_MODE_TRANSITION/scripts/h_kernel_transition_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 172,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 302,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 359,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 407,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 492,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 588,
+     "call": "sorted",
+     "code": "for sec_code in sorted(section_lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1201",
+    "tier": 2,
+    "citations": 5,
+    "title": "**PREFIX-Mediated Energy State Routing** (ch/sh prefixes route k/e energy state transitions; predecessor ch:sh=1.76:1 at k->e switches vs 0.",
+    "claim_file": "context/CLAIMS/C1201_prefix_energy_state_routing.md"
+   },
+   {
+    "row": "C1202",
+    "tier": 2,
+    "citations": 2,
+    "title": "**H-Kernel MIDDLE No Transition Mediation** (h-kernel in MIDDLE does NOT mediate k/e transitions; mediator h-rate 5.5% at k->e vs 7.2% at k-",
+    "claim_file": "context/CLAIMS/C1202_h_kernel_middle_no_transition_mediation.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PHASE_650_CYCLE_COUNTING_IDIOM/scripts/s4_line_window_closed_cycles.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 83,
+     "call": "sorted",
+     "code": "sorted_lines = sorted(line_counts, key=lambda x: line_num(x[0]))"
+    },
+    {
+     "line": 101,
+     "call": "sorted",
+     "code": "sorted_lines = sorted(line_counts, key=lambda x: line_num(x[0]))"
+    },
+    {
+     "line": 138,
+     "call": "sorted",
+     "code": "sorted_line = sorted(line_counts, key=lambda x: line_num(x[0]))"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1965",
+    "tier": 3,
+    "citations": 32,
+    "title": "f75r cycle-counting + per-cycle annotation idiom. The recipe's two-phase reflux specification (\u00d74 then \u00d79 vegades, III.19) is encoded as lin",
+    "claim_file": "context/CLAIMS/C1965_f75r_cycle_counting_idiom.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/A_RECORD_B_ROUTING_TOPOLOGY/scripts/t13_ri_position.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 165,
+     "call": "min",
+     "code": "for i in range(min(10, max(line_counts.keys()) + 1)):"
+    },
+    {
+     "line": 165,
+     "call": "max",
+     "code": "for i in range(min(10, max(line_counts.keys()) + 1)):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C833",
+    "tier": 2,
+    "citations": 22,
+    "title": "**RI First-Line Concentration** (1.85x in paragraph first line; 1.03x at folio level - no structure)",
+    "claim_file": "context/CLAIMS/C833_ri_first_line_concentration.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/SECTION_SPECIFIC_M2/scripts/section_specific_m2.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 241,
+     "call": "sorted",
+     "code": "for sec in sorted(section_lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1055",
+    "tier": 2,
+    "citations": 15,
+    "title": "**M2 Near-Section-Decomposable** (per-section M2: BIO 78%, STARS_RECIPE 79%, HERBAL 70%; pooling advantage only +0.5 tests; topology preserv",
+    "claim_file": "context/CLAIMS/C1055_section_m2_near_decomposable.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/R_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_r10_cycling_correlation.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 110,
+     "call": "sorted",
+     "code": "line_keys = sorted(lines_by_folio[folio].keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1387",
+    "tier": 2,
+    "citations": 7,
+    "title": "**r-Terminal Hazard-Response Partitioning** (ar monopolizes FL_HAZ 248:0 vs or, 4.910x enrichment chi-sq=1473.71; or concentrates in FQ 70.5",
+    "claim_file": "context/CLAIMS/C1387_r_terminal_hazard_response_partitioning.md"
+   }
+  ]
+ }
+]

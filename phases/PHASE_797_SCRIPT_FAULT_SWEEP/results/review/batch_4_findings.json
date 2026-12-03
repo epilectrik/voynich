@@ -1,0 +1,182 @@
+[
+  {
+    "row": "C1342",
+    "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1"],
+    "evidence": "Upstream loader phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py:246 'sorted_line_nums = sorted(para['lines'].keys())' and :250 'header_line = sorted_line_nums[0]' (line ids are strings). Paragraph grouping itself (:221-236) is in file order and is correct.",
+    "effect": "In paragraphs that cross line 9->10 the text-first line ('10') is dropped as the 'header' and the real header ('8' or '9') is kept as a body line. Read-only recount: 42 of 477 multi-line paragraphs, 809 tokens (~4.5% of 17,846 body tokens) swapped between header and body. This changes the token population behind T1 (and the 28-MIDDLE flexible set). The T1 statistic itself is order-free and its within-MIDDLE PREFIX-label permutation null is correctly levelled, so the shift is expected to be small.",
+    "registered_value_at_risk": "conditional MI 0.097 bits, null 0.034, V=0.23, n=5,611 tokens, per-PREFIX suffix profiles (shift expected small)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1346",
+    "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "BUG-operator-precedence", "S3"],
+    "evidence": "F1: suffix_mode_context.py:230 'sorted_lines = sorted(lines, key=lambda l: l['line_num'])' picks the opener (feeds opener_mode in T5 and MI(PREFIX;opener_mode)), plus the header swap at suffix_mode_assignment.py:246/250. BUG: :861 'total_ss = sum((1 if r['deviates'] else 0 - overall_dev_rate) ** 2 ...)' and :866 (same) parse as '1 if dev else (0 - rate)', so deviating tokens contribute 1 instead of (1-rate)^2. The combined model (:897, :900) uses the correct form. S3: the factor 'shares' compare raw plug-in conditional MI across predictors of different cardinality (PREFIX 7 groups, dom_cat 8, zone 3, opener 2), with a null only for PREFIX (T1 null mean 0.034 = 35% of the observed 0.097).",
+    "effect": "The single-factor 'variance explained' values (PREFIX 0.42%, position 0.02%, opener 0.01%, thermal 0.00%) come from the buggy formula and cannot be compared with the correctly computed combined 5.19%. Back-of-envelope with the row's own rates suggests the correct PREFIX value is several percent, not 0.42%. The 50/29/12/8% shares rank plug-in bias as much as signal: bias scales with (k-1), so environment (8 levels) carries the largest unsubtracted bias. The opener-mode leg inherits the F1 opener error (54 paragraphs).",
+    "registered_value_at_risk": "single-factor variance explained (0.42/0.02/0.01/0.00%), shares 50/29/12/8%, MI(PREFIX;opener)=0.003",
+    "confidence": "high"
+  },
+  {
+    "row": "C1343",
+    "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S1", "S3"],
+    "evidence": "F1 via suffix_mode_assignment.py:246/250 (header line chosen by text sort). S1: :455 'mann_whitney_u(terminal_thermals, bare_thermals)' gives an analytic p over 5,611 tokens, but tokens on the same line share almost the same leave-one-out environment (clustered, not independent), and there is no within-line or line-level permutation. S3: :535 the conditional MI (0.057 bits) has no permutation null; the predictor has 8 levels.",
+    "effect": "The F1 effect is the same population swap as C1342 (~4.5% of body tokens) and is expected to be small. The larger risks are semantic. Z=5.87 treats line-clustered tokens as independent. The 0.057 bits is uncorrected plug-in MI with an 8-level predictor: scaled from T1's own null (0.034 bits for 7 levels), bias alone could be ~0.04 bits.",
+    "registered_value_at_risk": "Mann-Whitney Z=5.87 p<0.001, conditional MI 0.057 bits, THERMAL means 0.266 vs 0.233",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1344",
+    "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S1", "S3"],
+    "evidence": "F1 via suffix_mode_assignment.py:246/250 (header swap). Position itself is correct: :258 'idx / (n_tok - 1)' uses file-order tokens within the line. S1: :588 'chi2_independence(dict(contingency))' and :614 Spearman give analytic token-level p for a within-line position claim; there is no within-line token-shuffle null. S3: :620 the conditional MI 0.024 bits has no null.",
+    "effect": "The F1 population swap (~4.5% of body tokens, 42 paragraphs) is expected to shift the zone percentages only slightly. The p-values (V=0.058, p<0.001) and the 0.024 bits are not tested against a within-line shuffle, and the MI is uncorrected for plug-in bias.",
+    "registered_value_at_risk": "MID 40.6% vs EARLY 34.6% terminal, V=0.058, rho=0.095, conditional MI 0.024 bits",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1345",
+    "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S1"],
+    "evidence": "suffix_mode_context.py:230 'sorted_lines = sorted(lines, key=lambda l: l['line_num'])' then :231 'para_opener_mode[pid] = sorted_lines[0]['mode']'; :276-279 is_opener_line uses the same text sort. Upstream header swap at suffix_mode_assignment.py:246/250. S1: :703 token-level chi2 (n=4,090) and :751 per-section chi2 + Fisher for a paragraph-level predictor.",
+    "effect": "The opener is order-dependent. Read-only recount: in 54 paragraphs the text-first body line is not the real first body line, so those paragraphs get the wrong opener mode and the wrong line is excluded as 'opener'. Separately, opener mode is one label per paragraph, but the chi2 treats ~4,090 tokens as independent: pseudo-replication with no paragraph-level permutation, so p=0.018 is anti-conservative.",
+    "registered_value_at_risk": "A-opened 38.8% vs B-opened 36.1% terminal, V=0.048, p=0.018, conditional MI 0.016, Section C V=0.185, Fisher p=0.017",
+    "confidence": "high"
+  },
+  {
+    "row": "C1401",
+    "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S4"],
+    "evidence": "T1 uses folio_axm from :201-209 (unsorted per-folio token lists, order-free rate) and folio_order from corpus first appearance (:182-188). The text sorts at :88/:116/:630 feed only paragraph-level tests T2-T6. Minor S4: :258 'section_codes = {'H': 0, 'S': 1, 'B': 2, 'C': 3, 'T': 4}' then Spearman of these codes vs position.",
+    "effect": "The within-section rhos and the raw rho are folio-level and order-free, so F1 does not reach them. The 'section-position rho=+0.391' depends on an arbitrary ordinal code for a nominal variable (B is coded in the middle), so it does not by itself measure 'B sits later'. This is a minor support figure.",
+    "registered_value_at_risk": "none from F1; section-position rho=+0.391 is coding-dependent",
+    "confidence": "high"
+  },
+  {
+    "row": "C1403",
+    "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1"],
+    "evidence": "state_c_revisit.py:88 'folio_tokens[folio].sort(key=lambda t: (t.line, 0))' (text sort of whole folio), then :94-105 split at par_initial over the mis-ordered token stream; :116 'lines = sorted(set(t.line ...))'; :630 'lines_sorted = sorted(par['line_states'].keys())'.",
+    "effect": "Paragraphs are glued from pieces of different real paragraphs. Read-only rebuild: of the 264 paragraphs with >=3 body lines (the registered n), only 81 match a real paragraph. True count with >=3 body lines is 285. Every paragraph-level leg of the synthesis (T2 ICC=0.286, T3, T4, T5, T6) is computed on these. The section-level AXM means (T1) are unaffected.",
+    "registered_value_at_risk": "folio ICC=0.286, T3 rho=-0.019, T4 rho=0.001 perm p=0.983, T5 -29.6%, T6 rho=-0.016 (section means 74.5/66.8/58.9/58.2% unaffected)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1402",
+    "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1"],
+    "evidence": "state_c_revisit.py:88 '.sort(key=lambda t: (t.line, 0))' then paragraphs split at par_initial (:94-105); terminal_axm = last 3 tokens of the glued paragraph (:146-155); par_idx from the mis-ordered build (:408); :630 'lines_sorted = sorted(par['line_states'].keys())' orders lines 1,10,11,...,2 within each paragraph for T6.",
+    "effect": "All four tests are order-dependent: T3 paragraph ordinal, T4 adjacent paragraphs, T5 position model, T6 line position within paragraph. Only 81 of the 264 analysed paragraphs are real paragraphs. Their 'last 3 tokens', ordinals and line positions are scrambled. Scrambling order pushes every one of these statistics toward zero, so the registered null results ('no sequential convergence at any scale') are not evidence until re-run in file order.",
+    "registered_value_at_risk": "264 paragraphs; T3 global rho=-0.019 p=0.78; T4 adjacent rho=0.001 perm p=0.983 (173 pairs); T5 MSE 0.110 vs 0.143; T6 260 paragraphs mean rho=-0.016 p=0.535; quintiles",
+    "confidence": "high"
+  },
+  {
+    "row": "C1212",
+    "script": "phases/CROSS_TOKEN_CHAINING/scripts/chaining_test.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S3"],
+    "evidence": "F1: chaining_test.py:451 'sorted_keys = sorted(line_groups.keys())' over (folio, line-string) tuples, then :461-466 pairs the last token of key[idx] with the first token of sorted_keys[idx+1] when the folio is the same. All within-line tests (:190, :294, :366, :527, :730, :770, :798) only visit lines in text order; their pairs come from file-order tokens and are unaffected. S3: :468-475 compares raw plug-in MI of cross-line (n~2,334) with within-line (n=13,737) pairs, with no shuffle null for the cross-line set. T5c lane-stratified MEDIALxMEDIAL MI at n=81-197 (:829-836) also has no null.",
+    "effect": "Read-only recount: 419 of 2,338 same-folio cross-line pairs (17.9%) join lines that are not adjacent (1->10, 19->2, 2->20, ...). Separately, plug-in MI bias scales as df/(2N ln2), about 5.9x larger at n=2,334 than at 13,737, so 'cross-line MI 0.0804 > within 0.0637 (ratio 1.262)' is plausibly sample-size bias rather than stronger coupling. Likewise the lane MI values 0.28-0.73 bits at n<200 are mostly bias. The core within-line z=19.74/20.3 (within-line shuffle, :231-253, :618-724) is unaffected.",
+    "registered_value_at_risk": "cross-line MI 0.0804, V 0.0868, ratio 1.262, n 2,334 ('cross-line not weaker'); lane MEDIALxMEDIAL MI table. Within-line chi2/V/MI/z unaffected",
+    "confidence": "high"
+  },
+  {
+    "row": "C1213",
+    "script": "phases/CROSS_TOKEN_CHAINING/scripts/chaining_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3"],
+    "evidence": "T3 (chaining_test.py:366-394) uses only within-line pairs from file-order token lists; sorted(line_groups.keys()) only changes the visiting order of order-free counts. S3: :390-394 'expected_same += p_t * p_i' is an independence baseline from pooled marginals, not the within-line shuffle that T1 uses.",
+    "effect": "F1 does not reach the 15.2%/13.2%/84.8% figures. The 1.15x enrichment is measured against pooled independence. T1's own within-line shuffle shows ~40% of terminal->initial MI is within-line composition (shuffle MI 0.027 of 0.0637), so part of the 1.15x is composition rather than sequence. The 84.8% switch rate is mostly fixed by the marginals (86.8% expected).",
+    "registered_value_at_risk": "same-axis 15.2% vs expected 13.2%, enrichment 1.15x (baseline choice only)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C870",
+    "script": "phases/HT_TOKEN_INVESTIGATION/scripts/02_line1_ht_identity.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3"],
+    "evidence": "02_line1_ht_identity.py:20-23 line_to_num converts to int, so :57 'first_line = min(line_to_num(l) for l in lines)' is a numeric min (false positive). Paragraphs come from PARAGRAPH_INTERNAL_PROFILING/scripts/00_build_paragraph_inventory.py:38-76 (file order, par_initial), so they are correct. S3: :97 'singletons = sum(1 for w, f in ht_folio_spread.items() if len(f) == 1)' is reported without any baseline.",
+    "effect": "F1 is a false positive. A read-only recount reproduces the row (1,834 types, 85.9% folio-singletons) and shows the rate is the hapax rate: 85.1% of line-1 HT types occur exactly once. Later-line HT types are 74.9% folio-singletons. Among line-1 HT types seen 2+ times, only 5.5% are confined to one folio. 'Folio-specific identification vocabulary' is therefore not supported beyond rarity.",
+    "registered_value_at_risk": "85.9% folio-singletons and 1,229 folio-unique & line-1-only (interpretation, not the count)",
+    "confidence": "high"
+  },
+  {
+    "row": "C871",
+    "script": "phases/HT_TOKEN_INVESTIGATION/scripts/03_ht_c475_compliance.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3", "S4"],
+    "evidence": "03_ht_c475_compliance.py:24-27 line_to_num converts to int (:193 numeric min; false positive). Paragraphs come from the file-order inventory. S3/S4: :145-170 'with_rate = class_with_ht[c] / lines_with_ht' compares per-line class presence on HT lines (2,339) with no-HT lines (206), with no length control and no null.",
+    "effect": "F1 is a false positive. Read-only check: no-HT lines average 6.3 tokens against 9.3 for HT lines. Per-line presence rates rise with line length, so the 'enriched/depleted' ratios (FL 2.17x, CC 0.66-0.79x, FQ 0.61x) mix a line-length effect with any HT association. They need a length-matched or within-line relabelling null.",
+    "registered_value_at_risk": "class co-occurrence ratios 2.17x / 2.09x / 1.98x / 0.61x / 0.66x / 0.79x (line counts 65/2,274/206 are fine)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1121",
+    "script": "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S2"],
+    "evidence": "F1: lifecycle_domain_test.py:184 'for (f, l), toks in sorted(lines.items()):' (text order of line ids) then :190-196 split where the line's first token is par_initial, which glues paragraphs; :278 'body_lines = all_lines[1:]' drops the text-first line as 'header'. S2: compute_bio_score (:208-261) scores qo vs ok, k vs e, CC vs FQ. These are the features C1116 found to separate Bio from Stars within REGIME_1 (C1116 claim file lines 41-46).",
+    "effect": "Read-only rebuild: of the 174 qualifying paragraphs only 40 match a real paragraph (true count with >=4 body lines is 187). ICC=0.393 and F(45,95) are computed on paragraph means of glued paragraphs. Gluing pieces of the same folio pulls paragraph means toward the folio mean, which plausibly inflates ICC. The T3 halves (p=0.19) use text-order line indices. The 'section predicts Bio-score (0.131 vs -0.027)' leg is built in, because the score is made of the Bio-vs-Stars discriminators.",
+    "registered_value_at_risk": "ICC 0.393, F(45,95)=2.98, 46 folios/141 paragraphs, |delta|=0.110 perm p=0.19, Bio 0.131 vs Stars -0.027 (S2)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1120",
+    "script": "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1"],
+    "evidence": "lifecycle_domain_test.py:184 'sorted(lines.items())' over (folio, line-string); :190-196 par_initial split over mis-ordered lines; :285 body_line_idx = position in text order; :343-345 Spearman of body_line_idx vs line Bio mean. :435 'positions = sorted(line_residuals.keys())' sorts int indices (fine), but those indices were assigned in text order.",
+    "effect": "The within-paragraph trend tests (T1, T2, T5 per-section rhos) depend directly on line order and paragraph membership. Only 40 of the 174 tested paragraphs are real paragraphs in correct line order. Scrambled order biases rho toward 0, so the falsification (rho=-0.068, p=0.052; residualized -0.067, p=0.065; Bio-section z=-2.63) has to be re-run before it counts.",
+    "registered_value_at_risk": "rho=-0.068 p=0.052; residualized rho=-0.067 p=0.065; 174 paragraphs; T5 Bio-section z=-2.63 p=0.006; ICC 0.393",
+    "confidence": "high"
+  },
+  {
+    "row": "C1398",
+    "script": "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S1", "S3"],
+    "evidence": "F1: paragraph_program_typing.py:128 'folio_tokens[folio].sort(key=lambda t: (t.line, 0))' then :134-146 par_initial split over mis-ordered tokens; :160-164 body_lines from the glued line set. S1: :437 'chi2_contingency(ct_section)' and :476/:481 treat 264 paragraphs as independent, though section and REGIME are folio-level labels (paragraphs nested in 80 folios). S3: :644 'if best_sil < 0.25' calls the space 'continuous' from a fixed silhouette threshold with no shuffle/reference null.",
+    "effect": "Same builder as Phase 513: of the 264 paragraphs analysed (the registered n) only 81 match a real paragraph. All features, the cluster solution, zone sizes, the 50% multi-zone folios, and the body-line-count feature/T8 ANOVA are computed on glued paragraphs. The section/REGIME chi2 p-values (2.6e-22, 2.5e-19) are pseudo-replicated at paragraph level. The continuous-vs-discrete call rests on an uncalibrated threshold.",
+    "registered_value_at_risk": "silhouette 0.113 (k=4), zone sizes 87/68/75/34, V=0.408 section, V=0.371 REGIME, 40/80 mono-zone folios, ARI 0.765, T8 F=8.40",
+    "confidence": "high"
+  },
+  {
+    "row": "C1200",
+    "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S3", "S1"],
+    "evidence": "F1: order_carryover_test.py:439 'lines = sorted(folio_lines[folio])' over (folio, line-string) tuples; :440-447 pairs the last token of line i with the first token of the next key. Within-line tests (:65, :246, :424) are order-free and unaffected. S3: :397-399 'alt_k = p_e_after_k / p_k_after_k' compares switch/stay with 1.0, not with the column marginals. S1: :184-188 the T6a null shuffles targets across the whole corpus pool, not within lines.",
+    "effect": "Read-only recount: ~18% of same-folio cross-line pairs join non-adjacent lines, so the 'across-line +0.021' leg is computed partly on wrong pairs. Dilution of that size cannot turn a strong signal into ~0, so the 'resets at line boundaries' reading probably survives, but it needs a re-run. The S3 fault is larger: by the row's own numbers P(next=E-DOM) is ~30.5% after either K-DOM or E-DOM, and P(next=K-DOM) is 15.8-18.1%. The rows are nearly identical, so 'K-DOM alternates 1.94x, E-DOM persists 0.60x' is the E-DOM/K-DOM base-rate ratio and its inverse, not alternation.",
+    "registered_value_at_risk": "across-line carryover +0.021 (F1); K-DOM 1.94x / E-DOM 0.60x alternation (S3); 70.6% vs 58.2% and p<0.001 unaffected by F1 (null level S1)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1254",
+    "script": "phases/DARK_PIPELINE_CHARACTERIZATION/scripts/dark_pipeline_characterization.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S1"],
+    "evidence": "F1 false positive: :672 and :713 'for key in sorted(lines.keys())' only change line visiting order. Pairs are formed within each line from file-order tokens, and the null's dark_idx draws are iid, so visiting order is irrelevant. line_pos (:222-230) uses file order. S1: T3 null :533 'rng.choice(cat_names, size=len(dark_tokens), p=cat_probs)' and T5 null :708 relabel tokens iid, which breaks MIDDLE identity. Category is a MIDDLE-level label (the script's own Null A at :603-618 permutes at MIDDLE level).",
+    "effect": "The two PASS legs (T3 F=10.9, 10.8x; T5 MI 1.5x, p=0.001) are tested against token-level iid relabelling. Any MIDDLE-level positional or adjacency preference produces large F/MI for any partition of MIDDLEs, so these PASSes do not show that the categories carry the information. The MIDDLE-level nulls (T2 overall, T4) FAIL, consistent with the C2069 annotation.",
+    "registered_value_at_risk": "T3 F=10.9 10.8x p=0.001; T5 MI=0.060 1.5x p=0.001; cross MI 0.071 (3/6 PASS count)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1385",
+    "script": "phases/L_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_l11_kernel_contact.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S2"],
+    "evidence": "F1 false positive: :202 'for sec in sorted(set(d['sec'] ...))' sorts section names only. S2: :121-147, every token on the line (including the l-terminal tokens) enters both n_l_terminal and n_kernel_contact; 'kernel_frac = n_kernel_contact / n_classified' (:147) is not leave-out. (Also :16-19 PROJECT = Path(__file__).resolve().parent: the script cannot run from its current location, so it was moved after the run.)",
+    "effect": "Read-only check: only 3.7% of l-terminal tokens carry k/h/e (762 'ol', 521 'al'), against 54.9% of all B tokens. Each l-terminal token therefore raises l_frac and almost never kernel_frac, which builds in an anticorrelation of roughly -0.5 x l_frac. That alone predicts a ratio near the registered 0.870x, so rho=-0.197, the 0.870x ratio, the per-kernel ratios and the section rhos are part-whole artefacts until kernel contact is measured on the other tokens only.",
+    "registered_value_at_risk": "E3: kernel contact rho=-0.197 p<1e-6, ratio 0.870x, k 0.836x / h 0.744x / e 0.885x, section rhos",
+    "confidence": "high"
+  }
+]

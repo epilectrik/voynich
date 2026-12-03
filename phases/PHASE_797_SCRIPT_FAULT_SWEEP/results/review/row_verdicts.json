@@ -1,0 +1,1029 @@
+[
+ {
+  "row": "C1212",
+  "tier": 2,
+  "citations": 101,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S3"
+  ],
+  "title": "**Cross-Token Sequential Chaining** (TERMINAL(N)->INITIAL(N+1) is the strongest genuine se",
+  "effect": "Read-only recount: 419 of 2,338 same-folio cross-line pairs (17.9%) join lines that are not adjacent (1->10, 19->2, 2->20, ...). Separately, plug-in MI bias scales as df/(2N ln2), about 5.9x larger at n=2,334 than at 13,737, so 'cross-line MI 0.0804 > within 0.0637 (ratio 1.262)' is plausibly sample",
+  "confidence": "high"
+ },
+ {
+  "row": "C1393",
+  "tier": 2,
+  "citations": 98,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S4",
+   "claim-substitution"
+  ],
+  "title": "compound MIDDLE composition grammar",
+  "effect": "The across-line statistic is computed partly on false neighbours, and the registered 'resets at line boundary, consistent with C1200/C1233' contradicts the script's own effect sizes: non-significance comes from n being 6x smaller, not from a reset. The within-line chi2 uses an analytic null where a ",
+  "confidence": "high"
+ },
+ {
+  "row": "C1403",
+  "tier": 2,
+  "citations": 64,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1"
+  ],
+  "title": "MONOSTATE is thematic dominance not sequential convergence",
+  "effect": "Paragraphs are glued from pieces of different real paragraphs. Read-only rebuild: of the 264 paragraphs with >=3 body lines (the registered n), only 81 match a real paragraph. True count with >=3 body lines is 285. Every paragraph-level leg of the synthesis (T2 ICC=0.286, T3, T4, T5, T6) is computed",
+  "confidence": "high"
+ },
+ {
+  "row": "C1400",
+  "tier": 2,
+  "citations": 60,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S3"
+  ],
+  "title": "paragraph state-independent ordering",
+  "effect": "Recomputed with the current library: 74/82 B folios have lines >=10, and only 291 of 585 text-order paragraphs (49.7%) match a real paragraph. The rest glue pieces of different paragraphs. Even correctly grouped paragraphs that cross line 9->10 get the wrong header and terminal lines. Every disambig",
+  "confidence": "high"
+ },
+ {
+  "row": "C424",
+  "tier": 2,
+  "citations": 59,
+  "verdict": "AFFECTED",
+  "faults": [
+   "S2",
+   "S4"
+  ],
+  "title": "Adjacency coherence is clustered, not uniform (~3-entry runs, autocorr r=0.80)",
+  "effect": "The C424.c refinement ('Section P singletons concentrate at the top of pages, 76.7% vs 29.1%; line-1 entries 0.77x shorter; 57.8% exclusive vocabulary') mixes label numbering with page position and carries an edge effect. The direction may survive (64% vs 34% without labels in my replication), but t",
+  "confidence": "medium"
+ },
+ {
+  "row": "C477",
+  "tier": 2,
+  "citations": 57,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F3",
+   "S1",
+   "S2"
+  ],
+  "title": "**HT Tail Correlation** (r=0.504, p=0.0045, R\u00b2=0.28)",
+  "effect": "Every transcriber track is counted. Measured on the 30 AZC folios: rows/H rows = 2.0-2.4x on most zodiac folios vs 2.7-3.9x on A/C folios (3-6 transcribers per folio), and f116v enters with 2 tokens and no H tokens at all. HT density (non-decomposable tokens / all) and tail pressure (rare MIDDLE typ",
+  "confidence": "high"
+ },
+ {
+  "row": "C963",
+  "tier": 2,
+  "citations": 47,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1"
+  ],
+  "title": "**Paragraph Body Homogeneity** (only length progression rho=-0.23; no compositional change",
+  "effect": "Paragraphs are glued from pieces of different real paragraphs and body positions are wrong (e.g. line 1 followed by 10-19). Scrambling attenuates real positional trends, so the 'homogeneous body' null and the length progression are both measured on the wrong units. The within-paragraph shuffle null ",
+  "confidence": "high"
+ },
+ {
+  "row": "C1398",
+  "tier": 2,
+  "citations": 39,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S3"
+  ],
+  "title": "paragraph operational gradient",
+  "effect": "Same builder as Phase 513: of the 264 paragraphs analysed (the registered n) only 81 match a real paragraph. All features, the cluster solution, zone sizes, the 50% multi-zone folios, and the body-line-count feature/T8 ANOVA are computed on glued paragraphs. The section/REGIME chi2 p-values (2.6e-22",
+  "confidence": "high"
+ },
+ {
+  "row": "C1396",
+  "tier": 2,
+  "citations": 27,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1"
+  ],
+  "title": "prep PREFIX structural differentiation",
+  "effect": "The T6 paragraph-position profile and the paragraph column of the 'three positional tiers' are computed on scrambled paragraphs. Par-initial lines keep index 0, so the extremes are partly anchored, but the body positions (tch 0.366, te 0.427, dch 0.549, lch 0.538) are not. The '7 of 8 dimensions' co",
+  "confidence": "high"
+ },
+ {
+  "row": "C1341",
+  "tier": 2,
+  "citations": 26,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S2",
+   "S3"
+  ],
+  "title": "**Suffix Mode Is Emergent Property** (token-identity-predicted mode matches actual 80.0% a",
+  "effect": "Minor F1: recomputed with the current library, 42 of 477 multi-line paragraphs (8.8%) drop the wrong line as header, so the real header line enters the body-line set and one real body line (the text-smallest id, e.g. '10') is excluded; about 2% of classified lines are swapped. Line order is otherwis",
+  "confidence": "high"
+ },
+ {
+  "row": "C1022",
+  "tier": 2,
+  "citations": 24,
+  "verdict": "AFFECTED",
+  "faults": [
+   "S1",
+   "S4"
+  ],
+  "title": "**Paragraph Macro-Dynamics \u2014 6-State Automaton Does Not Differentiate Paragraph Structure*",
+  "effect": "The 'paragraphs' are merged runs of real paragraphs: about 441 of 583 boundaries are lost. Header lines, spec/exec zones, ordinals (ord 5+ means 'fifth classified paragraph start') and gallows openers (65 of about 425) are mislabelled or selected by class membership. Every registered number rests on",
+  "confidence": "high"
+ },
+ {
+  "row": "C1200",
+  "tier": 2,
+  "citations": 24,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S3"
+  ],
+  "title": "**Order Encodes Procedural State** (atom ordering within MIDDLEs carries state: after k-te",
+  "effect": "Read-only recount: ~18% of same-folio cross-line pairs join non-adjacent lines, so the 'across-line +0.021' leg is computed partly on wrong pairs. Dilution of that size cannot turn a strong signal into ~0, so the 'resets at line boundaries' reading probably survives, but it needs a re-run. The S3 fa",
+  "confidence": "high"
+ },
+ {
+  "row": "C833",
+  "tier": 2,
+  "citations": 22,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S2"
+  ],
+  "title": "**RI First-Line Concentration** (1.85x in paragraph first line; 1.03x at folio level - no ",
+  "effect": "Minor F1. Every paragraph starts at a gallows-initial line (or the folio's line 1) in either order, so the first-line set and both RI numerators do not change. Only the denominators shift, through which mis-glued paragraphs pass the 'contains RI' filter (176/306 paragraphs identical across orders; 8",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1379",
+  "tier": 2,
+  "citations": 21,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F2",
+   "S3",
+   "S4"
+  ],
+  "title": "**Two-Level Parallel Composition with Priority Ordering** (macro-atom r=0.797 vs individua",
+  "effect": "T1's pooled Pearson r (:182-200) adds five (0,0) points per compound and has no positional information, so r=0.797/0.760 are not the registered quantity and z=5.98 compares decompositions on a degraded profile (direction unknown without re-running). T3's TERMINAL->INITIAL MI is not within-line. The ",
+  "confidence": "high"
+ },
+ {
+  "row": "C1402",
+  "tier": 2,
+  "citations": 21,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1"
+  ],
+  "title": "no sequential convergence to AXM at any scale",
+  "effect": "All four tests are order-dependent: T3 paragraph ordinal, T4 adjacent paragraphs, T5 position model, T6 line position within paragraph. Only 81 of the 264 analysed paragraphs are real paragraphs. Their 'last 3 tokens', ordinals and line positions are scrambled. Scrambling order pushes every one of t",
+  "confidence": "high"
+ },
+ {
+  "row": "C1338",
+  "tier": 2,
+  "citations": 20,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S2"
+  ],
+  "title": "**MIDDLE Suffix Selectivity** (I(MIDDLE; suffix_cat) = 0.697 bits, 11.57x more than I(line",
+  "effect": "Minor F1: about 2% of body lines swapped (42/477 paragraphs). The MI values are order-free otherwise. Semantic: I(MIDDLE; suffix) partly measures where Morphology puts the MIDDLE/suffix boundary (parser coupling), and I(line_mode; suffix) is inflated because the label is made from the same suffixes.",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1031",
+  "tier": 2,
+  "citations": 18,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "title": "**FL Cross-Line Independence** (endpoint rho=0.003 narrow/0.032 broad, both ns; SAME rate ",
+  "effect": "Lines are sorted as text (1,10,11,...,19,2,20,...) before paragraphs are cut at gallows-initial lines and adjacent pairs are formed. Measured on the B corpus (before the FL-presence filter): 342 of 1,829 within-paragraph adjacent pairs (18.7%) are not true neighbouring lines, and 276 of 591 'paragra",
+  "confidence": "high"
+ },
+ {
+  "row": "C1027",
+  "tier": 2,
+  "citations": 17,
+  "verdict": "AFFECTED",
+  "faults": [
+   "S4"
+  ],
+  "title": "**Hazard Violation Archaeology \u2014 Forbidden Pair Violations Are Spatially Uniform but Struc",
+  "effect": "The paragraph-position test compares 'para-initial' lines (only about 24% of real paragraph-initial lines) with a 'body' that contains the other 76%, so the null result (p=0.32) and the line-in-paragraph ordinal rates are computed on wrong labels. Violation and eligible counts and line lengths are m",
+  "confidence": "high (mechanism); medium (direction of change)"
+ },
+ {
+  "row": "C961",
+  "tier": 2,
+  "citations": 16,
+  "verdict": "AFFECTED",
+  "faults": [
+   "S3",
+   "claim-substitution"
+  ],
+  "title": "**WORK Zone Is Unordered** (EN tau ~ 0, AX tau ~ 0; no systematic within-zone sequence; in",
+  "effect": "The 'no prefix or kernel-content sequence' part of the statement is untested and, by the stored means and SDs, significant at the within-line level. Separately, tau against class NUMBER tests an arbitrary label order (class ids are not ordinal), so tau ~ 0 cannot show the zone is unordered; the dire",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1339",
+  "tier": 2,
+  "citations": 16,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S2",
+   "S3"
+  ],
+  "title": "**MIDDLE Mode Flexibility** (only 7.7% of frequent MIDDLEs mode-locked >80%; 34.6% flexibl",
+  "effect": "Minor F1 (about 2% of body lines swapped). Semantic: with MIDDLEs placed on lines at random, every MIDDLE's Mode A share would sit near the corpus Mode A token share (~40%), so 'flexible 40-60%' and 'leaning B 20-40%' are what independence predicts. The 7.7% mode-locked figure needs that null. S2 pu",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1206",
+  "tier": 2,
+  "citations": 14,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S4"
+  ],
+  "title": "**Paragraph Kernel Gradient** (h declines r=-0.920 through folio line quintiles while k ri",
+  "effect": "Quintiles are assigned after a text sort, so the 'late' quintile is mostly lines 4-9. In true order the e rise (registered r=+0.881) disappears (r about -0.05). The h decline survives (about -0.90). k weakens (+0.61). i strengthens (+0.97). The quintiles are folio-line positions, not paragraph posit",
+  "confidence": "high"
+ },
+ {
+  "row": "C894",
+  "tier": 3,
+  "citations": 13,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S4"
+  ],
+  "title": "REGIME_4 Recovery Specialization Concentration (33% recovery-specialized folios in REGIME_",
+  "effect": "Re-implemented read-only: text order reproduces the registered values exactly (chi2=38.73, KW H=33.487, the same 6 recovery folios). Numeric line order gives chi2=30.21 (p=3.6e-5 vs registered 0.000001), KW H=32.71, REGIME_1 2/28 recovery (was 1/28), REGIME_4 K/(K+H) 0.000 (was 0.050), REGIME_3 0.06",
+  "confidence": "high"
+ },
+ {
+  "row": "C1342",
+  "tier": 2,
+  "citations": 12,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1"
+  ],
+  "title": "**PREFIX Modulates Suffix Choice** (PREFIX is dominant contextual suffix modulator for fle",
+  "effect": "In paragraphs that cross line 9->10 the text-first line ('10') is dropped as the 'header' and the real header ('8' or '9') is kept as a body line. Read-only recount: 42 of 477 multi-line paragraphs, 809 tokens (~4.5% of 17,846 body tokens) swapped between header and body. This changes the token popu",
+  "confidence": "high"
+ },
+ {
+  "row": "C958",
+  "tier": 2,
+  "citations": 8,
+  "verdict": "AFFECTED",
+  "faults": [
+   "S3",
+   "claim-substitution"
+  ],
+  "title": "**Opener Class Determines Line Length** (24.9% partial R^2 beyond folio+regime; folio+open",
+  "effect": "The 24.9% 'partial R2 beyond folio+regime' and the 93.7% 'folio+opener_token' are cell-count overfitting: the opener adds nothing beyond what random within-folio reassignment of lengths gives. The script's own null was not significant, but the row registers PASS as the 'strongest token-level finding",
+  "confidence": "high"
+ },
+ {
+  "row": "C1346",
+  "tier": 2,
+  "citations": 8,
+  "verdict": "AFFECTED",
+  "faults": [
+   "BUG-operator-precedence",
+   "F1",
+   "S3"
+  ],
+  "title": "**Contextual Modulation Decomposition** (20% contextual residual decomposes: PREFIX 0.097 ",
+  "effect": "The single-factor 'variance explained' values (PREFIX 0.42%, position 0.02%, opener 0.01%, thermal 0.00%) come from the buggy formula and cannot be compared with the correctly computed combined 5.19%. Back-of-envelope with the row's own rates suggests the correct PREFIX value is several percent, not",
+  "confidence": "high"
+ },
+ {
+  "row": "C1340",
+  "tier": 2,
+  "citations": 7,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S2"
+  ],
+  "title": "**Suffix Stability Across Modes** (same MIDDLE carries same suffix regardless of mode; med",
+  "effect": "Minor F1 (about 2% of body lines swapped). The 'small but real contextual modulation' leg (mean JSD 0.035 vs null 0.026, perm p=0.003) is at least partly built in. The global label shuffle removes the token's own contribution to its line's mode, and it also ignores section and folio composition, so ",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1387",
+  "tier": 2,
+  "citations": 7,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S2",
+   "S4"
+  ],
+  "title": "**r-Terminal Hazard-Response Partitioning** (ar monopolizes FL_HAZ 248:0 vs or, 4.910x enr",
+  "effect": "Re-implemented read-only with the current library: text order gives n=66, rho=+0.318 (p=0.009); numeric order gives n=52, rho=+0.426 (p=0.0016). The cycling rate is an adjacency statistic over mis-ordered and mis-glued lines, so order changes both n and rho. Separately, the registered rho=-0.334 (n=",
+  "confidence": "high"
+ },
+ {
+  "row": "C1375",
+  "tier": 2,
+  "citations": 6,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S3",
+   "tautological-test"
+  ],
+  "title": "**Hebrew Cipher Cross-Validation** (Gatta Hebrew cipher decode INCREASES entropy +0.218 bi",
+  "effect": "The F1 effect is cosmetic (T7's fourth decimal; the verdict is fixed by symmetry). The headline 'strongest test' (T5 MI decrease) cannot discriminate cipher from non-cipher, so the CONTROL PROGRAM vote for T5 and the row title's 'DECREASES MI ... opposite of decipherment' are unsupported, and the ta",
+  "confidence": "high"
+ },
+ {
+  "row": "C1343",
+  "tier": 2,
+  "citations": 6,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S3"
+  ],
+  "title": "**Category Environment Suffix Effect** (THERMAL-rich line neighborhoods push flexible MIDD",
+  "effect": "The F1 effect is the same population swap as C1342 (~4.5% of body tokens) and is expected to be small. The larger risks are semantic. Z=5.87 treats line-clustered tokens as independent. The 0.057 bits is uncorrected plug-in MI with an 8-level predictor: scaled from T1's own null (0.034 bits for 7 le",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1344",
+  "tier": 2,
+  "citations": 6,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1",
+   "S3"
+  ],
+  "title": "**Position Suffix Modulation** (MID-line position boosts terminal suffix for flexible MIDD",
+  "effect": "The F1 population swap (~4.5% of body tokens, 42 paragraphs) is expected to shift the zone percentages only slightly. The p-values (V=0.058, p<0.001) and the 0.024 bits are not tested against a within-line shuffle, and the MI is uncorrected for plug-in bias.",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1345",
+  "tier": 2,
+  "citations": 6,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1"
+  ],
+  "title": "**Opener Mode Weak Propagation** (paragraph opener mode weakly propagates to flexible MIDD",
+  "effect": "The opener is order-dependent. Read-only recount: in 54 paragraphs the text-first body line is not the real first body line, so those paragraphs get the wrong opener mode and the wrong line is excluded as 'opener'. Separately, opener mode is one label per paragraph, but the chi2 treats ~4,090 tokens",
+  "confidence": "high"
+ },
+ {
+  "row": "C1121",
+  "tier": 2,
+  "citations": 6,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S2"
+  ],
+  "title": "**Folio-Level Domain Determination** (paragraph domain character Bio/Stars determined at f",
+  "effect": "Read-only rebuild: of the 174 qualifying paragraphs only 40 match a real paragraph (true count with >=4 body lines is 187). ICC=0.393 and F(45,95) are computed on paragraph means of glued paragraphs. Gluing pieces of the same folio pulls paragraph means toward the folio mean, which plausibly inflate",
+  "confidence": "high"
+ },
+ {
+  "row": "C1120",
+  "tier": 2,
+  "citations": 5,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1"
+  ],
+  "title": "**Lifecycle Domain Progression Falsified** (within-paragraph Bio-score rho=-0.068, Wilcoxo",
+  "effect": "The within-paragraph trend tests (T1, T2, T5 per-section rhos) depend directly on line order and paragraph membership. Only 40 of the 174 tested paragraphs are real paragraphs in correct line order. Scrambled order biases rho toward 0, so the falsification (rho=-0.068, p=0.052; residualized -0.067, ",
+  "confidence": "high"
+ },
+ {
+  "row": "C690",
+  "tier": 2,
+  "citations": 5,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1",
+   "S1"
+  ],
+  "title": "**Line-Level Legality Distribution** (25/32 pairings >50% empty lines; median record makes",
+  "effect": "The 'legality does not vary with line position' leg (rho=0.005, p=0.87) is computed on scrambled line positions, which pushes rho toward 0, the very result registered. It needs re-running in numeric order with a per-folio or permutation null. The 25/32 >50%-empty and the empty-percentage ranges igno",
+  "confidence": "high"
+ },
+ {
+  "row": "C691",
+  "tier": 2,
+  "citations": 4,
+  "verdict": "AFFECTED",
+  "faults": [
+   "F1"
+  ],
+  "title": "**Program Coherence Under Filtering** (0-20% operational completeness; work group survives",
+  "effect": "The 'Max Gap' column (Max-classes 5-13, High-PP 13-23, Low-PP 16-54) counts runs of 'consecutive' lines in text order ('1'->'10', '19'->'2', '29'->'3'), so the runs are not real adjacency. Pairings where every line is empty (gap = folio length) are unaffected. Completeness and setup/work/close cover",
+  "confidence": "high"
+ },
+ {
+  "row": "C1024",
+  "tier": 2,
+  "citations": 56,
+  "verdict": "POSSIBLY AFFECTED",
+  "faults": [
+   "S1",
+   "S4"
+  ],
+  "title": "**Structural Directionality \u2014 MIDDLE Carries Execution Asymmetry, PREFIX Is Symmetric Rout",
+  "effect": "One fifth of the 'adjacent' pairs are not adjacent in the text. The headline 'MIDDLE carries 4x the asymmetry of PREFIX' has no shuffle null and may come from line-edge composition (positional zones) and estimator bias rather than direction. The size and sign could change under true adjacency and a ",
+  "confidence": "medium"
+ },
+ {
+  "row": "C708",
+  "tier": 2,
+  "citations": 12,
+  "verdict": "POSSIBLY AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "**Inter-Folio PP Discrimination** (PP Jaccard=0.274 discriminative; CLASS Jaccard=0.830 co",
+  "effect": "The Jaccard values are computed correctly, but the labels 'discriminative' (0.274) and 'convergent / funnel topology' (0.830) contrast an open-vocabulary denominator with a 49-class one and have no matching null. Most of the 0.83 is the saturation floor, and whether 0.274 is below random pooling is ",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1225",
+  "tier": 2,
+  "citations": 71,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S2"
+  ],
+  "title": "**E-depth Suffix Parametricity** (ke-family e-count restructures suffix grammar: single-e ",
+  "effect": "Line order plays no part. The e-depth x suffix association is built in by the segmentation. This is already registered: the row carries the PHASE_758 RESCOPED note ('68% of the single-e tokens have an e-run of 2+ ... the parser moved the extra e into -edy').",
+  "confidence": "high"
+ },
+ {
+  "row": "C1401",
+  "tier": 2,
+  "citations": 69,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S4"
+  ],
+  "title": "C325 completion gradient is section confound",
+  "effect": "The within-section rhos and the raw rho are folio-level and order-free, so F1 does not reach them. The 'section-position rho=+0.391' depends on an arbitrary ordinal code for a nominal variable (B is coded in the middle), so it does not by itself measure 'B sits later'. This is a minor support figure",
+  "confidence": "high"
+ },
+ {
+  "row": "C561",
+  "tier": 3,
+  "citations": 66,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "Class 9 or->aiin Directional Bigram **DEMOTED Tier 2\u21923 (PHASE_731)** \u2014 M1 or\u2192aiin Markov-t",
+  "effect": "Line order plays no part. The original Tier-2 evidence rested on a fixed baseline. The row has already been demoted to Tier 3 by PHASE_731's Markov null (M1 p_emp=0.064), which is the correct fix.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1118",
+  "tier": 3,
+  "citations": 46,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "**Bidirectional Forbidden Co-occurrence Dominance** (75.2% of MIDDLE-level forbidden pairs",
+  "effect": "Within-line bigram counts are order-free across lines, so the text sort is harmless. The statistic itself is the known sparsity-denominator fault: zero-count pairs with no expected-count null, and 'bidirectional' zeros are expected for rare pairs. Already demoted 2->3 by PHASE_748 for exactly this; ",
+  "confidence": "high"
+ },
+ {
+  "row": "C956",
+  "tier": 2,
+  "citations": 44,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Positional Token Exclusivity** (192/334 tokens zone-exclusive, 2.72x shuffle; 50% surviv",
+  "effect": "Order-free: exclusivity counts and the within-line shuffle null do not depend on line order (only the RNG consumption order changes). The within-line shuffle is the right null for a line-position claim. No S1-S4 fault found.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1425",
+  "tier": 2,
+  "citations": 41,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "line length unimodal distribution",
+  "effect": "T1 computes per-line lengths, section and header/body means over an unordered dict of lines; line order is never used. The flagged sorts are in T7 and T10, which do not feed this row.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1430",
+  "tier": 2,
+  "citations": 39,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "information U-shape at line boundaries",
+  "effect": "Self-information by within-line quintile uses token order inside each line (transcript order, built at :202-203) and corpus unigram counts; cross-line order is not used.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1429",
+  "tier": 2,
+  "citations": 37,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "cross-line category independence",
+  "effect": "The text sort is re-sorted numerically (stable), so adjacency is correct except that the 13 letter-id B lines (e.g. f75v 4a, f86v5 9a/18a) get key 0 and move to the front of their folio; measured: 32 of 2,338 consecutive pairs (1.4%) differ from file order (includes f66r, whose file order is non-mon",
+  "confidence": "high"
+ },
+ {
+  "row": "C2077",
+  "tier": 2,
+  "citations": 37,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Self-citation/copy-modify generation EXCLUDED as a complete account of Currier B (SELF_C",
+  "effect": "False positive: the flagged sort is the glyph alphabet for the mutation kernel. Lines are kept in transcript file order via OrderedDict, so K2's adjacent-vs-nonadjacent copy gap and the generator's line-above copying use true line order. Battery criterion (B inside the generator ensemble's central 9",
+  "confidence": "high"
+ },
+ {
+  "row": "C1205",
+  "tier": 2,
+  "citations": 32,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "F1",
+   "S2"
+  ],
+  "title": "**i-Atom Orthogonal to k/e Energy System** (i operates on independent axis: no carryover z",
+  "effect": "The registered within-line carryover (P 0.112 vs 0.120, z=-6.14) is unaffected; the unregistered cross-line delta is broken and should not be cited. Points 3 and the energy table are not independent evidence: point 2 shows i-MIDDLEs carry almost no k/e, so lines and folios with more i mechanically h",
+  "confidence": "high (F1 scope); medium (S2)"
+ },
+ {
+  "row": "C1965",
+  "tier": 3,
+  "citations": 32,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "f75r cycle-counting + per-cycle annotation idiom. The recipe's two-phase reflux specificat",
+  "effect": "Windows are built in true numeric line order, so the L13 (4) and L36-L38 (10) windows and the corpus window distribution are correct. The 'corpus-singular' wording has no null and carries look-elsewhere freedom. The folio-internal permutation (p=0.002) cited in the row comes from a different script.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1427",
+  "tier": 2,
+  "citations": 28,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "line-final transition profile",
+  "effect": "Line-final profile, terminal-atom quintiles (T4) and suffix-final enrichment are per-line/per-token aggregates; the T10 sort at :1002 feeds only the cross-line entropy figures, which this row does not cite.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1204",
+  "tier": 2,
+  "citations": 27,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "OTHER"
+  ],
+  "title": "**i-Extension Inverted Gradient** (i-gradient inverted vs e: ii 53.7% > single-i 45.9%, un",
+  "effect": "Line order plays no part. The 'inverted gradient' may be a property of how EVA writes the in/iin glyph groups rather than of i as an atom; this is not one of S1-S4.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1242",
+  "tier": 2,
+  "citations": 25,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1"
+  ],
+  "title": "**Cross-Lane Content Prediction** (adjacent QO/CHSH pairs MI=1.0632 bits z_perm=13.42 GENU",
+  "effect": "F1: pairs and both nulls work within lines; the order of lines only changes which random draw each line gets. Semantic (S1): z_perm=13.42 'GENUINE co-occurrence' permutes one column across all 5,591 pairs corpus-wide, so it does not separate line-level pairing from folio/section vocabulary compositi",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1226",
+  "tier": 2,
+  "citations": 25,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1"
+  ],
+  "title": "**ke/ek Ratio Process-Context Conditioning** (k-e ordering conditioned by REGIME chi\u00b2=77.7",
+  "effect": "Line order plays no part. The ke vs kch predecessor contrast (e-mean 27.2% vs 21.7%, p=0.005) pools tokens across sections, although the same row shows ke and ek (and F-BRU-013 shows ke and kch) concentrated in different sections. A section or folio composition difference between predecessors can pr",
+  "confidence": "high (F1 clearance); medium (S1)"
+ },
+ {
+  "row": "C1060",
+  "tier": 2,
+  "citations": 22,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1",
+   "S3"
+  ],
+  "title": "**Atom Position Grammar** (V=0.3331, chi\u00b2=201.1, p=3.8e-14; 5/37 atoms Bonferroni-signific",
+  "effect": "Line order plays no part. But the per-atom baseline is wrong: about 91% of compounds have two tiles, and in a two-atom compound an atom can be MEDIAL only if residue characters sit on both sides of it, so INITIAL/FINAL dominance is expected for any atom. The '5/37 significant' count measures departu",
+  "confidence": "high (F1 clearance); medium (S1/S3)"
+ },
+ {
+  "row": "C870",
+  "tier": 2,
+  "citations": 20,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "Line-1 HT folio specificity (86% singletons, 1229 Line-1-only)",
+  "effect": "F1 is a false positive. A read-only recount reproduces the row (1,834 types, 85.9% folio-singletons) and shows the rate is the hapax rate: 85.1% of line-1 HT types occur exactly once. Later-line HT types are 74.9% folio-singletons. Among line-1 HT types seen 2+ times, only 5.5% are confined to one f",
+  "confidence": "high"
+ },
+ {
+  "row": "C1426",
+  "tier": 2,
+  "citations": 18,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "line-initial specification profile",
+  "effect": "Line-initial enrichment is order-free across lines; toks[0] is the first token in transcript order.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1428",
+  "tier": 2,
+  "citations": 18,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "THERMAL-peak-then-decline positional gradient",
+  "effect": "Within-line quintile profiles use within-line token order only; no cross-line order is used. (Descriptive gradients, no null; not one of S1-S4.)",
+  "confidence": "high"
+ },
+ {
+  "row": "C1254",
+  "tier": 2,
+  "citations": 17,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1"
+  ],
+  "title": "**Dark Pipeline Category Generalization** (8 categories generalize to 1,144 dark MIDDLEs v",
+  "effect": "The two PASS legs (T3 F=10.9, 10.8x; T5 MI 1.5x, p=0.001) are tested against token-level iid relabelling. Any MIDDLE-level positional or adjacency preference produces large F/MI for any partition of MIDDLEs, so these PASSes do not show that the categories carry the information. The MIDDLE-level null",
+  "confidence": "high"
+ },
+ {
+  "row": "C1234",
+  "tier": 2,
+  "citations": 15,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Iteration Two-Track System** (iin at line-initial 29.6% for cycle setup, aiin at penulti",
+  "effect": "The text-sort fault is absent. The lettered-line placement in voynich.py only changes header/body and last-line membership in 11 folios, which is negligible for these counts. (The '92.6% n-accompanied' for ii is an EVA in/iin unit identity per the transliteration-unit artifact note, from iteration_a",
+  "confidence": "high"
+ },
+ {
+  "row": "C847",
+  "tier": 2,
+  "citations": 15,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S2"
+  ],
+  "title": "**A Paragraph Size Distribution** (mean 4.8 lines; \"only\" position = 11.79 lines; Cohen's ",
+  "effect": "False positive: min/max over integer line counts. Paragraphs are built upstream by walking tokens in transcript order and splitting at par_initial, so line_count is correct (342 paragraphs = 86+142+86+28 as registered). Semantic (S2): folio_position is derived from the same segmentation whose size i",
+  "confidence": "high"
+ },
+ {
+  "row": "C1055",
+  "tier": 2,
+  "citations": 15,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "**M2 Near-Section-Decomposable** (per-section M2: BIO 78%, STARS_RECIPE 79%, HERBAL 70%; p",
+  "effect": "Line order is correct. The per-section pass rates (78/70/79%) and the '+0.5 pooling advantage' are differences in pass counts against fixed, invented tolerances that do not scale with section size, so smaller sections fail more on sampling noise alone. The comparison needs bands calibrated on each s",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1061",
+  "tier": 2,
+  "citations": 13,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1",
+   "S2"
+  ],
+  "title": "**Atom Co-occurrence Structure** (chi\u00b2=1829.9, p=3.6e-7; 10 enriched pairs z>3: eeo+eod z=",
+  "effect": "Line order plays no part. The headline p is not a valid p-value; a permutation or rewiring null over compound-atom incidence is needed. The top enriched pairs are largely produced by the substring decomposition itself (overlapping atoms come out of the same string), which the claim half-acknowledges",
+  "confidence": "high (F1 clearance); high (S1); medium (S2)"
+ },
+ {
+  "row": "C693",
+  "tier": 2,
+  "citations": 11,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Usability Gradient** (266x dynamic range; best=0.107 Max-classes; 78% pairings unusable ",
+  "effect": "The usability composite, the 266x range and 25/32 unusable do not depend on line order. Side note, not S1-S4: the 266x 'dynamic range' is best divided by the smallest nonzero composite (about 0.0004), a ratio at the noise floor.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1245",
+  "tier": 2,
+  "citations": 10,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "title": "**Cross-Lane Selectivity Gradient** (QO MIDDLEs span 1.773-bit entropy range in CHSH partn",
+  "effect": "F1: the sorted order only orders whole-line sequences; every pair is inside one line, so nothing is order-dependent. Semantic: (S3) 'rare=selective, rho=0.665' correlates plug-in partner entropy with N; plug-in entropy rises mechanically with N (max log2 N; ked N=26 cannot exceed 4.70 bits), and the",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1246",
+  "tier": 2,
+  "citations": 10,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "title": "**Mode-Differentiated Cross-Lane Pairing** (Mode A/B lines use different QO-CHSH pairings ",
+  "effect": "F1: paragraph membership is decided by integer comparison, so the text sort does not misassign lines; residual: letter ids map to -1, and 3 B paragraph starts have letter ids (f75v 4a, f105r 9a, f115r 36a), so those 3 paragraphs merge into their predecessors (minor; only paragraphs with >=8 body lin",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1059",
+  "tier": 2,
+  "citations": 9,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "OTHER"
+  ],
+  "title": "**Suffix-Role PREFIX Independent** (V_raw=0.2869, V_conditioned=0.3750, mediation=-30.7%; ",
+  "effect": "Line order plays no part. Separately, Cramer's V is not comparable across tables of different shape and size (a 2-row within-PREFIX table behaves like phi), so the -30.7% 'anti-mediation' is a metric artefact rather than a mediation estimate. This is not one of S1-S4.",
+  "confidence": "high (F1 clearance); medium (OTHER)"
+ },
+ {
+  "row": "C1215",
+  "tier": 2,
+  "citations": 9,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Compound MIDDLE Slot Compliance** (compound MIDDLEs obey C1210 forbidden combinations: a",
+  "effect": "Line order plays no part; no semantic fault found in the T1 code path.",
+  "confidence": "high"
+ },
+ {
+  "row": "C871",
+  "tier": 2,
+  "citations": 9,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3",
+   "S4"
+  ],
+  "title": "HT role cooccurrence pattern (enriched FL, depleted CC/FQ)",
+  "effect": "F1 is a false positive. Read-only check: no-HT lines average 6.3 tokens against 9.3 for HT lines. Per-line presence rates rise with line length, so the 'enriched/depleted' ratios (FL 2.17x, CC 0.66-0.79x, FQ 0.61x) mix a line-length effect with any HT association. They need a length-matched or withi",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1216",
+  "tier": 2,
+  "citations": 8,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S2",
+   "S3"
+  ],
+  "title": "**Compound Junction Grammar** (junctions between embedded atoms within compounds show V=0.",
+  "effect": "Line order plays no part. The 'junction grammar' strength is largely built in by the tiling (character bigrams inside words, digraph splits). The comparison with cross-token V is not a matched baseline.",
+  "confidence": "high (F1 clearance); medium-high (S2/S3)"
+ },
+ {
+  "row": "C1117",
+  "tier": 2,
+  "citations": 7,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1",
+   "S2",
+   "S4"
+  ],
+  "title": "**LTR Reading Direction Confirmed** (7-test battery: LTR 5, RTL 0, NEUTRAL 2; MIDDLE MI fo",
+  "effect": "F1: T1-T6 are within-line; T7 re-sorts numerically (letter ids sent to folio end), so the text sort does not reach any vote. Semantic: (S4) T7 treats the whole folio as the 'paragraph body' and the folio's first line as the header, and its LTR vote rests on Spearman over 5 quintile points with p=0.1",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1058",
+  "tier": 2,
+  "citations": 7,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1",
+   "S3"
+  ],
+  "title": "**Suffix Sequential Grammar Genuine** (raw V=0.0662 \u2192 residual V=0.0621 after role+repeat ",
+  "effect": "The text sort does not change any bigram. However, 'genuine sequential grammar' is judged against global independence, not a within-line shuffle that keeps line and folio composition. The top residuals (dy->dy, edy->edy, s->s) are exactly what line- or section-level suffix clustering would produce, ",
+  "confidence": "high (F1 clearance); medium-high (S1)"
+ },
+ {
+  "row": "C1385",
+  "tier": 2,
+  "citations": 7,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S2"
+  ],
+  "title": "**l-Terminal State/Condition Marker** (68.9% post-state-change rate vs 47.2% baseline; 77%",
+  "effect": "Read-only check: only 3.7% of l-terminal tokens carry k/h/e (762 'ol', 521 'al'), against 54.9% of all B tokens. Each l-terminal token therefore raises l_frac and almost never kernel_frac, which builds in an anticorrelation of roughly -0.5 x l_frac. That alone predicts a ratio near the registered 0.",
+  "confidence": "high"
+ },
+ {
+  "row": "C962",
+  "tier": 2,
+  "citations": 6,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Phase Interleaving Pattern** (KERNEL/LINK/FL weakly clustered, p<0.001; compliance 32.7%",
+  "effect": "Order-free. The within-line permutation is the right null, and 0.5 is its exact expectation for pairwise order, so comparing pair strengths to 0.5 is not an S3 fault. The pair strengths have no dispersion or p-value, and '>0.60 = ordered' is an invented cut, but this does not change the registered a",
+  "confidence": "high"
+ },
+ {
+  "row": "C1062",
+  "tier": 2,
+  "citations": 6,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S2"
+  ],
+  "title": "**Compound Depth-Folio Specificity** (Spearman rho=-0.2698, p=5.3e-23; depth 0 mean=10.5 f",
+  "effect": "Line order plays no part. The 'depth 0 = universal vocabulary, ~10.5 folios' contrast is mostly built in by the core definition (folio count >= 20). The negative rho survives at reduced size once core MIDDLEs are removed; it is probably still confounded by length and frequency (deeper means longer m",
+  "confidence": "high (F1 clearance); high (S2 mechanism, checked numerically with current parser)"
+ },
+ {
+  "row": "C960",
+  "tier": 2,
+  "citations": 5,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Boundary Vocabulary Is Open** (Gini 0.47 < 0.60; 663 tokens for 80% coverage; no closed ",
+  "effect": "Order-free. The fixed Gini 0.60 threshold is accompanied by the matching within-line shuffle (real/shuffle 0.93x), and the coverage counts (663 for 80%) are descriptive.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1213",
+  "tier": 2,
+  "citations": 5,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S3"
+  ],
+  "title": "**Axis-Switching Dominance** (programs switch C1207 axes between tokens 84.8% of the time;",
+  "effect": "F1 does not reach the 15.2%/13.2%/84.8% figures. The 1.15x enrichment is measured against pooled independence. T1's own within-line shuffle shows ~40% of terminal->initial MI is within-line composition (shuffle MI 0.027 of 0.0637), so part of the 1.15x is composition rather than sequence. The 84.8% ",
+  "confidence": "medium"
+ },
+ {
+  "row": "C1201",
+  "tier": 2,
+  "citations": 5,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1",
+   "S2"
+  ],
+  "title": "**PREFIX-Mediated Energy State Routing** (ch/sh prefixes route k/e energy state transition",
+  "effect": "Line order does not matter. But the T3 result (chi2=104.2; sh 2.06x, ch 1.54x at switches; qo 0.69x at continuations) follows from composition alone. A ends in k more often than in e (triples 1130 vs 701), so switches are mostly k->e, with B e-initial about 76%, while continuations are split, with B",
+  "confidence": "high"
+ },
+ {
+  "row": "C1119",
+  "tier": 2,
+  "citations": 3,
+  "verdict": "NOT AFFECTED",
+  "faults": [
+   "S1"
+  ],
+  "title": "**MIDDLE Forward Bias as Reading Direction Evidence** (MI_fwd=0.312 vs MI_bwd=0.242, asymm",
+  "effect": "Within-line pairs; line order irrelevant, so no F1 effect. S1: the forward set's sources exclude line-final tokens and the backward set's exclude line-initial tokens, and line-initial MIDDLEs are rarer and more diverse (C1426/C1430). Plug-in MI is sensitive to that diversity, so the asymmetry can co",
+  "confidence": "medium"
+ },
+ {
+  "row": "C705",
+  "tier": 2,
+  "citations": 2,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Folio-Level Class Survival** (mean 39.8/49 classes = 81.2%; 3.6x improvement over record",
+  "effect": "The registered counts are descriptive and correct. Minor note: 'the folio is the functional filtering unit' is supported only by comparison with record-level survival (C682). A same-size random pool of records would also survive more, so that sentence is interpretive.",
+  "confidence": "high"
+ },
+ {
+  "row": "C692",
+  "tier": 2,
+  "citations": 2,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**Filtering Failure Mode Distribution** (94.7% MIDDLE miss, 3.6% PREFIX, 1.7% SUFFIX; cons",
+  "effect": "The failure-mode counts and percentages (94.7% MIDDLE etc.) do not depend on order.",
+  "confidence": "high"
+ },
+ {
+  "row": "C1202",
+  "tier": 2,
+  "citations": 2,
+  "verdict": "NOT AFFECTED",
+  "faults": [],
+  "title": "**H-Kernel MIDDLE No Transition Mediation** (h-kernel in MIDDLE does NOT mediate k/e trans",
+  "effect": "The mediator h-rates (5.5% vs 7.2%), delta -0.016 and perm p=0.852 do not depend on line order. Section stratification has no null, and the e-direction delta is untested, as the row itself says.",
+  "confidence": "high"
+ },
+ {
+  "row": "C481",
+  "tier": 1,
+  "citations": 75,
+  "verdict": "WRONG SCRIPT LINK",
+  "faults": [],
+  "title": "Originally \"Survivor-Set Uniqueness (0 collisions in 1575 lines)\" Tier 2. Audit: project's",
+  "effect": "The row is retracted (Tier 1 falsified) and this script is the audit re-test, not the source. Even as the re-test it is order-free: the groupby only forms per-record sets, and the collision count does not depend on order; H filter present (:72), pandas parses the quoted header correctly.",
+  "confidence": "high"
+ },
+ {
+  "row": "C965",
+  "tier": 3,
+  "citations": 63,
+  "verdict": "WRONG SCRIPT LINK",
+  "faults": [
+   "F1",
+   "S1"
+  ],
+  "title": "**Body Kernel Composition Shift** (h-kernel fraction rises +0.10, e-kernel drops -0.086 th",
+  "effect": "The registered measurement is not from this script. The re-test result that produced the 'WEAKENED' status is itself invalid (F1 + wrong-level null). The v7.48 note already records this (PHASE_796 replicates +0.1005/-0.0863 in line order), but the old 'Status: WEAKENED' table remains below the note ",
+  "confidence": "high"
+ },
+ {
+  "row": "C934",
+  "tier": 2,
+  "citations": 13,
+  "verdict": "WRONG SCRIPT LINK",
+  "faults": [
+   "F1",
+   "S1"
+  ],
+  "title": "**Parallel Startup Pattern** (heat first 65%, prep first 27%, same line 8%; first heat avg",
+  "effect": "Not the row's source. The 'WEAKENED' status leans on this invalid re-test (and on C1259 T3); the v7.48 note records this. The row's own script (scratchpad/parallel_startup_test.py) is not in the repo phase tree and was not checked; it should be audited for the same paragraph loader.",
+  "confidence": "high"
+ }
+]

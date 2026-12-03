@@ -1,0 +1,438 @@
+[
+ {
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 78,
+     "call": "sorted",
+     "code": "for (f, l), toks in sorted(lines.items()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C963",
+    "tier": 2,
+    "citations": 47,
+    "title": "**Paragraph Body Homogeneity** (only length progression rho=-0.23; no compositional change after length control; body lines are equivalent)",
+    "claim_file": "context/CLAIMS/C963_paragraph_body_homogeneity.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/01_positional_token_exclusivity.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 185,
+     "call": "sorted",
+     "code": "line_keys_ordered = sorted(lines.keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C956",
+    "tier": 2,
+    "citations": 44,
+    "title": "**Positional Token Exclusivity** (192/334 tokens zone-exclusive, 2.72x shuffle; 50% survive suffix-stripping; effect is STRUCTURAL per negat",
+    "claim_file": "context/CLAIMS/C956_positional_token_exclusivity.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/06_within_zone_ordering.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 121,
+     "call": "sorted",
+     "code": "all_line_keys = sorted(lines.keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C961",
+    "tier": 2,
+    "citations": 16,
+    "title": "**WORK Zone Is Unordered** (EN tau ~ 0, AX tau ~ 0; no systematic within-zone sequence; interior operations are parallel)",
+    "claim_file": "context/CLAIMS/C961_work_zone_unordered.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/03_line_length_determinants.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 58,
+     "call": "sorted",
+     "code": "for (fol, ln) in sorted(lines.keys()):"
+    },
+    {
+     "line": 62,
+     "call": "sorted",
+     "code": "for (fol, ln), tokens in sorted(lines.items()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C958",
+    "tier": 2,
+    "citations": 8,
+    "title": "**Opener Class Determines Line Length** (24.9% partial R^2 beyond folio+regime; folio+opener_token = 93.7% R^2; strongest token-level findin",
+    "claim_file": "context/CLAIMS/C958_opener_determines_line_length.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/07_phase_interleaving.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 130,
+     "call": "sorted",
+     "code": "for key in sorted(lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C962",
+    "tier": 2,
+    "citations": 6,
+    "title": "**Phase Interleaving Pattern** (KERNEL/LINK/FL weakly clustered, p<0.001; compliance 32.7% vs 21.7% shuffle; phases are tendencies not block",
+    "claim_file": "context/CLAIMS/C962_phase_interleaving.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/05_opener_closer_constraint_sets.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 108,
+     "call": "sorted",
+     "code": "line_keys = sorted(k for k, v in lines_dict.items() if len(v) >= 2)"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C960",
+    "tier": 2,
+    "citations": 5,
+    "title": "**Boundary Vocabulary Is Open** (Gini 0.47 < 0.60; 663 tokens for 80% coverage; no closed boundary set)",
+    "claim_file": "context/CLAIMS/C960_boundary_vocabulary_open.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/GRADIENT_DECOMPOSITION/scripts/c965_prefix_retest.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 105,
+     "call": "sorted",
+     "code": "lines_sorted = sorted(folio_lines[folio].keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C965",
+    "tier": 3,
+    "citations": 63,
+    "title": "**Body Kernel Composition Shift** (h-kernel fraction rises +0.10, e-kernel drops -0.086 through body; survives length control; composition s",
+    "claim_file": "context/CLAIMS/C965_body_kernel_composition_shift.md"
+   },
+   {
+    "row": "C1206",
+    "tier": 2,
+    "citations": 14,
+    "title": "**Paragraph Kernel Gradient** (h declines r=-0.920 through folio line quintiles while k rises r=+0.727 and e rises r=+0.881; early lines mon",
+    "claim_file": "context/CLAIMS/C1206_paragraph_kernel_gradient.md"
+   },
+   {
+    "row": "C934",
+    "tier": 2,
+    "citations": 13,
+    "title": "**Parallel Startup Pattern** (heat first 65%, prep first 27%, same line 8%; first heat avg pos=0.079, first prep avg pos=0.212; BOTH lines Q",
+    "claim_file": "context/CLAIMS/C934_parallel_startup_pattern.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 76,
+     "call": "sorted",
+     "code": "for (f, l), toks in sorted(lines.items()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C963",
+    "tier": 2,
+    "citations": 47,
+    "title": "**Paragraph Body Homogeneity** (only length progression rho=-0.23; no compositional change after length control; body lines are equivalent)",
+    "claim_file": "context/CLAIMS/C963_paragraph_body_homogeneity.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 67,
+     "call": "sorted",
+     "code": "for (f, l), toks in sorted(lines.items()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C963",
+    "tier": 2,
+    "citations": 47,
+    "title": "**Paragraph Body Homogeneity** (only length progression rho=-0.23; no compositional change after length control; body lines are equivalent)",
+    "claim_file": "context/CLAIMS/C963_paragraph_body_homogeneity.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 171,
+     "call": "sorted",
+     "code": "b_folios_by_size = sorted(b_folio_lines.keys(), key=lambda f: len(b_folio_lines[f]), reverse=True)"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C708",
+    "tier": 2,
+    "citations": 12,
+    "title": "**Inter-Folio PP Discrimination** (PP Jaccard=0.274 discriminative; CLASS Jaccard=0.830 convergent; funnel topology)",
+    "claim_file": "context/CLAIMS/C708_inter_folio_pp_discrimination.md"
+   },
+   {
+    "row": "C705",
+    "tier": 2,
+    "citations": 2,
+    "title": "**Folio-Level Class Survival** (mean 39.8/49 classes = 81.2%; 3.6x improvement over record-level 11.08/49; min 30/49)",
+    "claim_file": "context/CLAIMS/C705_folio_level_class_survival.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 78,
+     "call": "sorted",
+     "code": "lines_sorted = sorted(set(lines))"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1393",
+    "tier": 2,
+    "citations": 98,
+    "title": "compound MIDDLE composition grammar",
+    "claim_file": "context/CLAIMS/C1393_compound_middle_composition_grammar.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/exploration/cluster_line_position.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 206,
+     "call": "sorted",
+     "code": "for ln in sorted(line_dist.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C424",
+    "tier": 2,
+    "citations": 59,
+    "title": "Adjacency coherence is clustered, not uniform (~3-entry runs, autocorr r=0.80)",
+    "claim_file": "context/CLAIMS/C424_clustered_adjacency.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PREP_PREFIX_PROFILING/scripts/prep_prefix_profiling.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 95,
+     "call": "sorted",
+     "code": "for (folio, line), tokens in sorted(line_tokens.items()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1396",
+    "tier": 2,
+    "citations": 27,
+    "title": "prep PREFIX structural differentiation",
+    "claim_file": "context/CLAIMS/C1396_prep_prefix_structural_differentiation.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARALLEL_MONITORING_TRACKS/scripts/parallel_monitoring_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 420,
+     "call": "sort_values",
+     "code": "tok_df_sorted = tok_df.sort_values(['folio', 'line', 'token_pos'])"
+    },
+    {
+     "line": 422,
+     "call": "groupby",
+     "code": "for (folio, line), group in tok_df_sorted.groupby(['folio', 'line']):"
+    },
+    {
+     "line": 86,
+     "call": "groupby",
+     "code": "line_len_map = tok_df.groupby(['folio', 'line']).size().to_dict()"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1379",
+    "tier": 2,
+    "citations": 21,
+    "title": "**Two-Level Parallel Composition with Priority Ordering** (macro-atom r=0.797 vs individual r=0.760, z=5.98 p<0.001; 9 fused pairs from C121",
+    "claim_file": "context/CLAIMS/C1379_two_level_parallel_composition.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/extension_analysis.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 399,
+     "call": "max",
+     "code": "pos = ti / max(line_a.token_count - 1, 1)"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1234",
+    "tier": 2,
+    "citations": 15,
+    "title": "**Iteration Two-Track System** (iin at line-initial 29.6% for cycle setup, aiin at penultimate 1.35x for bounded loop control; ii=formal bou",
+    "claim_file": "context/CLAIMS/C1234_iteration_two_track.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/HEBREW_CIPHER_CROSS_VALIDATION/scripts/hebrew_cipher_cross_validation.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 957,
+     "call": "sorted",
+     "code": "line_keys = sorted(lines.keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1375",
+    "tier": 2,
+    "citations": 6,
+    "title": "**Hebrew Cipher Cross-Validation** (Gatta Hebrew cipher decode INCREASES entropy +0.218 bits DECREASES MI -0.755 bits opposite of decipherme",
+    "claim_file": "context/CLAIMS/C1375_hebrew_cipher_cross_validation.md"
+   }
+  ]
+ }
+]

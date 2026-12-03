@@ -1,0 +1,393 @@
+[
+ {
+  "script": "phases/MORPHOLOGICAL_DEEP_STRUCTURE/scripts/morphological_deep_structure.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 150,
+     "call": "sorted",
+     "code": "for key in sorted(line_tokens.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1060",
+    "tier": 2,
+    "citations": 22,
+    "title": "**Atom Position Grammar** (V=0.3331, chi\u00b2=201.1, p=3.8e-14; 5/37 atoms Bonferroni-significant; INITIAL: opch 14/15, eol 12/14, op 20/24; FIN",
+    "claim_file": "context/CLAIMS/C1060_atom_position_grammar.md"
+   },
+   {
+    "row": "C1061",
+    "tier": 2,
+    "citations": 13,
+    "title": "**Atom Co-occurrence Structure** (chi\u00b2=1829.9, p=3.6e-7; 10 enriched pairs z>3: eeo+eod z=7.51, al+lk z=6.10, al+lo z=4.74; 0 depleted; C475",
+    "claim_file": "context/CLAIMS/C1061_atom_cooccurrence_structure.md"
+   },
+   {
+    "row": "C1059",
+    "tier": 2,
+    "citations": 9,
+    "title": "**Suffix-Role PREFIX Independent** (V_raw=0.2869, V_conditioned=0.3750, mediation=-30.7%; per-PREFIX V: ol=0.663, ok=0.655, da=0.611, ot=0.5",
+    "claim_file": "context/CLAIMS/C1059_suffix_role_prefix_independent.md"
+   },
+   {
+    "row": "C1058",
+    "tier": 2,
+    "citations": 7,
+    "title": "**Suffix Sequential Grammar Genuine** (raw V=0.0662 \u2192 residual V=0.0621 after role+repeat decomposition; 6.2% artifact; 18 residual pairs |z",
+    "claim_file": "context/CLAIMS/C1058_suffix_sequential_grammar_genuine.md"
+   },
+   {
+    "row": "C1062",
+    "tier": 2,
+    "citations": 6,
+    "title": "**Compound Depth-Folio Specificity** (Spearman rho=-0.2698, p=5.3e-23; depth 0 mean=10.5 folios, depth 3+=1.0-1.2; max depth=5; UN mean=1.22",
+    "claim_file": "context/CLAIMS/C1062_compound_depth_folio_specificity.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/KE_THERMAL_CYCLING_VALIDATION/scripts/ke_thermal_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 272,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 464,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 542,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 652,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1225",
+    "tier": 2,
+    "citations": 71,
+    "title": "**E-depth Suffix Parametricity** (ke-family e-count restructures suffix grammar: single-e 64% -edy/14% -y vs multi-e 12% -edy/37% -y, chi-sq",
+    "claim_file": "context/CLAIMS/C1225_edepth_suffix_parametricity.md"
+   },
+   {
+    "row": "C1226",
+    "tier": 2,
+    "citations": 25,
+    "title": "**ke/ek Ratio Process-Context Conditioning** (k-e ordering conditioned by REGIME chi\u00b2=77.71 p<0.0001 and section chi\u00b2=138.50 p<0.0001; REGIM",
+    "claim_file": "context/CLAIMS/C1226_ke_ek_ratio_process_conditioning.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/KE_THERMAL_CYCLING_VALIDATION/scripts/ek_corrective_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 146,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 263,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 317,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 353,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 416,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 468,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1226",
+    "tier": 2,
+    "citations": 25,
+    "title": "**ke/ek Ratio Process-Context Conditioning** (k-e ordering conditioned by REGIME chi\u00b2=77.71 p<0.0001 and section chi\u00b2=138.50 p<0.0001; REGIM",
+    "claim_file": "context/CLAIMS/C1226_ke_ek_ratio_process_conditioning.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 252,
+     "call": "sorted",
+     "code": "sorted_keys = sorted(line_groups.keys())"
+    },
+    {
+     "line": 723,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 743,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 846,
+     "call": "sorted",
+     "code": "sorted_line_nums = sorted(lines.keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1205",
+    "tier": 2,
+    "citations": 32,
+    "title": "**i-Atom Orthogonal to k/e Energy System** (i operates on independent axis: no carryover z=-6.14 (anti-clusters), disjoint atom space chi2=2",
+    "claim_file": "context/CLAIMS/C1205_i_ke_orthogonality.md"
+   },
+   {
+    "row": "C1204",
+    "tier": 2,
+    "citations": 27,
+    "title": "**i-Extension Inverted Gradient** (i-gradient inverted vs e: ii 53.7% > single-i 45.9%, unlike e where single-e 81.1% dominates; driven by a",
+    "claim_file": "context/CLAIMS/C1204_i_extension_inverted_gradient.md"
+   },
+   {
+    "row": "C1206",
+    "tier": 2,
+    "citations": 14,
+    "title": "**Paragraph Kernel Gradient** (h declines r=-0.920 through folio line quintiles while k rises r=+0.727 and e rises r=+0.881; early lines mon",
+    "claim_file": "context/CLAIMS/C1206_paragraph_kernel_gradient.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/COMPOUND_SLOT_GRAMMAR/scripts/compound_slot_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 407,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1215",
+    "tier": 2,
+    "citations": 9,
+    "title": "**Compound MIDDLE Slot Compliance** (compound MIDDLEs obey C1210 forbidden combinations: a->y 1/1422, e->n 1/3972, k->n 0/475; compound slot",
+    "claim_file": "context/CLAIMS/C1215_compound_slot_compliance.md"
+   },
+   {
+    "row": "C1216",
+    "tier": 2,
+    "citations": 8,
+    "title": "**Compound Junction Grammar** (junctions between embedded atoms within compounds show V=0.415, MI=1.636 bits -- 6x stronger than cross-token",
+    "claim_file": "context/CLAIMS/C1216_compound_junction_grammar.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/CLASS_SEMANTIC_VALIDATION/scripts/class9_chaining_analysis.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 325,
+     "call": "sorted",
+     "code": "for key, toks in sorted(line_tokens.items()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C561",
+    "tier": 3,
+    "citations": 66,
+    "title": "Class 9 or->aiin Directional Bigram **DEMOTED Tier 2\u21923 (PHASE_731)** \u2014 M1 or\u2192aiin Markov-trivial at p_emp=0.064 (N=1000); M2 aiin\u2192aiin prohi",
+    "claim_file": "context/CLAIMS/C561_class9_or_aiin_bigram.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/STRUCTURAL_DIRECTIONALITY/scripts/structural_directionality.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 105,
+     "call": "sorted",
+     "code": "for key in sorted(lines.keys()):"
+    },
+    {
+     "line": 173,
+     "call": "sorted",
+     "code": "for key in sorted(lines.keys()):"
+    },
+    {
+     "line": 221,
+     "call": "sorted",
+     "code": "for key in sorted(lines.keys()):"
+    },
+    {
+     "line": 438,
+     "call": "sorted",
+     "code": "for key in sorted(lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1024",
+    "tier": 2,
+    "citations": 56,
+    "title": "**Structural Directionality \u2014 MIDDLE Carries Execution Asymmetry, PREFIX Is Symmetric Router** (MIDDLE asymmetry 0.070 bits, PREFIX 0.018 bi",
+    "claim_file": "context/CLAIMS/C1024_structural_directionality.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARAGRAPH_MACRO_DYNAMICS/scripts/paragraph_macro_dynamics.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 245,
+     "call": "sorted",
+     "code": "lines_sorted = sorted(par['lines'].keys(), key=lambda x: (len(str(x)), str(x)))"
+    },
+    {
+     "line": 318,
+     "call": "sorted",
+     "code": "lines_sorted = sorted(par['lines'].keys(), key=lambda x: (len(str(x)), str(x)))"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1022",
+    "tier": 2,
+    "citations": 24,
+    "title": "**Paragraph Macro-Dynamics \u2014 6-State Automaton Does Not Differentiate Paragraph Structure** (Header AXM +2.8pp not CC/AXm, p=0.007; spec\u2192exe",
+    "claim_file": "context/CLAIMS/C1022_paragraph_macro_dynamics.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/HAZARD_VIOLATION_ARCHAEOLOGY/scripts/hazard_violation_archaeology.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 455,
+     "call": "sorted",
+     "code": "for lip in sorted(line_ord_elig.keys()):"
+    },
+    {
+     "line": 448,
+     "call": "min",
+     "code": "lip = min(t['line_in_para'], 5)"
+    },
+    {
+     "line": 451,
+     "call": "min",
+     "code": "lip = min(t['line_in_para'], 5)"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1027",
+    "tier": 2,
+    "citations": 17,
+    "title": "**Hazard Violation Archaeology \u2014 Forbidden Pair Violations Are Spatially Uniform but Structurally Conditioned** (84 class-level forbidden pa",
+    "claim_file": "context/CLAIMS/C1027_hazard_violation_archaeology.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/EVA_CHAR_ASYMMETRY_DECOMPOSITION/scripts/eva_char_asymmetry_decomposition.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 100,
+     "call": "sorted",
+     "code": "sorted_keys = sorted(lines.keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1376",
+    "tier": 2,
+    "citations": 10,
+    "title": "**Character-Level RTL Signal Is Grammar-Internal** (within-token RTL z=36.8 replicated; MIDDLE slot syntax INITIAL\u2192MEDIAL\u2192TERMINAL fully exp",
+    "claim_file": "context/CLAIMS/C1376_char_level_rtl_is_grammar.md"
+   }
+  ]
+ }
+]

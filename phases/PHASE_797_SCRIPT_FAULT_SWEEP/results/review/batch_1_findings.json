@@ -1,0 +1,211 @@
+[
+  {
+    "row": "C963",
+    "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "confirmed",
+    "faults": ["F1"],
+    "evidence": "08_paragraph_line_progression.py:78 'for (f, l), toks in sorted(lines.items()):' (keys (folio, line-string)); :82-90 paragraphs split at par_initial over that text order; :119-120 norm_pos = body_idx/(n_body-1). Re-building the same way reproduces the registered counts exactly (537 paragraphs, 174 with 5+ lines, 1,324 body lines); in file order there are 187 paragraphs with 5+ lines, and only 40 of the 174 are a true paragraph in true order.",
+    "effect": "Paragraphs are glued from pieces of different real paragraphs and body positions are wrong (e.g. line 1 followed by 10-19). Scrambling attenuates real positional trends, so the 'homogeneous body' null and the length progression are both measured on the wrong units. The within-paragraph shuffle null is the right level; the fault is in the data, not the null.",
+    "registered_value_at_risk": "line length vs position rho = -0.229 (shuffle p 0.001); EN/FL/CC/qo raw and length-controlled rhos (e.g. qo partial -0.076); '174 paragraphs, 1,324 body lines'; '1/7 features survived Bonferroni'",
+    "confidence": "high"
+  },
+  {
+    "row": "C956",
+    "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/01_positional_token_exclusivity.py",
+    "verdict": "NOT AFFECTED",
+    "f1_flag": "false positive",
+    "faults": [],
+    "evidence": "01_positional_token_exclusivity.py:185-186 line_keys_ordered = sorted(lines.keys()) only builds the list of lines for the within-line permutation null (:200-208); zone counts are summed over lines.",
+    "effect": "Order-free: exclusivity counts and the within-line shuffle null do not depend on line order (only the RNG consumption order changes). The within-line shuffle is the right null for a line-position claim. No S1-S4 fault found.",
+    "registered_value_at_risk": "none (192/334 exclusive, 2.72x shuffle mean 70.6)",
+    "confidence": "high"
+  },
+  {
+    "row": "C961",
+    "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/06_within_zone_ordering.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "false positive",
+    "faults": ["S3", "claim-substitution"],
+    "evidence": "06_within_zone_ordering.py:121 sorted(lines.keys()) only iterates lines; per-line Kendall tau averaged, so F1 is a false positive. But the shuffle null (:341-383) is run ONLY for tau vs class number; tau vs prefix, MIDDLE length and kernel count (:164-195) get no test, yet the claim file calls EN tau vs prefix '-0.088 (slight but not significant)' and kernel '-0.045 (not significant)'. From the stored JSON (06_within_zone_ordering.json en_tau_analysis): vs_prefix mean -0.0876, sd 0.461, n=1201 -> SE 0.0133, z ~ -6.6; vs_kernel -0.0446 (z ~ -3.1); vs_middle_len -0.0486 (z ~ -3.4); AX vs_kernel -0.088, sd 0.527, n=328 (z ~ -3.0). Under within-line exchangeability the null mean is 0, and this SE matches the script's own permutation SD for the class tau (0.0154 vs 0.0153). AX class p=0.828 quoted in the claim is one-tailed with a negative observed tau (two-tailed 0.32).",
+    "effect": "The 'no prefix or kernel-content sequence' part of the statement is untested and, by the stored means and SDs, significant at the within-line level. Separately, tau against class NUMBER tests an arbitrary label order (class ids are not ordinal), so tau ~ 0 cannot show the zone is unordered; the directional-pair count (3/78 >3:1) has no null. The row's 'EN tau ~ 0, AX tau ~ 0' (class number) is correctly computed.",
+    "registered_value_at_risk": "'Neither ENERGY nor AUXILIARY tokens follow a class-number, prefix, or kernel-content sequence'; 'EN tau vs prefix -0.088 (not significant)'; 'EN tau vs kernel -0.045 (not significant)'; 'interior operations are parallel'",
+    "confidence": "medium"
+  },
+  {
+    "row": "C958",
+    "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/03_line_length_determinants.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "false positive",
+    "faults": ["S3", "claim-substitution"],
+    "evidence": "F1 (03_line_length_determinants.py:58, :62) only feeds line_position_in_folio (:72-77), which is not in the registered hierarchy (folio, regime, opener_class, opener_word, par_position :157), and group-mean R2 is order-free. The fault is :157-176: cumulative group-mean R2 on composite cells with verdict from fixed thresholds (:247-255, >=3% = PASS). folio x opener_class has 818 cells (465 singletons) for 2,420 lines; folio x class x opener_word has 2,142 cells (1,943 singletons). My within-folio shuffle of line lengths (200 shuffles, the null this script already uses at :183-209) gives an opener_class increment of mean 0.255 (max 0.345) vs the observed 0.249; the opener_word increment null mean is 0.387 vs the observed 0.388. The script's own shuffle on opener_class R2 alone (results JSON) gives 0.0177 vs a shuffle mean of 0.0207, p = 0.593. 1,140/2,420 openers are class UNKNOWN.",
+    "effect": "The 24.9% 'partial R2 beyond folio+regime' and the 93.7% 'folio+opener_token' are cell-count overfitting: the opener adds nothing beyond what random within-folio reassignment of lengths gives. The script's own null was not significant, but the row registers PASS as the 'strongest token-level finding'.",
+    "registered_value_at_risk": "24.9% partial R2 beyond folio+regime; 93.7% R2 folio+opener_token; 'opener class determines line length'",
+    "confidence": "high"
+  },
+  {
+    "row": "C962",
+    "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/07_phase_interleaving.py",
+    "verdict": "NOT AFFECTED",
+    "f1_flag": "false positive",
+    "faults": [],
+    "evidence": "07_phase_interleaving.py:130 'for key in sorted(lines.keys())' builds per-line records; the alternation rate, compliance and pairwise strengths are per-line and averaged; the null (:301-327) permutes tokens within each line.",
+    "effect": "Order-free. The within-line permutation is the right null, and 0.5 is its exact expectation for pairwise order, so comparing pair strengths to 0.5 is not an S3 fault. The pair strengths have no dispersion or p-value, and '>0.60 = ordered' is an invented cut, but this does not change the registered alternation or compliance figures.",
+    "registered_value_at_risk": "none (alternation 0.566 vs 0.596 z=-6.34; compliance 32.7% vs 21.7%)",
+    "confidence": "high"
+  },
+  {
+    "row": "C960",
+    "script": "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/05_opener_closer_constraint_sets.py",
+    "verdict": "NOT AFFECTED",
+    "f1_flag": "false positive",
+    "faults": [],
+    "evidence": "05_opener_closer_constraint_sets.py:108 sorted line keys feed opener/closer frequency counts (:129-133) and a within-line permutation null (:261-271); both order-free.",
+    "effect": "Order-free. The fixed Gini 0.60 threshold is accompanied by the matching within-line shuffle (real/shuffle 0.93x), and the coverage counts (663 for 80%) are descriptive.",
+    "registered_value_at_risk": "none (Gini 0.470/0.471, shuffle 0.506, 663 tokens for 80%)",
+    "confidence": "high"
+  },
+  {
+    "row": "C965",
+    "script": "phases/GRADIENT_DECOMPOSITION/scripts/c965_prefix_retest.py",
+    "verdict": "WRONG SCRIPT LINK",
+    "f1_flag": "confirmed (in the re-test)",
+    "faults": ["F1", "S1"],
+    "evidence": "The row's values (h +0.1005, e -0.0863, 187 paragraphs, 1,261 body lines) come from PARAGRAPH_STATE_COLLAPSE/scripts/07_kernel_diversity_collapse.py. This script is the Phase 451 re-test cited in the Status section ('WEAKENED', h +0.0579, 178 paragraphs). It has c965_prefix_retest.py:105 'lines_sorted = sorted(folio_lines[folio].keys())' (text); re-built this way there are 178 paragraphs with 5+ lines (= the Status table) vs 188 in file order, and only 43 are identical to a true paragraph. Its permutation null is a global shuffle of positions across all paragraphs (:225 rng.permutation(all_pos)), not within paragraph.",
+    "effect": "The registered measurement is not from this script. The re-test result that produced the 'WEAKENED' status is itself invalid (F1 + wrong-level null). The v7.48 note already records this (PHASE_796 replicates +0.1005/-0.0863 in line order), but the old 'Status: WEAKENED' table remains below the note as live-looking text.",
+    "registered_value_at_risk": "none of the row's own values; the Status-section re-test values (+0.0579/-0.0544, 178 paragraphs, 'WEAKENED') are invalid",
+    "confidence": "high"
+  },
+  {
+    "row": "C1206",
+    "script": "phases/GRADIENT_DECOMPOSITION/scripts/c965_prefix_retest.py",
+    "verdict": "WRONG SCRIPT LINK",
+    "f1_flag": "confirmed (in the re-test)",
+    "faults": ["F1", "S1"],
+    "evidence": "The row's values (h r=-0.920, k +0.727, e +0.881 over folio line quintiles) come from phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py (T6b). c965_prefix_retest.py is cited only in the Status section ('Phase 451 PREFIX-based retest found h rho=+0.058 ... fragile and sub-Bonferroni when properly retested'). The re-test has F1 at :105 and a global (across-paragraph) shuffle at :225.",
+    "effect": "Not the row's source. The 'WEAKENED ... fragile when properly retested' status rests partly on this F1-affected re-test; the v7.48 note says so, but the stale Status text remains. The row's own MIDDLE-character folio-quintile measure was not checked in this batch (i_atom_test.py).",
+    "registered_value_at_risk": "Status-section rationale only (re-test h +0.058, p 0.037)",
+    "confidence": "high"
+  },
+  {
+    "row": "C934",
+    "script": "phases/GRADIENT_DECOMPOSITION/scripts/c965_prefix_retest.py",
+    "verdict": "WRONG SCRIPT LINK",
+    "f1_flag": "confirmed (in the re-test)",
+    "faults": ["F1", "S1"],
+    "evidence": "The row's values (heat first 65%, positions 0.079/0.212, Q0 9.9% to Q4 3.4%) come from scratchpad/parallel_startup_test.py (PARAGRAPH_EXECUTION_SEQUENCE). c965_prefix_retest.py is cited only in the Status section as one of the two pillars of 'WEAKENED'. Re-test faults: :105 text sort of line ids; :225 global permutation.",
+    "effect": "Not the row's source. The 'WEAKENED' status leans on this invalid re-test (and on C1259 T3); the v7.48 note records this. The row's own script (scratchpad/parallel_startup_test.py) is not in the repo phase tree and was not checked; it should be audited for the same paragraph loader.",
+    "registered_value_at_risk": "Status-section rationale only",
+    "confidence": "high"
+  },
+  {
+    "row": "C963",
+    "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "confirmed",
+    "faults": ["F1"],
+    "evidence": "01_vocabulary_entropy_collapse.py:76 'for (f, l), toks in sorted(lines.items()):' then :80-88 split at par_initial; :111-114 position and quintile from body index. Results JSON counts (537 / 174 / 1,324) are exactly the text-sort build (file order gives 187 paragraphs with 5+ lines; 40/174 true).",
+    "effect": "The same scrambled paragraphs as test 08: per-line entropy is right, but each line's position and paragraph are wrong, so the raw and partial rhos and the quintile means are computed on mis-assigned positions. The line-length vs entropy confound (rho +0.75) is per-line and unaffected. The within-paragraph shuffle null is the right level.",
+    "registered_value_at_risk": "vocabulary entropy raw rho -0.181, partial -0.020 (shuffle p 0.449); quintile means",
+    "confidence": "high"
+  },
+  {
+    "row": "C963",
+    "script": "phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "confirmed",
+    "faults": ["F1"],
+    "evidence": "03_suffix_entropy_collapse.py:67 'for (f, l), toks in sorted(lines.items()):' then :71-79 split at par_initial; :101-102 norm_pos from body index. Results JSON counts 537/174/1,324 = text-sort build.",
+    "effect": "Same as test 01/08: suffix-entropy positions are computed on scrambled paragraphs. (The C963 table's n_unique_suffixes row, -0.181/-0.026, does not match this script's n_distinct_suffixes, -0.107/-0.0004, so it probably comes from 04_effective_instruction_set.py, which this batch did not check. Scripts 02 and 04-07 of PARAGRAPH_STATE_COLLAPSE carry no flagged sort; their paragraph builders were not read.)",
+    "registered_value_at_risk": "suffix entropy raw rho -0.047, partial -0.011 (shuffle p 0.685)",
+    "confidence": "high"
+  },
+  {
+    "row": "C708",
+    "script": "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py",
+    "verdict": "POSSIBLY AFFECTED",
+    "f1_flag": "false positive",
+    "faults": ["S3"],
+    "evidence": "folio_level_filtering.py:171 sorts B folio NAMES by line count (case c); T3.5 does not use B lines at all. Semantic: :490-552 compute mean pairwise Jaccard of A-folio PP MIDDLE pools (0.274) and of legal B class sets (0.830); the verdict is a fixed threshold (:530 'mean Jaccard < 0.6'), with no null (e.g. A records reassigned to folios at fixed folio sizes). The class level is near saturation: with mean 39.8/49 classes surviving (C705), two random 40-of-49 subsets already have J >= 0.63 and expected J ~ 0.69.",
+    "effect": "The Jaccard values are computed correctly, but the labels 'discriminative' (0.274) and 'convergent / funnel topology' (0.830) contrast an open-vocabulary denominator with a 49-class one and have no matching null. Most of the 0.83 is the saturation floor, and whether 0.274 is below random pooling is untested.",
+    "registered_value_at_risk": "'PP Jaccard=0.274 discriminative; CLASS Jaccard=0.830 convergent; funnel topology' (interpretive labels, not the numbers)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C705",
+    "script": "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py",
+    "verdict": "NOT AFFECTED",
+    "f1_flag": "false positive",
+    "faults": [],
+    "evidence": "folio_level_filtering.py:171 sorts B folio names by size (case c). T3.2 (:258-305) counts surviving classes per A folio from set membership; order-free.",
+    "effect": "The registered counts are descriptive and correct. Minor note: 'the folio is the functional filtering unit' is supported only by comparison with record-level survival (C682). A same-size random pool of records would also survive more, so that sentence is interpretive.",
+    "registered_value_at_risk": "none (39.8/49, 81.2%, min 30/49, 3.6x)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1393",
+    "script": "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "confirmed",
+    "faults": ["F1", "S1", "S4", "claim-substitution"],
+    "evidence": "terminal_head_carryover.py:72-89 across-line pairs from 'lines_sorted = sorted(set(lines))' (text) — rebuilding gives 428 of 2,330 pairs (18%) that are not consecutive lines (registered n=2,334). S1: :160-164 analytic chi2 on pooled pairs, with 'reset at line boundary' read from p-values at unequal n. Results JSON: within V=0.0772 (n=13,701, p 2.5e-118) vs across V=0.0863 (n=2,323, p 0.209), so the effect size is LARGER across lines. The script's own reset test (:204-212) would print 'NOT CONSISTENT' (ratio 0.89 < 1.2). S4: :39-46 keep only compound-MIDDLE tokens, so 'consecutive tokens' skip intervening tokens, across-line pairs join the last and first COMPOUND tokens rather than line-final and line-initial tokens, and lines without compounds are skipped.",
+    "effect": "The across-line statistic is computed partly on false neighbours, and the registered 'resets at line boundary, consistent with C1200/C1233' contradicts the script's own effect sizes: non-significance comes from n being 6x smaller, not from a reset. The within-line chi2 uses an analytic null where a token-shuffle within line is needed, and its pairs are not adjacent tokens.",
+    "registered_value_at_risk": "C1393 T4: across-line chi2=208, p=0.209 and 'not significant — resets at line boundary'; within-line chi2=1144, p=2.47e-118, V=0.077 (null and pairing); obs/exp chains (r->a 1.98x, h->p 2.59x)",
+    "confidence": "high"
+  },
+  {
+    "row": "C424",
+    "script": "phases/exploration/cluster_line_position.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "false positive",
+    "faults": ["S4", "S2"],
+    "evidence": "cluster_line_position.py:206 sorts integer line numbers (get_line_num, :113-118), so F1 is a false positive. The H filter is present (:37-39), and the fixed column indexes (0 word, 2 folio, 3 section, 6 language, 11 line_number, 12 transcriber) match the raw header. S4: there is no placement filter (:29-58), so Section P label 'entries' are included: 144 of 453 P entries are labels (131 single-token) with label-local line numbers 0-12 (71.5% numbered <=5). My replication of Analysis 1 (:138-157): P singleton early(1-5) share 74.0% with labels (registered 76.7%) -> 64.2% without; clustered 33.6% -> 34.1%. Analysis 7 (:326-346, '57.8% exclusive vocabulary') runs over ALL sections, while the claim attributes it to Section P, and it has no size-matched null. S2: run adjacency crosses folio boundaries within a section (:76-80), so a line-1 entry's left neighbour is the previous folio's last line, which biases line-1 entries toward 'singleton'. Analysis 6's line-1 token ratio (0.77x) also includes label lines numbered 1.",
+    "effect": "The C424.c refinement ('Section P singletons concentrate at the top of pages, 76.7% vs 29.1%; line-1 entries 0.77x shorter; 57.8% exclusive vocabulary') mixes label numbering with page position and carries an edge effect. The direction may survive (64% vs 34% without labels in my replication), but the registered numbers do not stand as stated. The core C424 figures (autocorrelation 0.80, runs, stress tests) come from other scripts and were not checked here.",
+    "registered_value_at_risk": "C424.c: 76.7% vs 29.1% early-line share; 0.77x line-1 ratio; 57.8% exclusive vocabulary",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1396",
+    "script": "phases/PREP_PREFIX_PROFILING/scripts/prep_prefix_profiling.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "confirmed",
+    "faults": ["F1", "S1"],
+    "evidence": "prep_prefix_profiling.py:95 'for (folio, line), tokens in sorted(line_tokens.items()):' then :100-121 split at par_initial over text-ordered lines and assign (line_in_para, para_len); :146-152 para_pos = line_in_para/(para_len-1). T6 mean paragraph positions and the 8/10 KS pairs use this. Unaffected: line position (within-line index :87-90, :137-138), predecessor/successor (:183-197), suffix, REGIME, section, and the par-initial % from the token flag. S1: REGIME and section chi2 (:490, :644) count tokens as independent, but REGIME and section are folio-level labels and prefix use clusters by folio (anti-conservative; a folio-level permutation is needed).",
+    "effect": "The T6 paragraph-position profile and the paragraph column of the 'three positional tiers' are computed on scrambled paragraphs. Par-initial lines keep index 0, so the extremes are partly anchored, but the body positions (tch 0.366, te 0.427, dch 0.549, lch 0.538) are not. The '7 of 8 dimensions' count includes T6 and token-level chi2 p-values for REGIME/section.",
+    "registered_value_at_risk": "T6 mean par-pos (pch 0.134, tch 0.366, te 0.427, dch 0.549, lch 0.538, ch 0.535) and '8/10 pairs significant'; 'paragraph position (strongly)' in the 7-dimension list; REGIME/section p-values (S1)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1379",
+    "script": "phases/PARALLEL_MONITORING_TRACKS/scripts/parallel_monitoring_test.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "moot (line column is empty); real fault is a silent column fallback",
+    "faults": ["F2", "S4", "S3"],
+    "evidence": "parallel_monitoring_test.py:77-78 'line': str(row.get('line', '')), 'token_pos': int(row.get('token', 0)). The raw file has no 'line' or 'token' column (header: ... placement, line_number, transcriber, line_initial, line_final, par_initial, par_final), so every token gets line='' and token_pos=0. Consequences: :86-92 line_len = folio size; norm_pos, is_line_initial, is_line_final, is_para_initial are all 0; :113 pf_rate is hard-coded 0, so 5 of the 22 'C1190-matching' profile features are constant zero. T3 :420-426 groupby(['folio','line']) is therefore by folio: results JSON n_pairs = 23,014 = 23,096 tokens - 82 folios, so 'within-line pairs' are within-folio sequences including about 2.3k cross-line pairs, and the order inside each folio rests on a sort over all-equal keys (:423 sort_values('token_pos'), default quicksort, not guaranteed stable).",
+    "effect": "T1's pooled Pearson r (:182-200) adds five (0,0) points per compound and has no positional information, so r=0.797/0.760 are not the registered quantity and z=5.98 compares decompositions on a degraded profile (direction unknown without re-running). T3's TERMINAL->INITIAL MI is not within-line. The SET-carry comparison (sum of 19 binary MIs vs one 19x19 plug-in MI) has no shuffle or bias baseline (plug-in bias ~0.01 bits). T2 (Transcript-based) and T4 (no positional features) are unaffected.",
+    "registered_value_at_risk": "T1 macro r=0.797 vs individual 0.760, z=5.98 ('replicates C1190 r=0.758'); T3 MI 0.079 / 0.060 / 0.051 / SET 0.025 and 'coupling flows through TERMINAL->INITIAL'",
+    "confidence": "high"
+  },
+  {
+    "row": "C1234",
+    "script": "phases/CONTROL_LOOP_ARCHITECTURE/scripts/extension_analysis.py",
+    "verdict": "NOT AFFECTED",
+    "f1_flag": "false positive",
+    "faults": [],
+    "evidence": "The flag at extension_analysis.py:399 is max() of an integer (pattern false positive). Paragraphs come from BFolioDecoder.analyze_folio_paragraphs -> analyze_folio_lines, which sorts line ids numerically (scripts/voynich.py:4128-4135, int(line_id)); lettered ids ('9a', '18a'; 11 B folios) fall back to (1, str) and are placed after all numeric lines. The registered figures from this script are order-free: i-run counts (ii 2,328, i 1,828 = extension_analysis.json i_count_distribution) and within-line initial/final enrichment (:175-197, token index within a line).",
+    "effect": "The text-sort fault is absent. The lettered-line placement in voynich.py only changes header/body and last-line membership in 11 folios, which is negligible for these counts. (The '92.6% n-accompanied' for ii is an EVA in/iin unit identity per the transliteration-unit artifact note, from iteration_atom_analysis.py; not checked here.)",
+    "registered_value_at_risk": "none from this script (ii/i counts 2,328/1,828; line-initial 1.46x, line-final 0.62x)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1375",
+    "script": "phases/HEBREW_CIPHER_CROSS_VALIDATION/scripts/hebrew_cipher_cross_validation.py",
+    "verdict": "AFFECTED",
+    "f1_flag": "confirmed but negligible",
+    "faults": ["F1", "S3", "tautological-test"],
+    "evidence": "F1: hebrew_cipher_cross_validation.py:957 'line_keys = sorted(lines.keys())' orders lines as text for the T7 forward/reverse token sequences (:960-969), so only the about 2.4k cross-line bigrams of about 23k change. S3/tautology T5: gatta_decode (:99-168) is a deterministic word->string map and mutual_information_tokens (:295-314) is the plug-in KL between the bigram joint and the product of unigram marginals. By the data-processing inequality the decoded MI cannot exceed the EVA MI for ANY token-wise map, correct or not, and it falls whenever types merge (f/p -> lamed, etc.). So 'decode DECREASES token MI -0.755 bits, opposite of what correct decipherment does' is built in. T7: reversing tokens within lines swaps the roles in each within-line pair and MI is symmetric, so 'SYMMETRIC' (5.6747 vs 5.6735) is guaranteed and only the cross-line pairs can differ. The +0.218-bit character-entropy rise has no random-mapping baseline (T8 has one; T5 does not).",
+    "effect": "The F1 effect is cosmetic (T7's fourth decimal; the verdict is fixed by symmetry). The headline 'strongest test' (T5 MI decrease) cannot discriminate cipher from non-cipher, so the CONTROL PROGRAM vote for T5 and the row title's 'DECREASES MI ... opposite of decipherment' are unsupported, and the tally (claim file 4/8, INDEX row '3/7') loses one vote. T4, T6 and T8 are unaffected by this.",
+    "registered_value_at_risk": "'DECREASES MI -0.755 bits opposite of decipherment' (T5, row title); 'INCREASES entropy +0.218' as evidence (no baseline); T7 MI values; overall control-program tally / 'STRONG FALSIFICATION'",
+    "confidence": "high"
+  }
+]

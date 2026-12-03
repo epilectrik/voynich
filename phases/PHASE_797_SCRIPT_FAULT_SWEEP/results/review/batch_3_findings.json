@@ -1,0 +1,172 @@
+[
+  {
+    "row": "C1060",
+    "script": "phases/MORPHOLOGICAL_DEEP_STRUCTURE/scripts/morphological_deep_structure.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3", "S1"],
+    "evidence": "F1 flag at :150 'for key in sorted(line_tokens.keys())' is in run_t1 only; C1060 comes from run_t3 (:452-643), which works on MIDDLE types (sorted(all_middles), middle.find(atom)) and never touches line order. S3: :610-612 'expected = np.full(len(categories), total / len(categories))' then chisquare(row, expected) - per-atom Bonferroni test is against a uniform 1/3 INITIAL/MEDIAL/FINAL split. S1: :544 analytic chi2_contingency on the 37x3 atom-by-position table with no null that keeps atom length and compound length.",
+    "effect": "Line order plays no part. But the per-atom baseline is wrong: about 91% of compounds have two tiles, and in a two-atom compound an atom can be MEDIAL only if residue characters sit on both sides of it, so INITIAL/FINAL dominance is expected for any atom. The '5/37 significant' count measures departure from an impossible uniform baseline. The overall V likewise has no null that holds the string geometry fixed.",
+    "registered_value_at_risk": "5/37 atoms Bonferroni-significant; V=0.3331, chi2=201.1, p=3.8e-14 (interpretation, not data)",
+    "confidence": "high (F1 clearance); medium (S1/S3)"
+  },
+  {
+    "row": "C1061",
+    "script": "phases/MORPHOLOGICAL_DEEP_STRUCTURE/scripts/morphological_deep_structure.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S1", "S2"],
+    "evidence": "C1061 comes from run_t4 (:650-870): a type-level co-occurrence of maximal atoms per compound MIDDLE, with no line order. S1: :818-830 sums (obs-exp)^2/exp over every upper-triangle atom pair with expected>0 (most expected <1), sets 'df_overall = len(obs_upper) - 1' and takes 1 - chi2.cdf. This is not a valid test: the cells overlap and are not independent, and expected does not sum to observed. S2: :691-693 get_maximal_atoms can return overlapping substrings of one MIDDLE string (claim: 'al+lk, al+lo, lch+ol, eeo+eod ... adjacent segments of the same compound').",
+    "effect": "Line order plays no part. The headline p is not a valid p-value; a permutation or rewiring null over compound-atom incidence is needed. The top enriched pairs are largely produced by the substring decomposition itself (overlapping atoms come out of the same string), which the claim half-acknowledges as 'overlap-driven pairing'.",
+    "registered_value_at_risk": "chi2=1829.9, p=3.6e-7; 10 enriched pairs z>3 (eeo+eod z=7.51 etc.)",
+    "confidence": "high (F1 clearance); high (S1); medium (S2)"
+  },
+  {
+    "row": "C1059",
+    "script": "phases/MORPHOLOGICAL_DEEP_STRUCTURE/scripts/morphological_deep_structure.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["OTHER"],
+    "evidence": "C1059 comes from run_t2 (:336-445): token-level role x suffix contingency tables, with no line order. OTHER: :383-412 compares a token-weighted mean of within-PREFIX Cramer's V (small tables, often 2 roles) with the marginal V of the full 5-role table; 'mediation_fraction = (v_raw - v_conditioned) / v_raw'.",
+    "effect": "Line order plays no part. Separately, Cramer's V is not comparable across tables of different shape and size (a 2-row within-PREFIX table behaves like phi), so the -30.7% 'anti-mediation' is a metric artefact rather than a mediation estimate. This is not one of S1-S4.",
+    "registered_value_at_risk": "V_conditioned=0.3750, mediation=-30.7% (interpretation)",
+    "confidence": "high (F1 clearance); medium (OTHER)"
+  },
+  {
+    "row": "C1058",
+    "script": "phases/MORPHOLOGICAL_DEEP_STRUCTURE/scripts/morphological_deep_structure.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S1", "S3"],
+    "evidence": "F1 flag :150 'for key in sorted(line_tokens.keys()):'. Each line's toks list is in file order and bigrams are formed within a line (:151-166); the key order only sets the order of all_bigrams, which feeds order-free contingency tables. S1: :193 chi2_contingency and :211-221 role-pair expected tables use corpus-wide marginals; there is no within-line (or within-folio) token shuffle. S3: :303 'if v_combined >= 0.02: verdict = PASS' (fixed threshold).",
+    "effect": "The text sort does not change any bigram. However, 'genuine sequential grammar' is judged against global independence, not a within-line shuffle that keeps line and folio composition. The top residuals (dy->dy, edy->edy, s->s) are exactly what line- or section-level suffix clustering would produce, and C2081 later reduced B's zero-bigram structure to composition, zones and coupling. The residual V=0.062 has no matching null.",
+    "registered_value_at_risk": "residual V=0.0621 ('genuine', 6.2% artefact); 18 residual pairs |z|>3 (interpretation, not data)",
+    "confidence": "high (F1 clearance); medium-high (S1)"
+  },
+  {
+    "row": "C1062",
+    "script": "phases/MORPHOLOGICAL_DEEP_STRUCTURE/scripts/morphological_deep_structure.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S2"],
+    "evidence": "C1062 comes from run_t5 (:877-1015): type-level depth vs folio count, with no line order. S2: depth (:897-902) counts maximal atoms drawn from MiddleAnalyzer core MIDDLEs, and scripts/voynich.py:970-973 defines core as 'stats.folio_count >= self.core_threshold' (20). Core MIDDLEs themselves are mostly depth 0, so the depth-0 group contains the MIDDLEs selected for spanning 20 or more folios. Read-only recheck (current parser): 45 of 72 core MIDDLEs sit at depth 0; depth-0 mean folio count 10.72 with them and 3.05 without (depth 1: 1.93, depth 2: 2.26); Spearman -0.214 -> -0.163 excluding core (p=3.8e-9).",
+    "effect": "Line order plays no part. The 'depth 0 = universal vocabulary, ~10.5 folios' contrast is mostly built in by the core definition (folio count >= 20). The negative rho survives at reduced size once core MIDDLEs are removed; it is probably still confounded by length and frequency (deeper means longer means rarer).",
+    "registered_value_at_risk": "depth 0 mean=10.5 folios; rho=-0.2698 (partly built in; residual rho about -0.16)",
+    "confidence": "high (F1 clearance); high (S2 mechanism, checked numerically with current parser)"
+  },
+  {
+    "row": "C1225",
+    "script": "phases/KE_THERMAL_CYCLING_VALIDATION/scripts/ke_thermal_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S2"],
+    "evidence": "C1225 comes from T7 (:597-639): suffix counts by e_group over ke_tokens, which is order-free. The F1 flags (:272, :464, :542, :652) iterate (folio,line) keys but every statistic is within-line (tokens[i], tokens[i+1], i/(n-1)) or a pooled count, so the key order is irrelevant. S2: e_group (:153, e_depth of the parser MIDDLE) and suffix (:142) both come from one segmentation of the same word, so a token like ke+edy vs kee+y differs only in where the parser puts the boundary.",
+    "effect": "Line order plays no part. The e-depth x suffix association is built in by the segmentation. This is already registered: the row carries the PHASE_758 RESCOPED note ('68% of the single-e tokens have an e-run of 2+ ... the parser moved the extra e into -edy').",
+    "registered_value_at_risk": "single-e 64% -edy/14% -y vs multi-e 12%/37% (already rescoped)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1226",
+    "script": "phases/KE_THERMAL_CYCLING_VALIDATION/scripts/ke_thermal_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S1"],
+    "evidence": "C1226 cites this script for T5 (:464-528): predecessor = tokens[i-1] inside a line in file order; sorted(line_groups.keys()) at :464 only sets iteration order across lines. S1: :500 / :505 Kruskal-Wallis and Mann-Whitney on pooled token-level predecessor profiles, with no control for section or folio.",
+    "effect": "Line order plays no part. The ke vs kch predecessor contrast (e-mean 27.2% vs 21.7%, p=0.005) pools tokens across sections, although the same row shows ke and ek (and F-BRU-013 shows ke and kch) concentrated in different sections. A section or folio composition difference between predecessors can produce the result without any sequential effect; a within-folio or within-line null is missing.",
+    "registered_value_at_risk": "ke predecessors e-mean 27.2% vs kch 21.7%, p=0.005",
+    "confidence": "high (F1 clearance); medium (S1)"
+  },
+  {
+    "row": "C1226",
+    "script": "phases/KE_THERMAL_CYCLING_VALIDATION/scripts/ek_corrective_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S1"],
+    "evidence": "F1 flags (:146, :263, :317, :353, :416, :468) all iterate (folio,line) keys, and every use is within-line (tokens[i-1], tokens[i+1], within-line event order) or a pooled count. S1: :378-380 and :397-399 run chi2_contingency on pooled ke/ek token counts by REGIME and by section. Both are folio-level labels, so tokens are clustered by folio and the effective n is the folio count. :206-235 Fisher tests compare ke vs ek predecessors pooled across sections, although ek concentrates in H (68 of 86 there).",
+    "effect": "Line order plays no part. The REGIME and section chi2 p-values treat tokens as independent, but the labels sit at folio level; a folio-label permutation null is needed (the effects may well survive given their size, but the p-values are not valid). The predecessor ORs (E-DOM 54.9% vs 22.5%, OR=4.20) may reflect section composition rather than sequence.",
+    "registered_value_at_risk": "REGIME chi2=77.71, section chi2=138.50 (p<0.0001); predecessor OR=4.20",
+    "confidence": "high (F1 clearance); medium (S1)"
+  },
+  {
+    "row": "C1205",
+    "script": "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["F1", "S2"],
+    "evidence": "F1 is present: :252 'sorted_keys = sorted(line_groups.keys())' and :274-277 'next_key = sorted_keys[idx + 1]' form cross-line pairs from text-sorted ids ('1'->'10', '19'->'2'), so the cross_delta in i_atom_results.json is wrong. C1205 registers only the within-line figures (:260-271, file order) and the within-line shuffle z (:316-386, a correct level). Other F1 flags (:723, :743) are within-line triples. S2: :494-528 folio r(i,k), r(i,e) and :930-1012 the line energy-profile table group lines and folios by i-content computed from the same tokens whose k/e share is then measured.",
+    "effect": "The registered within-line carryover (P 0.112 vs 0.120, z=-6.14) is unaffected; the unregistered cross-line delta is broken and should not be cited. Points 3 and the energy table are not independent evidence: point 2 shows i-MIDDLEs carry almost no k/e, so lines and folios with more i mechanically have lower k/e character share (compositional closure).",
+    "registered_value_at_risk": "none from F1; r(i,k)=-0.437, r(i,e)=-0.412 and the no_i/single_i/double_i k/e table are built in (S2)",
+    "confidence": "high (F1 scope); medium (S2)"
+  },
+  {
+    "row": "C1204",
+    "script": "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["OTHER"],
+    "evidence": "C1204 comes from T1 (:119-224): max consecutive i/e runs per token MIDDLE, counted over a flat token list, which is order-free. OTHER: the ii dominance is carried by aiin/iin, where i-runs sit inside EVA transliteration units (the known transliteration-unit artefact; see feedback note on in/iin groups).",
+    "effect": "Line order plays no part. The 'inverted gradient' may be a property of how EVA writes the in/iin glyph groups rather than of i as an atom; this is not one of S1-S4.",
+    "registered_value_at_risk": "none from F1",
+    "confidence": "high"
+  },
+  {
+    "row": "C1206",
+    "script": "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S4"],
+    "evidence": ":846 'sorted_line_nums = sorted(lines.keys())' then :851-852 'q = min(int(idx / n_lines * 5), 4)'. Line ids are strings, so for a 40-line folio Q0 = lines 1,10-16 and Q4 = lines 39,4,40,5,6,7,8,9. S4: :832-837 groups by folio, not paragraph ('Use line number ordering within folio as proxy for paragraph position'), while the row is titled 'Paragraph Kernel Gradient'. Read-only recheck with the current parser: the text sort reproduces the registered line counts exactly (519/480/488/480/453) and r pattern (k +0.75, e +0.96, h -0.97, i +0.58). File (true) order gives k +0.61, e -0.05, h -0.90, i +0.97. Order differs in 74 of 82 folios.",
+    "effect": "Quintiles are assigned after a text sort, so the 'late' quintile is mostly lines 4-9. In true order the e rise (registered r=+0.881) disappears (r about -0.05). The h decline survives (about -0.90). k weakens (+0.61). i strengthens (+0.97). The quintiles are folio-line positions, not paragraph positions.",
+    "registered_value_at_risk": "e r=+0.881 (does not replicate), k r=+0.727 (weaker), i r=+0.534, Q0-Q4 table, gradients Q4-Q0 (k +0.018, e +0.014, h -0.011)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1215",
+    "script": "phases/COMPOUND_SLOT_GRAMMAR/scripts/compound_slot_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "The F1 flag at :407 is in T3 (cross-token pairs inside each line, file order; key order irrelevant to counts). C1215 comes from T1 (:169-242): token-level INITIAL/TERMINAL counts for atomic vs compound MIDDLEs, which is order-free.",
+    "effect": "Line order plays no part; no semantic fault found in the T1 code path.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C1216",
+    "script": "phases/COMPOUND_SLOT_GRAMMAR/scripts/compound_slot_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S2", "S3"],
+    "evidence": "F1 :407 'for key in sorted(line_groups.keys())' only accumulates within-line (terminal, initial) pairs into a Counter, so it is order-free. S2: :71-93 greedy_tile emits single-character residue tiles where no core atom matches, and :275-278 count (tiles[j][-1], tiles[j+1][0]) as 'junctions'. Junctions are therefore ordinary within-word character bigrams at points the tiler chose, including splits inside EVA digraphs (c->h 11.7x, s->h 8.1x are the ch/sh transliteration units). S3: the claim calls this '6x stronger than cross-token' (V 0.415 vs 0.071), comparing within-word character adjacency with across-word-boundary adjacency instead of a null of random split points in the same MIDDLEs.",
+    "effect": "Line order plays no part. The 'junction grammar' strength is largely built in by the tiling (character bigrams inside words, digraph splits). The comparison with cross-token V is not a matched baseline.",
+    "registered_value_at_risk": "junction V=0.415, MI=1.636 bits, '6x stronger than cross-token', c->h 11.7x",
+    "confidence": "high (F1 clearance); medium-high (S2/S3)"
+  },
+  {
+    "row": "C561",
+    "script": "phases/CLASS_SEMANTIC_VALIDATION/scripts/class9_chaining_analysis.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3"],
+    "evidence": "The F1 flag at :325 'for key, toks in sorted(line_tokens.items()):' only picks the first 15 sample lines to print (:323-348). Chain detection (:113-135), preceders (:254) and followers (:290) iterate line_tokens in file insertion order and work within lines. S3: the script has no null at all. The claim's 'Not Random Adjacency' compares with fixed composition products ('aiin-aiin: (0.557)^2 = 31% of pairs') rather than a within-line shuffle.",
+    "effect": "Line order plays no part. The original Tier-2 evidence rested on a fixed baseline. The row has already been demoted to Tier 3 by PHASE_731's Markov null (M1 p_emp=0.064), which is the correct fix.",
+    "registered_value_at_risk": "87.5% or->aiin, zero aiin->aiin (already demoted)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1024",
+    "script": "phases/STRUCTURAL_DIRECTIONALITY/scripts/structural_directionality.py",
+    "verdict": "POSSIBLY AFFECTED",
+    "faults": ["S4", "S1"],
+    "evidence": "The F1 flags (:105, :173, :221, :438) iterate (folio,line) keys, and every pair is formed within a line; :438 only orders lines before an independent per-line shuffle, so this is a false positive. S4: :83-85 'cls = token_to_class.get(token.word); if cls is None: continue' drops unclassified tokens before lines are built, so 'within-line bigrams' join tokens that are not adjacent. Read-only recheck: 2,838 of the 13,645 registered bigrams (20.8%) bridge a removed token. S1: compute_component_mi_asymmetry (:163-208) has no null. Forward pairs exclude line-final tokens and backward pairs exclude line-initial tokens (:177-180), so MI_fwd and MI_bwd are computed on different positional populations, and MIDDLE has far more types than PREFIX (MI bias and variance). The T5 shuffle (:430-486) covers only the class JSD.",
+    "effect": "One fifth of the 'adjacent' pairs are not adjacent in the text. The headline 'MIDDLE carries 4x the asymmetry of PREFIX' has no shuffle null and may come from line-edge composition (positional zones) and estimator bias rather than direction. The size and sign could change under true adjacency and a within-line shuffle; not determinable without re-running.",
+    "registered_value_at_risk": "MIDDLE asymmetry 0.070 bits vs PREFIX 0.018 (ratio 0.25x); class JSD 0.089; FL rank 1",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1022",
+    "script": "phases/PARAGRAPH_MACRO_DYNAMICS/scripts/paragraph_macro_dynamics.py",
+    "verdict": "AFFECTED",
+    "faults": ["S4", "S1"],
+    "evidence": "The F1 flags (:245, :318) sort by key=(len(str(x)), str(x)), which is numeric order for digit ids; only the 13 letter-suffixed B line ids (e.g. f105r '9a') are misplaced, a negligible effect. S4: :105-107 'if cls is None: continue' runs BEFORE the paragraph-boundary test at :117 'if token.par_initial or token.folio != current_folio'. Any paragraph whose first token is outside the 49-class map is merged into the previous paragraph, and is_gallows_initial (:127-128) is read from the first classified token. Read-only recheck: B has 583 par_initial tokens (inventory: 585 paragraphs), only 142 of them classified, and only 64 of the 425 gallows-initial starts are classified. The script builds 208 'paragraphs' (82 folio starts + classified par_initial tokens). S1: :217 pooled-token chi2 for header/body and spec/exec (tokens clustered by paragraph and folio).",
+    "effect": "The 'paragraphs' are merged runs of real paragraphs: about 441 of 583 boundaries are lost. Header lines, spec/exec zones, ordinals (ord 5+ means 'fifth classified paragraph start') and gallows openers (65 of about 425) are mislabelled or selected by class membership. Every registered number rests on this grouping, including the sole PASS (entropy by ordinal).",
+    "registered_value_at_risk": "header AXM +2.8pp (chi2=16.04, p=0.007); spec/exec +1.4pp (p=0.037); entropy rho=-0.215 (p=0.007, sole PASS); AXM self-transition rho=0.207; gallows openers 87.7% AXM n=65; 208 paragraphs",
+    "confidence": "high"
+  },
+  {
+    "row": "C1027",
+    "script": "phases/HAZARD_VIOLATION_ARCHAEOLOGY/scripts/hazard_violation_archaeology.py",
+    "verdict": "AFFECTED",
+    "faults": ["S4"],
+    "evidence": "The F1 flags are false positives: :448/:451 'min(t['line_in_para'], 5)' and :455 'sorted(line_ord_elig.keys())' act on an integer counter built in file order (:204-219). S4 (paragraph labels): :136-138 'if cls is None: continue' runs BEFORE :168 'if token.par_initial and not saw_par_initial_this_line', so a paragraph whose first token is unclassified (441 of 583 B paragraph starts) never increments para_idx. Its first line is labelled body and line_in_para runs on across merged paragraphs. S4 (adjacency): the same filter means find_violations (:266-269, line[i] -> line[i+1]) pairs tokens across removed unclassified tokens (20.8% of classified-stream pairs in B bridge a gap).",
+    "effect": "The paragraph-position test compares 'para-initial' lines (only about 24% of real paragraph-initial lines) with a 'body' that contains the other 76%, so the null result (p=0.32) and the line-in-paragraph ordinal rates are computed on wrong labels. Violation and eligible counts and line lengths are measured on a classified-token stream in which about one pair in five is not adjacent in the text.",
+    "registered_value_at_risk": "paragraph position chi2=0.99, p=0.320 ('UNIFORM'); by-line-ordinal rates; 717/2707 (26.5%); violation-line length 7.55 vs 6.35",
+    "confidence": "high (mechanism); medium (direction of change)"
+  }
+]

@@ -1,0 +1,207 @@
+{
+ "phases/CROSS_TOKEN_CHAINING/scripts/chaining_test.py": [
+  "1212",
+  "1213"
+ ],
+ "phases/GLOSS_PREDICTION_TESTS/scripts/terminal_head_carryover.py": [
+  "1393"
+ ],
+ "phases/CLASS_COSURVIVAL_TEST/scripts/compute_survivor_sets.py": [
+  "481"
+ ],
+ "phases/KE_THERMAL_CYCLING_VALIDATION/scripts/ke_thermal_test.py": [
+  "1225",
+  "1226"
+ ],
+ "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py": [
+  "1401",
+  "1403",
+  "1402"
+ ],
+ "phases/CLASS_SEMANTIC_VALIDATION/scripts/class9_chaining_analysis.py": [
+  "561"
+ ],
+ "phases/GRADIENT_DECOMPOSITION/scripts/c965_prefix_retest.py": [
+  "965",
+  "1206",
+  "934"
+ ],
+ "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/thermal_disambiguation.py": [
+  "1400"
+ ],
+ "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/state_dependent_ordering.py": [
+  "1400"
+ ],
+ "phases/exploration/cluster_line_position.py": [
+  "424"
+ ],
+ "phases/HT_VARIANCE_DECOMPOSITION/ht_variance_decomposition.py": [
+  "477"
+ ],
+ "phases/STRUCTURAL_DIRECTIONALITY/scripts/structural_directionality.py": [
+  "1024"
+ ],
+ "phases/PARAGRAPH_STATE_COLLAPSE/scripts/01_vocabulary_entropy_collapse.py": [
+  "963"
+ ],
+ "phases/PARAGRAPH_STATE_COLLAPSE/scripts/03_suffix_entropy_collapse.py": [
+  "963"
+ ],
+ "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/08_paragraph_line_progression.py": [
+  "963"
+ ],
+ "phases/READING_DIRECTION_TEST/scripts/reading_direction_test.py": [
+  "1118",
+  "1117",
+  "1119"
+ ],
+ "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/01_positional_token_exclusivity.py": [
+  "956"
+ ],
+ "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py": [
+  "1425",
+  "1430",
+  "1429",
+  "1427",
+  "1426",
+  "1428"
+ ],
+ "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py": [
+  "1398"
+ ],
+ "phases/SELF_CITATION_HEAD_TO_HEAD/scripts/p2_battery.py": [
+  "2077"
+ ],
+ "phases/SELF_CITATION_HEAD_TO_HEAD/scripts/p1b_refine.py": [
+  "2077"
+ ],
+ "phases/I_ATOM_CHARACTERIZATION/scripts/i_atom_test.py": [
+  "1205",
+  "1204",
+  "1206"
+ ],
+ "phases/PHASE_650_CYCLE_COUNTING_IDIOM/scripts/s4_line_window_closed_cycles.py": [
+  "1965"
+ ],
+ "phases/PREP_PREFIX_PROFILING/scripts/prep_prefix_profiling.py": [
+  "1396"
+ ],
+ "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py": [
+  "1341",
+  "1338",
+  "1339",
+  "1340"
+ ],
+ "phases/KE_THERMAL_CYCLING_VALIDATION/scripts/ek_corrective_test.py": [
+  "1226"
+ ],
+ "phases/EN_LANE_CROSS_PREDICTION/scripts/lane_cross_prediction.py": [
+  "1242"
+ ],
+ "phases/PARAGRAPH_MACRO_DYNAMICS/scripts/paragraph_macro_dynamics.py": [
+  "1022"
+ ],
+ "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py": [
+  "1200"
+ ],
+ "phases/MORPHOLOGICAL_DEEP_STRUCTURE/scripts/morphological_deep_structure.py": [
+  "1060",
+  "1061",
+  "1059",
+  "1058",
+  "1062"
+ ],
+ "phases/A_RECORD_B_ROUTING_TOPOLOGY/scripts/t13_ri_position.py": [
+  "833"
+ ],
+ "phases/PARALLEL_MONITORING_TRACKS/scripts/parallel_monitoring_test.py": [
+  "1379"
+ ],
+ "phases/HT_TOKEN_INVESTIGATION/scripts/02_line1_ht_identity.py": [
+  "870"
+ ],
+ "phases/FL_CROSS_LINE_CONTINUITY/scripts/fl_cross_line.py": [
+  "1031"
+ ],
+ "phases/HAZARD_VIOLATION_ARCHAEOLOGY/scripts/hazard_violation_archaeology.py": [
+  "1027"
+ ],
+ "phases/DARK_PIPELINE_CHARACTERIZATION/scripts/dark_pipeline_characterization.py": [
+  "1254"
+ ],
+ "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/06_within_zone_ordering.py": [
+  "961"
+ ],
+ "phases/SECTION_SPECIFIC_M2/scripts/section_specific_m2.py": [
+  "1055"
+ ],
+ "phases/CONTROL_LOOP_ARCHITECTURE/scripts/extension_analysis.py": [
+  "1234"
+ ],
+ "phases/PARAGRAPH_INTERNAL_PROFILING/scripts/01_a_size_density_profile.py": [
+  "847"
+ ],
+ "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/c894_reverification.py": [
+  "894"
+ ],
+ "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/paragraph_type_spatial_analysis.py": [
+  "894"
+ ],
+ "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py": [
+  "1342",
+  "1346",
+  "1343",
+  "1344",
+  "1345"
+ ],
+ "phases/FOLIO_LEVEL_FILTERING/scripts/folio_level_filtering.py": [
+  "708",
+  "705"
+ ],
+ "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py": [
+  "693",
+  "690",
+  "691",
+  "692"
+ ],
+ "phases/EN_CROSS_LANE_PAIRING/scripts/cross_lane_pairing.py": [
+  "1245",
+  "1246"
+ ],
+ "phases/EVA_CHAR_ASYMMETRY_DECOMPOSITION/scripts/eva_char_asymmetry_decomposition.py": [
+  "1376"
+ ],
+ "phases/COMPOUND_SLOT_GRAMMAR/scripts/compound_slot_test.py": [
+  "1215",
+  "1216"
+ ],
+ "phases/HT_TOKEN_INVESTIGATION/scripts/03_ht_c475_compliance.py": [
+  "871"
+ ],
+ "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/03_line_length_determinants.py": [
+  "958"
+ ],
+ "phases/L_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_l11_kernel_contact.py": [
+  "1385"
+ ],
+ "phases/R_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_r10_cycling_correlation.py": [
+  "1387"
+ ],
+ "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py": [
+  "1121",
+  "1120"
+ ],
+ "phases/HEBREW_CIPHER_CROSS_VALIDATION/scripts/hebrew_cipher_cross_validation.py": [
+  "1375"
+ ],
+ "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/07_phase_interleaving.py": [
+  "962"
+ ],
+ "phases/ENERGY_MODE_TRANSITION/scripts/h_kernel_transition_test.py": [
+  "1201",
+  "1202"
+ ],
+ "phases/LINE_CONTROL_BLOCK_GRAMMAR/scripts/05_opener_closer_constraint_sets.py": [
+  "960"
+ ]
+}

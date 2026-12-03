@@ -1,0 +1,312 @@
+[
+ {
+  "script": "phases/LINE_LEVEL_ARCHITECTURE/scripts/line_architecture.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 717,
+     "call": "sorted",
+     "code": "for (folio, line_num), toks in sorted(lines.items()):"
+    },
+    {
+     "line": 1002,
+     "call": "sorted",
+     "code": "for (folio, line_num), toks in sorted(lines.items()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1425",
+    "tier": 2,
+    "citations": 41,
+    "title": "line length unimodal distribution",
+    "claim_file": "context/CLAIMS/C1425_line_length_unimodal.md"
+   },
+   {
+    "row": "C1430",
+    "tier": 2,
+    "citations": 39,
+    "title": "information U-shape at line boundaries",
+    "claim_file": "context/CLAIMS/C1430_information_u_shape_at_boundaries.md"
+   },
+   {
+    "row": "C1429",
+    "tier": 2,
+    "citations": 37,
+    "title": "cross-line category independence",
+    "claim_file": "context/CLAIMS/C1429_cross_line_category_independence.md"
+   },
+   {
+    "row": "C1427",
+    "tier": 2,
+    "citations": 28,
+    "title": "line-final transition profile",
+    "claim_file": "context/CLAIMS/C1427_line_final_transition_profile.md"
+   },
+   {
+    "row": "C1426",
+    "tier": 2,
+    "citations": 18,
+    "title": "line-initial specification profile",
+    "claim_file": "context/CLAIMS/C1426_line_initial_specification_profile.md"
+   },
+   {
+    "row": "C1428",
+    "tier": 2,
+    "citations": 18,
+    "title": "THERMAL-peak-then-decline positional gradient",
+    "claim_file": "context/CLAIMS/C1428_thermal_peak_then_decline_gradient.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/READING_DIRECTION_TEST/scripts/reading_direction_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 132,
+     "call": "sorted",
+     "code": "sorted_keys = sorted(lines.keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1118",
+    "tier": 3,
+    "citations": 46,
+    "title": "**Bidirectional Forbidden Co-occurrence Dominance** (75.2% of MIDDLE-level forbidden pairs 1244/1655 are bidirectional adjacency prohibition",
+    "claim_file": "context/CLAIMS/C1118_bidirectional_forbidden_dominance.md"
+   },
+   {
+    "row": "C1117",
+    "tier": 2,
+    "citations": 7,
+    "title": "**LTR Reading Direction Confirmed** (7-test battery: LTR 5, RTL 0, NEUTRAL 2; MIDDLE MI forward bias +0.070 bits z=17.0; PREFIX positional c",
+    "claim_file": "context/CLAIMS/C1117_ltr_reading_direction_confirmed.md"
+   },
+   {
+    "row": "C1119",
+    "tier": 2,
+    "citations": 3,
+    "title": "**MIDDLE Forward Bias as Reading Direction Evidence** (MI_fwd=0.312 vs MI_bwd=0.242, asymmetry +0.070 bits z=17.0; PREFIX weak backward -0.0",
+    "claim_file": "context/CLAIMS/C1119_middle_forward_bias.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/SELF_CITATION_HEAD_TO_HEAD/scripts/p2_battery.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 43,
+     "call": "sorted",
+     "code": "ALPHA = sorted({c for ls in folio_lines.values() for ln in ls for w in ln for c in w})"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C2077",
+    "tier": 2,
+    "citations": 37,
+    "title": "**Self-citation/copy-modify generation EXCLUDED as a complete account of Currier B (SELF_CITATION_HEAD_TO_HEAD; adversarial-external, pre-re",
+    "claim_file": "context/CLAIMS/C2077_self_citation_excluded.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/SELF_CITATION_HEAD_TO_HEAD/scripts/p1b_refine.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 33,
+     "call": "sorted",
+     "code": "ALPHA = sorted({c for ls in folio_lines.values() for ln in ls for w in ln for c in w})"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C2077",
+    "tier": 2,
+    "citations": 37,
+    "title": "**Self-citation/copy-modify generation EXCLUDED as a complete account of Currier B (SELF_CITATION_HEAD_TO_HEAD; adversarial-external, pre-re",
+    "claim_file": "context/CLAIMS/C2077_self_citation_excluded.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/EN_CROSS_LANE_PAIRING/scripts/cross_lane_pairing.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 250,
+     "call": "sorted",
+     "code": "for k in sorted(line_groups.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1245",
+    "tier": 2,
+    "citations": 10,
+    "title": "**Cross-Lane Selectivity Gradient** (QO MIDDLEs span 1.773-bit entropy range in CHSH partner selection; rare=selective common=promiscuous rh",
+    "claim_file": "context/CLAIMS/C1245_cross_lane_selectivity_gradient.md"
+   },
+   {
+    "row": "C1246",
+    "tier": 2,
+    "citations": 10,
+    "title": "**Mode-Differentiated Cross-Lane Pairing** (Mode A/B lines use different QO-CHSH pairings JSD z=4.60; Mode A MI=1.425 Mode B MI=0.978; A enr",
+    "claim_file": "context/CLAIMS/C1246_mode_differentiated_pairing.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/CLASS_COSURVIVAL_TEST/scripts/compute_survivor_sets.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 88,
+     "call": "groupby",
+     "code": "for (folio, line), group in df_a.groupby(['folio', 'line_number']):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C481",
+    "tier": 1,
+    "citations": 75,
+    "title": "Originally \"Survivor-Set Uniqueness (0 collisions in 1575 lines)\" Tier 2. Audit: project's own follow-up code reports `c481_verified: False`",
+    "claim_file": "context/CLAIMS/C481_survivor_set_uniqueness.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/HT_VARIANCE_DECOMPOSITION/ht_variance_decomposition.py",
+  "flags": {
+   "F1_calls": [],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": true,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C477",
+    "tier": 2,
+    "citations": 57,
+    "title": "**HT Tail Correlation** (r=0.504, p=0.0045, R\u00b2=0.28)",
+    "claim_file": "context/CLAIMS/C477_ht_tail_correlation.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/EN_LANE_CROSS_PREDICTION/scripts/lane_cross_prediction.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 282,
+     "call": "sorted",
+     "code": "sequences = [line_groups[k] for k in sorted(line_groups.keys()) if len(line_groups[k]) >= 2]"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1242",
+    "tier": 2,
+    "citations": 25,
+    "title": "**Cross-Lane Content Prediction** (adjacent QO/CHSH pairs MI=1.0632 bits z_perm=13.42 GENUINE; within-lane ordering null z_wl=0.05; kernel r",
+    "claim_file": "context/CLAIMS/C1242_cross_lane_content_prediction.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/FL_CROSS_LINE_CONTINUITY/scripts/fl_cross_line.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 106,
+     "call": "sorted",
+     "code": "sorted_lines = sorted(lines_dict.items(), key=lambda x: str(x[0]))"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1031",
+    "tier": 2,
+    "citations": 18,
+    "title": "**FL Cross-Line Independence** (endpoint rho=0.003 narrow/0.032 broad, both ns; SAME rate collapses 68.2%\u219227.9% cross-line; backward jumps 4",
+    "claim_file": "context/CLAIMS/C1031_fl_cross_line_independence.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARAGRAPH_INTERNAL_PROFILING/scripts/01_a_size_density_profile.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 78,
+     "call": "min",
+     "code": "'min': min(line_counts),"
+    },
+    {
+     "line": 79,
+     "call": "max",
+     "code": "'max': max(line_counts)"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C847",
+    "tier": 2,
+    "citations": 15,
+    "title": "**A Paragraph Size Distribution** (mean 4.8 lines; \"only\" position = 11.79 lines; Cohen's d = 0.110 vs B)",
+    "claim_file": "context/CLAIMS/C847_a_paragraph_size_distribution.md"
+   }
+  ]
+ }
+]

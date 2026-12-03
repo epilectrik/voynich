@@ -1,0 +1,418 @@
+[
+ {
+  "script": "phases/SUFFIX_MODE_CONTEXT/scripts/suffix_mode_context.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 230,
+     "call": "sorted",
+     "code": "sorted_lines = sorted(lines, key=lambda l: l['line_num'])"
+    },
+    {
+     "line": 276,
+     "call": "sorted",
+     "code": "sorted_para_lines = sorted(para_lines.get(line['para_id'], []),"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1342",
+    "tier": 2,
+    "citations": 12,
+    "title": "**PREFIX Modulates Suffix Choice** (PREFIX is dominant contextual suffix modulator for flexible MIDDLEs; conditional MI 0.097 bits 2.82x nul",
+    "claim_file": "context/CLAIMS/C1342_prefix_suffix_modulation.md"
+   },
+   {
+    "row": "C1346",
+    "tier": 2,
+    "citations": 8,
+    "title": "**Contextual Modulation Decomposition** (20% contextual residual decomposes: PREFIX 0.097 bits 50% \u2192 environment 0.057 bits 29% \u2192 position 0",
+    "claim_file": "context/CLAIMS/C1346_contextual_modulation_decomposition.md"
+   },
+   {
+    "row": "C1343",
+    "tier": 2,
+    "citations": 6,
+    "title": "**Category Environment Suffix Effect** (THERMAL-rich line neighborhoods push flexible MIDDLEs toward terminal suffix; terminal tokens have m",
+    "claim_file": "context/CLAIMS/C1343_category_environment_suffix_effect.md"
+   },
+   {
+    "row": "C1344",
+    "tier": 2,
+    "citations": 6,
+    "title": "**Position Suffix Modulation** (MID-line position boosts terminal suffix for flexible MIDDLEs; MID 40.6% terminal vs EARLY 34.6%; V=0.058 p<",
+    "claim_file": "context/CLAIMS/C1344_position_suffix_modulation.md"
+   },
+   {
+    "row": "C1345",
+    "tier": 2,
+    "citations": 6,
+    "title": "**Opener Mode Weak Propagation** (paragraph opener mode weakly propagates to flexible MIDDLE suffix; A-opened 38.8% terminal vs B-opened 36.",
+    "claim_file": "context/CLAIMS/C1345_opener_mode_weak_propagation.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/STATE_C_CONVERGENCE_REVISIT/scripts/state_c_revisit.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 88,
+     "call": "sort",
+     "code": "folio_tokens[folio].sort(key=lambda t: (t.line, 0))"
+    },
+    {
+     "line": 116,
+     "call": "sorted",
+     "code": "lines = sorted(set(t.line for t in par['tokens']))"
+    },
+    {
+     "line": 630,
+     "call": "sorted",
+     "code": "lines_sorted = sorted(par['line_states'].keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1401",
+    "tier": 2,
+    "citations": 69,
+    "title": "C325 completion gradient is section confound",
+    "claim_file": "context/CLAIMS/C1401_completion_gradient_section_confound.md"
+   },
+   {
+    "row": "C1403",
+    "tier": 2,
+    "citations": 64,
+    "title": "MONOSTATE is thematic dominance not sequential convergence",
+    "claim_file": "context/CLAIMS/C1403_monostate_thematic_dominance.md"
+   },
+   {
+    "row": "C1402",
+    "tier": 2,
+    "citations": 21,
+    "title": "no sequential convergence to AXM at any scale",
+    "claim_file": "context/CLAIMS/C1402_no_sequential_convergence_any_scale.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/CROSS_TOKEN_CHAINING/scripts/chaining_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 190,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 294,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 366,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 415,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 451,
+     "call": "sorted",
+     "code": "sorted_keys = sorted(line_groups.keys())"
+    },
+    {
+     "line": 527,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 730,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 770,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 798,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1212",
+    "tier": 2,
+    "citations": 101,
+    "title": "**Cross-Token Sequential Chaining** (TERMINAL(N)->INITIAL(N+1) is the strongest genuine sequential signal z=20.3; full 3x3 slot matrix shows",
+    "claim_file": "context/CLAIMS/C1212_cross_token_sequential_chaining.md"
+   },
+   {
+    "row": "C1213",
+    "tier": 2,
+    "citations": 5,
+    "title": "**Axis-Switching Dominance** (programs switch C1207 axes between tokens 84.8% of the time; same-axis continuation 15.2% vs expected 13.2%, e",
+    "claim_file": "context/CLAIMS/C1213_axis_switching_dominance.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/HT_TOKEN_INVESTIGATION/scripts/02_line1_ht_identity.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 57,
+     "call": "min",
+     "code": "first_line = min(line_to_num(l) for l in lines) if lines else 1"
+    },
+    {
+     "line": 116,
+     "call": "min",
+     "code": "first_line = min(line_to_num(l) for l in lines) if lines else 1"
+    },
+    {
+     "line": 215,
+     "call": "min",
+     "code": "first_line = min(line_to_num(l) for l in lines) if lines else 1"
+    },
+    {
+     "line": 273,
+     "call": "min",
+     "code": "first_line = min(line_to_num(l) for l in lines) if lines else 1"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C870",
+    "tier": 2,
+    "citations": 20,
+    "title": "Line-1 HT folio specificity (86% singletons, 1229 Line-1-only)",
+    "claim_file": "context/CLAIMS/C870_line1_ht_folio_specificity.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/HT_TOKEN_INVESTIGATION/scripts/03_ht_c475_compliance.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 193,
+     "call": "min",
+     "code": "first_line = min(line_to_num(l) for l in lines) if lines else 1"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C871",
+    "tier": 2,
+    "citations": 9,
+    "title": "HT role cooccurrence pattern (enriched FL, depleted CC/FQ)",
+    "claim_file": "context/CLAIMS/C871_ht_role_cooccurrence_pattern.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/LIFECYCLE_DOMAIN_TEST/scripts/lifecycle_domain_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 184,
+     "call": "sorted",
+     "code": "for (f, l), toks in sorted(lines.items()):"
+    },
+    {
+     "line": 435,
+     "call": "sorted",
+     "code": "positions = sorted(line_residuals.keys())"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1121",
+    "tier": 2,
+    "citations": 6,
+    "title": "**Folio-Level Domain Determination** (paragraph domain character Bio/Stars determined at folio level ICC=0.393, F(45,95)=2.98; within REGIME",
+    "claim_file": "context/CLAIMS/C1121_folio_level_domain_determination.md"
+   },
+   {
+    "row": "C1120",
+    "tier": 2,
+    "citations": 5,
+    "title": "**Lifecycle Domain Progression Falsified** (within-paragraph Bio-score rho=-0.068, Wilcoxon p=0.052; residualized rho=-0.067 p=0.065; 0/5 ba",
+    "claim_file": "context/CLAIMS/C1120_lifecycle_domain_falsified.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/PARAGRAPH_PROGRAM_TYPING/scripts/paragraph_program_typing.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 128,
+     "call": "sort",
+     "code": "folio_tokens[folio].sort(key=lambda t: (t.line, 0))"
+    },
+    {
+     "line": 162,
+     "call": "sorted",
+     "code": "par['lines'] = sorted(lines)"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1398",
+    "tier": 2,
+    "citations": 39,
+    "title": "paragraph operational gradient",
+    "claim_file": "context/CLAIMS/C1398_paragraph_operational_gradient.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/ATOM_EXTENSIBILITY/scripts/order_carryover_test.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 246,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 424,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 434,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 65,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 72,
+     "call": "sorted",
+     "code": "for key in sorted(line_groups.keys()):"
+    },
+    {
+     "line": 439,
+     "call": "sorted",
+     "code": "lines = sorted(folio_lines[folio])"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1200",
+    "tier": 2,
+    "citations": 24,
+    "title": "**Order Encodes Procedural State** (atom ordering within MIDDLEs carries state: after k-terminal, 70.6% start with e vs 58.2% after e-termin",
+    "claim_file": "context/CLAIMS/C1200_order_encodes_procedural_state.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/DARK_PIPELINE_CHARACTERIZATION/scripts/dark_pipeline_characterization.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 672,
+     "call": "sorted",
+     "code": "for key in sorted(lines.keys()):"
+    },
+    {
+     "line": 713,
+     "call": "sorted",
+     "code": "for key in sorted(lines.keys()):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1254",
+    "tier": 2,
+    "citations": 17,
+    "title": "**Dark Pipeline Category Generalization** (8 categories generalize to 1,144 dark MIDDLEs via atom plurality vote; behavioral silhouette FAIL",
+    "claim_file": "context/CLAIMS/C1254_dark_pipeline_category_generalization.md"
+   }
+  ]
+ },
+ {
+  "script": "phases/L_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_l11_kernel_contact.py",
+  "flags": {
+   "F1_calls": [
+    {
+     "line": 202,
+     "call": "sorted",
+     "code": "for sec in sorted(set(d['sec'] for d in line_data)):"
+    }
+   ],
+   "F1_file_converts_line_ids": false,
+   "F2_header_lookups": [],
+   "F3_raw_without_H_filter": false,
+   "F4": []
+  },
+  "rows": [
+   {
+    "row": "C1385",
+    "tier": 2,
+    "citations": 7,
+    "title": "**l-Terminal State/Condition Marker** (68.9% post-state-change rate vs 47.2% baseline; 77% kernel-before-l ordering on mixed lines; kernel c",
+    "claim_file": "context/CLAIMS/C1385_l_terminal_state_condition_marker.md"
+   }
+  ]
+ }
+]

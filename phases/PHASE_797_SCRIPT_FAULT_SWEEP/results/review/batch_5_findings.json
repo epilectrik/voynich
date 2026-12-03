@@ -1,0 +1,182 @@
+[
+  {
+    "row": "C1341",
+    "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S2", "S3"],
+    "evidence": "F1: suffix_mode_assignment.py:246 'sorted_line_nums = sorted(para['lines'].keys())' then :250 'header_line = sorted_line_nums[0]' (text sort picks the header to drop). Paragraphs themselves are built in file order from par_initial/par_final (:221-236), so they are correct. S2: line mode is computed from the line's own suffix categories (:255 classify_suffix_mode) and the S4 prediction uses each MIDDLE's modal suffix computed in-sample from the same tokens (:690-696). S3: accuracy compared only to a majority-class baseline (:743-745).",
+    "effect": "Minor F1: recomputed with the current library, 42 of 477 multi-line paragraphs (8.8%) drop the wrong line as header, so the real header line enters the body-line set and one real body line (the text-smallest id, e.g. '10') is excluded; about 2% of classified lines are swapped. Line order is otherwise not used. The larger problem is semantic: predicted mode (modal suffixes) and actual mode (actual suffixes) are two functions of nearly the same suffix data for the 60% suffix-locked MIDDLEs, so most of the 80% agreement is built in, and the majority baseline cannot tell the identity model from the context model. The null this needs is suffixes resampled from each MIDDLE's own distribution, independent of line.",
+    "registered_value_at_risk": "80.0% accuracy (1541/1927), lift 1.34x, precision/recall, n=1,927 lines",
+    "confidence": "high"
+  },
+  {
+    "row": "C1338",
+    "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S2"],
+    "evidence": "F1: :246/:250 text-sorted header selection (as C1341). S2: :311-312 I(line_mode; suffix_cat) uses line_mode derived from the same tokens' suffix_cat (:255, :271); MIDDLE and suffix come from one parse (:198-208), and the claim's own 'bare-locked' examples (eey, ey, edy) are cases where the parser leaves no suffix.",
+    "effect": "Minor F1: about 2% of body lines swapped (42/477 paragraphs). The MI values are order-free otherwise. Semantic: I(MIDDLE; suffix) partly measures where Morphology puts the MIDDLE/suffix boundary (parser coupling), and I(line_mode; suffix) is inflated because the label is made from the same suffixes. The 11.57x ratio has no null for either term.",
+    "registered_value_at_risk": "I(MIDDLE;suffix)=0.697, I(line_mode;suffix)=0.060, ratio 11.57x, selectivity bands (70 MIDDLEs, 16,004 tokens)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1339",
+    "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S2", "S3"],
+    "evidence": "F1: :246/:250 (as C1341). S2: :408-418 per-MIDDLE Mode A share, where each token's own suffix helps set its line's mode (:255). S3: bands at fixed cut-offs and verdict at fixed 30% (:423-427, :484); no null giving the band occupancy expected when MIDDLEs are placed on lines at random.",
+    "effect": "Minor F1 (about 2% of body lines swapped). Semantic: with MIDDLEs placed on lines at random, every MIDDLE's Mode A share would sit near the corpus Mode A token share (~40%), so 'flexible 40-60%' and 'leaning B 20-40%' are what independence predicts. The 7.7% mode-locked figure needs that null. S2 pushes suffix-locked MIDDLEs toward mode-locking, which works against the claim (conservative).",
+    "registered_value_at_risk": "7.7% mode-locked, 34.6% flexible, band counts (104 MIDDLEs)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1340",
+    "script": "phases/SUFFIX_MODE_ASSIGNMENT/scripts/suffix_mode_assignment.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S1", "S2"],
+    "evidence": "F1: :246/:250 (as C1341). S1: :569 comment 'shuffle mode labels across lines within paragraphs' but :596-600 'Shuffle mode labels across all lines (simple global shuffle)'; :554/:170 per-MIDDLE p from a Wilson-Hilferty chi2 approximation on cells as small as 5. S2: each token's own suffix category feeds its line's mode (:255), so a MIDDLE's terminal-suffixed tokens fall into Mode A lines by construction.",
+    "effect": "Minor F1 (about 2% of body lines swapped). The 'small but real contextual modulation' leg (mean JSD 0.035 vs null 0.026, perm p=0.003) is at least partly built in. The global label shuffle removes the token's own contribution to its line's mode, and it also ignores section and folio composition, so observed > null is expected without any context effect. The 12.1% 'significant shift' count rests on an analytic approximation at small n.",
+    "registered_value_at_risk": "perm p=0.003 and null mean 0.026 (contextual-modulation leg); 11/91 significant; median JSD 0.020",
+    "confidence": "medium"
+  },
+  {
+    "row": "C693",
+    "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": "instance_trace_analysis.py:243 sorts folios by integer n_lines (false positive). :274 text-sorted lines feed line_data, but the composite at :482-490 uses mean legality, role-coverage fractions and empty rate, all of which ignore order.",
+    "effect": "The usability composite, the 266x range and 25/32 unusable do not depend on line order. Side note, not S1-S4: the 266x 'dynamic range' is best divided by the smallest nonzero composite (about 0.0004), a ratio at the noise floor.",
+    "registered_value_at_risk": "none from F1",
+    "confidence": "high"
+  },
+  {
+    "row": "C690",
+    "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S1"],
+    "evidence": "F1: :274 'for line_num in sorted(lines.keys()):' builds line_data in text order ('1','10',...,'19','2',...). :328-331 'npos = (i + 0.5) / n' takes position from that index, then :334 spearmanr(all_npos, all_fracs). All 4 selected folios have 16-54 lines (f77r 40, f85r2 22, f43v 16, f103r 54), so positions are scrambled on every folio. S1: the rho pools 32 pairings that reuse the same 4 folios' lines 8 times (including all-zero pairings), with an analytic Spearman p.",
+    "effect": "The 'legality does not vary with line position' leg (rho=0.005, p=0.87) is computed on scrambled line positions, which pushes rho toward 0, the very result registered. It needs re-running in numeric order with a per-folio or permutation null. The 25/32 >50%-empty and the empty-percentage ranges ignore order and stand.",
+    "registered_value_at_risk": "Position-legality correlation rho=0.005, p=0.87",
+    "confidence": "high"
+  },
+  {
+    "row": "C691",
+    "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1"],
+    "evidence": ":274 text-sorted line_data; :379-386 max_gap = longest run of consecutive lines with legal<=2, walked in that order.",
+    "effect": "The 'Max Gap' column (Max-classes 5-13, High-PP 13-23, Low-PP 16-54) counts runs of 'consecutive' lines in text order ('1'->'10', '19'->'2', '29'->'3'), so the runs are not real adjacency. Pairings where every line is empty (gap = folio length) are unaffected. Completeness and setup/work/close coverage fractions ignore order and stand.",
+    "registered_value_at_risk": "Max Gap values for partially covered pairings (Max-classes 5-13, High-PP 13-23, Low-PP/PURE_PP partial)",
+    "confidence": "high"
+  },
+  {
+    "row": "C692",
+    "script": "phases/A_RECORD_B_FILTERING/scripts/instance_trace_analysis.py",
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": ":422 'for line_num in sorted(lines.keys()):' only iterates to count failure modes in Counters (:443-444).",
+    "effect": "The failure-mode counts and percentages (94.7% MIDDLE etc.) do not depend on order.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C1400",
+    "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/thermal_disambiguation.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S1"],
+    "evidence": "F1: thermal_disambiguation.py:105 'folio_tokens[folio].sort(key=lambda t: (t.line, 0))' (text sort of each folio's tokens), then :109-130 paragraphs split at par_initial over that order; :156 'lines = sorted(set(t.line ...))' picks header/initial/terminal lines in text order; :206 adjacency by that par_idx. Zone labels come from Phase 510 (paragraph_program_typing.py:128, same bug), so labels describe the same mis-built units. S1: :351-384 residualizes by a folio mean computed from the same terminal and initial values, with an analytic Spearman p.",
+    "effect": "Recomputed with the current library: 74/82 B folios have lines >=10, and only 291 of 585 text-order paragraphs (49.7%) match a real paragraph. The rest glue pieces of different paragraphs. Even correctly grouped paragraphs that cross line 9->10 get the wrong header and terminal lines. Every disambiguation number (adjacent vs non-adjacent, lag gradient, shuffle p, residualized rho) is computed on these units, and random gluing pushes sequential coupling toward null, the result registered. Separately, demeaning within folios of about 3.3 paragraphs gives an expected correlation of about -1/(2n-1) = -0.18 with no dependence at all. The registered 'thermal anti-correlation' rho=-0.161 is that artifact, not alternation.",
+    "registered_value_at_risk": "raw rho +0.230, adjacent vs non-adjacent +0.230/+0.194 (p=0.690), shuffle p=0.565, lag 0.230/0.177/0.233, folio-residualized rho=-0.161 (p=0.029)",
+    "confidence": "high"
+  },
+  {
+    "row": "C1400",
+    "script": "phases/PARAGRAPH_STATE_DEPENDENT_ORDERING/scripts/state_dependent_ordering.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S3"],
+    "evidence": "F1: state_dependent_ordering.py:185 'folio_tokens[folio].sort(key=lambda t: (t.line, 0))'; :189-210 par_initial split over text order; :228 'lines = sorted(set(t.line for t in par['tokens']))' -> :251 body_lines = lines[1:], :258 terminal = body_lines[-2:], :261 initial = body_lines[:2]; :293-310 consecutive pairs by the buggy par_idx. S3: :352-358 the folio-mode baseline counts the zone of the paragraph being predicted (in-sample), while the models are scored by 5-fold CV.",
+    "effect": "Same corruption as the disambiguation script: about half the paragraphs are mis-glued, and terminal and initial features come from text-ordered lines, so the 184 'consecutive pairs' and their features are not real paragraph sequences. All 8 test values (T1-T8) depend on this, and the corruption biases toward the registered null (0/8). The 68.5% folio-mode baseline is optimistic because it is in-sample, which also favours 'state not predictive'.",
+    "registered_value_at_risk": "0/8 tests; T1 LR=0.380 vs baseline 0.685; T5 raw rho +0.230; T6 chi2=10.11; T7 combined 0.484 vs zone-only 0.566; n=184 pairs",
+    "confidence": "high"
+  },
+  {
+    "row": "C894",
+    "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/c894_reverification.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S4", "S1"],
+    "evidence": "F1: c894_reverification.py:69 'for line_num in sorted(lines.keys()):' then :74-79 starts a new paragraph at each gallows-initial line over text-ordered lines; paragraphs are classified HIGH_K/HIGH_H on pooled kernel characters (:85-101). S4: 'paragraph' = gallows-initial line run, not the transcript's par_initial (B: 580 gallows-initial lines, only 407 par_initial; 128 par_initial lines not gallows-initial). S1: :183 chi2_contingency on a 4x3 table of 70 folios with RECOVERY cells of 0-5 (expected counts <5).",
+    "effect": "Re-implemented read-only: text order reproduces the registered values exactly (chi2=38.73, KW H=33.487, the same 6 recovery folios). Numeric line order gives chi2=30.21 (p=3.6e-5 vs registered 0.000001), KW H=32.71, REGIME_1 2/28 recovery (was 1/28), REGIME_4 K/(K+H) 0.000 (was 0.050), REGIME_3 0.068, and adds f95r1 (7 recovery folios; '5/6 Herbal REGIME_2' becomes 5/7). Only 315/591 text-order paragraphs match the numeric-order ones. REGIME_2 5/12 (42%) and 0.683-0.688 hold. The within-Section-H KW (H=18.31) was not recomputed.",
+    "registered_value_at_risk": "chi2=38.73, p=0.000001; KW H=33.49; REGIME_1 4%; REGIME_4 K/(K+H) 0.050; recovery-folio list / 5 of 6",
+    "confidence": "high"
+  },
+  {
+    "row": "C894",
+    "script": "phases/BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS/scripts/paragraph_type_spatial_analysis.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S4"],
+    "evidence": "paragraph_type_spatial_analysis.py:50 'for line_num in sorted(lines.keys()):' with the same gallows-initial split (:55-60), and :156-168 folio specialization (>=50% HIGH_K). It computes no REGIME statistics. :23-24 'sys.path.insert(0, str(Path(__file__).parent)); from voynich import Transcript' and :27 class-map path show it was moved from scripts/ and cannot run in place.",
+    "effect": "This is the original source of the HIGH_K folio-specialization list that C894 builds on. The same text-order paragraph gluing applies: the numeric-order recomputation (via c894_reverification logic) adds f95r1 to the recovery folios. The registered REGIME chi2/KW numbers come from c894_reverification.py, not from this script. Its sequence and position outputs (para_idx order) are also order-corrupted but are not part of C894.",
+    "registered_value_at_risk": "recovery-specialized folio list (input to C894); no registered statistic computed here",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1201",
+    "script": "phases/ENERGY_MODE_TRANSITION/scripts/h_kernel_transition_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S2", "S1"],
+    "evidence": "F1 false positive: :172/:302/:359/:407/:492 'for key in sorted(line_groups.keys()):' only orders iteration across (folio,line) groups; every window is within a line in file order (:66-78), and the counts are summed. :588 sorts section codes. S2: :407-423 T3 compares target B's PREFIX between switch/continue, where switch/continue is defined partly by B's own MIDDLE-initial (k vs e); PREFIX and MIDDLE-initial are coupled inside the token (qo+k..., ch/sh+e...). S1: :438-451 chi2 vs independence with no p and no within-line token-shuffle null; :348 Fisher exact on token pairs (T2) without a shuffle null.",
+    "effect": "Line order does not matter. But the T3 result (chi2=104.2; sh 2.06x, ch 1.54x at switches; qo 0.69x at continuations) follows from composition alone. A ends in k more often than in e (triples 1130 vs 701), so switches are mostly k->e, with B e-initial about 76%, while continuations are split, with B e-initial about 52%. More e-initial targets means more ch/sh and less qo, with no routing. It needs a within-line whole-token shuffle null that keeps the within-token coupling. The T2 ch:sh 1.76 vs 0.98 (Fisher p=0.008) also lacks the adjacency null.",
+    "registered_value_at_risk": "T3 chi2=104.2 and prefix enrichments; T2 Fisher p=0.008",
+    "confidence": "high"
+  },
+  {
+    "row": "C1202",
+    "script": "phases/ENERGY_MODE_TRANSITION/scripts/h_kernel_transition_test.py",
+    "verdict": "NOT AFFECTED",
+    "faults": [],
+    "evidence": ":172 sorted (folio,line) keys only order iteration; the A-B-C windows are within-line in file order (:174-196). The permutation null at :237-260 shuffles MIDDLEs within each line, the right level for a within-line adjacency claim.",
+    "effect": "The mediator h-rates (5.5% vs 7.2%), delta -0.016 and perm p=0.852 do not depend on line order. Section stratification has no null, and the e-direction delta is untested, as the row itself says.",
+    "registered_value_at_risk": "none",
+    "confidence": "high"
+  },
+  {
+    "row": "C1965",
+    "script": "phases/PHASE_650_CYCLE_COUNTING_IDIOM/scripts/s4_line_window_closed_cycles.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3"],
+    "evidence": "F1 false positive: :75-78 line_num() strips non-digits and returns int, used as the key at :83/:101/:138; letter ids ('9a') tie with '9' and keep file order through the stable sort. S3: :147-153 'corpus rarity' is a raw count of other windows with the same size and count, not a shuffle null; the target (n or n+1, :143) and the window size (1-5, smallest kept, :92) are chosen post hoc.",
+    "effect": "Windows are built in true numeric line order, so the L13 (4) and L36-L38 (10) windows and the corpus window distribution are correct. The 'corpus-singular' wording has no null and carries look-elsewhere freedom. The folio-internal permutation (p=0.002) cited in the row comes from a different script.",
+    "registered_value_at_risk": "none from F1; 'corpus-singular' rarity wording (S3)",
+    "confidence": "high"
+  },
+  {
+    "row": "C833",
+    "script": "phases/A_RECORD_B_ROUTING_TOPOLOGY/scripts/t13_ri_position.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S2"],
+    "evidence": "The flagged line :165 (min/max of integer line indices) is a false positive. The real F1 is t13_ri_position.py:64 'for (folio, line), tokens in sorted(a_tokens_by_line.items()):' (text order of line ids), followed by a gallows-initial paragraph split (:71-78). S2: :83 'paras_with_ri' keeps only paragraphs that contain RI, then :217-230 computes RI density in the first line vs the other lines of those same paragraphs.",
+    "effect": "Minor F1. Every paragraph starts at a gallows-initial line (or the folio's line 1) in either order, so the first-line set and both RI numerators do not change. Only the denominators shift, through which mis-glued paragraphs pass the 'contains RI' filter (176/306 paragraphs identical across orders; 89/114 A folios have lines >=10). With the current library: 261/1962 vs 513/8089 = 2.098x (text order) and 2.042x (numeric). The registered 259/2597 vs 267/4569 = 1.71x does not reproduce with the current library, regardless of order. The S2 selection inflates the ratio: without the RI filter it is 1.849x, the same in both orders. That matches the row's headline 1.85x (from t15_granularity_validation.py, outside this batch; t15:68 has the same tuple sort, but this reconstruction suggests its unconditioned ratio does not depend on order).",
+    "registered_value_at_risk": "supplementary t13 figure 1.71x (259/2597 vs 267/4569); headline 1.85x is from t15",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1055",
+    "script": "phases/SECTION_SPECIFIC_M2/scripts/section_specific_m2.py",
+    "verdict": "NOT AFFECTED",
+    "faults": ["S3"],
+    "evidence": "F1 false positive: :241 'for sec in sorted(section_lines.keys()):' sorts section codes. Lines are built in transcript file order at key change (:133-169), so the D3 cross-line pairs (:468-471) use true line order. S3: :508-529 pass/fail at fixed hand-set tolerances (A1 KL<0.05, B2 ±0.03, D1 ±0.03, D3 ±0.15, A4 20%...) not calibrated against a resampling floor, applied unchanged to sections of 994-7,027 tokens.",
+    "effect": "Line order is correct. The per-section pass rates (78/70/79%) and the '+0.5 pooling advantage' are differences in pass counts against fixed, invented tolerances that do not scale with section size, so smaller sections fail more on sampling noise alone. The comparison needs bands calibrated on each section's own resampling. The battery's B3 test relies on the forbidden-transition inventory that was withdrawn (C2081).",
+    "registered_value_at_risk": "none from F1; per-section pass rates and pooling advantage +0.5 (S3)",
+    "confidence": "medium"
+  },
+  {
+    "row": "C1387",
+    "script": "phases/R_ATOM_SEMANTIC_DEEP_DIVE/scripts/p_r10_cycling_correlation.py",
+    "verdict": "AFFECTED",
+    "faults": ["F1", "S4", "S2"],
+    "evidence": "F1: p_r10_cycling_correlation.py:110 'line_keys = sorted(lines_by_folio[folio].keys())' (text order); :111-120 gallows-initial paragraph split over that order; :160-170 'switches = sum(... modes[i] != modes[i-1])' counts mode changes between text-adjacent lines. Per-line modes from BFolioDecoder are order-free (voynich.py:4106-4135). S4: 'paragraph' = gallows-initial run (:94-105), not par_initial. S2: line suffix modes come from the same tokens whose r-terminal MIDDLEs are counted; ar/or tokens are mostly suffixless, which pushes lines toward Mode B.",
+    "effect": "Re-implemented read-only with the current library: text order gives n=66, rho=+0.318 (p=0.009); numeric order gives n=52, rho=+0.426 (p=0.0016). The cycling rate is an adjacency statistic over mis-ordered and mis-glued lines, so order changes both n and rho. Separately, the registered rho=-0.334 (n=77, p=0.003) does not reproduce under the current library in either order: the sign is reversed. The value was hand-entered in r_atom_prediction_results.json; Morphology changed after registration (e.g. a52ca084 C1957 suffix-boundary fix), cause not isolated. The E2 'anti-cycling' leg and its use in C1195 have no support as registered.",
+    "registered_value_at_risk": "E2 rho=-0.334, p=0.003, n=77 (anti-cycling)",
+    "confidence": "high"
+  }
+]
