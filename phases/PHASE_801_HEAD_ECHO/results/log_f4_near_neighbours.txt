@@ -1,0 +1,28 @@
+V ('A', 'H') private types 1658  near-neighbour on same page 0.287  other pages 0.172  ratio 1.67
+V ('B', 'H') private types 943  near-neighbour on same page 0.339  other pages 0.261  ratio 1.30
+V ('B', 'S') private types 2099  near-neighbour on same page 0.487  other pages 0.393  ratio 1.24
+V ('B', 'B') private types 903  near-neighbour on same page 0.534  other pages 0.475  ratio 1.12
+RECIPE   antidotarium_nicolai         private types  1274  same 0.042  other 0.014  ratio 2.96
+REGIMEN  boorde_dyetary_1542          private types   629  same 0.089  other 0.040  ratio 2.21
+HERBAL   brunschwig_1500_herbal       private types  1231  same 0.112  other 0.045  ratio 2.47
+RECIPE   brunschwig_1512_v            private types  1057  same 0.076  other 0.046  ratio 1.64
+RECIPE   buch_guter_speise            private types   540  same 0.109  other 0.076  ratio 1.44
+REGIMEN  byrth_mankynde_1540          private types   597  same 0.084  other 0.038  ratio 2.20
+REGIMEN  carbon_comadres_1541         private types  1044  same 0.060  other 0.029  ratio 2.05
+HERBAL   copland_herbal_1552          private types   808  same 0.109  other 0.042  ratio 2.62
+REGIMEN  elyot_castel_1539            private types  1119  same 0.093  other 0.030  ratio 3.09
+RECIPE   forme_of_cury                private types   479  same 0.094  other 0.054  ratio 1.75
+RECIPE   henslow_1899                 private types  1164  same 0.125  other 0.052  ratio 2.40
+REGIMEN  herr_schachtafeln_1533       private types   707  same 0.069  other 0.045  ratio 1.54
+HERBAL   hildegard_physica            private types  1164  same 0.103  other 0.019  ratio 5.48
+RECIPE   liber_de_coquina             private types   834  same 0.064  other 0.020  ratio 3.22
+HERBAL   livre_des_simples            private types   906  same 0.141  other 0.060  ratio 2.35
+REGIMEN  mendez_exercicio_1553        private types   561  same 0.059  other 0.033  ratio 1.79
+REGIMEN  nunez_parto_1580             private types   804  same 0.057  other 0.030  ratio 1.90
+REGIMEN  paynell_regimen_1528         private types  1060  same 0.140  other 0.034  ratio 4.08
+HERBAL   pseudo_apuleius              private types  1742  same 0.094  other 0.015  ratio 6.09
+HERBAL   puff_1501                    private types   517  same 0.072  other 0.047  ratio 1.53
+REGIMEN  sevillana_medicina_1545      private types   902  same 0.142  other 0.033  ratio 4.32
+REGIMEN  tacuinum_1531                private types  1134  same 0.049  other 0.018  ratio 2.65
+RECIPE   treasure_pore_men_1526       private types   686  same 0.076  other 0.053  ratio 1.44
+HERBAL   turner_herbal_1568           private types  1309  same 0.127  other 0.029  ratio 4.34

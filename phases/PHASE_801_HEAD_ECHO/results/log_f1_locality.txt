@@ -1,0 +1,15 @@
+V folio ('A', 'H') dis legomena  287 same-folio 0.028 random 0.011 O/E 2.51
+V folio ('B', 'H') dis legomena  152 same-folio 0.066 random 0.033 O/E 2.01
+V folio ('B', 'S') dis legomena  352 same-folio 0.102 random 0.044 O/E 2.30
+V folio ('B', 'B') dis legomena  152 same-folio 0.079 random 0.054 O/E 1.46
+V folio ('A', 'P') dis legomena   90 same-folio 0.078 random 0.066 O/E 1.17
+V para  ('B', 'S') dis legomena  352 same-para 0.011 random 0.006 O/E 1.92
+V para  ('B', 'B') dis legomena  152 same-para 0.013 random 0.016 O/E 0.85
+V para  ('A', 'H') dis legomena  287 same-para 0.024 random 0.007 O/E 3.71
+E0 all works O/E: min 3.21 (erra_pater_1545) median 11.65  by genre median: {'ASTRO': 14.01, 'HERBAL': 22.78, 'RECIPE': 15.15, 'RECORDS': 10.31, 'REGIMEN': 8.86, 'TREATISE': 8.0}
+E1 all works O/E: min 1.81 (erra_pater_1545) median 8.48  by genre median: {'ASTRO': 9.18, 'HERBAL': 14.37, 'RECIPE': 8.48, 'RECORDS': 9.22, 'REGIMEN': 7.15, 'TREATISE': 5.97}
+E2 all works O/E: min 0.95 (erra_pater_1545) median 7.86  by genre median: {'ASTRO': 7.77, 'HERBAL': 19.55, 'RECIPE': 11.43, 'RECORDS': 4.47, 'REGIMEN': 7.93, 'TREATISE': 6.06}
+E3 all works O/E: min 1.10 (erra_pater_1545) median 4.85  by genre median: {'ASTRO': 4.94, 'HERBAL': 9.84, 'RECIPE': 5.72, 'RECORDS': 3.15, 'REGIMEN': 4.4, 'TREATISE': 3.68}
+E4 all works O/E: min 1.10 (erra_pater_1545) median 3.82  by genre median: {'ASTRO': 4.18, 'HERBAL': 5.8, 'RECIPE': 4.48, 'RECORDS': 2.93, 'REGIMEN': 3.35, 'TREATISE': 3.11}
+V8 all works O/E: min 1.77 (puff_1501) median 4.63  by genre median: {'ASTRO': 5.38, 'HERBAL': 6.72, 'RECIPE': 4.38, 'RECORDS': 4.56, 'REGIMEN': 4.68, 'TREATISE': 4.2}
+V16 all works O/E: min 1.43 (lunario_granollachs_1495) median 3.52  by genre median: {'ASTRO': 4.3, 'HERBAL': 4.27, 'RECIPE': 3.25, 'RECORDS': 3.51, 'REGIMEN': 3.12, 'TREATISE': 3.4}

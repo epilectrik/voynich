@@ -1,0 +1,10 @@
+V ('A', 'H') pairs 702  within 5 tokens: obs 0.184  shuffled 0.141  O/E 1.30  p 0.000
+V ('B', 'H') pairs 540  within 5 tokens: obs 0.146  shuffled 0.122  O/E 1.20  p 0.035
+V ('B', 'S') pairs 2107  within 5 tokens: obs 0.065  shuffled 0.041  O/E 1.56  p 0.000
+brunschwig_1500_herbal       pairs 150  within 5: obs 0.233 shuffled 0.211 O/E 1.11 p 0.330
+copland_herbal_1552          pairs 102  within 5: obs 0.216 shuffled 0.161 O/E 1.34 p 0.130
+hildegard_physica            pairs 141  within 5: obs 0.106 shuffled 0.171 O/E 0.62 p 0.980
+livre_des_simples            pairs 157  within 5: obs 0.166 shuffled 0.187 O/E 0.88 p 0.745
+pseudo_apuleius              pairs 192  within 5: obs 0.047 shuffled 0.199 O/E 0.24 p 1.000
+puff_1501                    pairs 45  within 5: obs 0.222 shuffled 0.163 O/E 1.37 p 0.235
+turner_herbal_1568           pairs 165  within 5: obs 0.267 shuffled 0.187 O/E 1.43 p 0.025
