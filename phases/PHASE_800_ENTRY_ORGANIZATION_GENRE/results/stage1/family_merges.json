@@ -1,0 +1,487 @@
+{
+ "threshold": 0.01,
+ "n": 6,
+ "top_pairs": [
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "kalender_shepherdes_astro",
+   "shared": 1821,
+   "share_a": 0.07850829920241431,
+   "share_b": 0.07727234150895358,
+   "same_family": true
+  },
+  {
+   "a": "copland_herbal_1552",
+   "b": "turner_herbal_1568",
+   "shared": 74,
+   "share_a": 0.0038099160788755597,
+   "share_b": 0.0003247009679599126,
+   "same_family": false
+  },
+  {
+   "a": "copland_herbal_1552",
+   "b": "treasure_pore_men_1526",
+   "shared": 40,
+   "share_a": 0.0020594140966894918,
+   "share_b": 0.0023438415563107936,
+   "same_family": false
+  },
+  {
+   "a": "boorde_dyetary_1542",
+   "b": "turner_herbal_1568",
+   "shared": 11,
+   "share_a": 0.0006514657980456026,
+   "share_b": 4.826636010214917e-05,
+   "same_family": false
+  },
+  {
+   "a": "treasure_pore_men_1526",
+   "b": "turner_herbal_1568",
+   "shared": 11,
+   "share_a": 0.0006445564279854682,
+   "share_b": 4.826636010214917e-05,
+   "same_family": false
+  },
+  {
+   "a": "boorde_dyetary_1542",
+   "b": "paynell_regimen_1528",
+   "shared": 9,
+   "share_a": 0.0005330174711282203,
+   "share_b": 0.00017488632388947185,
+   "same_family": false
+  },
+  {
+   "a": "elyot_castel_1539",
+   "b": "turner_herbal_1568",
+   "shared": 19,
+   "share_a": 0.0005071129260415833,
+   "share_b": 8.336916744916675e-05,
+   "same_family": false
+  },
+  {
+   "a": "pseudo_lull_liber_mercuriorum",
+   "b": "pseudo_lull_practica_de_furnis",
+   "shared": 2,
+   "share_a": 0.0004986287708800798,
+   "share_b": 0.00014622020763269483,
+   "same_family": true
+  },
+  {
+   "a": "judizios_estrellas",
+   "b": "libro_cruzes",
+   "shared": 28,
+   "share_a": 0.0001459777905218706,
+   "share_b": 0.00048018384181372297,
+   "same_family": true
+  },
+  {
+   "a": "byrth_mankynde_1540",
+   "b": "treasure_pore_men_1526",
+   "shared": 8,
+   "share_a": 0.00029378282104953915,
+   "share_b": 0.0004687683112621587,
+   "same_family": false
+  },
+  {
+   "a": "elyot_castel_1539",
+   "b": "paynell_regimen_1528",
+   "shared": 16,
+   "share_a": 0.0004270424640350175,
+   "share_b": 0.00031090902024794996,
+   "same_family": false
+  },
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "erra_pater_1545",
+   "shared": 1,
+   "share_a": 4.311273981461522e-05,
+   "share_b": 0.0004166666666666667,
+   "same_family": false
+  },
+  {
+   "a": "erra_pater_1545",
+   "b": "godfridus_1554",
+   "shared": 1,
+   "share_a": 0.0004166666666666667,
+   "share_b": 0.00013292569453675395,
+   "same_family": true
+  },
+  {
+   "a": "forme_of_cury",
+   "b": "henslow_1899",
+   "shared": 4,
+   "share_a": 0.00041080414912190614,
+   "share_b": 0.00015626220798499883,
+   "same_family": false
+  },
+  {
+   "a": "henslow_1899",
+   "b": "treasure_pore_men_1526",
+   "shared": 7,
+   "share_a": 0.00027345886397374793,
+   "share_b": 0.00041017227235438887,
+   "same_family": false
+  },
+  {
+   "a": "byrth_mankynde_1540",
+   "b": "turner_herbal_1568",
+   "shared": 10,
+   "share_a": 0.00036722852631192394,
+   "share_b": 4.387850918377197e-05,
+   "same_family": false
+  },
+  {
+   "a": "pseudo_lull_practica_de_furnis",
+   "b": "pseudo_lull_testamentum",
+   "shared": 5,
+   "share_a": 0.0003655505190817371,
+   "share_b": 8.67784372939012e-05,
+   "same_family": true
+  },
+  {
+   "a": "brunschwig_1500_herbal",
+   "b": "brunschwig_1512_v",
+   "shared": 19,
+   "share_a": 0.00026973310618966495,
+   "share_b": 0.000296421105182689,
+   "same_family": true
+  },
+  {
+   "a": "kalender_shepherdes_astro",
+   "b": "pseudo_lull_liber_mercuriorum",
+   "shared": 1,
+   "share_a": 4.243401510650938e-05,
+   "share_b": 0.0002493143854400399,
+   "same_family": false
+  },
+  {
+   "a": "boorde_dyetary_1542",
+   "b": "byrth_mankynde_1540",
+   "shared": 4,
+   "share_a": 0.00023689665383476457,
+   "share_b": 0.00014689141052476957,
+   "same_family": false
+  },
+  {
+   "a": "boorde_dyetary_1542",
+   "b": "copland_herbal_1552",
+   "shared": 4,
+   "share_a": 0.00023689665383476457,
+   "share_b": 0.0002059414096689492,
+   "same_family": false
+  },
+  {
+   "a": "paynell_regimen_1528",
+   "b": "turner_herbal_1568",
+   "shared": 12,
+   "share_a": 0.00023318176518596245,
+   "share_b": 5.2654211020526364e-05,
+   "same_family": false
+  },
+  {
+   "a": "acta_facultatis_medicae",
+   "b": "tichtel_diary",
+   "shared": 3,
+   "share_a": 1.8177301397834478e-05,
+   "share_b": 0.00019130212983037878,
+   "same_family": false
+  },
+  {
+   "a": "carbon_comadres_1541",
+   "b": "mendez_exercicio_1553",
+   "shared": 6,
+   "share_a": 0.0001122040617870367,
+   "share_b": 0.00015841584158415842,
+   "same_family": false
+  },
+  {
+   "a": "copland_herbal_1552",
+   "b": "elyot_castel_1539",
+   "shared": 3,
+   "share_a": 0.0001544560572517119,
+   "share_b": 8.007046200656577e-05,
+   "same_family": false
+  },
+  {
+   "a": "copland_herbal_1552",
+   "b": "henslow_1899",
+   "shared": 3,
+   "share_a": 0.0001544560572517119,
+   "share_b": 0.00011719665598874913,
+   "same_family": false
+  },
+  {
+   "a": "copland_herbal_1552",
+   "b": "paynell_regimen_1528",
+   "shared": 3,
+   "share_a": 0.0001544560572517119,
+   "share_b": 5.829544129649061e-05,
+   "same_family": false
+  },
+  {
+   "a": "carbon_comadres_1541",
+   "b": "sevillana_medicina_1545",
+   "shared": 8,
+   "share_a": 0.0001496054157160489,
+   "share_b": 0.00010733068584308254,
+   "same_family": false
+  },
+  {
+   "a": "godfridus_1554",
+   "b": "paynell_regimen_1528",
+   "shared": 1,
+   "share_a": 0.00013292569453675395,
+   "share_b": 1.9431813765496873e-05,
+   "same_family": false
+  },
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "elyot_castel_1539",
+   "shared": 3,
+   "share_a": 0.00012933821944384566,
+   "share_b": 8.007046200656577e-05,
+   "same_family": false
+  },
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "paynell_regimen_1528",
+   "shared": 3,
+   "share_a": 0.00012933821944384566,
+   "share_b": 5.829544129649061e-05,
+   "same_family": false
+  },
+  {
+   "a": "libro_cruzes",
+   "b": "repertorio_tiempos_1492",
+   "shared": 1,
+   "share_a": 1.714942292191868e-05,
+   "share_b": 0.00010417751849150954,
+   "same_family": false
+  },
+  {
+   "a": "byrth_mankynde_1540",
+   "b": "copland_herbal_1552",
+   "shared": 2,
+   "share_a": 7.344570526238479e-05,
+   "share_b": 0.0001029707048344746,
+   "same_family": false
+  },
+  {
+   "a": "forme_of_cury",
+   "b": "treasure_pore_men_1526",
+   "shared": 1,
+   "share_a": 0.00010270103728047654,
+   "share_b": 5.8596038907769834e-05,
+   "same_family": false
+  },
+  {
+   "a": "carbon_comadres_1541",
+   "b": "nunez_parto_1580",
+   "shared": 3,
+   "share_a": 5.610203089351835e-05,
+   "share_b": 8.731590895861226e-05,
+   "same_family": false
+  },
+  {
+   "a": "byrth_mankynde_1540",
+   "b": "compost_ptholomeus_1530",
+   "shared": 2,
+   "share_a": 7.344570526238479e-05,
+   "share_b": 8.622547962923044e-05,
+   "same_family": false
+  },
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "firmicus_mathesis",
+   "shared": 2,
+   "share_a": 8.622547962923044e-05,
+   "share_b": 1.839469496997066e-05,
+   "same_family": false
+  },
+  {
+   "a": "elyot_castel_1539",
+   "b": "kalender_shepherdes_astro",
+   "shared": 2,
+   "share_a": 5.3380308004377185e-05,
+   "share_b": 8.486803021301876e-05,
+   "same_family": false
+  },
+  {
+   "a": "kalender_shepherdes_astro",
+   "b": "paynell_regimen_1528",
+   "shared": 2,
+   "share_a": 8.486803021301876e-05,
+   "share_b": 3.8863627530993746e-05,
+   "same_family": false
+  },
+  {
+   "a": "kalender_shepherdes_astro",
+   "b": "turner_herbal_1568",
+   "shared": 2,
+   "share_a": 8.486803021301876e-05,
+   "share_b": 8.775701836754395e-06,
+   "same_family": false
+  },
+  {
+   "a": "mendez_exercicio_1553",
+   "b": "sevillana_medicina_1545",
+   "shared": 3,
+   "share_a": 7.920792079207921e-05,
+   "share_b": 4.024900719115595e-05,
+   "same_family": false
+  },
+  {
+   "a": "kalender_shepherdes_astro",
+   "b": "pseudo_lull_practica_de_furnis",
+   "shared": 1,
+   "share_a": 4.243401510650938e-05,
+   "share_b": 7.311010381634741e-05,
+   "same_family": false
+  },
+  {
+   "a": "boorde_dyetary_1542",
+   "b": "compost_ptholomeus_1530",
+   "shared": 1,
+   "share_a": 5.922416345869114e-05,
+   "share_b": 4.311273981461522e-05,
+   "same_family": false
+  },
+  {
+   "a": "boorde_dyetary_1542",
+   "b": "elyot_castel_1539",
+   "shared": 1,
+   "share_a": 5.922416345869114e-05,
+   "share_b": 2.6690154002188592e-05,
+   "same_family": false
+  },
+  {
+   "a": "antidotarium_nicolai",
+   "b": "theophilus_diversis_artibus",
+   "shared": 1,
+   "share_a": 5.9101654846335695e-05,
+   "share_b": 3.27653997378768e-05,
+   "same_family": false
+  },
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "treasure_pore_men_1526",
+   "shared": 1,
+   "share_a": 4.311273981461522e-05,
+   "share_b": 5.8596038907769834e-05,
+   "same_family": false
+  },
+  {
+   "a": "paynell_regimen_1528",
+   "b": "treasure_pore_men_1526",
+   "shared": 1,
+   "share_a": 1.9431813765496873e-05,
+   "share_b": 5.8596038907769834e-05,
+   "same_family": false
+  },
+  {
+   "a": "annales_fuldenses",
+   "b": "limburger_chronik",
+   "shared": 1,
+   "share_a": 3.215847697453049e-05,
+   "share_b": 4.3382065853975965e-05,
+   "same_family": false
+  },
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "judizios_estrellas",
+   "shared": 1,
+   "share_a": 4.311273981461522e-05,
+   "share_b": 5.213492518638235e-06,
+   "same_family": false
+  },
+  {
+   "a": "compost_ptholomeus_1530",
+   "b": "turner_herbal_1568",
+   "shared": 1,
+   "share_a": 4.311273981461522e-05,
+   "share_b": 4.387850918377197e-06,
+   "same_family": false
+  },
+  {
+   "a": "byrth_mankynde_1540",
+   "b": "kalender_shepherdes_astro",
+   "shared": 1,
+   "share_a": 3.6722852631192394e-05,
+   "share_b": 4.243401510650938e-05,
+   "same_family": false
+  },
+  {
+   "a": "acta_facultatis_medicae",
+   "b": "henslow_1899",
+   "shared": 1,
+   "share_a": 6.059100465944826e-06,
+   "share_b": 3.906555199624971e-05,
+   "same_family": false
+  },
+  {
+   "a": "byrth_mankynde_1540",
+   "b": "elyot_castel_1539",
+   "shared": 1,
+   "share_a": 3.6722852631192394e-05,
+   "share_b": 2.6690154002188592e-05,
+   "same_family": false
+  },
+  {
+   "a": "byrth_mankynde_1540",
+   "b": "paynell_regimen_1528",
+   "shared": 1,
+   "share_a": 3.6722852631192394e-05,
+   "share_b": 1.9431813765496873e-05,
+   "same_family": false
+  },
+  {
+   "a": "nunez_parto_1580",
+   "b": "sevillana_medicina_1545",
+   "shared": 1,
+   "share_a": 2.9105302986204085e-05,
+   "share_b": 1.3416335730385317e-05,
+   "same_family": false
+  },
+  {
+   "a": "carbon_comadres_1541",
+   "b": "judizios_estrellas",
+   "shared": 1,
+   "share_a": 1.8700676964506113e-05,
+   "share_b": 5.213492518638235e-06,
+   "same_family": false
+  },
+  {
+   "a": "judizios_estrellas",
+   "b": "sevillana_medicina_1545",
+   "shared": 1,
+   "share_a": 5.213492518638235e-06,
+   "share_b": 1.3416335730385317e-05,
+   "same_family": false
+  },
+  {
+   "a": "acta_facultatis_medicae",
+   "b": "annales_fuldenses",
+   "shared": 0,
+   "share_a": 0.0,
+   "share_b": 0.0,
+   "same_family": false
+  },
+  {
+   "a": "acta_facultatis_medicae",
+   "b": "antidotarium_nicolai",
+   "shared": 0,
+   "share_a": 0.0,
+   "share_b": 0.0,
+   "same_family": false
+  },
+  {
+   "a": "acta_facultatis_medicae",
+   "b": "boorde_dyetary_1542",
+   "shared": 0,
+   "share_a": 0.0,
+   "share_b": 0.0,
+   "same_family": false
+  }
+ ],
+ "merges": []
+}
