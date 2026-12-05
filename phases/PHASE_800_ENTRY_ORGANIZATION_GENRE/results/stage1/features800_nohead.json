@@ -1,0 +1,1610 @@
+{
+ "variant": "nohead",
+ "cols": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "logmed",
+  "ttr",
+  "hapax",
+  "wlen"
+ ],
+ "stocked": [
+  "HERBAL",
+  "RECIPE",
+  "ASTRO",
+  "REGIMEN",
+  "TREATISE",
+  "RECORDS"
+ ],
+ "stocking": {
+  "HERBAL": {
+   "families": [
+    "brunschwig_thesaurus",
+    "copland_herbal_1552",
+    "hildegard_physica",
+    "livre_des_simples",
+    "pseudo_apuleius",
+    "turner_herbal_1568"
+   ],
+   "languages": [
+    "de",
+    "en",
+    "fr",
+    "la"
+   ]
+  },
+  "RECIPE": {
+   "families": [
+    "antidotarium_nicolai",
+    "brunschwig_thesaurus",
+    "buch_guter_speise",
+    "forme_of_cury",
+    "henslow_1899",
+    "liber_de_coquina"
+   ],
+   "languages": [
+    "de",
+    "en",
+    "la"
+   ]
+  },
+  "ASTRO": {
+   "families": [
+    "alfonsine",
+    "firmicus_mathesis",
+    "godfridus_errapater",
+    "hyginus_astronomica",
+    "kalender_bergiers",
+    "repertorio_lunario"
+   ],
+   "languages": [
+    "en",
+    "es",
+    "la"
+   ]
+  },
+  "REGIMEN": {
+   "families": [
+    "boorde_dyetary_1542",
+    "carbon_comadres_1541",
+    "elyot_castel_1539",
+    "mendez_exercicio_1553",
+    "paynell_regimen_1528",
+    "roesslin",
+    "sevillana_medicina_1545",
+    "tacuinum"
+   ],
+   "languages": [
+    "de",
+    "en",
+    "es"
+   ]
+  },
+  "TREATISE": {
+   "families": [
+    "della_pittura",
+    "pseudo_lull",
+    "rupescissa_quinta_essentia",
+    "theophilus_diversis_artibus"
+   ],
+   "languages": [
+    "it",
+    "la"
+   ]
+  },
+  "RECORDS": {
+   "families": [
+    "acta_facultatis_medicae",
+    "annales_fuldenses",
+    "cakchiquel_annals",
+    "limburger_chronik",
+    "tichtel_diary"
+   ],
+   "languages": [
+    "cak",
+    "de",
+    "la"
+   ]
+  }
+ },
+ "params": {
+  "WIN": 20,
+  "STEP": 10,
+  "W": 8,
+  "M_NULL": 50,
+  "N_SEEDS": 5,
+  "SEED": 800
+ },
+ "works": [
+  {
+   "work_id": "acta_facultatis_medicae",
+   "family": "acta_facultatis_medicae",
+   "genre": "RECORDS",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 1109,
+   "median_entry": 100.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.10587226029907276,
+       0.400012755155624,
+       0.05784729816912068,
+       0.0019326486376291185,
+       -0.020166253356453747,
+       0.023697625171259885,
+       0.9400877999211893,
+       4.609625301054822,
+       0.4239211185337059,
+       0.6987297242630393,
+       5.941933428558161
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 109
+   }
+  },
+  {
+   "work_id": "annales_fuldenses",
+   "family": "annales_fuldenses",
+   "genre": "RECORDS",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 196,
+   "median_entry": 88.5,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.08007446395655389,
+       0.19188329888278766,
+       0.011451840471101102,
+       -0.0019096442472928078,
+       -0.01384468056371057,
+       0.015829437984086786,
+       0.6901618604681619,
+       4.282075182703632,
+       0.5744696602393007,
+       0.7601291684513583,
+       6.243483309801454
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 18
+   }
+  },
+  {
+   "work_id": "antidotarium_nicolai",
+   "family": "antidotarium_nicolai",
+   "genre": "RECIPE",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 141,
+   "median_entry": 104.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.1285680351735152,
+       0.2318525494464582,
+       0.07722345660794806,
+       0.027841002901731644,
+       -0.008223028707371032,
+       0.03731184152714071,
+       0.589855414722892,
+       4.605968887054589,
+       0.39821182519205156,
+       0.6368115181808635,
+       5.583522281530216
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 13
+   }
+  },
+  {
+   "work_id": "boorde_dyetary_1542",
+   "family": "boorde_dyetary_1542",
+   "genre": "REGIMEN",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "regimen",
+   "n_entries": 40,
+   "median_entry": 296.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.013134282879847692,
+       0.06099820919213381,
+       0.011447781043099348,
+       0.06149709452341031,
+       0.007963749745176782,
+       0.03607628470689889,
+       0.7404025293212172,
+       5.702244710805771,
+       0.2132581090002255,
+       0.59616092746014,
+       4.338433904009728
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 3
+   }
+  },
+  {
+   "work_id": "brunschwig_1500_herbal",
+   "family": "brunschwig_thesaurus",
+   "genre": "HERBAL",
+   "language": "de",
+   "lgroup": "de",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 258,
+   "median_entry": 225.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.02277339338215435,
+       0.05579078184506825,
+       0.019361590864600344,
+       0.005763967879099457,
+       0.024888558793087587,
+       0.017076248721862596,
+       0.704525453651684,
+       5.4271602001,
+       0.20595557957649258,
+       0.6040076964615572,
+       4.5646429312049674
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 24
+   }
+  },
+  {
+   "work_id": "brunschwig_1512_v",
+   "family": "brunschwig_thesaurus",
+   "genre": "RECIPE",
+   "language": "de",
+   "lgroup": "de",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 651,
+   "median_entry": 74.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.038000447299869344,
+       0.11411339184716113,
+       -0.005805149974952878,
+       0.02223078407319038,
+       0.011947283424122716,
+       0.02592265023445094,
+       0.8135063503574921,
+       4.285341553744581,
+       0.3183709674264742,
+       0.6247303930385234,
+       4.265828611185743
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 64
+   }
+  },
+  {
+   "work_id": "buch_guter_speise",
+   "family": "buch_guter_speise",
+   "genre": "RECIPE",
+   "language": "gmh",
+   "lgroup": "de",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 96,
+   "median_entry": 60.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.037981346593993076,
+       0.38704596281811654,
+       0.2715609991143484,
+       0.04117503403029719,
+       0.00539362773637362,
+       0.05986911684915493,
+       0.41902026370108897,
+       4.19358092468734,
+       0.285622279223825,
+       0.560638998162664,
+       4.228769905867399
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 8
+   }
+  },
+  {
+   "work_id": "byrth_mankynde_1540",
+   "family": "roesslin",
+   "genre": "REGIMEN",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "womens",
+   "n_entries": 43,
+   "median_entry": 215.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.028821622505586574,
+       0.14177033891892132,
+       -0.047509906785746896,
+       -0.0064303081774701966,
+       0.007584299723838501,
+       0.03566227114176019,
+       0.810092763386885,
+       5.439093626675002,
+       0.2083406614995215,
+       0.586500292658699,
+       4.339120991474373
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 3
+   }
+  },
+  {
+   "work_id": "cakchiquel_annals",
+   "family": "cakchiquel_annals",
+   "genre": "RECORDS",
+   "language": "cak",
+   "lgroup": "cak",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 34,
+   "median_entry": 47.5,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.006478120520252,
+       0.34758567451461553,
+       0.846571076380938,
+       0.028502702522345377,
+       -0.013024573721484661,
+       0.019225570966318384,
+       1.8893210729441288,
+       3.6898940490144865,
+       0.28588652726583763,
+       0.5544970184538301,
+       4.401161099436962
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 2
+   }
+  },
+  {
+   "work_id": "carbon_comadres_1541",
+   "family": "carbon_comadres_1541",
+   "genre": "REGIMEN",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "printer",
+   "subtype": "womens",
+   "n_entries": 69,
+   "median_entry": 641.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.04237998601704493,
+       0.001093942442265232,
+       -0.021590365125003237,
+       0.03567620157620157,
+       0.010596933457675761,
+       0.024259259126263758,
+       0.7410122824856635,
+       6.310219667991822,
+       0.22730309511473318,
+       0.637851291682163,
+       4.587923591252617
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 5
+   }
+  },
+  {
+   "work_id": "compost_ptholomeus_1530",
+   "family": "kalender_bergiers",
+   "genre": "ASTRO",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "astrological_treatise",
+   "n_entries": 75,
+   "median_entry": 265.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.019364252717212146,
+       -0.06598103299394942,
+       -0.08633193886127867,
+       0.029982445916656445,
+       -0.0021811099415986837,
+       0.08618666907640715,
+       0.8102736938873746,
+       5.124014895571283,
+       0.18449732812746653,
+       0.5699266845080403,
+       4.326012810765866
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 6
+   }
+  },
+  {
+   "work_id": "copland_herbal_1552",
+   "family": "copland_herbal_1552",
+   "genre": "HERBAL",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 207,
+   "median_entry": 59.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.01968269741224743,
+       0.601300626404821,
+       0.1302160269634781,
+       0.0016606817388853054,
+       0.0035885601698921014,
+       0.021244632478450654,
+       0.7599838323486193,
+       4.148592877335401,
+       0.29451151399935926,
+       0.6543705502097665,
+       3.9947578203704537
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 19
+   }
+  },
+  {
+   "work_id": "della_pittura",
+   "family": "della_pittura",
+   "genre": "TREATISE",
+   "language": "it",
+   "lgroup": "it",
+   "break_basis": "editor",
+   "subtype": "",
+   "n_entries": 62,
+   "median_entry": 263.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.07395462818264205,
+       0.0986167788200865,
+       -0.01163877646654279,
+       -0.007190507737876159,
+       0.003756937781461461,
+       0.02464086704182817,
+       0.4992172651598369,
+       5.523363294261543,
+       0.2736533373332156,
+       0.6234767731305547,
+       4.8303687626692025
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 5
+   }
+  },
+  {
+   "work_id": "elyot_castel_1539",
+   "family": "elyot_castel_1539",
+   "genre": "REGIMEN",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "regimen",
+   "n_entries": 76,
+   "median_entry": 452.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -9.394677439337898e-05,
+       0.08023443570797024,
+       -0.02417325895434362,
+       0.035087104416051784,
+       0.008434607028866564,
+       0.02476919543044571,
+       0.7664627279425341,
+       5.920713073616031,
+       0.23070062175157732,
+       0.6056480442631146,
+       4.646606739791626
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 6
+   }
+  },
+  {
+   "work_id": "erra_pater_1545",
+   "family": "godfridus_errapater",
+   "genre": "ASTRO",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "prognostic",
+   "n_entries": 28,
+   "median_entry": 82.5,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.029158569428026606,
+       0.599463694600473,
+       -0.02441475431852157,
+       0.1092407446354815,
+       -0.02352111581959672,
+       0.14502119866377036,
+       1.007617409843522,
+       4.290459441148391,
+       0.2280982905982906,
+       0.5480093676814989,
+       4.03792735042735
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 1
+   }
+  },
+  {
+   "work_id": "firmicus_mathesis",
+   "family": "firmicus_mathesis",
+   "genre": "ASTRO",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "editor",
+   "subtype": "astrological_treatise",
+   "n_entries": 175,
+   "median_entry": 382.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.07335350920126199,
+       0.36621569273577564,
+       -0.014121692255492235,
+       0.02190844572094572,
+       0.027028944707024573,
+       0.04932359404266831,
+       0.935763395208118,
+       6.000956747693403,
+       0.2234809508693094,
+       0.5888662530223612,
+       5.909151374609921
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 16
+   }
+  },
+  {
+   "work_id": "forme_of_cury",
+   "family": "forme_of_cury",
+   "genre": "RECIPE",
+   "language": "enm",
+   "lgroup": "en",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 195,
+   "median_entry": 49.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.04819473695588996,
+       0.8572738130629077,
+       0.4576377869227975,
+       0.011187668275418394,
+       0.0007318147510042877,
+       0.03795825152822675,
+       0.46505713711093083,
+       3.8996621470358943,
+       0.2653941564845408,
+       0.5597729446125379,
+       4.057455392953466
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 18
+   }
+  },
+  {
+   "work_id": "godfridus_1554",
+   "family": "godfridus_errapater",
+   "genre": "ASTRO",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "prognostic",
+   "n_entries": 51,
+   "median_entry": 92.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.10420690478993413,
+       0.49048101506669806,
+       0.23398998657463757,
+       0.058218137856295746,
+       0.0036263209886977232,
+       0.051171638172393,
+       0.45100423989479616,
+       4.548598360933466,
+       0.23942240521673044,
+       0.6204794084402895,
+       4.13680943945993
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 4
+   }
+  },
+  {
+   "work_id": "henslow_1899",
+   "family": "henslow_1899",
+   "genre": "RECIPE",
+   "language": "enm",
+   "lgroup": "en",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 446,
+   "median_entry": 37.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.05297672494494332,
+       0.6778794091843544,
+       -0.048179892270738524,
+       0.03707832468033745,
+       0.00027668640283519234,
+       0.036609990062214944,
+       0.719367778656171,
+       3.678467759959092,
+       0.3680547289823231,
+       0.6839731377077188,
+       3.6698137988708255
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 43
+   }
+  },
+  {
+   "work_id": "herr_schachtafeln_1533",
+   "family": "tacuinum",
+   "genre": "REGIMEN",
+   "language": "de",
+   "lgroup": "de",
+   "break_basis": "printer",
+   "subtype": "regimen",
+   "n_entries": 41,
+   "median_entry": 368.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.01139790723807295,
+       0.09773509050552338,
+       -0.0513124284149678,
+       0.05515782852624957,
+       0.00450085297775434,
+       0.016866132141437257,
+       0.34662437366266047,
+       5.858574859053114,
+       0.23368856521705705,
+       0.6124282033670894,
+       4.616029771572156
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 3
+   }
+  },
+  {
+   "work_id": "hildegard_physica",
+   "family": "hildegard_physica",
+   "genre": "HERBAL",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 289,
+   "median_entry": 89.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.004862101173763496,
+       -0.04470692684293886,
+       0.02063778288809777,
+       0.001919095848920409,
+       0.016457814356904542,
+       0.017933072630077346,
+       0.7482456217928719,
+       4.519505432118592,
+       0.3471328303647545,
+       0.6184279597671365,
+       4.950171187463108
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 27
+   }
+  },
+  {
+   "work_id": "hyginus_astronomica",
+   "family": "hyginus_astronomica",
+   "genre": "ASTRO",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "editor",
+   "subtype": "astrological_treatise",
+   "n_entries": 110,
+   "median_entry": 119.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.007291591727519424,
+       0.14487793549805567,
+       0.041665396833576625,
+       0.012011442796969113,
+       0.003910578559051969,
+       0.024291849442804204,
+       0.6936162172896582,
+       4.918084767138803,
+       0.37282064033276724,
+       0.6360980288416103,
+       5.675370492802857
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 10
+   }
+  },
+  {
+   "work_id": "judizios_estrellas",
+   "family": "alfonsine",
+   "genre": "ASTRO",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "author",
+   "subtype": "astrological_treatise",
+   "n_entries": 178,
+   "median_entry": 411.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.013880515555929878,
+       0.40542113206480684,
+       0.1096667942045131,
+       0.05800819520391889,
+       0.008571524269605748,
+       0.03417872235999848,
+       1.3924180562315087,
+       5.944576975730078,
+       0.1251438244975381,
+       0.5017758166731882,
+       4.449099511955623
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 16
+   }
+  },
+  {
+   "work_id": "kalender_shepherdes_astro",
+   "family": "kalender_bergiers",
+   "genre": "ASTRO",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "calendar",
+   "n_entries": 85,
+   "median_entry": 216.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.03484381166475487,
+       0.07783670954853839,
+       -0.03996963911869563,
+       0.018940234786099443,
+       0.024723050657248107,
+       0.06904137496286102,
+       0.9249776751815336,
+       5.037037743758161,
+       0.23307380050652804,
+       0.6177478962163468,
+       4.300997358867391
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 7
+   }
+  },
+  {
+   "work_id": "liber_de_coquina",
+   "family": "liber_de_coquina",
+   "genre": "RECIPE",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "editor",
+   "subtype": "",
+   "n_entries": 174,
+   "median_entry": 38.5,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.001173608852609827,
+       0.2521607378246811,
+       -0.00045775326842509637,
+       0.025083880666825584,
+       -0.007836803928236605,
+       0.040691838482111956,
+       0.642038710067001,
+       3.619411286851399,
+       0.43634960399572226,
+       0.6608459989466382,
+       5.300671263587766
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 16
+   }
+  },
+  {
+   "work_id": "libro_cruzes",
+   "family": "alfonsine",
+   "genre": "ASTRO",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "author",
+   "subtype": "astrological_treatise",
+   "n_entries": 90,
+   "median_entry": 414.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.01291299290673039,
+       0.6004186237180498,
+       0.012496510129701602,
+       0.0495441601527128,
+       0.01884776722333431,
+       0.05698665058231287,
+       1.6086936665947187,
+       6.1693235640322515,
+       0.050313635468744684,
+       0.4763953738889642,
+       4.004691896527135
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 8
+   }
+  },
+  {
+   "work_id": "limburger_chronik",
+   "family": "limburger_chronik",
+   "genre": "RECORDS",
+   "language": "gmh",
+   "lgroup": "de",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 209,
+   "median_entry": 84.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.16439417566631306,
+       0.6258750514148689,
+       -0.033764670304521203,
+       0.03589728925539786,
+       0.01455161187269751,
+       0.0005361616392591975,
+       0.913258946005156,
+       4.413175024924654,
+       0.3339150553961683,
+       0.645273266121214,
+       4.666622087756955
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 19
+   }
+  },
+  {
+   "work_id": "livre_des_simples",
+   "family": "livre_des_simples",
+   "genre": "HERBAL",
+   "language": "fro",
+   "lgroup": "fr",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 224,
+   "median_entry": 198.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.036125171373771726,
+       -0.07593173713398087,
+       -0.061531546710164337,
+       0.03169587914774411,
+       0.013862670205637726,
+       0.010743432519636196,
+       0.630497116128503,
+       5.292182969801415,
+       0.22414395479570254,
+       0.5894121340730624,
+       4.012904024531182
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 21
+   }
+  },
+  {
+   "work_id": "lunario_granollachs_1495",
+   "family": "repertorio_lunario",
+   "genre": "ASTRO",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "author",
+   "subtype": "calendar",
+   "n_entries": 60,
+   "median_entry": 78.5,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.009070792281694011,
+       0.5394380366579494,
+       0.16957038252041973,
+       0.22937370173685956,
+       0.004809198737177849,
+       0.011211952114227267,
+       0.15102813218152952,
+       4.365477631866815,
+       0.07345256337658926,
+       0.2857792477870382,
+       4.510550870650237
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 5
+   }
+  },
+  {
+   "work_id": "mendez_exercicio_1553",
+   "family": "mendez_exercicio_1553",
+   "genre": "REGIMEN",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "printer",
+   "subtype": "regimen",
+   "n_entries": 40,
+   "median_entry": 919.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.01960192868298527,
+       0.015579466352757082,
+       0.028244940539598862,
+       0.017005345531661328,
+       0.0013637439889477253,
+       0.02374606508517978,
+       0.22690851210721297,
+       6.8220306444735686,
+       0.15968503983410196,
+       0.5966132444704001,
+       4.177622458579968
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 3
+   }
+  },
+  {
+   "work_id": "nunez_parto_1580",
+   "family": "roesslin",
+   "genre": "REGIMEN",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "printer",
+   "subtype": "womens",
+   "n_entries": 48,
+   "median_entry": 191.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.01990871306717999,
+       0.08357268661730181,
+       -0.09095732004347201,
+       -0.00012784583837215555,
+       0.003212743060137279,
+       0.024977060007937636,
+       1.1189307634412355,
+       5.525556159352125,
+       0.23368581362933938,
+       0.6152605767884579,
+       4.375359414221072
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 3
+   }
+  },
+  {
+   "work_id": "paynell_regimen_1528",
+   "family": "paynell_regimen_1528",
+   "genre": "REGIMEN",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "regimen",
+   "n_entries": 107,
+   "median_entry": 314.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.022069230371008535,
+       0.655853396566055,
+       -0.057489157795769304,
+       0.024091967531411115,
+       0.020416388103716425,
+       0.016061536721188308,
+       0.8843798002796794,
+       5.754406452870914,
+       0.19647063073591697,
+       0.5654998002418495,
+       4.575532602651587
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 9
+   }
+  },
+  {
+   "work_id": "pseudo_apuleius",
+   "family": "pseudo_apuleius",
+   "genre": "HERBAL",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 131,
+   "median_entry": 67.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.06209620596078463,
+       0.840399988967027,
+       -0.006160811396513651,
+       0.023743492475303617,
+       0.018902660219387146,
+       0.011113992130190884,
+       0.7233428249139293,
+       4.2320169767728215,
+       0.48774055243130765,
+       0.7336328305065821,
+       5.6279723629622245
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 12
+   }
+  },
+  {
+   "work_id": "pseudo_lull_liber_mercuriorum",
+   "family": "pseudo_lull",
+   "genre": "TREATISE",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 26,
+   "median_entry": 122.5,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.053439326943850264,
+       0.07040021393840898,
+       0.004688801401037322,
+       9.982415245573173e-05,
+       0.0010558267417475897,
+       0.022089256433246076,
+       0.7144351652416735,
+       4.912654885736052,
+       0.4101356964829687,
+       0.7083051991897367,
+       5.668235945721407
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 1
+   }
+  },
+  {
+   "work_id": "pseudo_lull_practica_de_furnis",
+   "family": "pseudo_lull",
+   "genre": "TREATISE",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 29,
+   "median_entry": 433.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.10422091413804217,
+       0.5584951875166008,
+       -0.021862979420562506,
+       0.0273303684619474,
+       0.0013269183021359654,
+       0.04170378117604578,
+       0.6936351327027069,
+       5.884714177161102,
+       0.30560995277041814,
+       0.6460610629476065,
+       5.789309987328648
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 1
+   }
+  },
+  {
+   "work_id": "pseudo_lull_testamentum",
+   "family": "pseudo_lull",
+   "genre": "TREATISE",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 129,
+   "median_entry": 386.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.04917967620761862,
+       0.10306106117751498,
+       -0.02487553854517044,
+       0.00861597599635877,
+       -0.0014869127486208716,
+       0.02033329513687926,
+       0.552604129631062,
+       5.971126969274991,
+       0.30766053238079266,
+       0.6297181277879652,
+       5.880147487918449
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 11
+   }
+  },
+  {
+   "work_id": "puff_1501",
+   "family": "brunschwig_thesaurus",
+   "genre": "HERBAL",
+   "language": "de",
+   "lgroup": "de",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 52,
+   "median_entry": 60.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.01069281155087248,
+       -0.06873768379896252,
+       -0.023767038380277175,
+       0.02138412400293205,
+       0.0034848464015490646,
+       0.029535967827935522,
+       0.5661319248708401,
+       4.0007388990279,
+       0.34388716650490736,
+       0.6857750498129664,
+       4.315415620407524
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 4
+   }
+  },
+  {
+   "work_id": "repertorio_tiempos_1492",
+   "family": "repertorio_lunario",
+   "genre": "ASTRO",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "author",
+   "subtype": "calendar",
+   "n_entries": 56,
+   "median_entry": 170.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.1138473760845094,
+       0.5183438595581217,
+       0.0348736625282043,
+       0.010603744209007365,
+       0.0015567666533536223,
+       0.0806944952387466,
+       0.5680424801332971,
+       5.216048162648878,
+       0.27266658762576423,
+       0.6397909162384441,
+       4.603560491225714
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 4
+   }
+  },
+  {
+   "work_id": "rupescissa_quinta_essentia",
+   "family": "rupescissa_quinta_essentia",
+   "genre": "TREATISE",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 66,
+   "median_entry": 206.5,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.053057802367999986,
+       0.0031907234953893054,
+       0.00027765385579166593,
+       0.000414655519918678,
+       0.0059047236718752,
+       0.01904338155661047,
+       0.7839996894876444,
+       5.245351133206452,
+       0.5161651005240382,
+       0.747493755006562,
+       6.142966063222978
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 5
+   }
+  },
+  {
+   "work_id": "sevillana_medicina_1545",
+   "family": "sevillana_medicina_1545",
+   "genre": "REGIMEN",
+   "language": "es",
+   "lgroup": "es",
+   "break_basis": "printer",
+   "subtype": "regimen",
+   "n_entries": 69,
+   "median_entry": 827.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.024476045741406254,
+       0.1624035541669029,
+       -0.010174658529597326,
+       0.03175061196113827,
+       0.0032517918606531472,
+       0.0371369473280191,
+       0.7113368116050157,
+       6.690406002748827,
+       0.1517342178021503,
+       0.5407447941113912,
+       4.275414260536432
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 5
+   }
+  },
+  {
+   "work_id": "tacuinum_1531",
+   "family": "tacuinum",
+   "genre": "REGIMEN",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "printer",
+   "subtype": "regimen",
+   "n_entries": 41,
+   "median_entry": 297.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.03907949327353628,
+       -0.05065900479011503,
+       -0.09070256229681671,
+       0.04141854344485924,
+       0.00559974111448062,
+       0.012283636434733907,
+       0.3364774408921963,
+       5.638378277311737,
+       0.37365894507359637,
+       0.6736327183599208,
+       5.819286011088091
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 3
+   }
+  },
+  {
+   "work_id": "theophilus_diversis_artibus",
+   "family": "theophilus_diversis_artibus",
+   "genre": "TREATISE",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 167,
+   "median_entry": 125.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.007951313378227727,
+       0.086589723158819,
+       0.023812296824480803,
+       0.017763338755805217,
+       0.011864803979182149,
+       0.03193615830024402,
+       0.7748950130691983,
+       4.855944393513656,
+       0.36659371707340643,
+       0.6305593128104416,
+       5.4921118022879
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 15
+   }
+  },
+  {
+   "work_id": "tichtel_diary",
+   "family": "tichtel_diary",
+   "genre": "RECORDS",
+   "language": "la",
+   "lgroup": "la",
+   "break_basis": "author",
+   "subtype": "",
+   "n_entries": 611,
+   "median_entry": 20.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       -0.042053010666344405,
+       0.19263205397323985,
+       0.23684816596290453,
+       0.0031585760268702497,
+       -0.03894088837782721,
+       0.022859611237470302,
+       0.7432834255549878,
+       3.0429373997730162,
+       0.49708730247246186,
+       0.7461806640663892,
+       5.417012226060653
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 60
+   }
+  },
+  {
+   "work_id": "treasure_pore_men_1526",
+   "family": "brunschwig_thesaurus",
+   "genre": "RECIPE",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 362,
+   "median_entry": 40.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.058307230680422505,
+       0.69535279533758,
+       0.029095573509186647,
+       0.03308321314740272,
+       0.004626033731759347,
+       0.026845242460431094,
+       0.6882222199428476,
+       3.6733672083144264,
+       0.3390242958812715,
+       0.6037083205191982,
+       3.991013223599459
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 35
+   }
+  },
+  {
+   "work_id": "turner_herbal_1568",
+   "family": "turner_herbal_1568",
+   "genre": "HERBAL",
+   "language": "en",
+   "lgroup": "en",
+   "break_basis": "printer",
+   "subtype": "",
+   "n_entries": 453,
+   "median_entry": 367.0,
+   "vectors": {
+    "all": {
+     "E0": [
+      [
+       0.06606400175143792,
+       0.002544375452519946,
+       -0.03655154173093645,
+       0.02830715675871178,
+       0.019827100571707758,
+       0.0068418445659931,
+       0.6908632405263024,
+       5.963793858272143,
+       0.19954867573230473,
+       0.5841211720412235,
+       4.313169174727156
+      ]
+     ]
+    }
+   },
+   "n_windows": {
+    "all/E0": 44
+   }
+  }
+ ]
+}

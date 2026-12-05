@@ -1,0 +1,6 @@
+nonum: 45 works, 45 jobs
+  1/45 jobs, 2s
+  26/45 jobs, 20s
+C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\scripts\stage1_800.py:302: RuntimeWarning: Mean of empty slice
+  brk = obs - np.nanmean(nul, axis=0)
+wrote C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\results\stage1\features800_nonum.json 41s

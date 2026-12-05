@@ -1,0 +1,48 @@
+primary: 45 works, 847 jobs
+  1/847 jobs, 24s
+  26/847 jobs, 118s
+  51/847 jobs, 139s
+  76/847 jobs, 146s
+  101/847 jobs, 192s
+  126/847 jobs, 221s
+  151/847 jobs, 227s
+  176/847 jobs, 236s
+  201/847 jobs, 250s
+  226/847 jobs, 262s
+  251/847 jobs, 272s
+  276/847 jobs, 281s
+  301/847 jobs, 329s
+  326/847 jobs, 337s
+  351/847 jobs, 354s
+  376/847 jobs, 363s
+  401/847 jobs, 388s
+  426/847 jobs, 429s
+  451/847 jobs, 454s
+  476/847 jobs, 467s
+  501/847 jobs, 489s
+  526/847 jobs, 516s
+  551/847 jobs, 523s
+  576/847 jobs, 536s
+  601/847 jobs, 554s
+  626/847 jobs, 562s
+  651/847 jobs, 564s
+  676/847 jobs, 589s
+  701/847 jobs, 594s
+  726/847 jobs, 602s
+  751/847 jobs, 622s
+  776/847 jobs, 632s
+C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\scripts\stage1_800.py:302: RuntimeWarning: Mean of empty slice
+  brk = obs - np.nanmean(nul, axis=0)
+C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\scripts\stage1_800.py:302: RuntimeWarning: Mean of empty slice
+  brk = obs - np.nanmean(nul, axis=0)
+C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\scripts\stage1_800.py:302: RuntimeWarning: Mean of empty slice
+  brk = obs - np.nanmean(nul, axis=0)
+C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\scripts\stage1_800.py:302: RuntimeWarning: Mean of empty slice
+  brk = obs - np.nanmean(nul, axis=0)
+C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\scripts\stage1_800.py:302: RuntimeWarning: Mean of empty slice
+  brk = obs - np.nanmean(nul, axis=0)
+C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\scripts\stage1_800.py:302: RuntimeWarning: Mean of empty slice
+  brk = obs - np.nanmean(nul, axis=0)
+  801/847 jobs, 656s
+  826/847 jobs, 679s
+wrote C:\git\epilectrik\voynich\phases\PHASE_800_ENTRY_ORGANIZATION_GENRE\results\stage1\features800_primary.json 780s

@@ -663,6 +663,58 @@ def summarize(out):
     print('VERDICT', out['verdict'])
 
 
+# ================================================================================================ sensitivities
+def _units_e0(works, adm, stocked):
+    us = make_units(works, ('E0',), adm)
+    return [u for u in us if u['genre'] in stocked]
+
+
+def _g1_e0(units, stocked, seed, n_perm):
+    X = np.array([u['X']['E0'] for u in units])
+    labs = [u['genre'] for u in units]
+    fams = [u['family'] for u in units]
+    cls = [g for g in stocked if sum(1 for u in units if u['genre'] == g) >= 2]
+    pred = lofo_predict(X, labs, fams, cls)
+    ba, rec = bal_acc(pred, labs, cls)
+    p = perm_test(X, labs, fams, cls, [u['lgroup'] for u in units], ba, seed, n_perm)
+    return {'balanced_acc': ba, 'perm_p': p, 'classes': cls, 'n_units': len([u for u in units if u['genre'] in cls]),
+            'recall': {g: f'{k}/{n}' for g, (k, n) in rec.items()}}
+
+
+def run_sens(n_perm=N_PERM):
+    adm = json.load(open(OUT / 'admission800.json'))['admitted']
+    d0, w0 = load_vectors('primary', 'all')
+    stocked = d0['stocked']
+    out = {'admitted': adm}
+    out['primary_E0'] = _g1_e0(_units_e0(w0, adm, stocked), stocked, SEED + 20, n_perm)
+    for v in ('nohead', 'withlabel', 'nonum'):
+        if (OUT / f'features800_{v}.json').exists():
+            _, wv = load_vectors(v, 'all')
+            out[v] = _g1_e0(_units_e0(wv, adm, stocked), stocked, SEED + 21, n_perm)
+    prim = {w['work_id']: w for w in w0}
+    for L in (31, 52, 83, 107):
+        v = f'sizeL{L}'
+        if not (OUT / f'features800_{v}.json').exists():
+            continue
+        _, tr = load_vectors(v, 'trunc')
+        _, mx = load_vectors(v, 'maxlen')
+        trm = {w['work_id']: w for w in tr}
+        comp = []
+        for w in mx:              # F2, F3 from entries <= 4L; F5 from the first L tokens; F6 from the primary run
+            if w['work_id'] not in trm:
+                continue
+            vec = np.array(w['vec']['E0'], float)
+            vec[ALLCOLS.index('F5')] = trm[w['work_id']]['vec']['E0'][ALLCOLS.index('F5')]
+            vec[ALLCOLS.index('F6')] = prim[w['work_id']]['vec']['E0'][ALLCOLS.index('F6')]
+            comp.append(dict(w, vec={'E0': vec}))
+        out[v] = _g1_e0(_units_e0(comp, adm, stocked), stocked, SEED + 22, n_perm)
+        out[v]['n_works'] = len(comp)
+    json.dump(out, open(OUT / 'sensitivity800.json', 'w'), indent=1, default=float)
+    for k, v in out.items():
+        if k != 'admitted':
+            print(f"{k:12s} bal acc {v['balanced_acc']:.3f} p {v['perm_p']:.4f} units {v['n_units']} classes {len(v['classes'])} recall {v['recall']}")
+
+
 # ================================================================================================ selftest
 def selftest():
     """Synthetic genres that differ only in organization (same vocabulary distribution): the pipeline should
@@ -707,6 +759,7 @@ def main():
     ap.add_argument('--gates', action='store_true')
     ap.add_argument('--nperm', type=int, default=N_PERM)
     ap.add_argument('--selftest', action='store_true')
+    ap.add_argument('--sens', action='store_true')
     a = ap.parse_args()
     if a.inventory:
         works = load_works()
@@ -724,6 +777,8 @@ def main():
         run_gates(a.nperm)
     if a.selftest:
         selftest()
+    if a.sens:
+        run_sens(a.nperm)
 
 
 if __name__ == '__main__':

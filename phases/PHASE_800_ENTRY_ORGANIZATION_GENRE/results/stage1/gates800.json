@@ -1,0 +1,2148 @@
+{
+ "stocked": [
+  "HERBAL",
+  "RECIPE",
+  "ASTRO",
+  "REGIMEN",
+  "TREATISE",
+  "RECORDS"
+ ],
+ "admitted": [
+  "F2",
+  "F3",
+  "F5",
+  "F6"
+ ],
+ "n_units": 35,
+ "units": [
+  {
+   "family": "acta_facultatis_medicae",
+   "genre": "RECORDS",
+   "lgroup": "la",
+   "works": [
+    "acta_facultatis_medicae"
+   ],
+   "median_entry": 100.0,
+   "attested": true
+  },
+  {
+   "family": "alfonsine",
+   "genre": "ASTRO",
+   "lgroup": "es",
+   "works": [
+    "judizios_estrellas",
+    "libro_cruzes"
+   ],
+   "median_entry": 425.5,
+   "attested": true
+  },
+  {
+   "family": "annales_fuldenses",
+   "genre": "RECORDS",
+   "lgroup": "la",
+   "works": [
+    "annales_fuldenses"
+   ],
+   "median_entry": 88.5,
+   "attested": true
+  },
+  {
+   "family": "antidotarium_nicolai",
+   "genre": "RECIPE",
+   "lgroup": "la",
+   "works": [
+    "antidotarium_nicolai"
+   ],
+   "median_entry": 104.0,
+   "attested": true
+  },
+  {
+   "family": "boorde_dyetary_1542",
+   "genre": "REGIMEN",
+   "lgroup": "en",
+   "works": [
+    "boorde_dyetary_1542"
+   ],
+   "median_entry": 308.5,
+   "attested": true
+  },
+  {
+   "family": "brunschwig_thesaurus",
+   "genre": "HERBAL",
+   "lgroup": "de",
+   "works": [
+    "brunschwig_1500_herbal",
+    "puff_1501"
+   ],
+   "median_entry": 145.75,
+   "attested": true
+  },
+  {
+   "family": "brunschwig_thesaurus",
+   "genre": "RECIPE",
+   "lgroup": "de",
+   "works": [
+    "brunschwig_1512_v",
+    "treasure_pore_men_1526"
+   ],
+   "median_entry": 61.5,
+   "attested": true
+  },
+  {
+   "family": "buch_guter_speise",
+   "genre": "RECIPE",
+   "lgroup": "de",
+   "works": [
+    "buch_guter_speise"
+   ],
+   "median_entry": 62.0,
+   "attested": true
+  },
+  {
+   "family": "cakchiquel_annals",
+   "genre": "RECORDS",
+   "lgroup": "cak",
+   "works": [
+    "cakchiquel_annals"
+   ],
+   "median_entry": 47.5,
+   "attested": true
+  },
+  {
+   "family": "carbon_comadres_1541",
+   "genre": "REGIMEN",
+   "lgroup": "es",
+   "works": [
+    "carbon_comadres_1541"
+   ],
+   "median_entry": 649.0,
+   "attested": true
+  },
+  {
+   "family": "copland_herbal_1552",
+   "genre": "HERBAL",
+   "lgroup": "en",
+   "works": [
+    "copland_herbal_1552"
+   ],
+   "median_entry": 60.0,
+   "attested": true
+  },
+  {
+   "family": "della_pittura",
+   "genre": "TREATISE",
+   "lgroup": "it",
+   "works": [
+    "della_pittura"
+   ],
+   "median_entry": 263.0,
+   "attested": false
+  },
+  {
+   "family": "elyot_castel_1539",
+   "genre": "REGIMEN",
+   "lgroup": "en",
+   "works": [
+    "elyot_castel_1539"
+   ],
+   "median_entry": 454.0,
+   "attested": true
+  },
+  {
+   "family": "firmicus_mathesis",
+   "genre": "ASTRO",
+   "lgroup": "la",
+   "works": [
+    "firmicus_mathesis"
+   ],
+   "median_entry": 386.0,
+   "attested": false
+  },
+  {
+   "family": "forme_of_cury",
+   "genre": "RECIPE",
+   "lgroup": "en",
+   "works": [
+    "forme_of_cury"
+   ],
+   "median_entry": 51.0,
+   "attested": true
+  },
+  {
+   "family": "godfridus_errapater",
+   "genre": "ASTRO",
+   "lgroup": "en",
+   "works": [
+    "erra_pater_1545",
+    "godfridus_1554"
+   ],
+   "median_entry": 88.25,
+   "attested": true
+  },
+  {
+   "family": "henslow_1899",
+   "genre": "RECIPE",
+   "lgroup": "en",
+   "works": [
+    "henslow_1899"
+   ],
+   "median_entry": 42.5,
+   "attested": true
+  },
+  {
+   "family": "hildegard_physica",
+   "genre": "HERBAL",
+   "lgroup": "la",
+   "works": [
+    "hildegard_physica"
+   ],
+   "median_entry": 91.0,
+   "attested": true
+  },
+  {
+   "family": "hyginus_astronomica",
+   "genre": "ASTRO",
+   "lgroup": "la",
+   "works": [
+    "hyginus_astronomica"
+   ],
+   "median_entry": 119.0,
+   "attested": false
+  },
+  {
+   "family": "kalender_bergiers",
+   "genre": "ASTRO",
+   "lgroup": "en",
+   "works": [
+    "compost_ptholomeus_1530",
+    "kalender_shepherdes_astro"
+   ],
+   "median_entry": 246.0,
+   "attested": true
+  },
+  {
+   "family": "liber_de_coquina",
+   "genre": "RECIPE",
+   "lgroup": "la",
+   "works": [
+    "liber_de_coquina"
+   ],
+   "median_entry": 42.0,
+   "attested": false
+  },
+  {
+   "family": "limburger_chronik",
+   "genre": "RECORDS",
+   "lgroup": "de",
+   "works": [
+    "limburger_chronik"
+   ],
+   "median_entry": 84.0,
+   "attested": true
+  },
+  {
+   "family": "livre_des_simples",
+   "genre": "HERBAL",
+   "lgroup": "fr",
+   "works": [
+    "livre_des_simples"
+   ],
+   "median_entry": 201.0,
+   "attested": true
+  },
+  {
+   "family": "mendez_exercicio_1553",
+   "genre": "REGIMEN",
+   "lgroup": "es",
+   "works": [
+    "mendez_exercicio_1553"
+   ],
+   "median_entry": 945.0,
+   "attested": true
+  },
+  {
+   "family": "paynell_regimen_1528",
+   "genre": "REGIMEN",
+   "lgroup": "en",
+   "works": [
+    "paynell_regimen_1528"
+   ],
+   "median_entry": 314.0,
+   "attested": true
+  },
+  {
+   "family": "pseudo_apuleius",
+   "genre": "HERBAL",
+   "lgroup": "la",
+   "works": [
+    "pseudo_apuleius"
+   ],
+   "median_entry": 69.0,
+   "attested": true
+  },
+  {
+   "family": "pseudo_lull",
+   "genre": "TREATISE",
+   "lgroup": "la",
+   "works": [
+    "pseudo_lull_liber_mercuriorum",
+    "pseudo_lull_practica_de_furnis",
+    "pseudo_lull_testamentum"
+   ],
+   "median_entry": 399.0,
+   "attested": true
+  },
+  {
+   "family": "repertorio_lunario",
+   "genre": "ASTRO",
+   "lgroup": "es",
+   "works": [
+    "lunario_granollachs_1495",
+    "repertorio_tiempos_1492"
+   ],
+   "median_entry": 125.0,
+   "attested": true
+  },
+  {
+   "family": "roesslin",
+   "genre": "REGIMEN",
+   "lgroup": "es",
+   "works": [
+    "byrth_mankynde_1540",
+    "nunez_parto_1580"
+   ],
+   "median_entry": 209.0,
+   "attested": true
+  },
+  {
+   "family": "rupescissa_quinta_essentia",
+   "genre": "TREATISE",
+   "lgroup": "la",
+   "works": [
+    "rupescissa_quinta_essentia"
+   ],
+   "median_entry": 216.5,
+   "attested": true
+  },
+  {
+   "family": "sevillana_medicina_1545",
+   "genre": "REGIMEN",
+   "lgroup": "es",
+   "works": [
+    "sevillana_medicina_1545"
+   ],
+   "median_entry": 834.0,
+   "attested": true
+  },
+  {
+   "family": "tacuinum",
+   "genre": "REGIMEN",
+   "lgroup": "de",
+   "works": [
+    "herr_schachtafeln_1533",
+    "tacuinum_1531"
+   ],
+   "median_entry": 339.5,
+   "attested": true
+  },
+  {
+   "family": "theophilus_diversis_artibus",
+   "genre": "TREATISE",
+   "lgroup": "la",
+   "works": [
+    "theophilus_diversis_artibus"
+   ],
+   "median_entry": 128.0,
+   "attested": true
+  },
+  {
+   "family": "tichtel_diary",
+   "genre": "RECORDS",
+   "lgroup": "la",
+   "works": [
+    "tichtel_diary"
+   ],
+   "median_entry": 20.0,
+   "attested": true
+  },
+  {
+   "family": "turner_herbal_1568",
+   "genre": "HERBAL",
+   "lgroup": "en",
+   "works": [
+    "turner_herbal_1568"
+   ],
+   "median_entry": 370.0,
+   "attested": true
+  }
+ ],
+ "G1": {
+  "E0": {
+   "balanced_acc": 0.4680555555555555,
+   "perm_p": 0.001998001998001998,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "ASTRO": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "REGIMEN": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "wilson": [
+      0.022,
+      0.471
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 4,
+     "rate": 0.25,
+     "wilson": [
+      0.046,
+      0.699
+     ]
+    },
+    "RECORDS": {
+     "k": 3,
+     "n": 5,
+     "rate": 0.6,
+     "wilson": [
+      0.231,
+      0.882
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECORDS",
+    "alfonsine|ASTRO": "ASTRO",
+    "annales_fuldenses|RECORDS": "RECORDS",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "TREATISE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "TREATISE",
+    "buch_guter_speise|RECIPE": "ASTRO",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "TREATISE",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "della_pittura|TREATISE": "REGIMEN",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECIPE",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "TREATISE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "TREATISE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "RECIPE",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "TREATISE",
+    "mendez_exercicio_1553|REGIMEN": "TREATISE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "TREATISE",
+    "repertorio_lunario|ASTRO": "RECIPE",
+    "roesslin|REGIMEN": "TREATISE",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "RECIPE",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E1": {
+   "balanced_acc": 0.4263888888888889,
+   "perm_p": 0.008991008991008992,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "RECIPE": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.16666666666666666,
+     "wilson": [
+      0.03,
+      0.564
+     ]
+    },
+    "ASTRO": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "REGIMEN": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "wilson": [
+      0.137,
+      0.694
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 4,
+     "rate": 0.25,
+     "wilson": [
+      0.046,
+      0.699
+     ]
+    },
+    "RECORDS": {
+     "k": 3,
+     "n": 5,
+     "rate": 0.6,
+     "wilson": [
+      0.231,
+      0.882
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECORDS",
+    "alfonsine|ASTRO": "ASTRO",
+    "annales_fuldenses|RECORDS": "RECORDS",
+    "antidotarium_nicolai|RECIPE": "RECORDS",
+    "boorde_dyetary_1542|REGIMEN": "REGIMEN",
+    "brunschwig_thesaurus|HERBAL": "REGIMEN",
+    "brunschwig_thesaurus|RECIPE": "TREATISE",
+    "buch_guter_speise|RECIPE": "RECIPE",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "TREATISE",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "della_pittura|TREATISE": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "TREATISE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "RECIPE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "TREATISE",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "TREATISE",
+    "mendez_exercicio_1553|REGIMEN": "TREATISE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "REGIMEN",
+    "rupescissa_quinta_essentia|TREATISE": "TREATISE",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E2": {
+   "balanced_acc": 0.42083333333333334,
+   "perm_p": 0.004995004995004995,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.3333333333333333,
+     "wilson": [
+      0.097,
+      0.7
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "REGIMEN": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "wilson": [
+      0.137,
+      0.694
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 4,
+     "rate": 0.25,
+     "wilson": [
+      0.046,
+      0.699
+     ]
+    },
+    "RECORDS": {
+     "k": 2,
+     "n": 5,
+     "rate": 0.4,
+     "wilson": [
+      0.118,
+      0.769
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "TREATISE",
+    "alfonsine|ASTRO": "RECIPE",
+    "annales_fuldenses|RECORDS": "RECORDS",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "TREATISE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "TREATISE",
+    "buch_guter_speise|RECIPE": "ASTRO",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "TREATISE",
+    "della_pittura|TREATISE": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECIPE",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "TREATISE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "RECIPE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "TREATISE",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "REGIMEN",
+    "mendez_exercicio_1553|REGIMEN": "TREATISE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "TREATISE",
+    "repertorio_lunario|ASTRO": "RECIPE",
+    "roesslin|REGIMEN": "TREATISE",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "TREATISE",
+    "tacuinum|REGIMEN": "REGIMEN",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E3": {
+   "balanced_acc": 0.33194444444444443,
+   "perm_p": 0.054945054945054944,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.3333333333333333,
+     "wilson": [
+      0.097,
+      0.7
+     ]
+    },
+    "ASTRO": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "REGIMEN": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "wilson": [
+      0.022,
+      0.471
+     ]
+    },
+    "TREATISE": {
+     "k": 0,
+     "n": 4,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.49
+     ]
+    },
+    "RECORDS": {
+     "k": 1,
+     "n": 5,
+     "rate": 0.2,
+     "wilson": [
+      0.036,
+      0.624
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECIPE",
+    "alfonsine|ASTRO": "ASTRO",
+    "annales_fuldenses|RECORDS": "RECIPE",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "TREATISE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "RECIPE",
+    "buch_guter_speise|RECIPE": "TREATISE",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "TREATISE",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "della_pittura|TREATISE": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "TREATISE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "RECIPE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "TREATISE",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "RECIPE",
+    "mendez_exercicio_1553|REGIMEN": "TREATISE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "TREATISE",
+    "roesslin|REGIMEN": "TREATISE",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E4": {
+   "balanced_acc": 0.2708333333333333,
+   "perm_p": 0.12387612387612387,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.16666666666666666,
+     "wilson": [
+      0.03,
+      0.564
+     ]
+    },
+    "ASTRO": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "REGIMEN": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "wilson": [
+      0.022,
+      0.471
+     ]
+    },
+    "TREATISE": {
+     "k": 0,
+     "n": 4,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.49
+     ]
+    },
+    "RECORDS": {
+     "k": 0,
+     "n": 5,
+     "rate": 0.0,
+     "wilson": [
+      -0.0,
+      0.434
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECIPE",
+    "alfonsine|ASTRO": "ASTRO",
+    "annales_fuldenses|RECORDS": "RECIPE",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "TREATISE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "TREATISE",
+    "buch_guter_speise|RECIPE": "REGIMEN",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "TREATISE",
+    "copland_herbal_1552|HERBAL": "RECORDS",
+    "della_pittura|TREATISE": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "TREATISE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "RECIPE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "REGIMEN",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "RECORDS",
+    "mendez_exercicio_1553|REGIMEN": "TREATISE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "TREATISE",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECIPE",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  }
+ },
+ "G2_en": {
+  "entered_genres": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN"
+  ],
+  "forms": {
+   "E0": {
+    "balanced_acc": 0.3333333333333333,
+    "perm_p": 0.25574425574425574,
+    "chance": 0.25,
+    "recall": {
+     "HERBAL": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "RECIPE": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "ASTRO": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson": [
+       0.342,
+       1.0
+      ]
+     },
+     "REGIMEN": {
+      "k": 1,
+      "n": 3,
+      "rate": 0.3333333333333333,
+      "wilson": [
+       0.061,
+       0.792
+      ]
+     }
+    },
+    "pred": {
+     "boorde_dyetary_1542|REGIMEN": "RECIPE",
+     "copland_herbal_1552|HERBAL": "RECIPE",
+     "elyot_castel_1539|REGIMEN": "REGIMEN",
+     "forme_of_cury|RECIPE": "HERBAL",
+     "godfridus_errapater|ASTRO": "ASTRO",
+     "henslow_1899|RECIPE": "REGIMEN",
+     "kalender_bergiers|ASTRO": "ASTRO",
+     "paynell_regimen_1528|REGIMEN": "HERBAL",
+     "turner_herbal_1568|HERBAL": "REGIMEN"
+    }
+   },
+   "E3": {
+    "balanced_acc": 0.16666666666666666,
+    "perm_p": 0.6073926073926074,
+    "chance": 0.25,
+    "recall": {
+     "HERBAL": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "RECIPE": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "ASTRO": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "REGIMEN": {
+      "k": 2,
+      "n": 3,
+      "rate": 0.6666666666666666,
+      "wilson": [
+       0.208,
+       0.939
+      ]
+     }
+    },
+    "pred": {
+     "boorde_dyetary_1542|REGIMEN": "REGIMEN",
+     "copland_herbal_1552|HERBAL": "RECIPE",
+     "elyot_castel_1539|REGIMEN": "REGIMEN",
+     "forme_of_cury|RECIPE": "HERBAL",
+     "godfridus_errapater|ASTRO": "RECIPE",
+     "henslow_1899|RECIPE": "REGIMEN",
+     "kalender_bergiers|ASTRO": "REGIMEN",
+     "paynell_regimen_1528|REGIMEN": "HERBAL",
+     "turner_herbal_1568|HERBAL": "REGIMEN"
+    }
+   }
+  }
+ },
+ "G2b_la": {
+  "entered_genres": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "forms": {
+   "E0": {
+    "balanced_acc": 0.6333333333333333,
+    "perm_p": 0.002997002997002997,
+    "chance": 0.2,
+    "recall": {
+     "HERBAL": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson": [
+       0.342,
+       1.0
+      ]
+     },
+     "RECIPE": {
+      "k": 1,
+      "n": 2,
+      "rate": 0.5,
+      "wilson": [
+       0.095,
+       0.905
+      ]
+     },
+     "ASTRO": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "TREATISE": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson": [
+       0.438,
+       1.0
+      ]
+     },
+     "RECORDS": {
+      "k": 2,
+      "n": 3,
+      "rate": 0.6666666666666666,
+      "wilson": [
+       0.208,
+       0.939
+      ]
+     }
+    },
+    "pred": {
+     "acta_facultatis_medicae|RECORDS": "RECORDS",
+     "annales_fuldenses|RECORDS": "RECIPE",
+     "antidotarium_nicolai|RECIPE": "RECIPE",
+     "firmicus_mathesis|ASTRO": "RECIPE",
+     "hildegard_physica|HERBAL": "HERBAL",
+     "hyginus_astronomica|ASTRO": "RECIPE",
+     "liber_de_coquina|RECIPE": "TREATISE",
+     "pseudo_apuleius|HERBAL": "HERBAL",
+     "pseudo_lull|TREATISE": "TREATISE",
+     "rupescissa_quinta_essentia|TREATISE": "TREATISE",
+     "theophilus_diversis_artibus|TREATISE": "TREATISE",
+     "tichtel_diary|RECORDS": "RECORDS"
+    }
+   },
+   "E3": {
+    "balanced_acc": 0.26666666666666666,
+    "perm_p": 0.3126873126873127,
+    "chance": 0.2,
+    "recall": {
+     "HERBAL": {
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "wilson": [
+       0.342,
+       1.0
+      ]
+     },
+     "RECIPE": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "ASTRO": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.658
+      ]
+     },
+     "TREATISE": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "wilson": [
+       0.0,
+       0.562
+      ]
+     },
+     "RECORDS": {
+      "k": 1,
+      "n": 3,
+      "rate": 0.3333333333333333,
+      "wilson": [
+       0.061,
+       0.792
+      ]
+     }
+    },
+    "pred": {
+     "acta_facultatis_medicae|RECORDS": "RECIPE",
+     "annales_fuldenses|RECORDS": "RECIPE",
+     "antidotarium_nicolai|RECIPE": "RECORDS",
+     "firmicus_mathesis|ASTRO": "TREATISE",
+     "hildegard_physica|HERBAL": "HERBAL",
+     "hyginus_astronomica|ASTRO": "RECIPE",
+     "liber_de_coquina|RECIPE": "TREATISE",
+     "pseudo_apuleius|HERBAL": "HERBAL",
+     "pseudo_lull|TREATISE": "RECIPE",
+     "rupescissa_quinta_essentia|TREATISE": "RECIPE",
+     "theophilus_diversis_artibus|TREATISE": "HERBAL",
+     "tichtel_diary|RECORDS": "RECORDS"
+    }
+   }
+  }
+ },
+ "G3": {
+  "E0": {
+   "language_bal_acc": 0.37916666666666665,
+   "language_chance": 0.25,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "la"
+   ],
+   "language_minus_chance": 0.12916666666666665,
+   "genre_minus_chance": 0.3013888888888888
+  },
+  "E3": {
+   "language_bal_acc": 0.38611111111111107,
+   "language_chance": 0.25,
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "la"
+   ],
+   "language_minus_chance": 0.13611111111111107,
+   "genre_minus_chance": 0.16527777777777777
+  }
+ },
+ "G4": {
+  "E1": 0.3416666666666666,
+  "E2": 0.38611111111111107,
+  "E3": 0.3833333333333333,
+  "E4": 0.25555555555555554
+ },
+ "G5a_covariate_only": {
+  "E0": 0.4694444444444444,
+  "E1": 0.44166666666666665,
+  "E2": 0.5097222222222222,
+  "E3": 0.48194444444444445,
+  "E4": 0.5236111111111111
+ },
+ "G5b_residualized": {
+  "E0": {
+   "balanced_acc": 0.39166666666666666,
+   "perm_p": 0.005994005994005994,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.39
+     ]
+    },
+    "ASTRO": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.3333333333333333,
+     "wilson": [
+      0.097,
+      0.7
+     ]
+    },
+    "REGIMEN": {
+     "k": 4,
+     "n": 8,
+     "rate": 0.5,
+     "wilson": [
+      0.215,
+      0.785
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 4,
+     "rate": 0.25,
+     "wilson": [
+      0.046,
+      0.699
+     ]
+    },
+    "RECORDS": {
+     "k": 3,
+     "n": 5,
+     "rate": 0.6,
+     "wilson": [
+      0.231,
+      0.882
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECORDS",
+    "alfonsine|ASTRO": "TREATISE",
+    "annales_fuldenses|RECORDS": "TREATISE",
+    "antidotarium_nicolai|RECIPE": "ASTRO",
+    "boorde_dyetary_1542|REGIMEN": "RECIPE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "HERBAL",
+    "buch_guter_speise|RECIPE": "ASTRO",
+    "cakchiquel_annals|RECORDS": "RECORDS",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "della_pittura|TREATISE": "REGIMEN",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "TREATISE",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "HERBAL",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "RECIPE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "REGIMEN",
+    "mendez_exercicio_1553|REGIMEN": "RECORDS",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "REGIMEN",
+    "rupescissa_quinta_essentia|TREATISE": "TREATISE",
+    "sevillana_medicina_1545|REGIMEN": "RECORDS",
+    "tacuinum|REGIMEN": "REGIMEN",
+    "theophilus_diversis_artibus|TREATISE": "RECIPE",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E1": {
+   "balanced_acc": 0.37777777777777777,
+   "perm_p": 0.016983016983016984,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.39
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "REGIMEN": {
+     "k": 2,
+     "n": 8,
+     "rate": 0.25,
+     "wilson": [
+      0.071,
+      0.591
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 4,
+     "rate": 0.25,
+     "wilson": [
+      0.046,
+      0.699
+     ]
+    },
+    "RECORDS": {
+     "k": 3,
+     "n": 5,
+     "rate": 0.6,
+     "wilson": [
+      0.231,
+      0.882
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECORDS",
+    "alfonsine|ASTRO": "TREATISE",
+    "annales_fuldenses|RECORDS": "RECIPE",
+    "antidotarium_nicolai|RECIPE": "RECORDS",
+    "boorde_dyetary_1542|REGIMEN": "RECIPE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "HERBAL",
+    "buch_guter_speise|RECIPE": "TREATISE",
+    "cakchiquel_annals|RECORDS": "RECORDS",
+    "carbon_comadres_1541|REGIMEN": "RECIPE",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "della_pittura|TREATISE": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "TREATISE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "RECIPE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "REGIMEN",
+    "mendez_exercicio_1553|REGIMEN": "RECORDS",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "RECIPE",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "REGIMEN",
+    "rupescissa_quinta_essentia|TREATISE": "TREATISE",
+    "sevillana_medicina_1545|REGIMEN": "RECORDS",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "RECIPE",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E2": {
+   "balanced_acc": 0.49027777777777776,
+   "perm_p": 0.000999000999000999,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "REGIMEN": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "wilson": [
+      0.137,
+      0.694
+     ]
+    },
+    "TREATISE": {
+     "k": 2,
+     "n": 4,
+     "rate": 0.5,
+     "wilson": [
+      0.15,
+      0.85
+     ]
+    },
+    "RECORDS": {
+     "k": 2,
+     "n": 5,
+     "rate": 0.4,
+     "wilson": [
+      0.118,
+      0.769
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "REGIMEN",
+    "alfonsine|ASTRO": "TREATISE",
+    "annales_fuldenses|RECORDS": "TREATISE",
+    "antidotarium_nicolai|RECIPE": "ASTRO",
+    "boorde_dyetary_1542|REGIMEN": "RECIPE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "RECIPE",
+    "buch_guter_speise|RECIPE": "ASTRO",
+    "cakchiquel_annals|RECORDS": "RECORDS",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "della_pittura|TREATISE": "REGIMEN",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "RECIPE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "TREATISE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "RECIPE",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "REGIMEN",
+    "mendez_exercicio_1553|REGIMEN": "RECORDS",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "TREATISE",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "RECIPE",
+    "rupescissa_quinta_essentia|TREATISE": "TREATISE",
+    "sevillana_medicina_1545|REGIMEN": "TREATISE",
+    "tacuinum|REGIMEN": "REGIMEN",
+    "theophilus_diversis_artibus|TREATISE": "RECIPE",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E3": {
+   "balanced_acc": 0.39305555555555555,
+   "perm_p": 0.008991008991008992,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.16666666666666666,
+     "wilson": [
+      0.03,
+      0.564
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "REGIMEN": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "wilson": [
+      0.137,
+      0.694
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 4,
+     "rate": 0.25,
+     "wilson": [
+      0.046,
+      0.699
+     ]
+    },
+    "RECORDS": {
+     "k": 2,
+     "n": 5,
+     "rate": 0.4,
+     "wilson": [
+      0.118,
+      0.769
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "REGIMEN",
+    "alfonsine|ASTRO": "RECIPE",
+    "annales_fuldenses|RECORDS": "TREATISE",
+    "antidotarium_nicolai|RECIPE": "RECORDS",
+    "boorde_dyetary_1542|REGIMEN": "RECIPE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "RECIPE",
+    "buch_guter_speise|RECIPE": "TREATISE",
+    "cakchiquel_annals|RECORDS": "RECORDS",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "della_pittura|TREATISE": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "ASTRO",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "RECIPE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "RECIPE",
+    "mendez_exercicio_1553|REGIMEN": "RECORDS",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "ASTRO",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "RECIPE",
+    "rupescissa_quinta_essentia|TREATISE": "TREATISE",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "REGIMEN",
+    "theophilus_diversis_artibus|TREATISE": "HERBAL",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E4": {
+   "balanced_acc": 0.2847222222222222,
+   "perm_p": 0.1008991008991009,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.16666666666666666,
+     "wilson": [
+      0.03,
+      0.564
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "REGIMEN": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "wilson": [
+      0.022,
+      0.471
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 4,
+     "rate": 0.25,
+     "wilson": [
+      0.046,
+      0.699
+     ]
+    },
+    "RECORDS": {
+     "k": 0,
+     "n": 5,
+     "rate": 0.0,
+     "wilson": [
+      -0.0,
+      0.434
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "REGIMEN",
+    "alfonsine|ASTRO": "RECIPE",
+    "annales_fuldenses|RECORDS": "TREATISE",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "RECIPE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "REGIMEN",
+    "buch_guter_speise|RECIPE": "TREATISE",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "RECORDS",
+    "copland_herbal_1552|HERBAL": "RECORDS",
+    "della_pittura|TREATISE": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "firmicus_mathesis|ASTRO": "ASTRO",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "ASTRO",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "hyginus_astronomica|ASTRO": "TREATISE",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "liber_de_coquina|RECIPE": "TREATISE",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "RECORDS",
+    "mendez_exercicio_1553|REGIMEN": "RECORDS",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "ASTRO",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "RECIPE",
+    "rupescissa_quinta_essentia|TREATISE": "TREATISE",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "HERBAL",
+    "tichtel_diary|RECORDS": "RECIPE",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  }
+ },
+ "G6_attested": {
+  "E0": {
+   "balanced_acc": 0.4236111111111111,
+   "perm_p": 0.006993006993006993,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 2,
+     "n": 5,
+     "rate": 0.4,
+     "wilson": [
+      0.118,
+      0.769
+     ]
+    },
+    "ASTRO": {
+     "k": 2,
+     "n": 4,
+     "rate": 0.5,
+     "wilson": [
+      0.15,
+      0.85
+     ]
+    },
+    "REGIMEN": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "wilson": [
+      0.137,
+      0.694
+     ]
+    },
+    "TREATISE": {
+     "k": 0,
+     "n": 3,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.562
+     ]
+    },
+    "RECORDS": {
+     "k": 3,
+     "n": 5,
+     "rate": 0.6,
+     "wilson": [
+      0.231,
+      0.882
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECORDS",
+    "alfonsine|ASTRO": "RECIPE",
+    "annales_fuldenses|RECORDS": "RECORDS",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "TREATISE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "REGIMEN",
+    "buch_guter_speise|RECIPE": "ASTRO",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "forme_of_cury|RECIPE": "RECIPE",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "REGIMEN",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "REGIMEN",
+    "mendez_exercicio_1553|REGIMEN": "TREATISE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "RECIPE",
+    "roesslin|REGIMEN": "REGIMEN",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "RECIPE",
+    "tacuinum|REGIMEN": "TREATISE",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E1": {
+   "balanced_acc": 0.425,
+   "perm_p": 0.013986013986013986,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "wilson": [
+      0.188,
+      0.812
+     ]
+    },
+    "RECIPE": {
+     "k": 1,
+     "n": 5,
+     "rate": 0.2,
+     "wilson": [
+      0.036,
+      0.624
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 4,
+     "rate": 0.75,
+     "wilson": [
+      0.301,
+      0.954
+     ]
+    },
+    "REGIMEN": {
+     "k": 4,
+     "n": 8,
+     "rate": 0.5,
+     "wilson": [
+      0.215,
+      0.785
+     ]
+    },
+    "TREATISE": {
+     "k": 0,
+     "n": 3,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.562
+     ]
+    },
+    "RECORDS": {
+     "k": 3,
+     "n": 5,
+     "rate": 0.6,
+     "wilson": [
+      0.231,
+      0.882
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECORDS",
+    "alfonsine|ASTRO": "ASTRO",
+    "annales_fuldenses|RECORDS": "RECORDS",
+    "antidotarium_nicolai|RECIPE": "RECORDS",
+    "boorde_dyetary_1542|REGIMEN": "REGIMEN",
+    "brunschwig_thesaurus|HERBAL": "TREATISE",
+    "brunschwig_thesaurus|RECIPE": "TREATISE",
+    "buch_guter_speise|RECIPE": "RECIPE",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "REGIMEN",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "RECIPE",
+    "mendez_exercicio_1553|REGIMEN": "TREATISE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "REGIMEN",
+    "rupescissa_quinta_essentia|TREATISE": "HERBAL",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E2": {
+   "balanced_acc": 0.4666666666666666,
+   "perm_p": 0.006993006993006993,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 2,
+     "n": 5,
+     "rate": 0.4,
+     "wilson": [
+      0.118,
+      0.769
+     ]
+    },
+    "ASTRO": {
+     "k": 2,
+     "n": 4,
+     "rate": 0.5,
+     "wilson": [
+      0.15,
+      0.85
+     ]
+    },
+    "REGIMEN": {
+     "k": 4,
+     "n": 8,
+     "rate": 0.5,
+     "wilson": [
+      0.215,
+      0.785
+     ]
+    },
+    "TREATISE": {
+     "k": 1,
+     "n": 3,
+     "rate": 0.3333333333333333,
+     "wilson": [
+      0.061,
+      0.792
+     ]
+    },
+    "RECORDS": {
+     "k": 2,
+     "n": 5,
+     "rate": 0.4,
+     "wilson": [
+      0.118,
+      0.769
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "REGIMEN",
+    "alfonsine|ASTRO": "TREATISE",
+    "annales_fuldenses|RECORDS": "RECORDS",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "TREATISE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "REGIMEN",
+    "buch_guter_speise|RECIPE": "ASTRO",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "forme_of_cury|RECIPE": "RECIPE",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "TREATISE",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "REGIMEN",
+    "mendez_exercicio_1553|REGIMEN": "REGIMEN",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "TREATISE",
+    "repertorio_lunario|ASTRO": "RECIPE",
+    "roesslin|REGIMEN": "TREATISE",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "TREATISE",
+    "tacuinum|REGIMEN": "REGIMEN",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E3": {
+   "balanced_acc": 0.3652777777777778,
+   "perm_p": 0.057942057942057944,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 1,
+     "n": 5,
+     "rate": 0.2,
+     "wilson": [
+      0.036,
+      0.624
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 4,
+     "rate": 0.75,
+     "wilson": [
+      0.301,
+      0.954
+     ]
+    },
+    "REGIMEN": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "wilson": [
+      0.137,
+      0.694
+     ]
+    },
+    "TREATISE": {
+     "k": 0,
+     "n": 3,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.562
+     ]
+    },
+    "RECORDS": {
+     "k": 1,
+     "n": 5,
+     "rate": 0.2,
+     "wilson": [
+      0.036,
+      0.624
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECIPE",
+    "alfonsine|ASTRO": "ASTRO",
+    "annales_fuldenses|RECORDS": "RECIPE",
+    "antidotarium_nicolai|RECIPE": "RECORDS",
+    "boorde_dyetary_1542|REGIMEN": "TREATISE",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "RECIPE",
+    "buch_guter_speise|RECIPE": "TREATISE",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "REGIMEN",
+    "copland_herbal_1552|HERBAL": "RECIPE",
+    "elyot_castel_1539|REGIMEN": "REGIMEN",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "REGIMEN",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "RECIPE",
+    "mendez_exercicio_1553|REGIMEN": "REGIMEN",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "TREATISE",
+    "roesslin|REGIMEN": "TREATISE",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECORDS",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  },
+  "E4": {
+   "balanced_acc": 0.2902777777777778,
+   "perm_p": 0.12387612387612387,
+   "chance": 0.16666666666666666,
+   "recall": {
+    "HERBAL": {
+     "k": 4,
+     "n": 6,
+     "rate": 0.6666666666666666,
+     "wilson": [
+      0.3,
+      0.903
+     ]
+    },
+    "RECIPE": {
+     "k": 1,
+     "n": 5,
+     "rate": 0.2,
+     "wilson": [
+      0.036,
+      0.624
+     ]
+    },
+    "ASTRO": {
+     "k": 3,
+     "n": 4,
+     "rate": 0.75,
+     "wilson": [
+      0.301,
+      0.954
+     ]
+    },
+    "REGIMEN": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "wilson": [
+      0.022,
+      0.471
+     ]
+    },
+    "TREATISE": {
+     "k": 0,
+     "n": 3,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.562
+     ]
+    },
+    "RECORDS": {
+     "k": 0,
+     "n": 5,
+     "rate": 0.0,
+     "wilson": [
+      -0.0,
+      0.434
+     ]
+    }
+   },
+   "pred": {
+    "acta_facultatis_medicae|RECORDS": "RECIPE",
+    "alfonsine|ASTRO": "ASTRO",
+    "annales_fuldenses|RECORDS": "RECIPE",
+    "antidotarium_nicolai|RECIPE": "RECIPE",
+    "boorde_dyetary_1542|REGIMEN": "REGIMEN",
+    "brunschwig_thesaurus|HERBAL": "HERBAL",
+    "brunschwig_thesaurus|RECIPE": "REGIMEN",
+    "buch_guter_speise|RECIPE": "TREATISE",
+    "cakchiquel_annals|RECORDS": "RECIPE",
+    "carbon_comadres_1541|REGIMEN": "TREATISE",
+    "copland_herbal_1552|HERBAL": "RECORDS",
+    "elyot_castel_1539|REGIMEN": "TREATISE",
+    "forme_of_cury|RECIPE": "RECORDS",
+    "godfridus_errapater|ASTRO": "ASTRO",
+    "henslow_1899|RECIPE": "REGIMEN",
+    "hildegard_physica|HERBAL": "HERBAL",
+    "kalender_bergiers|ASTRO": "ASTRO",
+    "limburger_chronik|RECORDS": "HERBAL",
+    "livre_des_simples|HERBAL": "RECORDS",
+    "mendez_exercicio_1553|REGIMEN": "RECIPE",
+    "paynell_regimen_1528|REGIMEN": "HERBAL",
+    "pseudo_apuleius|HERBAL": "HERBAL",
+    "pseudo_lull|TREATISE": "REGIMEN",
+    "repertorio_lunario|ASTRO": "REGIMEN",
+    "roesslin|REGIMEN": "TREATISE",
+    "rupescissa_quinta_essentia|TREATISE": "REGIMEN",
+    "sevillana_medicina_1545|REGIMEN": "ASTRO",
+    "tacuinum|REGIMEN": "HERBAL",
+    "theophilus_diversis_artibus|TREATISE": "REGIMEN",
+    "tichtel_diary|RECORDS": "RECIPE",
+    "turner_herbal_1568|HERBAL": "HERBAL"
+   }
+  }
+ },
+ "size_correlation": {
+  "F2": 0.20336134453781513,
+  "F3": -0.43893557422969187,
+  "F5": 0.30560224089635857,
+  "F6": 0.03221288515406163
+ },
+ "verdict": {
+  "G1": false,
+  "G2_en": false,
+  "G4": false,
+  "G5b": false,
+  "STAGE1": "STOP"
+ }
+}

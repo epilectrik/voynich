@@ -1,0 +1,8 @@
+primary_E0   bal acc 0.468 p 0.0010 units 35 classes 6 recall {'HERBAL': '4/6', 'RECIPE': '3/6', 'ASTRO': '4/6', 'REGIMEN': '1/8', 'TREATISE': '1/4', 'RECORDS': '3/5'}
+nohead       bal acc 0.413 p 0.0020 units 35 classes 6 recall {'HERBAL': '1/6', 'RECIPE': '4/6', 'ASTRO': '4/6', 'REGIMEN': '1/8', 'TREATISE': '1/4', 'RECORDS': '3/5'}
+withlabel    bal acc 0.475 p 0.0010 units 35 classes 6 recall {'HERBAL': '3/6', 'RECIPE': '3/6', 'ASTRO': '3/6', 'REGIMEN': '2/8', 'TREATISE': '2/4', 'RECORDS': '3/5'}
+nonum        bal acc 0.468 p 0.0010 units 35 classes 6 recall {'HERBAL': '4/6', 'RECIPE': '3/6', 'ASTRO': '4/6', 'REGIMEN': '1/8', 'TREATISE': '1/4', 'RECORDS': '3/5'}
+sizeL31      bal acc 0.458 p 0.0080 units 22 classes 4 recall {'HERBAL': '3/5', 'RECIPE': '3/6', 'ASTRO': '2/6', 'RECORDS': '2/5'}
+sizeL52      bal acc 0.400 p 0.0080 units 30 classes 6 recall {'HERBAL': '1/6', 'RECIPE': '2/6', 'ASTRO': '4/6', 'REGIMEN': '1/3', 'TREATISE': '2/4', 'RECORDS': '2/5'}
+sizeL83      bal acc 0.453 p 0.0020 units 32 classes 6 recall {'HERBAL': '1/6', 'RECIPE': '2/6', 'ASTRO': '4/6', 'REGIMEN': '2/5', 'TREATISE': '3/4', 'RECORDS': '2/5'}
+sizeL107     bal acc 0.517 p 0.0010 units 33 classes 6 recall {'HERBAL': '3/6', 'RECIPE': '2/6', 'ASTRO': '4/6', 'REGIMEN': '3/6', 'TREATISE': '2/4', 'RECORDS': '3/5'}

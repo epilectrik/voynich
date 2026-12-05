@@ -1,0 +1,176 @@
+{
+ "admitted": [
+  "F2",
+  "F3",
+  "F5",
+  "F6"
+ ],
+ "primary_E0": {
+  "balanced_acc": 0.4680555555555555,
+  "perm_p": 0.000999000999000999,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "n_units": 35,
+  "recall": {
+   "HERBAL": "4/6",
+   "RECIPE": "3/6",
+   "ASTRO": "4/6",
+   "REGIMEN": "1/8",
+   "TREATISE": "1/4",
+   "RECORDS": "3/5"
+  }
+ },
+ "nohead": {
+  "balanced_acc": 0.41250000000000003,
+  "perm_p": 0.001998001998001998,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "n_units": 35,
+  "recall": {
+   "HERBAL": "1/6",
+   "RECIPE": "4/6",
+   "ASTRO": "4/6",
+   "REGIMEN": "1/8",
+   "TREATISE": "1/4",
+   "RECORDS": "3/5"
+  }
+ },
+ "withlabel": {
+  "balanced_acc": 0.47500000000000003,
+  "perm_p": 0.000999000999000999,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "n_units": 35,
+  "recall": {
+   "HERBAL": "3/6",
+   "RECIPE": "3/6",
+   "ASTRO": "3/6",
+   "REGIMEN": "2/8",
+   "TREATISE": "2/4",
+   "RECORDS": "3/5"
+  }
+ },
+ "nonum": {
+  "balanced_acc": 0.4680555555555555,
+  "perm_p": 0.000999000999000999,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "n_units": 35,
+  "recall": {
+   "HERBAL": "4/6",
+   "RECIPE": "3/6",
+   "ASTRO": "4/6",
+   "REGIMEN": "1/8",
+   "TREATISE": "1/4",
+   "RECORDS": "3/5"
+  }
+ },
+ "sizeL31": {
+  "balanced_acc": 0.45833333333333337,
+  "perm_p": 0.007992007992007992,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "RECORDS"
+  ],
+  "n_units": 22,
+  "recall": {
+   "HERBAL": "3/5",
+   "RECIPE": "3/6",
+   "ASTRO": "2/6",
+   "RECORDS": "2/5"
+  },
+  "n_works": 26
+ },
+ "sizeL52": {
+  "balanced_acc": 0.39999999999999997,
+  "perm_p": 0.007992007992007992,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "n_units": 30,
+  "recall": {
+   "HERBAL": "1/6",
+   "RECIPE": "2/6",
+   "ASTRO": "4/6",
+   "REGIMEN": "1/3",
+   "TREATISE": "2/4",
+   "RECORDS": "2/5"
+  },
+  "n_works": 36
+ },
+ "sizeL83": {
+  "balanced_acc": 0.4527777777777777,
+  "perm_p": 0.001998001998001998,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "n_units": 32,
+  "recall": {
+   "HERBAL": "1/6",
+   "RECIPE": "2/6",
+   "ASTRO": "4/6",
+   "REGIMEN": "2/5",
+   "TREATISE": "3/4",
+   "RECORDS": "2/5"
+  },
+  "n_works": 40
+ },
+ "sizeL107": {
+  "balanced_acc": 0.5166666666666667,
+  "perm_p": 0.000999000999000999,
+  "classes": [
+   "HERBAL",
+   "RECIPE",
+   "ASTRO",
+   "REGIMEN",
+   "TREATISE",
+   "RECORDS"
+  ],
+  "n_units": 33,
+  "recall": {
+   "HERBAL": "3/6",
+   "RECIPE": "2/6",
+   "ASTRO": "4/6",
+   "REGIMEN": "3/6",
+   "TREATISE": "2/4",
+   "RECORDS": "3/5"
+  },
+  "n_works": 42
+ }
+}
