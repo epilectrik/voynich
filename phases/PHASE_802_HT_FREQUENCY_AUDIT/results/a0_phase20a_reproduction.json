@@ -1,0 +1,28 @@
+{
+ "n_H_words": 37785,
+ "top480_eq_classmap": true,
+ "top480_minus_classmap": [],
+ "classmap_minus_top480": [],
+ "top480_eq_phase20a_members": true,
+ "freq_of_rank480": 11,
+ "freq_of_rank481": 11,
+ "best_k_in_phase20a_range": 49,
+ "ari_vs_stored_phase20a": 1.0,
+ "ari_vs_classmap": 1.0,
+ "score_monotone_increasing_k5_to_479": true,
+ "n_distinct_feature_vectors": 480,
+ "score_at": {
+  "5": 2.246656379311371,
+  "10": 4.859759199919142,
+  "20": 10.257313945431967,
+  "30": 15.53077034680454,
+  "40": 21.919159986831662,
+  "48": 28.186691255296836,
+  "49": 29.081672751975706,
+  "60": 38.42598754014153,
+  "100": 91.10820739737747,
+  "200": 769.2632551078592,
+  "300": 7881.75245143584,
+  "479": 4495851.786843672
+ }
+}
