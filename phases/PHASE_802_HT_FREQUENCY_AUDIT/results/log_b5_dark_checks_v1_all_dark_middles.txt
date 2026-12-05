@@ -1,0 +1,4 @@
+(a) 80 folios. r(dark share, bridge share) -0.834; r(dark share, bridge share among non-dark tokens) -0.374; mean shares dark 0.113, bridge 0.805, sum 0.918; r(HT share, grammar share) -1.000
+(b) dark: 2670 tokens, 249 MIDDLEs, sections {'H': 318, 'B': 749, 'T': 45, 'C': 125, 'S': 1433}; mean JS 0.417; section-permutation null 0.269 (sd 0.015); excess +0.148
+(b) bridge: 17141 tokens, 73 MIDDLEs, sections {'H': 2817, 'B': 5048, 'T': 247, 'C': 997, 'S': 8032}; mean JS 0.094; section-permutation null 0.029 (sd 0.003); excess +0.066
+(b) bridge subsampled to 2670 tokens: mean JS 0.187; null 0.129

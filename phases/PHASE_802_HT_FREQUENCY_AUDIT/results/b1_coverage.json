@@ -1,0 +1,530 @@
+{
+ "voynich": {
+  "all_own": {
+   "n": 37785,
+   "coverage": 0.6590975254730713,
+   "freq_rank480": 11,
+   "types": 8022,
+   "hapax_share_types": 0.6878583894290701
+  },
+  "B_by_manuscript_top480": {
+   "n": 21610,
+   "coverage": 0.6959278111985192,
+   "freq_rank480": 11,
+   "types": 4640,
+   "hapax_share_types": 0.6693965517241379
+  },
+  "B_own": {
+   "n": 21610,
+   "coverage": 0.7166126793151318,
+   "freq_rank480": 6,
+   "types": 4640,
+   "hapax_share_types": 0.6693965517241379
+  }
+ },
+ "real": {
+  "acta_facultatis_medicae": {
+   "genre": "RECORDS",
+   "lang": "la",
+   "n_total": 174270,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.6934289680703378,
+    "freq_rank480": 6,
+    "types": 4634,
+    "hapax_share_types": 0.6171773845489857
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.6881566759296017,
+    "freq_rank480": 11,
+    "types": 6785,
+    "hapax_share_types": 0.621518054532056
+   }
+  },
+  "annales_fuldenses": {
+   "genre": "RECORDS",
+   "lang": "la",
+   "n_total": 32095,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.5180009254974549,
+    "freq_rank480": 7,
+    "types": 7074,
+    "hapax_share_types": 0.6543681085665819
+   }
+  },
+  "antidotarium_nicolai": {
+   "genre": "RECIPE",
+   "lang": "la",
+   "n_total": 17799
+  },
+  "boorde_dyetary_1542": {
+   "genre": "REGIMEN",
+   "lang": "en",
+   "n_total": 17733
+  },
+  "brunschwig_1500_herbal": {
+   "genre": "HERBAL",
+   "lang": "de",
+   "n_total": 79246,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.8194817214252661,
+    "freq_rank480": 5,
+    "types": 3079,
+    "hapax_share_types": 0.6047417992854823
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.809342331613074,
+    "freq_rank480": 9,
+    "types": 4474,
+    "hapax_share_types": 0.6012516763522575
+   }
+  },
+  "brunschwig_1512_v": {
+   "genre": "RECIPE",
+   "lang": "de",
+   "n_total": 68437,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7741786210087922,
+    "freq_rank480": 6,
+    "types": 3460,
+    "hapax_share_types": 0.5684971098265896
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.767976710334789,
+    "freq_rank480": 10,
+    "types": 4872,
+    "hapax_share_types": 0.5541871921182266
+   }
+  },
+  "buch_guter_speise": {
+   "genre": "RECIPE",
+   "lang": "gmh",
+   "n_total": 7619
+  },
+  "byrth_mankynde_1540": {
+   "genre": "REGIMEN",
+   "lang": "en",
+   "n_total": 28044,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7992133271633503,
+    "freq_rank480": 6,
+    "types": 3130,
+    "hapax_share_types": 0.5616613418530352
+   }
+  },
+  "cakchiquel_annals": {
+   "genre": "RECORDS",
+   "lang": "cak",
+   "n_total": 3485
+  },
+  "carbon_comadres_1541": {
+   "genre": "REGIMEN",
+   "lang": "es",
+   "n_total": 54562,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7325775104118464,
+    "freq_rank480": 5,
+    "types": 4286,
+    "hapax_share_types": 0.625758282781148
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.7173216885007277,
+    "freq_rank480": 9,
+    "types": 6408,
+    "hapax_share_types": 0.6095505617977528
+   }
+  },
+  "compost_ptholomeus_1530": {
+   "genre": "ASTRO",
+   "lang": "en",
+   "n_total": 24908,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.8393336418324849,
+    "freq_rank480": 5,
+    "types": 2641,
+    "hapax_share_types": 0.5388110564180235
+   }
+  },
+  "copland_herbal_1552": {
+   "genre": "HERBAL",
+   "lang": "en",
+   "n_total": 21137
+  },
+  "della_pittura": {
+   "genre": "TREATISE",
+   "lang": "it",
+   "n_total": 16270
+  },
+  "elyot_castel_1539": {
+   "genre": "REGIMEN",
+   "lang": "en",
+   "n_total": 38297,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7530772790374827,
+    "freq_rank480": 6,
+    "types": 3664,
+    "hapax_share_types": 0.5570414847161572
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.727405054915972,
+    "freq_rank480": 10,
+    "types": 5432,
+    "hapax_share_types": 0.5403166421207658
+   }
+  },
+  "erra_pater_1545": {
+   "genre": "ASTRO",
+   "lang": "en",
+   "n_total": 2852
+  },
+  "firmicus_mathesis": {
+   "genre": "ASTRO",
+   "lang": "la",
+   "n_total": 113451,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7090236001850995,
+    "freq_rank480": 7,
+    "types": 4044,
+    "hapax_share_types": 0.5640454995054401
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.6918089188831547,
+    "freq_rank480": 12,
+    "types": 5818,
+    "hapax_share_types": 0.5357511172224132
+   }
+  },
+  "forme_of_cury": {
+   "genre": "RECIPE",
+   "lang": "enm",
+   "n_total": 11357
+  },
+  "godfridus_1554": {
+   "genre": "ASTRO",
+   "lang": "en",
+   "n_total": 8357
+  },
+  "henslow_1899": {
+   "genre": "RECIPE",
+   "lang": "enm",
+   "n_total": 30668,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7840814437760296,
+    "freq_rank480": 5,
+    "types": 3689,
+    "hapax_share_types": 0.6367579289780428
+   }
+  },
+  "herr_schachtafeln_1533": {
+   "genre": "REGIMEN",
+   "lang": "de",
+   "n_total": 15523
+  },
+  "hildegard_physica": {
+   "genre": "HERBAL",
+   "lang": "la",
+   "n_total": 36592,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7494215640906987,
+    "freq_rank480": 6,
+    "types": 3511,
+    "hapax_share_types": 0.5183708345200797
+   }
+  },
+  "hyginus_astronomica": {
+   "genre": "ASTRO",
+   "lang": "la",
+   "n_total": 21365
+  },
+  "judizios_estrellas": {
+   "genre": "ASTRO",
+   "lang": "es",
+   "n_total": 199867,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.8021749190189726,
+    "freq_rank480": 6,
+    "types": 2906,
+    "hapax_share_types": 0.5258086717136958
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.8092100039698293,
+    "freq_rank480": 10,
+    "types": 3793,
+    "hapax_share_types": 0.5059319799630899
+   }
+  },
+  "kalender_shepherdes_astro": {
+   "genre": "ASTRO",
+   "lang": "en",
+   "n_total": 25170,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7938917167977788,
+    "freq_rank480": 6,
+    "types": 3321,
+    "hapax_share_types": 0.5907859078590786
+   }
+  },
+  "liber_de_coquina": {
+   "genre": "RECIPE",
+   "lang": "la",
+   "n_total": 9086
+  },
+  "libro_cruzes": {
+   "genre": "ASTRO",
+   "lang": "es",
+   "n_total": 105109,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.9465525219805645,
+    "freq_rank480": 2,
+    "types": 1418,
+    "hapax_share_types": 0.5084626234132581
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.9572846367606193,
+    "freq_rank480": 3,
+    "types": 1635,
+    "hapax_share_types": 0.4935779816513762
+   }
+  },
+  "limburger_chronik": {
+   "genre": "RECORDS",
+   "lang": "gmh",
+   "n_total": 24353,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7770939379916705,
+    "freq_rank480": 6,
+    "types": 3451,
+    "hapax_share_types": 0.5740365111561866
+   }
+  },
+  "livre_des_simples": {
+   "genre": "HERBAL",
+   "lang": "fro",
+   "n_total": 54015,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.8151318833873207,
+    "freq_rank480": 6,
+    "types": 3049,
+    "hapax_share_types": 0.5854378484749098
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.8149530236866481,
+    "freq_rank480": 9,
+    "types": 4136,
+    "hapax_share_types": 0.5674564796905223
+   }
+  },
+  "lunario_granollachs_1495": {
+   "genre": "ASTRO",
+   "lang": "es",
+   "n_total": 4655
+  },
+  "mendez_exercicio_1553": {
+   "genre": "REGIMEN",
+   "lang": "es",
+   "n_total": 38931,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.798611753817677,
+    "freq_rank480": 5,
+    "types": 3343,
+    "hapax_share_types": 0.599461561471732
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.789466719597724,
+    "freq_rank480": 9,
+    "types": 4790,
+    "hapax_share_types": 0.5816283924843424
+   }
+  },
+  "nunez_parto_1580": {
+   "genre": "REGIMEN",
+   "lang": "es",
+   "n_total": 35240,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7509949097639982,
+    "freq_rank480": 5,
+    "types": 3936,
+    "hapax_share_types": 0.5901930894308943
+   }
+  },
+  "paynell_regimen_1528": {
+   "genre": "REGIMEN",
+   "lang": "en",
+   "n_total": 52238,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.8094400740397963,
+    "freq_rank480": 6,
+    "types": 2936,
+    "hapax_share_types": 0.5303133514986376
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.7934100833664153,
+    "freq_rank480": 10,
+    "types": 4193,
+    "hapax_share_types": 0.5127593608394944
+   }
+  },
+  "pseudo_apuleius": {
+   "genre": "HERBAL",
+   "lang": "la",
+   "n_total": 12520
+  },
+  "pseudo_lull_liber_mercuriorum": {
+   "genre": "TREATISE",
+   "lang": "la",
+   "n_total": 4323
+  },
+  "pseudo_lull_practica_de_furnis": {
+   "genre": "TREATISE",
+   "lang": "la",
+   "n_total": 14038
+  },
+  "pseudo_lull_testamentum": {
+   "genre": "TREATISE",
+   "lang": "la",
+   "n_total": 60013,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.6417399352151781,
+    "freq_rank480": 7,
+    "types": 5091,
+    "hapax_share_types": 0.5989000196425064
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.6443297604869658,
+    "freq_rank480": 11,
+    "types": 7004,
+    "hapax_share_types": 0.5712450028555112
+   }
+  },
+  "puff_1501": {
+   "genre": "HERBAL",
+   "lang": "de",
+   "n_total": 3824
+  },
+  "repertorio_tiempos_1492": {
+   "genre": "ASTRO",
+   "lang": "es",
+   "n_total": 10471
+  },
+  "roesslin_rosengarten": {
+   "genre": "REGIMEN",
+   "lang": "de",
+   "n_total": 24434,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7899583526145303,
+    "freq_rank480": 6,
+    "types": 3168,
+    "hapax_share_types": 0.5397727272727273
+   }
+  },
+  "rupescissa_quinta_essentia": {
+   "genre": "TREATISE",
+   "lang": "la",
+   "n_total": 18850
+  },
+  "sevillana_medicina_1545": {
+   "genre": "REGIMEN",
+   "lang": "es",
+   "n_total": 75812,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7908375751966682,
+    "freq_rank480": 6,
+    "types": 3116,
+    "hapax_share_types": 0.5397946084724005
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.7719465396321291,
+    "freq_rank480": 10,
+    "types": 4534,
+    "hapax_share_types": 0.5238200264666961
+   }
+  },
+  "tacuinum_1531": {
+   "genre": "REGIMEN",
+   "lang": "la",
+   "n_total": 12299
+  },
+  "theophilus_diversis_artibus": {
+   "genre": "TREATISE",
+   "lang": "la",
+   "n_total": 32029,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.6684868116612679,
+    "freq_rank480": 7,
+    "types": 4363,
+    "hapax_share_types": 0.5454962181984873
+   }
+  },
+  "tichtel_diary": {
+   "genre": "RECORDS",
+   "lang": "la",
+   "n_total": 18940
+  },
+  "treasure_pore_men_1526": {
+   "genre": "RECIPE",
+   "lang": "en",
+   "n_total": 21650,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.8524757056918093,
+    "freq_rank480": 5,
+    "types": 2481,
+    "hapax_share_types": 0.5372833534864974
+   }
+  },
+  "turner_herbal_1568": {
+   "genre": "HERBAL",
+   "lang": "en",
+   "n_total": 234664,
+   "N_B": {
+    "n": 21610,
+    "coverage": 0.7901897269782509,
+    "freq_rank480": 6,
+    "types": 3278,
+    "hapax_share_types": 0.5646735814521049
+   },
+   "N_all": {
+    "n": 37785,
+    "coverage": 0.7851263728992987,
+    "freq_rank480": 10,
+    "types": 4546,
+    "hapax_share_types": 0.5477342718873736
+   }
+  }
+ }
+}

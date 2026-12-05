@@ -1,0 +1,26 @@
+acta_facultatis_medicae          n  96 zmax  20.47 at k  3 sil 0.316 above99 11/11
+annales_fuldenses                n  72 zmax  14.64 at k  2 sil 0.300 above99 11/11
+brunschwig_1500_herbal           n 109 zmax  20.38 at k  2 sil 0.345 above99 11/11
+brunschwig_1512_v                n 100 zmax  18.40 at k 12 sil 0.278 above99 10/11
+byrth_mankynde_1540              n  85 zmax  14.08 at k 11 sil 0.253 above99 11/11
+carbon_comadres_1541             n  98 zmax  15.06 at k 12 sil 0.258 above99 10/11
+compost_ptholomeus_1530          n  97 zmax  19.78 at k 10 sil 0.273 above99 11/11
+elyot_castel_1539                n  90 zmax  15.51 at k  9 sil 0.268 above99 11/11
+firmicus_mathesis                n 109 zmax  17.22 at k  2 sil 0.347 above99 11/11
+henslow_1899                     n  85 zmax  13.93 at k 10 sil 0.253 above99 11/11
+hildegard_physica                n 101 zmax  14.13 at k  3 sil 0.303 above99 11/11
+judizios_estrellas               n 118 zmax  21.93 at k  9 sil 0.285 above99 11/11
+kalender_shepherdes_astro        n  87 zmax  16.87 at k 12 sil 0.273 above99 11/11
+libro_cruzes                     n  73 zmax  26.52 at k  9 sil 0.419 above99 11/11
+limburger_chronik                n 103 zmax  15.12 at k  9 sil 0.247 above99 11/11
+livre_des_simples                n 100 zmax  15.69 at k  9 sil 0.257 above99 11/11
+mendez_exercicio_1553            n  88 zmax  12.09 at k 11 sil 0.224 above99 10/11
+nunez_parto_1580                 n  97 zmax  13.18 at k 12 sil 0.239 above99 11/11
+paynell_regimen_1528             n 105 zmax  20.19 at k 11 sil 0.280 above99 11/11
+pseudo_lull_testamentum          n  92 zmax  11.69 at k 11 sil 0.220 above99 11/11
+roesslin_rosengarten             n  98 zmax  15.38 at k 11 sil 0.260 above99 11/11
+sevillana_medicina_1545          n 104 zmax  22.68 at k  9 sil 0.289 above99 11/11
+theophilus_diversis_artibus      n 105 zmax  13.26 at k  2 sil 0.309 above99 11/11
+treasure_pore_men_1526           n 108 zmax  19.03 at k 10 sil 0.251 above99 10/11
+turner_herbal_1568               n  95 zmax  15.19 at k 12 sil 0.263 above99 11/11
+real works: 25; zmax min 11.69 10th pct 13.21 median 15.51 max 26.52

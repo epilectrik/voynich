@@ -1,0 +1,47 @@
+{
+ "a": {
+  "n_folios": 80,
+  "r_dark_bridge": -0.8338749549681326,
+  "r_dark_bridge_among_nondark": -0.3744358256053012,
+  "r_ht_grammar": -1.0,
+  "mean_dark_share": 0.11307073690457763,
+  "mean_bridge_share": 0.8049658663015424,
+  "mean_dark_plus_bridge": 0.9180366032061201
+ },
+ "b": {
+  "dark": {
+   "n_tokens": 2670,
+   "n_middles": 249,
+   "sections": {
+    "H": 318,
+    "B": 749,
+    "T": 45,
+    "C": 125,
+    "S": 1433
+   },
+   "js_obs": 0.4171416191025882,
+   "js_null_mean": 0.26940042012695575,
+   "js_null_sd": 0.015178722286528917,
+   "excess_over_null": 0.14774119897563243
+  },
+  "bridge": {
+   "n_tokens": 17141,
+   "n_middles": 73,
+   "sections": {
+    "H": 2817,
+    "B": 5048,
+    "T": 247,
+    "C": 997,
+    "S": 8032
+   },
+   "js_obs": 0.09442342935296395,
+   "js_null_mean": 0.02852553467286515,
+   "js_null_sd": 0.003294430108211501,
+   "excess_over_null": 0.0658978946800988
+  },
+  "bridge_subsampled_to_dark_n": {
+   "js_obs_mean": 0.18675223356428325,
+   "js_null_mean": 0.12862353926934625
+  }
+ }
+}

@@ -1,0 +1,954 @@
+{
+ "B": {
+  "S1_folio": {
+   "ratio": 1.6811390295441464,
+   "n_blocks": 80,
+   "null_mean": 1.013428639486502,
+   "p_upper": 0.0004997501249375312
+  },
+  "S1_par": {
+   "ratio": 1.6861208680787023,
+   "n_blocks": 456,
+   "null_mean": 1.1024743415983846,
+   "p_upper": 0.0004997501249375312
+  },
+  "S1e_folio": {
+   "ratio": 1.6636880667098446,
+   "n_tokens_head": 800
+  },
+  "S1e_par": {
+   "ratio": 1.6796841914407268,
+   "n_tokens_head": 4170
+  },
+  "S2": {
+   "first_ratio": 1.6804385623879565,
+   "last_ratio": 1.7424121831285055,
+   "mid_share": 0.22925319036472097,
+   "n_lines": 1830
+  },
+  "S3": {
+   "oe": 0.9395187903758074
+  },
+  "S4": {
+   "ratio": 1.323794394492126,
+   "ht_mean": 5.274844011565972,
+   "other_mean": 3.9846399361659683
+  },
+  "S5_folio": {
+   "hapax_share_types": 0.7411933860531992,
+   "one_block_share_types": 0.7467050083872514,
+   "n_types": 4173
+  },
+  "S6_folio": {
+   "dispersion": 7.681023277805934,
+   "n_blocks": 79
+  },
+  "S7_folio": {
+   "ht_ratio": 2.0487719042964367,
+   "all_ratio": 1.3251289853250623,
+   "n_blocks": 80
+  },
+  "S5L_folio": {
+   "hapax_share": 0.6402116402116402,
+   "n_types": 378
+  },
+  "own_cut_agreement": 0.9621471540953263,
+  "S1_folio_own": {
+   "ratio": 1.7492282015086755,
+   "n_blocks": 80,
+   "null_mean": 1.0249762362967219,
+   "p_upper": 0.0004997501249375312
+  },
+  "S1_par_own": {
+   "ratio": 1.7135338183171551,
+   "n_blocks": 456,
+   "null_mean": 1.1050438225711754,
+   "p_upper": 0.0004997501249375312
+  },
+  "S2_own": {
+   "first_ratio": 1.6753416886423982,
+   "last_ratio": 1.7665494023507236,
+   "mid_share": 0.2276674469531073,
+   "n_lines": 1830
+  },
+  "S4_own": {
+   "ratio": 1.3066949287295104,
+   "ht_mean": 5.231471617714199,
+   "other_mean": 4.003590664272891
+  },
+  "S4_own_letters": {
+   "ratio": 1.3044329436335187,
+   "ht_mean": 6.171054633997869,
+   "other_mean": 4.730833167098877
+  },
+  "S4_letters": {
+   "ratio": 1.3182224347964724,
+   "ht_mean": 6.212448637954649,
+   "other_mean": 4.712746858168761
+  }
+ },
+ "line_controls": {
+  "Aberdeen Bestiary (pages)": {
+   "n_tokens": 31839,
+   "S1": {
+    "ratio": 0.995954549389616,
+    "n_blocks": 150,
+    "null_mean": 0.9942480751348703,
+    "p_upper": 0.4852573713143428
+   },
+   "S2": {
+    "first_ratio": 1.0965049454619138,
+    "last_ratio": 1.238434520811225,
+    "mid_share": 0.2962404852980951,
+    "n_lines": 2195
+   },
+   "S3": {
+    "oe": 0.9461691988884325
+   },
+   "S4": {
+    "ratio": 1.6783378079509326,
+    "ht_mean": 7.664394174155563,
+    "other_mean": 4.56665764058128
+   },
+   "S5": {
+    "hapax_share_types": 0.8128755364806867,
+    "one_block_share_types": 0.8515021459227468,
+    "n_types": 8155
+   },
+   "S6": {
+    "dispersion": 3.4156447196438453,
+    "n_blocks": 148
+   },
+   "S1e": {
+    "ratio": 1.0228232230059684,
+    "n_tokens_head": 1500
+   },
+   "S7": {
+    "ht_ratio": 9.187157276658956,
+    "all_ratio": 1.5514806733138176,
+    "n_blocks": 150
+   },
+   "S5L": {
+    "hapax_share": 0.7183098591549296,
+    "n_types": 355
+   }
+  },
+  "Brunschwig 1500 (paragraphs)": {
+   "n_tokens": 157574,
+   "S1": {
+    "ratio": 1.0768430175240544,
+    "n_blocks": 2314,
+    "null_mean": 0.906175353229446,
+    "p_upper": 0.0004997501249375312
+   },
+   "S2": {
+    "first_ratio": 1.467254483704307,
+    "last_ratio": 1.3410331575682748,
+    "mid_share": 0.2728176169556697,
+    "n_lines": 19121
+   },
+   "S3": {
+    "oe": 0.8711646998851704
+   },
+   "S4": {
+    "ratio": 1.5668871018044985,
+    "ht_mean": 5.820788979336255,
+    "other_mean": 3.714874525824336
+   },
+   "S5": {
+    "hapax_share_types": 0.554118111791428,
+    "one_block_share_types": 0.5747580485877938,
+    "n_types": 10126
+   },
+   "S6": {
+    "dispersion": 5.651814163785418,
+    "n_blocks": 626
+   },
+   "S1e": {
+    "ratio": 0.8914201220406587,
+    "n_tokens_head": 23070
+   },
+   "S7": {
+    "ht_ratio": 15.104558530202347,
+    "all_ratio": 1.7127164258042618,
+    "n_blocks": 2314
+   },
+   "S5L": {
+    "hapax_share": 0.23370319001386963,
+    "n_types": 1442
+   }
+  },
+  "Gaskell-Bowern gibberish (blocks)": {
+   "n_tokens": 9558,
+   "S1": {
+    "ratio": 0.8053659042357563,
+    "n_blocks": 111,
+    "null_mean": 0.9624888188077072,
+    "p_upper": 0.9985007496251874
+   },
+   "S2": {
+    "first_ratio": 0.9220194167132942,
+    "last_ratio": 0.8792453200616466,
+    "mid_share": 0.31807666886979513,
+    "n_lines": 1323
+   },
+   "S3": {
+    "oe": 0.9937059636489021
+   },
+   "S4": {
+    "ratio": 1.317046121691906,
+    "ht_mean": 5.8255333792154165,
+    "other_mean": 4.423180998196031
+   },
+   "S5": {
+    "hapax_share_types": 1.0,
+    "one_block_share_types": 1.0,
+    "n_types": 2906
+   },
+   "S6": {
+    "dispersion": 70.64222129529202,
+    "n_blocks": 72
+   },
+   "S1e": {
+    "ratio": 0.7964497522138274,
+    "n_tokens_head": 990
+   },
+   "S7": {
+    "ht_ratio": NaN,
+    "all_ratio": 17.923719532255962,
+    "n_blocks": 111
+   },
+   "S5L": {
+    "hapax_share": 1.0,
+    "n_types": 187
+   }
+  }
+ },
+ "entry_controls": {
+  "acta_facultatis_medicae": {
+   "genre": "RECORDS",
+   "S1e": {
+    "ratio": 0.43225929687572795,
+    "n_tokens_head": 1700
+   },
+   "S3": {
+    "oe": 1.0592031591432622
+   },
+   "S4": {
+    "ratio": 1.518780350601451,
+    "ht_mean": 7.809009283214123,
+    "other_mean": 5.14163175743068
+   },
+   "S5": {
+    "hapax_share_types": 0.6899879372738239,
+    "one_block_share_types": 0.7232810615199035,
+    "n_types": 4145
+   },
+   "S6": {
+    "dispersion": 4.651443184994745,
+    "n_blocks": 128
+   },
+   "S7": {
+    "ht_ratio": 4.577190357533206,
+    "all_ratio": 1.3778441567187087,
+    "n_blocks": 175
+   }
+  },
+  "annales_fuldenses": {
+   "genre": "RECORDS",
+   "S1e": {
+    "ratio": 0.7170790925042414,
+    "n_tokens_head": 1390
+   },
+   "S3": {
+    "oe": 1.1035775934683834
+   },
+   "S4": {
+    "ratio": 1.5733972259062556,
+    "ht_mean": 8.331608583168467,
+    "other_mean": 5.295298889553827
+   },
+   "S5": {
+    "hapax_share_types": 0.8266071428571429,
+    "one_block_share_types": 0.8444642857142857,
+    "n_types": 5600
+   },
+   "S6": {
+    "dispersion": 3.7775263986404393,
+    "n_blocks": 93
+   },
+   "S7": {
+    "ht_ratio": 8.777527012598057,
+    "all_ratio": 1.7999154674647033,
+    "n_blocks": 167
+   }
+  },
+  "brunschwig_1500_herbal": {
+   "genre": "HERBAL",
+   "S1e": {
+    "ratio": 0.7701324941108556,
+    "n_tokens_head": 670
+   },
+   "S3": {
+    "oe": 1.0504440760990574
+   },
+   "S4": {
+    "ratio": 1.5336223892351524,
+    "ht_mean": 6.043226788432268,
+    "other_mean": 3.940492021276596
+   },
+   "S5": {
+    "hapax_share_types": 0.6427338626164998,
+    "one_block_share_types": 0.7003797031411805,
+    "n_types": 2897
+   },
+   "S6": {
+    "dispersion": 2.8202138227944444,
+    "n_blocks": 66
+   },
+   "S7": {
+    "ht_ratio": 1.4716148962743298,
+    "all_ratio": 1.0909709193128805,
+    "n_blocks": 67
+   }
+  },
+  "brunschwig_1512_v": {
+   "genre": "RECIPE",
+   "S1e": {
+    "ratio": 0.902522047350499,
+    "n_tokens_head": 1990
+   },
+   "S3": {
+    "oe": 0.8887139800587329
+   },
+   "S4": {
+    "ratio": 1.791231119471008,
+    "ht_mean": 6.195066240292371,
+    "other_mean": 3.4585521505018946
+   },
+   "S5": {
+    "hapax_share_types": 0.6158422041327489,
+    "one_block_share_types": 0.6458985597996243,
+    "n_types": 3194
+   },
+   "S6": {
+    "dispersion": 2.06050656652455,
+    "n_blocks": 142
+   },
+   "S7": {
+    "ht_ratio": 5.671395157157154,
+    "all_ratio": 1.3176065239560075,
+    "n_blocks": 208
+   }
+  },
+  "byrth_mankynde_1540": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 1.1613420081569237,
+    "n_tokens_head": 190
+   },
+   "S3": {
+    "oe": 0.8741010155437313
+   },
+   "S4": {
+    "ratio": 1.8578541763696448,
+    "ht_mean": 6.44300715264039,
+    "other_mean": 3.4679832435667266
+   },
+   "S5": {
+    "hapax_share_types": 0.6018486819582335,
+    "one_block_share_types": 0.6655255049640534,
+    "n_types": 2921
+   },
+   "S6": {
+    "dispersion": 3.606433306144251,
+    "n_blocks": 19
+   },
+   "S7": {
+    "ht_ratio": 1.8529066280386701,
+    "all_ratio": 1.4456451859924844,
+    "n_blocks": 19
+   }
+  },
+  "carbon_comadres_1541": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 0.5827107022126614,
+    "n_tokens_head": 320
+   },
+   "S3": {
+    "oe": 0.8928791046611733
+   },
+   "S4": {
+    "ratio": 1.9768492023174224,
+    "ht_mean": 7.01035795887281,
+    "other_mean": 3.546227982718511
+   },
+   "S5": {
+    "hapax_share_types": 0.6822691427117782,
+    "one_block_share_types": 0.7359450521495803,
+    "n_types": 3931
+   },
+   "S6": {
+    "dispersion": 7.13864668437097,
+    "n_blocks": 32
+   },
+   "S7": {
+    "ht_ratio": 2.0080295427458474,
+    "all_ratio": 1.234030190875431,
+    "n_blocks": 32
+   }
+  },
+  "compost_ptholomeus_1530": {
+   "genre": "ASTRO",
+   "S1e": {
+    "ratio": 0.9671157507355688,
+    "n_tokens_head": 690
+   },
+   "S3": {
+    "oe": 0.7649172406829584
+   },
+   "S4": {
+    "ratio": 1.8377406715623232,
+    "ht_mean": 6.337597076290543,
+    "other_mean": 3.4485807352256863
+   },
+   "S5": {
+    "hapax_share_types": 0.572635814889336,
+    "one_block_share_types": 0.6309859154929578,
+    "n_types": 2485
+   },
+   "S6": {
+    "dispersion": 4.430830742364587,
+    "n_blocks": 57
+   },
+   "S7": {
+    "ht_ratio": 3.3925440522970276,
+    "all_ratio": 1.9653048477176063,
+    "n_blocks": 69
+   }
+  },
+  "elyot_castel_1539": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 0.9863269111249223,
+    "n_tokens_head": 450
+   },
+   "S3": {
+    "oe": 0.816809620526908
+   },
+   "S4": {
+    "ratio": 1.8148388261593884,
+    "ht_mean": 6.75589712372546,
+    "other_mean": 3.7225879380277944
+   },
+   "S5": {
+    "hapax_share_types": 0.6081644815256257,
+    "one_block_share_types": 0.6620977353992848,
+    "n_types": 3356
+   },
+   "S6": {
+    "dispersion": 8.08122584765393,
+    "n_blocks": 43
+   },
+   "S7": {
+    "ht_ratio": 1.9888770986035518,
+    "all_ratio": 1.2920159090200474,
+    "n_blocks": 45
+   }
+  },
+  "firmicus_mathesis": {
+   "genre": "ASTRO",
+   "S1e": {
+    "ratio": 1.0052725740138653,
+    "n_tokens_head": 360
+   },
+   "S3": {
+    "oe": 1.2357476788742423
+   },
+   "S4": {
+    "ratio": 1.620506618261397,
+    "ht_mean": 7.852793423656569,
+    "other_mean": 4.845887906389203
+   },
+   "S5": {
+    "hapax_share_types": 0.633259300388673,
+    "one_block_share_types": 0.7134925041643532,
+    "n_types": 3602
+   },
+   "S6": {
+    "dispersion": 21.247941066394258,
+    "n_blocks": 35
+   },
+   "S7": {
+    "ht_ratio": 2.827900480304593,
+    "all_ratio": 1.6544570840302557,
+    "n_blocks": 36
+   }
+  },
+  "henslow_1899": {
+   "genre": "RECIPE",
+   "S1e": {
+    "ratio": 1.2160986099593811,
+    "n_tokens_head": 2730
+   },
+   "S3": {
+    "oe": 0.8454798509285527
+   },
+   "S4": {
+    "ratio": 1.7336486876911634,
+    "ht_mean": 5.2535018270401945,
+    "other_mean": 3.0303151176705225
+   },
+   "S5": {
+    "hapax_share_types": 0.6779220779220779,
+    "one_block_share_types": 0.6998556998556998,
+    "n_types": 3465
+   },
+   "S6": {
+    "dispersion": 4.178391338429335,
+    "n_blocks": 134
+   },
+   "S7": {
+    "ht_ratio": 7.201270206611127,
+    "all_ratio": 1.5117869869864364,
+    "n_blocks": 296
+   }
+  },
+  "hildegard_physica": {
+   "genre": "HERBAL",
+   "S1e": {
+    "ratio": 1.1419565217391305,
+    "n_tokens_head": 1800
+   },
+   "S3": {
+    "oe": 1.0101234952647369
+   },
+   "S4": {
+    "ratio": 1.7410216504638236,
+    "ht_mean": 6.996499238964993,
+    "other_mean": 4.0186170212765955
+   },
+   "S5": {
+    "hapax_share_types": 0.5717876217404964,
+    "one_block_share_types": 0.6619541313226516,
+    "n_types": 3183
+   },
+   "S6": {
+    "dispersion": 2.2226533294209596,
+    "n_blocks": 154
+   },
+   "S7": {
+    "ht_ratio": 3.2211965760201955,
+    "all_ratio": 1.2553266161004457,
+    "n_blocks": 184
+   }
+  },
+  "judizios_estrellas": {
+   "genre": "ASTRO",
+   "S1e": {
+    "ratio": 0.9450661436702045,
+    "n_tokens_head": 240
+   },
+   "S3": {
+    "oe": 0.8835891768770842
+   },
+   "S4": {
+    "ratio": 1.8816742364976702,
+    "ht_mean": 6.579604261796042,
+    "other_mean": 3.4966755319148937
+   },
+   "S5": {
+    "hapax_share_types": 0.5690875232774674,
+    "one_block_share_types": 0.6953445065176909,
+    "n_types": 2685
+   },
+   "S6": {
+    "dispersion": 16.58092395409913,
+    "n_blocks": 24
+   },
+   "S7": {
+    "ht_ratio": 2.5231197057194157,
+    "all_ratio": 1.5485840070513703,
+    "n_blocks": 24
+   }
+  },
+  "kalender_shepherdes_astro": {
+   "genre": "ASTRO",
+   "S1e": {
+    "ratio": 1.0061389621030612,
+    "n_tokens_head": 710
+   },
+   "S3": {
+    "oe": 0.8295869931575975
+   },
+   "S4": {
+    "ratio": 1.8107325661824738,
+    "ht_mean": 6.275384381184351,
+    "other_mean": 3.465660527890433
+   },
+   "S5": {
+    "hapax_share_types": 0.6343355965082444,
+    "one_block_share_types": 0.6863886194633042,
+    "n_types": 3093
+   },
+   "S6": {
+    "dispersion": 7.241197161530329,
+    "n_blocks": 62
+   },
+   "S7": {
+    "ht_ratio": 4.292155443703231,
+    "all_ratio": 1.7711736975528898,
+    "n_blocks": 72
+   }
+  },
+  "libro_cruzes": {
+   "genre": "ASTRO",
+   "S1e": {
+    "ratio": 1.6682250272713106,
+    "n_tokens_head": 200
+   },
+   "S3": {
+    "oe": 1.2035658109709362
+   },
+   "S4": {
+    "ratio": 1.8967675054760098,
+    "ht_mean": 5.874789013349701,
+    "other_mean": 3.097263632147353
+   },
+   "S5": {
+    "hapax_share_types": 0.5205776173285198,
+    "one_block_share_types": 0.6570397111913358,
+    "n_types": 1385
+   },
+   "S6": {
+    "dispersion": 177.04009741909604,
+    "n_blocks": 19
+   },
+   "S7": {
+    "ht_ratio": 1.5119078303757765,
+    "all_ratio": 1.4109271293355374,
+    "n_blocks": 20
+   }
+  },
+  "limburger_chronik": {
+   "genre": "RECORDS",
+   "S1e": {
+    "ratio": 0.5417467455621302,
+    "n_tokens_head": 1690
+   },
+   "S3": {
+    "oe": 0.8279800849261105
+   },
+   "S4": {
+    "ratio": 1.7169956176632397,
+    "ht_mean": 6.573865367042339,
+    "other_mean": 3.82870247274661
+   },
+   "S5": {
+    "hapax_share_types": 0.6202254226675016,
+    "one_block_share_types": 0.6643706950532248,
+    "n_types": 3194
+   },
+   "S6": {
+    "dispersion": 2.442145273409455,
+    "n_blocks": 122
+   },
+   "S7": {
+    "ht_ratio": 1.3226008422447553,
+    "all_ratio": 1.0343243388262524,
+    "n_blocks": 177
+   }
+  },
+  "livre_des_simples": {
+   "genre": "HERBAL",
+   "S1e": {
+    "ratio": 1.3744907693170978,
+    "n_tokens_head": 710
+   },
+   "S3": {
+    "oe": 0.7936567285090769
+   },
+   "S4": {
+    "ratio": 1.8042131352856092,
+    "ht_mean": 5.827649208282582,
+    "other_mean": 3.2300226033772104
+   },
+   "S5": {
+    "hapax_share_types": 0.625,
+    "one_block_share_types": 0.6722689075630253,
+    "n_types": 2856
+   },
+   "S6": {
+    "dispersion": 1.934839693119935,
+    "n_blocks": 71
+   },
+   "S7": {
+    "ht_ratio": 1.0989101007665665,
+    "all_ratio": 1.0577786824103392,
+    "n_blocks": 71
+   }
+  },
+  "mendez_exercicio_1553": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 0.6111173051997827,
+    "n_tokens_head": 220
+   },
+   "S3": {
+    "oe": 0.6555116438253501
+   },
+   "S4": {
+    "ratio": 2.0787301178108257,
+    "ht_mean": 6.546770262035344,
+    "other_mean": 3.1494084806593112
+   },
+   "S5": {
+    "hapax_share_types": 0.639030612244898,
+    "one_block_share_types": 0.6941964285714286,
+    "n_types": 3136
+   },
+   "S6": {
+    "dispersion": 2.961023388826221,
+    "n_blocks": 22
+   },
+   "S7": {
+    "ht_ratio": 1.477813233038392,
+    "all_ratio": 1.1684482973725872,
+    "n_blocks": 22
+   }
+  },
+  "nunez_parto_1580": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 0.364665412705675,
+    "n_tokens_head": 90
+   },
+   "S3": {
+    "oe": 0.8839225315060255
+   },
+   "S4": {
+    "ratio": 1.9746012358131446,
+    "ht_mean": 6.754834779960408,
+    "other_mean": 3.4208602007578275
+   },
+   "S5": {
+    "hapax_share_types": 0.6381868131868131,
+    "one_block_share_types": 0.7291208791208791,
+    "n_types": 3640
+   },
+   "S6": {
+    "dispersion": 2.8784320800188374,
+    "n_blocks": 9
+   },
+   "S7": {
+    "ht_ratio": 1.3364815063447237,
+    "all_ratio": 1.1869845715034262,
+    "n_blocks": 9
+   }
+  },
+  "paynell_regimen_1528": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 0.884111135921401,
+    "n_tokens_head": 290
+   },
+   "S3": {
+    "oe": 0.7921965404264217
+   },
+   "S4": {
+    "ratio": 1.8105854800040202,
+    "ht_mean": 6.589274832419257,
+    "other_mean": 3.639306127874518
+   },
+   "S5": {
+    "hapax_share_types": 0.5713761467889908,
+    "one_block_share_types": 0.6543119266055046,
+    "n_types": 2725
+   },
+   "S6": {
+    "dispersion": 3.983157846689745,
+    "n_blocks": 29
+   },
+   "S7": {
+    "ht_ratio": 1.4076820393368699,
+    "all_ratio": 1.1272099585937412,
+    "n_blocks": 29
+   }
+  },
+  "pseudo_lull_testamentum": {
+   "genre": "TREATISE",
+   "S1e": {
+    "ratio": 0.6994188738572203,
+    "n_tokens_head": 430
+   },
+   "S3": {
+    "oe": 1.0741581304054468
+   },
+   "S4": {
+    "ratio": 1.6915025509380384,
+    "ht_mean": 8.239537361132248,
+    "other_mean": 4.87113504887293
+   },
+   "S5": {
+    "hapax_share_types": 0.6927970915700977,
+    "one_block_share_types": 0.7375596455351057,
+    "n_types": 4401
+   },
+   "S6": {
+    "dispersion": 5.901041588959633,
+    "n_blocks": 43
+   },
+   "S7": {
+    "ht_ratio": 2.047363511236938,
+    "all_ratio": 1.1770955620217498,
+    "n_blocks": 43
+   }
+  },
+  "roesslin_rosengarten": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 0.9054312854297534,
+    "n_tokens_head": 120
+   },
+   "S3": {
+    "oe": 0.9946172771665147
+   },
+   "S4": {
+    "ratio": 1.7113924161452718,
+    "ht_mean": 6.533993902439025,
+    "other_mean": 3.817940199335548
+   },
+   "S5": {
+    "hapax_share_types": 0.5840163934426229,
+    "one_block_share_types": 0.6724726775956285,
+    "n_types": 2928
+   },
+   "S6": {
+    "dispersion": 5.185020029244125,
+    "n_blocks": 12
+   },
+   "S7": {
+    "ht_ratio": 1.3222088976913857,
+    "all_ratio": 1.20387145547416,
+    "n_blocks": 12
+   }
+  },
+  "sevillana_medicina_1545": {
+   "genre": "REGIMEN",
+   "S1e": {
+    "ratio": 0.7338034892413557,
+    "n_tokens_head": 170
+   },
+   "S3": {
+    "oe": 0.7307052022549454
+   },
+   "S4": {
+    "ratio": 2.0018104002184147,
+    "ht_mean": 6.607398386360177,
+    "other_mean": 3.300711388870421
+   },
+   "S5": {
+    "hapax_share_types": 0.5874956339504017,
+    "one_block_share_types": 0.7041564792176039,
+    "n_types": 2863
+   },
+   "S6": {
+    "dispersion": 8.909850941527072,
+    "n_blocks": 17
+   },
+   "S7": {
+    "ht_ratio": 1.7024976559879643,
+    "all_ratio": 1.2126144084053572,
+    "n_blocks": 17
+   }
+  },
+  "theophilus_diversis_artibus": {
+   "genre": "TREATISE",
+   "S1e": {
+    "ratio": 1.1513879781420766,
+    "n_tokens_head": 1350
+   },
+   "S3": {
+    "oe": 0.9003193502890229
+   },
+   "S4": {
+    "ratio": 1.5841276708173146,
+    "ht_mean": 7.384591961023142,
+    "other_mean": 4.661614147054913
+   },
+   "S5": {
+    "hapax_share_types": 0.6274716583179542,
+    "one_block_share_types": 0.6656999736356446,
+    "n_types": 3793
+   },
+   "S6": {
+    "dispersion": 3.651629350030045,
+    "n_blocks": 118
+   },
+   "S7": {
+    "ht_ratio": 5.9476510400328975,
+    "all_ratio": 1.616272050758443,
+    "n_blocks": 135
+   }
+  },
+  "treasure_pore_men_1526": {
+   "genre": "RECIPE",
+   "S1e": {
+    "ratio": 1.0272828867310702,
+    "n_tokens_head": 3350
+   },
+   "S3": {
+    "oe": 0.906588959041606
+   },
+   "S4": {
+    "ratio": 1.6433569526257967,
+    "ht_mean": 5.503357753357753,
+    "other_mean": 3.3488511090450257
+   },
+   "S5": {
+    "hapax_share_types": 0.5713673381911701,
+    "one_block_share_types": 0.5949421345906558,
+    "n_types": 2333
+   },
+   "S6": {
+    "dispersion": 1.5146876094314965,
+    "n_blocks": 178
+   },
+   "S7": {
+    "ht_ratio": 5.144206914803379,
+    "all_ratio": 1.3541404872759788,
+    "n_blocks": 362
+   }
+  },
+  "turner_herbal_1568": {
+   "genre": "HERBAL",
+   "S1e": {
+    "ratio": 1.0138212573534031,
+    "n_tokens_head": 370
+   },
+   "S3": {
+    "oe": 0.8658874846493806
+   },
+   "S4": {
+    "ratio": 1.7269740210728937,
+    "ht_mean": 6.299132288019486,
+    "other_mean": 3.6474968419652947
+   },
+   "S5": {
+    "hapax_share_types": 0.6078817733990147,
+    "one_block_share_types": 0.7008210180623974,
+    "n_types": 3045
+   },
+   "S6": {
+    "dispersion": 1.906628122655748,
+    "n_blocks": 37
+   },
+   "S7": {
+    "ht_ratio": 1.0931250568807829,
+    "all_ratio": 1.0258297008385193,
+    "n_blocks": 37
+   }
+  }
+ }
+}
