@@ -110,6 +110,37 @@ are within 5 tokens, against a within-page shuffle (200 shuffles).
 | Voynich B-S | × 1.56 | < 0.005 |
 | Real herbals | × 0.24–1.43 (median about 1.1) | only Turner above chance (1.43, p 0.025; English inflection) |
 
+## 7. Currier B against rival productions on B's own page skeleton (`scripts/f7_generators.py`; `log_f7_*.txt`)
+**Setup.** PHASE_757 harness. The generators were poured into B's P-line skeleton, so folio sizes are identical.
+Seeds: 3 for each generator, 2 for each Naibbe text.
+
+**Columns.**
+- priv: page-private token share.
+- rep: share of page-private types that repeat on their page.
+- loc2: twice-occurring words on the same page, × chance.
+- near: page-private types with a one-glyph look-alike on the same page, relative to other pages.
+- close: look-alike pairs within 5 tokens, relative to a within-page shuffle.
+
+All 83 B folios:
+
+| Text | priv | rep | loc2 | near | close |
+|---|---|---|---|---|---|
+| **Currier B** | **0.146** | **0.008** | **2.66** | **1.71** | **1.56** |
+| Timm & Schinner self-citation (as fitted, C2077) | 0.75 | 0.40 | 55–56 | 22–23 | 1.07–1.12 |
+| Class Markov M1 | 0.06 | 0.007–0.017 | 0.75–1.69 | 1.18–1.22 | 0.75–1.04 |
+| Edge-keyed resampler GEdge | 0.08 | 0.006–0.012 | 0.78–1.59 | 1.23–1.28 | 0.98–1.07 |
+| Naibbe GV1 on Pliny NH 16 / Dante (a cipher of real text) | 0.09–0.10 | 0.005–0.009 | 0.61–1.26 | 1.19–1.26 | 0.89–1.08 |
+
+The B-H and B-S subsets give the same ordering (`log_f7_generators.txt`).
+
+**Reading of section 7.**
+- B's low repeat rate of page-private words is also produced by every production without page memory, including a
+  published cipher of real text. In those productions, rare forms are rare draws, not page topics.
+- Timm's self-citation as fitted is far too page-local: 40% of its page-private words repeat, against B's 0.8%.
+- B keeps a modest page component that the memoryless productions lack: loc2 2.7, near 1.7.
+- B's sequential closeness of look-alikes (1.56) is reproduced by none of these productions and by none of the real
+  herbals but Turner. It is probably the adjacent near-repeat excess of PHASE_764, seen from another side.
+
 ## Reading
 - **No herbal-type head on Voynich herbal pages.**
   - Real herbals name the plant at the head of the entry and repeat it in the entry. That survives spelling
@@ -121,10 +152,16 @@ are within 5 tokens, against a within-page shuffle (200 shuffles).
   - What is page-local is one-glyph-different near-spellings, and these sit close together in the text.
   - This pattern is closer to local production of variants (cf. the near-repeat excess, PHASE_764: 0.049 vs 0.010 in
     meaningful text) than to a name re-mentioned across an entry.
+- **Where B sits (section 7).**
+  - On page locality B lies between the memoryless productions (about 1) and real books (median 12; herbals 23).
+  - On repeats of page-private words, B is with the memoryless productions and the Naibbe cipher, not with real text.
+  - This sharpens C531/Tier 0's "folio units with their own vocabulary": a folio's own vocabulary consists almost
+    entirely of words used once, not of words the page keeps returning to.
 - **Not shown.**
   - Whether the pages are herbals.
-  - Whether a disguise with unstable spellings could produce these numbers: no tested model fits all three.
-  - Whether meaningless production does: no generator was run here.
+  - Whether a disguise with unstable spellings could produce the A-H numbers: no tested model fits all three.
+  - Which production gives B's middle position. No tested production does. Candidates: page-level drift of a
+    generator's settings, or real text under a word-level disguise that changes form on nearly every use.
   - The A-H locality (2.5) rests on 8 pairs.
 - **If the herbal pages carry herbal text,** then a plant name is not written twice the same way on its own page, and
   its variants differ by about one glyph and stay close together. Any decipherment or generation claim for these
