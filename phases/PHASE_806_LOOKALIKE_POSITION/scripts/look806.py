@@ -99,6 +99,7 @@ def main():
     folios, _ = p801.voynich_units()
     texts.append(('A-H-80 (folio windows)', windows(folios[('A', 'H')], rng), P.glyph_units, 'voynich'))
     # ---- line controls (Aberdeen, gibberish)
+    sys.path.insert(0, str(ROOT / 'phases' / 'PHASE_802_HT_FREQUENCY_AUDIT' / 'scripts'))   # b4 imports common802
     b4 = _load('p806_b4', ROOT / 'phases' / 'PHASE_802_HT_FREQUENCY_AUDIT' / 'scripts' / 'b4_ht_rows.py')
     ctl = b4.line_controls()
     for name in ('Aberdeen Bestiary (pages)', 'Gaskell-Bowern gibberish (blocks)'):

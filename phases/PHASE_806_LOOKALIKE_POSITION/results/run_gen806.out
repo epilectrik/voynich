@@ -1,0 +1,38 @@
+check: pi=1 reproduces PHASE_805 word mu=0.3 page rho=0 (seed 804) token for token: True
+stage 1: 21 corpora (17s)
+G2 k=0.25                  s805: full priv 0.066 rep 0.053 loc2 4.904 near 1.544 close 0.839 FRONT 1.769 BACK 1.576  (93s)
+G0                         s804: full priv 0.061 rep 0.009 loc2 0.872 near 1.174 close 1.167 FRONT 1.163 BACK 1.203  (98s)
+G0                         s805: full priv 0.063 rep 0.010 loc2 1.063 near 1.213 close 1.410 FRONT 1.193 BACK 1.343  (99s)
+G2 k=0.25                  s804: full priv 0.065 rep 0.039 loc2 3.631 near 1.599 close 0.932 FRONT 1.930 BACK 1.641  (99s)
+word mu=0.3 page (805)     s804: full priv 0.142 rep 0.013 loc2 3.320 near 4.026 close 1.500 FRONT 4.239 BACK 4.987  (130s)
+B                          s804: full priv 0.146 rep 0.008 loc2 2.660 near 1.687 close 1.608 FRONT 1.832 BACK 1.888  (132s)
+word mu=0.3 page (805)     s805: full priv 0.142 rep 0.015 loc2 3.660 near 4.006 close 1.661 FRONT 4.009 BACK 5.180  (129s)
+family mu=0.3 page (805)   s805: full priv 0.139 rep 0.016 loc2 4.073 near 3.892 close 1.649 FRONT 4.270 BACK 4.854  (127s)
+family mu=0.3 page (805)   s804: full priv 0.139 rep 0.014 loc2 3.414 near 4.063 close 1.925 FRONT 4.265 BACK 5.082  (128s)
+word mu=0.3 mix pi=0.15    s804: full priv 0.138 rep 0.008 loc2 1.800 near 1.752 close 0.999 FRONT 1.819 BACK 1.835  (130s)
+word mu=0.3 mix pi=0.15    s805: full priv 0.138 rep 0.006 loc2 1.643 near 1.710 close 1.318 FRONT 1.674 BACK 1.862  (120s)
+word mu=0.3 mix pi=0.25    s804: full priv 0.135 rep 0.008 loc2 1.992 near 2.024 close 1.413 FRONT 2.039 BACK 2.270  (121s)
+word mu=0.3 mix pi=0.25    s805: full priv 0.137 rep 0.006 loc2 1.528 near 2.032 close 1.335 FRONT 1.988 BACK 2.361  (116s)
+word mu=0.3 mix pi=0.35    s805: full priv 0.140 rep 0.010 loc2 2.602 near 2.233 close 1.542 FRONT 2.211 BACK 2.421  (120s)
+word mu=0.3 mix pi=0.35    s804: full priv 0.138 rep 0.006 loc2 1.568 near 2.379 close 1.375 FRONT 2.200 BACK 2.913  (121s)
+family mu=0.3 mix pi=0.15  s804: full priv 0.134 rep 0.005 loc2 1.214 near 1.708 close 0.933 FRONT 1.754 BACK 1.852  (123s)
+family mu=0.3 mix pi=0.15  s805: full priv 0.142 rep 0.007 loc2 1.732 near 1.865 close 1.196 FRONT 1.846 BACK 1.997  (121s)
+family mu=0.3 mix pi=0.25  s804: full priv 0.136 rep 0.008 loc2 1.896 near 2.023 close 0.939 FRONT 2.009 BACK 2.283  (120s)
+family mu=0.3 mix pi=0.25  s805: full priv 0.143 rep 0.009 loc2 2.430 near 1.939 close 1.531 FRONT 2.012 BACK 2.068  (102s)
+family mu=0.3 mix pi=0.35  s804: full priv 0.134 rep 0.007 loc2 1.655 near 2.305 close 1.210 FRONT 2.370 BACK 2.639  (100s)
+family mu=0.3 mix pi=0.35  s805: full priv 0.137 rep 0.009 loc2 2.244 near 2.371 close 1.177 FRONT 2.477 BACK 2.606  (100s)
+check: pi=1 reproduces PHASE_805 page rho=0 corpus token for token: True
+B full: priv 0.146, rep 0.008, loc2 2.660, near 1.687, close 1.608, FRONT 1.832, BACK 1.888, near_exact 1.693
+B half-sample band (2.5-97.5%; median): priv [0.174, 0.206; 0.188], rep [0.012, 0.020; 0.016], loc2 [2.026, 3.223; 2.621], near [1.559, 1.715; 1.637], close [1.318, 1.658; 1.475], FRONT [1.634, 1.885; 1.757], BACK [1.755, 2.062; 1.891], near_exact [1.556, 1.718; 1.636]
+G0                         priv 0.122  rep 0.013* loc2 1.002  near 1.184  close 1.143  FRONT 1.207  BACK 1.243  | five 1/5 (dist 5.36) fails held-out | Q 1.03
+G2 k=0.25                  priv 0.130  rep 0.057  loc2 4.131  near 1.509  close 0.944  FRONT 1.741* BACK 1.596  | five 0/5 (dist 8.50) fails held-out | Q 0.92
+word mu=0.3 page (805)     priv 0.190* rep 0.017* loc2 2.565* near 3.003  close 1.474* FRONT 3.038  BACK 3.794  | five 4/5 (dist 8.23) fails held-out | Q 1.25 | coined 0.093, page-sourced 0.99
+family mu=0.3 page (805)   priv 0.187* rep 0.018* loc2 2.757* near 3.048  close 1.576* FRONT 3.203  BACK 3.798  | five 4/5 (dist 8.52) fails held-out | Q 1.19 | coined 0.090, page-sourced 0.98
+word mu=0.3 mix pi=0.15    priv 0.187* rep 0.012* loc2 1.829  near 1.564* close 1.137  FRONT 1.579  BACK 1.654  | five 3/5 (dist 0.70) fails held-out | Q 1.05 | coined 0.091, page-sourced 0.16
+word mu=0.3 mix pi=0.25    priv 0.184* rep 0.012  loc2 1.743  near 1.730  close 1.268  FRONT 1.712* BACK 1.954* | five 1/5 (dist 0.52) PASSES HELD-OUT | Q 1.14 | coined 0.091, page-sourced 0.26
+word mu=0.3 mix pi=0.35    priv 0.188* rep 0.012  loc2 1.834  near 1.899  close 1.314  FRONT 1.822* BACK 2.175  | five 1/5 (dist 1.35) fails held-out | Q 1.19 | coined 0.092, page-sourced 0.35
+family mu=0.3 mix pi=0.15  priv 0.188* rep 0.012* loc2 1.792  near 1.636* close 1.025  FRONT 1.658* BACK 1.757* | five 3/5 (dist 1.06) PASSES HELD-OUT | Q 1.06 | coined 0.091, page-sourced 0.14
+family mu=0.3 mix pi=0.25  priv 0.188* rep 0.013* loc2 1.956  near 1.734  close 1.110  FRONT 1.758* BACK 1.927* | five 2/5 (dist 0.79) PASSES HELD-OUT | Q 1.10 | coined 0.091, page-sourced 0.25
+family mu=0.3 mix pi=0.35  priv 0.186* rep 0.013* loc2 1.904  near 1.955  close 1.156  FRONT 2.017  BACK 2.162  | five 2/5 (dist 2.11) fails held-out | Q 1.07 | coined 0.090, page-sourced 0.35
+no mixed setting REPRODUCES; closest mixed: word mu=0.3 mix pi=0.25 (distance 0.52)
+runtime 465s

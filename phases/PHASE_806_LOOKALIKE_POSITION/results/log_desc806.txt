@@ -1,0 +1,32 @@
+FRONT: same-page pairs 1106, expected 593.2, ratio 1.86
+  DEL l          same   52  exp   23.2  ratio  2.24  share of same 0.047  excess   28.8
+  DEL o          same   45  exp   21.0  ratio  2.14  share of same 0.041  excess   24.0
+  DEL ch         same   39  exp   17.7  ratio  2.21  share of same 0.035  excess   21.3
+  DEL e          same   36  exp   16.6  ratio  2.17  share of same 0.033  excess   19.4
+  DEL y          same   33  exp   14.7  ratio  2.25  share of same 0.030  excess   18.3
+  DEL sh         same   32  exp   14.1  ratio  2.27  share of same 0.029  excess   17.9
+  DEL p          same   30  exp   12.8  ratio  2.33  share of same 0.027  excess   17.2
+  DEL k          same   26  exp   14.7  ratio  1.76  share of same 0.024  excess   11.3
+  DEL t          same   25  exp   15.2  ratio  1.65  share of same 0.023  excess    9.8
+  DEL d          same   24  exp   13.5  ratio  1.78  share of same 0.022  excess   10.5
+  DEL s          same   22  exp   14.1  ratio  1.56  share of same 0.020  excess    7.9
+  DEL r          same   20  exp   10.2  ratio  1.96  share of same 0.018  excess    9.8
+  SUB e>o        same   18  exp   11.2  ratio  1.60  share of same 0.016  excess    6.8
+  DEL q          same   17  exp    7.3  ratio  2.33  share of same 0.015  excess    9.7
+  INS o          same   15  exp    4.0  ratio  3.75  share of same 0.014  excess   11.0
+BACK: same-page pairs 849, expected 452.3, ratio 1.88
+  DEL o          same   31  exp   15.5  ratio  2.00  share of same 0.037  excess   15.5
+  DEL d          same   25  exp   13.5  ratio  1.86  share of same 0.029  excess   11.5
+  DEL e          same   24  exp    9.7  ratio  2.46  share of same 0.028  excess   14.3
+  DEL ch         same   23  exp   13.3  ratio  1.74  share of same 0.027  excess    9.7
+  DEL y          same   22  exp   10.4  ratio  2.11  share of same 0.026  excess   11.6
+  INS y          same   18  exp    8.3  ratio  2.18  share of same 0.021  excess    9.7
+  DEL sh         same   17  exp    9.2  ratio  1.84  share of same 0.020  excess    7.8
+  SUB s>y        same   16  exp    5.1  ratio  3.14  share of same 0.019  excess   10.9
+  SUB o>e        same   15  exp    6.0  ratio  2.51  share of same 0.018  excess    9.0
+  SUB r>l        same   14  exp    2.3  ratio  6.11  share of same 0.016  excess   11.7
+  DEL s          same   14  exp    8.9  ratio  1.57  share of same 0.016  excess    5.1
+  SUB a>o        same   14  exp    2.0  ratio  7.00  share of same 0.016  excess   12.0
+  SUB o>a        same   13  exp    5.1  ratio  2.55  share of same 0.015  excess    7.9
+  SUB o>y        same   11  exp    6.5  ratio  1.70  share of same 0.013  excess    4.5
+  DEL r          same   11  exp    7.6  ratio  1.45  share of same 0.013  excess    3.4
