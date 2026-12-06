@@ -1,0 +1,23 @@
+B skeleton: 80 folios, 21610 certain tokens, 4640 types; 4167 types with edit-1 neighbours among B types; 1302 MIDDLE families
+B full: priv 0.146, rep 0.008, loc2 2.660, near 1.699, close 1.608
+B half-sample band (2.5-97.5%; median): priv [0.174, 0.206; 0.188], rep [0.012, 0.020; 0.016], loc2 [2.026, 3.223; 2.621], near [1.556, 1.725; 1.637], close [1.318, 1.658; 1.475]
+G0               half-median priv 0.122  rep 0.013* loc2 1.002  near 1.183  close 1.143  | matches 1/5, distance 5.16 | full 0.062 0.010 0.967 1.195 1.289
+G1 k=0.25        half-median priv 0.133  rep 0.060  loc2 4.283  near 1.172  close 0.981  | matches 0/5, distance 10.77 | full 0.067 0.046 4.210 1.177 0.837
+G1 k=1.0         half-median priv 0.127  rep 0.030  loc2 2.271* near 1.194  close 1.049  | matches 1/5, distance 5.71 | full 0.066 0.024 2.510 1.200 1.086
+G1 k=4.0         half-median priv 0.124  rep 0.015* loc2 1.146  near 1.190  close 0.978  | matches 1/5, distance 5.44 | full 0.063 0.012 1.211 1.180 0.930
+G2 k=0.25        half-median priv 0.130  rep 0.057  loc2 4.131  near 1.510  close 0.944  | matches 0/5, distance 8.46 | full 0.066 0.046 4.267 1.577 0.886
+G2 k=1.0         half-median priv 0.125  rep 0.023  loc2 1.825  near 1.257  close 0.921  | matches 0/5, distance 5.09 | full 0.064 0.018 1.713 1.241 0.913
+G2 k=4.0         half-median priv 0.123  rep 0.015* loc2 1.098  near 1.243  close 0.976  | matches 1/5, distance 5.20 | full 0.064 0.009 0.875 1.282 1.025
+G3 l=0.05        half-median priv 0.126  rep 0.013* loc2 0.967  near 1.350  close 3.952  | matches 1/5, distance 10.33 | full 0.062 0.011 1.015 1.447 4.794
+G3 l=0.15        half-median priv 0.124  rep 0.019* loc2 1.276  near 1.635* close 8.115  | matches 2/5, distance 21.20 | full 0.058 0.015 1.438 1.890 10.448
+G3 l=0.3         half-median priv 0.122  rep 0.031  loc2 1.836  near 2.045  close 12.001  | matches 0/5, distance 35.57 | full 0.056 0.024 2.102 2.572 14.297
+G4 k=0.25 l=0.05 half-median priv 0.131  rep 0.054  loc2 3.761  near 1.648* close 3.292  | matches 1/5, distance 11.11 | full 0.063 0.046 4.259 1.729 3.746
+G4 k=0.25 l=0.15 half-median priv 0.131  rep 0.051  loc2 3.418  near 1.928  close 6.398  | matches 0/5, distance 20.86 | full 0.063 0.038 3.437 2.195 7.935
+G4 k=0.25 l=0.3  half-median priv 0.130  rep 0.055  loc2 3.195* near 2.396  close 10.079  | matches 1/5, distance 34.76 | full 0.057 0.047 3.797 3.035 12.091
+G4 k=1.0 l=0.05  half-median priv 0.126  rep 0.026  loc2 1.831  near 1.427  close 3.690  | matches 0/5, distance 9.18 | full 0.063 0.021 2.053 1.526 4.538
+G4 k=1.0 l=0.15  half-median priv 0.127  rep 0.026  loc2 1.730  near 1.724* close 7.363  | matches 1/5, distance 19.39 | full 0.059 0.023 1.983 1.904 8.604
+G4 k=1.0 l=0.3   half-median priv 0.125  rep 0.042  loc2 2.457* near 2.143  close 11.371  | matches 1/5, distance 35.56 | full 0.056 0.041 3.487 2.591 14.056
+G4 k=4.0 l=0.05  half-median priv 0.126  rep 0.019* loc2 1.364  near 1.375  close 3.942  | matches 1/5, distance 9.84 | full 0.062 0.016 1.505 1.436 4.746
+G4 k=4.0 l=0.15  half-median priv 0.127  rep 0.023  loc2 1.514  near 1.659* close 8.055  | matches 1/5, distance 21.16 | full 0.059 0.019 1.667 1.882 9.997
+G4 k=4.0 l=0.3   half-median priv 0.124  rep 0.035  loc2 2.065* near 2.068  close 11.453  | matches 1/5, distance 34.41 | full 0.055 0.031 2.601 2.606 13.731
+closest settings: G2 k=1.0 (5.09); G0 (5.16); G2 k=4.0 (5.20)
