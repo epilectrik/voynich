@@ -1,0 +1,122 @@
+B skeleton: 80 folios, 21610 certain tokens, 4640 types; UN tokens 6571 (0.304); 38 glyph units in UN tokens; 1302 MIDDLE families
+stage 1: 75 corpora generated (50s)
+G0                         s804: full priv 0.061 rep 0.009 loc2 0.872 near 1.169 close 1.167  (121s)
+G0                         s805: full priv 0.063 rep 0.010 loc2 1.063 near 1.222 close 1.410  (121s)
+none mu=0.15 self          s804: full priv 0.099 rep 0.006 loc2 1.052 near 1.148 close 0.851  (143s)
+none mu=0.15 self          s805: full priv 0.104 rep 0.005 loc2 1.010 near 1.249 close 1.209  (146s)
+none mu=0.15 page rho=0.0  s804: full priv 0.103 rep 0.007 loc2 1.275 near 2.635 close 1.342  (155s)
+B                          s804: full priv 0.146 rep 0.008 loc2 2.660 near 1.692 close 1.608  (173s)
+none mu=0.15 page rho=0.0  s805: full priv 0.101 rep 0.009 loc2 1.534 near 2.712 close 1.602  (169s)
+none mu=0.15 page rho=0.2  s804: full priv 0.105 rep 0.006 loc2 1.088 near 2.774 close 3.126  (172s)
+none mu=0.15 page rho=0.5  s804: full priv 0.102 rep 0.007 loc2 1.343 near 2.600 close 5.684  (166s)
+none mu=0.15 page rho=0.2  s805: full priv 0.102 rep 0.009 loc2 1.630 near 2.776 close 3.120  (170s)
+none mu=0.15 page rho=0.5  s805: full priv 0.103 rep 0.010 loc2 1.604 near 2.748 close 5.659  (165s)
+none mu=0.3 self           s804: full priv 0.138 rep 0.003 loc2 0.778 near 1.200 close 0.891  (180s)
+none mu=0.3 self           s805: full priv 0.135 rep 0.002 loc2 0.492 near 1.260 close 1.143  (162s)
+none mu=0.3 page rho=0.0   s804: full priv 0.138 rep 0.010 loc2 2.587 near 3.869 close 1.463  (165s)
+none mu=0.3 page rho=0.2   s804: full priv 0.136 rep 0.007 loc2 1.588 near 3.702 close 3.889  (161s)
+none mu=0.3 page rho=0.0   s805: full priv 0.140 rep 0.012 loc2 2.979 near 3.841 close 1.587  (165s)
+none mu=0.3 page rho=0.2   s805: full priv 0.140 rep 0.012 loc2 2.971 near 3.697 close 4.066  (163s)
+none mu=0.3 page rho=0.5   s804: full priv 0.139 rep 0.008 loc2 2.346 near 3.793 close 7.606  (162s)
+none mu=0.3 page rho=0.5   s805: full priv 0.142 rep 0.009 loc2 2.352 near 3.635 close 7.370  (178s)
+none mu=0.45 self          s804: full priv 0.167 rep 0.003 loc2 0.967 near 1.218 close 0.779  (183s)
+none mu=0.45 self          s805: full priv 0.171 rep 0.004 loc2 1.295 near 1.182 close 0.930  (184s)
+none mu=0.45 page rho=0.0  s804: full priv 0.175 rep 0.011 loc2 3.807 near 4.634 close 1.708  (192s)
+none mu=0.45 page rho=0.0  s805: full priv 0.180 rep 0.015 loc2 5.283 near 4.655 close 1.746  (196s)
+none mu=0.45 page rho=0.2  s804: full priv 0.177 rep 0.016 loc2 5.598 near 4.596 close 4.044  (205s)
+word mu=0.15 self          s804: full priv 0.105 rep 0.011 loc2 1.887 near 1.255 close 0.850  (138s)
+word mu=0.15 self          s805: full priv 0.100 rep 0.011 loc2 1.873 near 1.253 close 0.925  (129s)
+none mu=0.45 page rho=0.2  s805: full priv 0.179 rep 0.014 loc2 4.973 near 4.726 close 4.195  (181s)
+none mu=0.45 page rho=0.5  s804: full priv 0.176 rep 0.015 loc2 5.198 near 4.679 close 8.155  (177s)
+word mu=0.15 page rho=0.0  s804: full priv 0.102 rep 0.013 loc2 2.125 near 2.764 close 1.511  (117s)
+none mu=0.45 page rho=0.5  s805: full priv 0.177 rep 0.016 loc2 4.973 near 5.064 close 8.014  (182s)
+word mu=0.15 page rho=0.0  s805: full priv 0.101 rep 0.014 loc2 2.367 near 2.677 close 1.698  (132s)
+word mu=0.15 page rho=0.2  s804: full priv 0.104 rep 0.013 loc2 2.313 near 2.908 close 3.322  (133s)
+word mu=0.15 page rho=0.2  s805: full priv 0.107 rep 0.015 loc2 2.687 near 2.734 close 2.920  (135s)
+word mu=0.15 page rho=0.5  s804: full priv 0.105 rep 0.011 loc2 1.927 near 2.829 close 6.393  (136s)
+word mu=0.15 page rho=0.5  s805: full priv 0.105 rep 0.016 loc2 2.963 near 2.740 close 6.024  (133s)
+word mu=0.3 self           s804: full priv 0.138 rep 0.008 loc2 1.969 near 1.277 close 1.065  (150s)
+word mu=0.3 self           s805: full priv 0.138 rep 0.008 loc2 2.328 near 1.281 close 1.124  (140s)
+word mu=0.3 page rho=0.0   s804: full priv 0.142 rep 0.013 loc2 3.320 near 4.011 close 1.500  (145s)
+word mu=0.3 page rho=0.0   s805: full priv 0.142 rep 0.015 loc2 3.660 near 4.010 close 1.661  (144s)
+word mu=0.3 page rho=0.2   s804: full priv 0.138 rep 0.012 loc2 2.926 near 3.958 close 3.899  (144s)
+word mu=0.3 page rho=0.2   s805: full priv 0.134 rep 0.010 loc2 2.497 near 4.023 close 3.985  (144s)
+word mu=0.3 page rho=0.5   s804: full priv 0.139 rep 0.011 loc2 2.971 near 3.764 close 7.265  (141s)
+word mu=0.3 page rho=0.5   s805: full priv 0.140 rep 0.010 loc2 2.524 near 3.852 close 7.472  (131s)
+word mu=0.45 self          s804: full priv 0.173 rep 0.005 loc2 1.694 near 1.286 close 0.976  (139s)
+word mu=0.45 self          s805: full priv 0.174 rep 0.005 loc2 1.862 near 1.233 close 0.926  (139s)
+word mu=0.45 page rho=0.0  s804: full priv 0.179 rep 0.015 loc2 5.515 near 5.047 close 1.459  (149s)
+word mu=0.45 page rho=0.0  s805: full priv 0.180 rep 0.015 loc2 5.530 near 4.791 close 1.783  (147s)
+word mu=0.45 page rho=0.2  s804: full priv 0.174 rep 0.017 loc2 6.164 near 4.997 close 3.918  (142s)
+word mu=0.45 page rho=0.2  s805: full priv 0.178 rep 0.017 loc2 5.800 near 4.899 close 4.302  (151s)
+family mu=0.15 self        s804: full priv 0.097 rep 0.013 loc2 2.016 near 1.293 close 0.796  (113s)
+family mu=0.15 self        s805: full priv 0.098 rep 0.009 loc2 1.377 near 1.319 close 1.216  (111s)
+word mu=0.45 page rho=0.5  s804: full priv 0.180 rep 0.020 loc2 6.826 near 4.928 close 7.896  (152s)
+word mu=0.45 page rho=0.5  s805: full priv 0.176 rep 0.013 loc2 4.310 near 5.102 close 8.736  (149s)
+family mu=0.15 page rho=0.0 s804: full priv 0.099 rep 0.011 loc2 1.784 near 2.700 close 1.352  (111s)
+family mu=0.15 page rho=0.0 s805: full priv 0.102 rep 0.020 loc2 3.409 near 2.758 close 1.504  (103s)
+family mu=0.15 page rho=0.2 s804: full priv 0.105 rep 0.013 loc2 2.406 near 2.903 close 3.114  (106s)
+family mu=0.15 page rho=0.2 s805: full priv 0.101 rep 0.012 loc2 2.060 near 2.746 close 2.979  (107s)
+family mu=0.15 page rho=0.5 s805: full priv 0.102 rep 0.009 loc2 1.467 near 2.873 close 5.635  (106s)
+family mu=0.15 page rho=0.5 s804: full priv 0.104 rep 0.012 loc2 2.159 near 2.893 close 5.962  (110s)
+family mu=0.3 self         s804: full priv 0.138 rep 0.007 loc2 1.795 near 1.294 close 0.967  (123s)
+family mu=0.3 self         s805: full priv 0.136 rep 0.008 loc2 1.841 near 1.338 close 0.939  (131s)
+family mu=0.3 page rho=0.0 s804: full priv 0.139 rep 0.014 loc2 3.414 near 4.091 close 1.925  (139s)
+family mu=0.3 page rho=0.0 s805: full priv 0.139 rep 0.016 loc2 4.073 near 3.901 close 1.649  (136s)
+family mu=0.3 page rho=0.2 s804: full priv 0.136 rep 0.011 loc2 2.716 near 3.904 close 3.714  (137s)
+family mu=0.3 page rho=0.2 s805: full priv 0.136 rep 0.013 loc2 3.160 near 3.972 close 4.032  (137s)
+family mu=0.3 page rho=0.5 s804: full priv 0.138 rep 0.012 loc2 2.945 near 3.887 close 6.440  (140s)
+family mu=0.3 page rho=0.5 s805: full priv 0.142 rep 0.012 loc2 3.255 near 4.045 close 7.794  (144s)
+family mu=0.45 self        s804: full priv 0.174 rep 0.007 loc2 2.677 near 1.337 close 0.774  (159s)
+family mu=0.45 self        s805: full priv 0.172 rep 0.004 loc2 1.627 near 1.359 close 0.960  (160s)
+family mu=0.45 page rho=0.0 s804: full priv 0.175 rep 0.019 loc2 6.327 near 5.103 close 1.641  (170s)
+family mu=0.45 page rho=0.0 s805: full priv 0.175 rep 0.022 loc2 7.015 near 4.945 close 1.744  (168s)
+family mu=0.45 page rho=0.2 s804: full priv 0.175 rep 0.012 loc2 3.847 near 4.806 close 4.237  (164s)
+family mu=0.45 page rho=0.2 s805: full priv 0.175 rep 0.016 loc2 5.675 near 4.948 close 4.485  (134s)
+family mu=0.45 page rho=0.5 s804: full priv 0.173 rep 0.014 loc2 4.421 near 5.062 close 7.781  (121s)
+family mu=0.45 page rho=0.5 s805: full priv 0.177 rep 0.016 loc2 5.701 near 5.024 close 8.027  (119s)
+B skeleton: 80 folios, 21610 certain tokens, 4640 types; UN tokens 6571 (0.304); 38 glyph units in UN tokens; 1302 MIDDLE families
+B full: priv 0.146, rep 0.008, loc2 2.660, near 1.692, close 1.608
+B half-sample band (2.5-97.5%; median): priv [0.174, 0.206; 0.188], rep [0.012, 0.020; 0.016], loc2 [2.026, 3.223; 2.621], near [1.547, 1.718; 1.641], close [1.318, 1.658; 1.475]
+check against PHASE_804: band max diff 9.21e-03, G0 max diff 1.63e-03 -> DOES NOT REPRODUCE PHASE_804
+G0                         half-median priv 0.122  rep 0.013* loc2 1.002  near 1.185  close 1.143  | matches 1/5, distance 5.08 | full 0.062 0.010 0.967 1.195 1.289
+none mu=0.15 self          half-median priv 0.155  rep 0.009  loc2 1.004  near 1.172  close 0.993  | matches 0/5, distance 5.04 | full 0.102 0.006 1.031 1.199 1.030 | coined 0.046 of tokens, 0.174 existing B types
+none mu=0.15 page rho=0.0  half-median priv 0.156  rep 0.011  loc2 1.256  near 2.059  close 1.383* | matches 1/5, distance 3.34 | full 0.102 0.008 1.404 2.674 1.472 | coined 0.046 of tokens, 0.165 existing B types
+none mu=0.15 page rho=0.2  half-median priv 0.158  rep 0.010  loc2 1.091  near 2.138  close 2.504  | matches 0/5, distance 6.54 | full 0.104 0.008 1.359 2.775 3.123 | coined 0.046 of tokens, 0.155 existing B types
+none mu=0.15 page rho=0.5  half-median priv 0.156  rep 0.011  loc2 1.222  near 2.072  close 4.395  | matches 0/5, distance 11.47 | full 0.102 0.008 1.473 2.674 5.672 | coined 0.046 of tokens, 0.173 existing B types
+none mu=0.3 self           half-median priv 0.186* rep 0.006  loc2 0.922  near 1.207  close 0.989  | matches 1/5, distance 4.69 | full 0.137 0.003 0.635 1.230 1.017 | coined 0.092 of tokens, 0.168 existing B types
+none mu=0.3 page rho=0.0   half-median priv 0.188* rep 0.012* loc2 1.820  near 2.893  close 1.451* | matches 3/5, distance 7.06 | full 0.139 0.011 2.783 3.855 1.525 | coined 0.092 of tokens, 0.152 existing B types
+none mu=0.3 page rho=0.2   half-median priv 0.185* rep 0.011  loc2 1.640  near 2.819  close 3.433  | matches 1/5, distance 12.18 | full 0.138 0.009 2.279 3.699 3.977 | coined 0.092 of tokens, 0.160 existing B types
+none mu=0.3 page rho=0.5   half-median priv 0.187* rep 0.010  loc2 1.617  near 2.866  close 6.311  | matches 1/5, distance 21.02 | full 0.140 0.009 2.349 3.714 7.488 | coined 0.093 of tokens, 0.160 existing B types
+none mu=0.45 self          half-median priv 0.212  rep 0.005  loc2 1.108  near 1.197  close 0.937  | matches 0/5, distance 5.04 | full 0.169 0.003 1.131 1.200 0.855 | coined 0.137 of tokens, 0.171 existing B types
+none mu=0.45 page rho=0.0  half-median priv 0.219  rep 0.014* loc2 2.835* near 3.597  close 1.619* | matches 3/5, distance 11.42 | full 0.178 0.013 4.545 4.645 1.727 | coined 0.138 of tokens, 0.140 existing B types
+none mu=0.45 page rho=0.2  half-median priv 0.219  rep 0.017* loc2 3.414  near 3.626  close 3.704  | matches 1/5, distance 17.77 | full 0.178 0.015 5.286 4.661 4.119 | coined 0.139 of tokens, 0.136 existing B types
+none mu=0.45 page rho=0.5  half-median priv 0.218  rep 0.016* loc2 3.041* near 3.678  close 7.136  | matches 2/5, distance 27.99 | full 0.177 0.015 5.086 4.871 8.084 | coined 0.139 of tokens, 0.139 existing B types
+word mu=0.15 self          half-median priv 0.158  rep 0.018* loc2 1.951  near 1.220  close 0.918  | matches 1/5, distance 3.65 | full 0.103 0.011 1.880 1.254 0.888 | coined 0.046 of tokens, 0.177 existing B types
+word mu=0.15 page rho=0.0  half-median priv 0.158  rep 0.019* loc2 2.097* near 2.085  close 1.481* | matches 3/5, distance 2.64 | full 0.102 0.013 2.246 2.720 1.605 | coined 0.044 of tokens, 0.161 existing B types
+word mu=0.15 page rho=0.2  half-median priv 0.160  rep 0.019* loc2 2.145* near 2.163  close 2.657  | matches 2/5, distance 5.99 | full 0.105 0.014 2.500 2.821 3.121 | coined 0.048 of tokens, 0.154 existing B types
+word mu=0.15 page rho=0.5  half-median priv 0.160  rep 0.019* loc2 2.172* near 2.147  close 4.619  | matches 2/5, distance 11.66 | full 0.105 0.013 2.445 2.785 6.209 | coined 0.046 of tokens, 0.156 existing B types
+word mu=0.3 self           half-median priv 0.186* rep 0.013* loc2 1.911  near 1.244  close 1.065  | matches 2/5, distance 2.62 | full 0.138 0.008 2.148 1.279 1.095 | coined 0.093 of tokens, 0.182 existing B types
+word mu=0.3 page rho=0.0   half-median priv 0.190* rep 0.017* loc2 2.565* near 3.012  close 1.474* | matches 4/5, distance 7.59 | full 0.142 0.014 3.490 4.010 1.580 | coined 0.093 of tokens, 0.153 existing B types
+word mu=0.3 page rho=0.2   half-median priv 0.185* rep 0.014* loc2 2.129* near 2.945  close 3.391  | matches 3/5, distance 12.30 | full 0.136 0.011 2.712 3.990 3.942 | coined 0.090 of tokens, 0.151 existing B types
+word mu=0.3 page rho=0.5   half-median priv 0.187* rep 0.015* loc2 2.156* near 2.899  close 6.156  | matches 3/5, distance 20.18 | full 0.140 0.011 2.747 3.808 7.369 | coined 0.089 of tokens, 0.157 existing B types
+word mu=0.45 self          half-median priv 0.216  rep 0.009  loc2 1.790  near 1.239  close 0.991  | matches 0/5, distance 3.73 | full 0.173 0.005 1.778 1.259 0.951 | coined 0.139 of tokens, 0.179 existing B types
+word mu=0.45 page rho=0.0  half-median priv 0.219  rep 0.018* loc2 3.849  near 3.823  close 1.528* | matches 2/5, distance 13.29 | full 0.179 0.015 5.522 4.919 1.621 | coined 0.137 of tokens, 0.128 existing B types
+word mu=0.45 page rho=0.2  half-median priv 0.217  rep 0.020  loc2 4.077  near 3.796  close 3.756  | matches 0/5, distance 19.48 | full 0.176 0.017 5.982 4.948 4.110 | coined 0.137 of tokens, 0.139 existing B types
+word mu=0.45 page rho=0.5  half-median priv 0.218  rep 0.019* loc2 4.021  near 3.831  close 7.224  | matches 1/5, distance 29.84 | full 0.178 0.016 5.568 5.015 8.316 | coined 0.137 of tokens, 0.135 existing B types
+family mu=0.15 self        half-median priv 0.153  rep 0.016* loc2 1.735  near 1.277  close 1.028  | matches 1/5, distance 3.31 | full 0.097 0.011 1.696 1.306 1.006 | coined 0.044 of tokens, 0.181 existing B types
+family mu=0.15 page rho=0.0 half-median priv 0.156  rep 0.020  loc2 2.182* near 2.159  close 1.254  | matches 1/5, distance 3.39 | full 0.101 0.016 2.597 2.729 1.428 | coined 0.045 of tokens, 0.168 existing B types
+family mu=0.15 page rho=0.2 half-median priv 0.158  rep 0.019* loc2 2.150* near 2.218  close 2.481  | matches 2/5, distance 5.85 | full 0.103 0.013 2.233 2.824 3.046 | coined 0.046 of tokens, 0.164 existing B types
+family mu=0.15 page rho=0.5 half-median priv 0.158  rep 0.018* loc2 1.965  near 2.254  close 4.422  | matches 1/5, distance 11.83 | full 0.103 0.010 1.813 2.883 5.798 | coined 0.046 of tokens, 0.159 existing B types
+family mu=0.3 self         half-median priv 0.187* rep 0.013* loc2 1.876  near 1.298  close 1.016  | matches 2/5, distance 2.48 | full 0.137 0.007 1.818 1.316 0.953 | coined 0.093 of tokens, 0.173 existing B types
+family mu=0.3 page rho=0.0 half-median priv 0.187* rep 0.018* loc2 2.757* near 3.041  close 1.576* | matches 4/5, distance 7.76 | full 0.139 0.015 3.743 3.996 1.787 | coined 0.090 of tokens, 0.164 existing B types
+family mu=0.3 page rho=0.2 half-median priv 0.185* rep 0.018* loc2 2.661* near 2.980  close 3.321  | matches 3/5, distance 12.30 | full 0.136 0.012 2.938 3.938 3.873 | coined 0.090 of tokens, 0.178 existing B types
+family mu=0.3 page rho=0.5 half-median priv 0.189* rep 0.017* loc2 2.486* near 3.041  close 6.096  | matches 3/5, distance 20.83 | full 0.140 0.012 3.100 3.966 7.117 | coined 0.091 of tokens, 0.154 existing B types
+family mu=0.45 self        half-median priv 0.213  rep 0.009  loc2 1.851  near 1.312  close 0.923  | matches 0/5, distance 3.38 | full 0.173 0.006 2.152 1.348 0.867 | coined 0.137 of tokens, 0.171 existing B types
+family mu=0.45 page rho=0.0 half-median priv 0.217  rep 0.023  loc2 4.342  near 3.843  close 1.622* | matches 1/5, distance 14.17 | full 0.175 0.021 6.671 5.024 1.692 | coined 0.136 of tokens, 0.146 existing B types
+family mu=0.45 page rho=0.2 half-median priv 0.217  rep 0.017* loc2 3.355  near 3.768  close 3.903  | matches 1/5, distance 19.07 | full 0.175 0.014 4.761 4.877 4.361 | coined 0.138 of tokens, 0.151 existing B types
+family mu=0.45 page rho=0.5 half-median priv 0.217  rep 0.017* loc2 3.535  near 3.848  close 7.038  | matches 1/5, distance 28.95 | full 0.175 0.015 5.061 5.043 7.904 | coined 0.134 of tokens, 0.134 existing B types
+per mechanism (drift + source reaching the band at any mu): priv: family page rho=0.0, family page rho=0.2, family page rho=0.5, family self, none page rho=0.0, none page rho=0.2, none page rho=0.5, none self, word page rho=0.0, word page rho=0.2, word page rho=0.5, word self; rep: family page rho=0.0, family page rho=0.2, family page rho=0.5, family self, none page rho=0.0, none page rho=0.2, none page rho=0.5, word page rho=0.0, word page rho=0.2, word page rho=0.5, word self; loc2: family page rho=0.0, family page rho=0.2, family page rho=0.5, none page rho=0.0, none page rho=0.5, word page rho=0.0, word page rho=0.2, word page rho=0.5; near: none; close: family page rho=0.0, none page rho=0.0, word page rho=0.0
+closest settings: family mu=0.3 self (2.48; binding near); word mu=0.3 self (2.62; binding near); word mu=0.15 page rho=0.0 (2.64; binding near); family mu=0.15 self (3.31; binding near); none mu=0.15 page rho=0.0 (3.34; binding near)
+no setting REPRODUCES; no confirmation run
+runtime 1945s

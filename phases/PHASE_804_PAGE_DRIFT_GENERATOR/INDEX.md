@@ -87,6 +87,11 @@ Can page-level drift of a generator's word weights, or local respelling, produce
    - close was computed with 20 shuffles: G0 gives 1.14 at half size and 1.29 at full size, against PHASE_801's M1
      0.75–1.04 with 50 shuffles.
    - No rival exclusion (C2077, C2080) is re-tested.
+  - **Added after PHASE_805.** near depends on Python's string-hash seed, which sets which comparison folios each
+    page-private type gets. The noise is about ±0.02; the other four statistics are unaffected (PHASE_805,
+    `check805_hashseed.py`).
+    - G4 κ = 1, λ = 0.15 (near 1.724) matched this band by 0.001, so its near match is within that noise.
+    - No conclusion here changes.
 
 ## Files
 - `PLAN.md`: the reading rule, written before the runs.
