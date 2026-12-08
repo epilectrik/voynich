@@ -1,6 +1,9 @@
 # C1162: Opener Role Does Not Predict Entry Divergence
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the hand-written Spearman p function is broken (for rho −0.012 at n 65 it gives 0.019 instead of 0.92); the true p values are larger (ENERGY about 0.12, role entropy about 0.36), so the null conclusion holds and is stronger. The "opener" is the first classified token, which is not the line-initial token in 43.7% of lines. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, line, opener, entry divergence
 **Phase:** ENTRY_RESET_MECHANISM (Phase 415)
 **Depends on:** C1158, C959, C556

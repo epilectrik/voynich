@@ -1,6 +1,8 @@
 # C746: HT Folio Compensatory Distribution
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): scope. The spread of HT density across folios (first leg; dispersion 7.68) is within the range of real texts' rarest 30% (1.51–177, median 3.98; line controls 3.42–70.6; low power). The anti-correlation with coverage (second leg) is not tested.
 **Phase:** HT_RECONCILIATION
 **Test:** T7
 **Scope:** B

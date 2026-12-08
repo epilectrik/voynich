@@ -2,6 +2,8 @@
 
 **Tier:** 4 | **Scope:** B | **Status:** OPEN (functionally uncharacterized)
 
+> **Script-fault flag (v7.49, PHASE_797).** the hard-coded section map labels f103r–f112v "HERBAL_B", but they are recipe pages (section S), so the section split (38% / 32% / 30%) is mislabelled and has no baseline; "86% mid-line" has none either (about 80% is expected for lines of about 10 tokens). The "consonant cluster + hy" pattern is the parser splitting the benched gallows ckh/cth before y, and today's parser has no -hy suffix. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

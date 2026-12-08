@@ -1,6 +1,9 @@
 # C1384: k-Initial MIDDLE Fraction Predicts AXM Self-Transition
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the within-section p values use a normal approximation where a t distribution is needed: H p 0.035 → 0.060, no longer significant (B 0.011 → 0.026). On a read-only reconstruction the k-initial share adds nothing once folio AXM occupancy is controlled (partial rho 0.019, p 0.875; rho +0.620 reproduces), so the "four-level chain" is composition; a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** GLOSS_PREDICTION_TESTS (Phase 495)
 **Date:** 2026-03-02

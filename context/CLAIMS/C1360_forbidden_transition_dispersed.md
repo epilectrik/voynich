@@ -1,6 +1,9 @@
 # C1360: Forbidden Transition Violations Are Dispersed and Rare
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the 17 forbidden pairs are token pairs, but the script matches them against MIDDLEs: 11 of the 17 cannot match any MIDDLE, and the 11 "violations" are MIDDLE-string coincidences, while the token pairs occur 0 times in the same 20,676 transitions. "Nearly absolute at MIDDLE level" is built in, and the uniformity test has 11 points. The hazard layer is withdrawn (C2081). Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, line, forbidden transitions
 **Phase:** LINE_MICRO_GRAMMAR (Phase 474)
 **Depends on:** C109

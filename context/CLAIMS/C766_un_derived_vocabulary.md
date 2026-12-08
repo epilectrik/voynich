@@ -1,5 +1,7 @@
 # C766: UN = Derived Identification Vocabulary
 
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): HT is defined by a frequency cut (every B word outside the manuscript's 480 most frequent words; C124, C566 as restated), and most HT row families are generic rare-word behaviour in the tested texts (PHASE_802 B4). The measurement stands; the reading of HT as a separate layer ('derived identification vocabulary') is withdrawn.
+
 ## Constraint
 
 UN (unclassified) tokens represent derived vocabulary built by combinatorial compounding of base MIDDLEs, not operational grammar elements.

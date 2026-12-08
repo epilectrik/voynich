@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** HT / GLOBAL | **Parallels:** C424
 
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): scope, a rare-word property. The row measures adjacent folios sharing HT types (registered 1.69×, Jaccard 0.061 vs 0.036), not adjacent tokens. On PHASE_802's cut (S7, post hoc, descriptive) adjacent folios share 2.05× the non-adjacent Jaccard (all types 1.33×), against 1.09–8.78 (median 2.01) for the rarest 30% in 25 real works and 9.19 / 15.1 in Aberdeen and Brunschwig 1500. Rare types cluster in neighbouring units in every tested text; the 'session coherence' reading has no support beyond that.
+
 ---
 
 ## Statement

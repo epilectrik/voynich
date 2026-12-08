@@ -3,14 +3,13 @@
 **Status:** LOCKED | **Tier:** 0
 
 > **Status note (v7.25, 2026-09-28).** Tier 0 was restated on 2026-09-28 (human sign-off) to its measured core. The
-> generated `CONSTRAINT_TABLE.txt` and `SYSTEM/STATUS_BRIEF.md` outrank this page. The Tier-0 conclusion now reads:
+> generated `CONSTRAINT_TABLE.txt` and `SYSTEM/STATUS_BRIEF.md` outrank this page. The Tier-0 conclusion, restated again on 2026-12-07 (human sign-off), now reads:
 >
-> > Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line
-> > with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while
-> > carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher
-> > as published.
+> > Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next
+> > word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by
+> > copy-and-modify generation or by the Naibbe cipher as published.
 >
-> Basis: C121, C124 (as corrected); C956, C357; C1212, C1563 (with PHASE_761); C531, C1790; C2077, C2080. The earlier
+> Basis (Tier-2 measurements): C357, C956; C1212, C1563 (with PHASE_761); C2101–C2103; C2077, C2080. The 49-class map (C121, C124; now a defined tool at Tier 2) and folio vocabulary (C531: folio-private vocabulary, within the range of the tested real texts at word level; C1790: no duplicate lines or paragraphs, not compared with real texts) left the basis on 2026-12-07 (PHASE_802; human sign-off). The earlier
 > Tier-0 reading ("closed-loop, kernel-centric control programs ... narrow viability regime") is now a Tier-3 working
 > interpretation (procedural notation) with its supports withdrawn. In the table below, the kernel, hazard, convergence
 > and LINK rows are historical (STATUS_BRIEF §3). For the list of measurements that stand, see STATUS_BRIEF §2.

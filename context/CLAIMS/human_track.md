@@ -44,7 +44,7 @@ Original "99.6% LINK-proximal" claim superseded by C342.
 
 ## Program Stratification (C341-C342)
 
-### C341 - HT-Program Stratification
+### C341 - **[PHASE_802 (2026-12-07, v7.49): the grouping rests on 'waiting profiles', i.e. LINK read as waiting, withdrawn under C1174. The HT density differences stand as a measurement over that grouping; the HT-layer reading is withdrawn (HT is the rare vocabulary outside the 480 most frequent words, C566 as restated).]** HT-Program Stratification
 **Tier:** 2 | **Status:** CLOSED
 HT density varies by waiting profile: EXTREME 15.9% > HIGH 10.4% > MODERATE 8.5% > LOW 5.7%. Kruskal-Wallis p < 0.0001.
 **Source:** HTD

@@ -1,6 +1,9 @@
 # C1575: Hierarchical trace executor produces weakly monotonic improvement across 4 layers
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** every layer is fitted on the tokens it scores, and E3 is set equal to E2 in the code, so "E4 ≥ E3 ≥ E2" contains a hard-coded equality. On a read-only reconstruction refitted priors on permuted folio labels keep 21–31% of the E2 gain and 60% of the E4–E2 hazard step appears without line structure: the direction survives, the 2.39% size is inflated. Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** 562 (SECTION_TEMPLATE_TRACE_EXECUTOR)
 **Scope:** B, structural, hierarchy, trace, executor, section, folio, paragraph, line, token, monotonic, C1572, C1573, C1574
 

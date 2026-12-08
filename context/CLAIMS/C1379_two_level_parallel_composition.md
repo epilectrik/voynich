@@ -1,6 +1,9 @@
 # C1379: Two-Level Parallel Composition with Priority Ordering
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the script reads columns 'line' and 'token', which the transcript lacks, with silent defaults: every token gets an empty line id, 5 of 22 profile features are constant zero, and the 23,014 "within-line" pairs are within-folio. T1's r 0.797 vs 0.760 (z 5.98) is computed on this degraded profile, direction unknown; T2 and T4 are unaffected. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** PARALLEL_MONITORING_TRACKS (Phase 494)
 **Date:** 2026-03-01

@@ -3,6 +3,8 @@
 **Scope:** Frozen facts proven by internal structural analysis
 **Status:** FROZEN - Do not reopen
 
+> **Note (v7.49, 2026-12-07, human sign-off).** No row now carries Tier 0. The Tier-0 sentence (CORE/frozen_conclusion.md) was restated and rests on Tier-2 measurements (C357, C956, C1212, C1563, C2101–C2103, C2077, C2080). C121 and C124 left Tier 0 for Tier 2 (a defined partition and a coverage measurement; PHASE_802). The other entries below were restated or demoted on 2026-09-28.
+
 ---
 
 ## C074 - Dominant Convergence

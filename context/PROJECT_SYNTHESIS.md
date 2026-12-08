@@ -12,9 +12,9 @@ This synthesis is consolidation, not new claims. Every claim cites underlying co
 
 ## 1. Frozen Conclusion (Tier 0)
 
-> **Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.**
+> **Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.**
 
-*Restated 2026-09-28. The former sentence ("…a family of closed-loop, kernel-centric control programs designed to maintain a system within a narrow viability regime, governed by a single shared grammar.") is now the Tier-3 working interpretation; see CORE/frozen_conclusion.md.*
+*Restated 2026-09-28 and again 2026-12-07 (v7.49, human sign-off: the 49-class clause and the folio-vocabulary clause dropped, line-start avoidance added; PHASE_802). The 2026-09-28 sentence began "Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens". The former sentence ("…a family of closed-loop, kernel-centric control programs designed to maintain a system within a narrow viability regime, governed by a single shared grammar.") is now the Tier-3 working interpretation; see CORE/frozen_conclusion.md.*
 
 *(Historical, 2026-05: "This is the load-bearing framework conclusion that survives all internal-data testing through PHASE_701. The substrate is operational notation, not natural language; the content is control-flow specifications, not narrative or descriptive text.")* **Current status:** the substrate is not natural language written one token per word (C132, C2015, C2022). Reading the content as procedural notation (a family of programs for a process) is the Tier-3 working interpretation; no current measurement distinguishes it from other constrained notations, and the control-program supports (kernel, closed loop, hazard avoidance, convergence) are withdrawn (C089 superseded by C2082; C171 demoted to Tier 3; STATUS_BRIEF §1, §3).
 
@@ -89,7 +89,7 @@ Three-position compositional structure: PREFIX + MIDDLE + SUFFIX with stable ope
 
 Atoms have stable semantics across all prefix contexts (C1976 — polyalphabetic cipher rejected). [Scoped: C1976 measured the stability of atom bigram contexts across prefix classes, which rejects polyalphabetic substitution; it does not establish what the atoms mean.]
 
-### Dark Pipeline (C1135-C1149+)
+### Dark Pipeline (C1135-C1149 [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]+)
 
 ~300 PP MIDDLEs at mean frequency 5.7 (median 3) — the identification/lexical-content vocabulary layer.
 

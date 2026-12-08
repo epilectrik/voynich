@@ -2,6 +2,10 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** FL_CROSS_LINE_CONTINUITY
 
+> **Note (v7.49).** Correction (2026-12-07, v7.49; PHASE_797/798): the v7.48 note's 'This row's cross-line null stands' is withdrawn as worded. The script formed adjacent-line pairs from lines sorted as text (18.7% of pairs are not neighbours; 46.7% of paragraphs mixed; PHASE_797). Re-run in numeric order (PHASE_798), every covered leg is robust (narrow endpoint ρ 0.003 → 0.040, not significant; verdict FL_CROSS_LINE_WEAK); two legs were not covered.
+
+> **Script-fault flag (v7.49, PHASE_797).** "mean gap equals null" is an identity (permuting first stages cannot change their mean); the SAME and backward-jump contrasts are against a hard-coded within-line value, not a cross-line shuffle; "folio-mediated" is asserted, not tested. Same-model code review, not a locked re-test; tier unchanged.
+
 > **Note (v7.48).** v7.48 (PHASE_795/796): the SCOPE's 'within the Mode-B voice FL continuity registers (C1258)' rests on C1258, now retracted (C2110), and C1260 is superseded (C2111: FL stage carryover not detected, below power). This row's cross-line null stands.
 
 ## Statement

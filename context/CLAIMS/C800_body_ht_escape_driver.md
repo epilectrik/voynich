@@ -1,5 +1,7 @@
 # C800: Body HT Escape Driver
 
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): HT is defined by a frequency cut (every B word outside the manuscript's 480 most frequent words; C124, C566 as restated), and most HT row families are generic rare-word behaviour in the tested texts (PHASE_802 B4). The measurement stands; the reading of HT as a separate layer ('body HT drives escape') is withdrawn.
+
 ## Constraint
 
 Body HT (lines 2+) drives the HT-escape correlation (C796). Line-1 HT is independent of escape rate.

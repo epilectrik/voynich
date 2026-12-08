@@ -1,6 +1,9 @@
 # C1111: Stars Paradox is a REGIME Composition Artifact
 
 **Tier:** 2 (STRUCTURAL INFERENCE — RESOLUTION)
+
+> **Script-fault flag (v7.49, PHASE_797).** the per-folio AXM self-transition rate chains lines in text order across line ends (wrong next line in 68 of 75 folios). On a read-only reconstruction (phase-era library) the numbers shift (R1 ratio 1.45 → 1.50, p 0.075 → 0.107; R3 0.60 → 0.74) but every gate verdict and the "REGIME composition artefact" reading hold. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** STARS_PARADOX_RESOLUTION (Phase 394)
 **Resolves:** C1084 (section AXM ordering), the "Stars Paradox" from C1108

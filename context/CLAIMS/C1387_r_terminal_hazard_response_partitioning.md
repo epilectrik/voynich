@@ -1,6 +1,9 @@
 # C1387: r-Terminal Hazard-Response Partitioning
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; under the registered library the anti-cycling rho holds in numeric order (−0.334 → −0.258, p 0.003 → 0.045), but its n does not reproduce (66 and 52 against 77), nor does the within-section reading; the FL_HAZ legs were not covered. With today's library PHASE_797 found the sign reversed. PHASE_797's other faults stand: "paragraphs" are gallows-initial runs, and line modes share tokens with the r count.
+
 **Scope:** B
 **Phase:** R_ATOM_SEMANTIC_DEEP_DIVE (Phase 497)
 **Date:** 2026-03-03

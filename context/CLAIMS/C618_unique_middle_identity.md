@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** CURRIER_B | **Source:** UNIQUE_VOCABULARY_ROLE
 
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): PHASE_802's S4 compares all HT words with the 480 grammar words: 1.32× in glyph units, longer, but by less than in any of 25 real works (1.52–2.08) or the Aberdeen (1.68) and Brunschwig 1500 (1.57) line controls, and level with Gaskell–Bowern gibberish (1.32). This row's own legs (unique-MIDDLE tokens against others: word length 7.58 vs 5.06, MIDDLE length 4.55 vs 2.12) are a different comparison and are not re-tested.
+
 ## Statement
 
 The 858 unique MIDDLEs (C531: 64% of B MIDDLE types, appearing in exactly 1 folio each) are 100% UN tokens — zero appear in any classified ICC token. They are 99.7% hapax (862/865 word types appear exactly once), with extreme morphological properties: mean MIDDLE length 4.55 chars (vs 2.12 shared), 83.1% suffix rate (vs 49.2%), and 88.0% B-exclusive. Despite their novelty, 95.7% contain PP atoms as substrings, confirming they are compositional extensions of the shared morphological system, not foreign vocabulary.

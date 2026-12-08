@@ -1,6 +1,9 @@
 # C1343: Line Category Environment Modulates Suffix Choice
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; in numeric order Mann-Whitney Z 5.87 → 5.72 and conditional MI 0.057 → 0.056 bits, verdict PASS. PHASE_797's other faults stand: the Z treats tokens clustered in lines as independent, and the 0.057 bits is uncorrected plug-in MI with an 8-level predictor and no null (bias alone could be about 0.04 bits).
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_CONTEXT (470)
 

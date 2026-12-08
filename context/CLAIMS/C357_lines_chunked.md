@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Phase:** LINE
 
+> **Note (v7.49).** Tier-0 basis (2026-12-07, v7.49, human sign-off): part of the basis of the restated Tier-0 sentence (CORE/frozen_conclusion.md); it stays a Tier-2 measurement.
+
 ---
 
 ## Claim

@@ -1,5 +1,7 @@
 # PHASE_798 — The registered scripts re-run with line order corrected
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). C1400 Tier 2 → 3 (its 0/8 verdict did not survive numeric line order); C963 Tier 2 → 3 (with PHASE_799); value notes on C1403, C1200, C1341 and C1031; each re-run row flagged with its verdict. No constraint row. The status lines below are as recorded at the run.
+
 **Status:** RUN COMPLETE (2026-12-03); results recorded. **Bookkeeping not done**: no registry change, no version
 bump, not pushed. Locked at `phase798-lock` (ac867895).
 

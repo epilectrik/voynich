@@ -1,6 +1,9 @@
 # C1396: Prep PREFIX Structural Differentiation
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; every covered leg holds in numeric order: 7 of 8 dimensions differentiated, paragraph-position pairs 8/10 → 9/10, mean paragraph positions shift slightly (pch 0.134 → 0.116, dch 0.549 → 0.572); the shared-content and gloss clauses were not covered. PHASE_797's other fault stands: the REGIME and section χ² count tokens as independent although both are folio labels, so those two dimensions have no folio-level test.
+
 **Scope:** B, PREFIX, prep, position, REGIME, suffix, atom
 **Phase:** PREP_PREFIX_PROFILING (Phase 508)
 **Extends:** C1221 (prep PREFIX similarity is base-driven), C1394 (instruction encoding architecture)

@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** CONTROL_LOOP_ARCHITECTURE (Phase 441)
 
+> **Script-fault flag (v7.49, PHASE_797).** "-am 5.19× at paragraph-final" is against all tokens; -am is a line-final ending (about 7.8×), and against other line-final tokens paragraph-final -am is depleted (0.67×). On a read-only reconstruction "paragraph termination by -am" does not hold; a lead for a locked re-test. The lettered-line and merged-placement faults are minor. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 -am is the paragraph termination signal, enriched 5.19x at the paragraph-final token and 29.25x at line-final positions generally. Terminal suffixes (-edy, -am) at line-final are batch-close signals within the paragraph, NOT paragraph termination — they are actually depleted on last body lines (-am 0.53x, -edy 0.58x). Last body lines are shortened (7.3 vs 10.0 tokens), cooling-enriched (e-kernel 60.8% vs 57.0%), with -aiin enriched 2.22x. The paragraph runs at steady state (STOP rate flat, slope -0.82) until -am terminates.

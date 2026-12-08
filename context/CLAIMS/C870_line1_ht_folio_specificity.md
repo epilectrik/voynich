@@ -1,6 +1,8 @@
 # C870: Line-1 HT Folio Specificity
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): scope, a rare-word property. The hapax share of first-line HT types (0.640; S5L, post hoc, descriptive) lies within the three line controls, whose range (0.234–1.000) spans most of the scale, so this says little; PHASE_797's review notes that the 86% singletons is about the hapax rate.
 **Scope:** Currier-B
 **Phase:** HT_TOKEN_INVESTIGATION
 

@@ -1,6 +1,11 @@
 # C750: Opening-Only HT Asymmetry
 
 **Tier:** 2 (was 0; re-tiered 2026-09-28 — Tier 0 holds only the restated conclusion, C121/C124) — FROZEN FACT
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): restated as rare-vocabulary position (HT = the rare words outside the manuscript's 480 most frequent). The first-line excess it rests on is above all three line controls (descriptive; C747 as restated); its opening-only asymmetry is not compared with controls (PHASE_802, PHASE_803).
+
+> **Script-fault flag (v7.49, PHASE_797).** lettered line ids are sorted before line 1, and the "interior" set includes the last line it is compared with. Both effects are negligible: with lines 2 to N−1 the last line is 30.8–30.9% HT against 29.6% (p about 0.45, registered 0.497), so there is still no closing enrichment. Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** B_LINE_POSITION_HT
 **Scope:** Currier B, all folios
 

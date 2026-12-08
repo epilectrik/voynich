@@ -1,6 +1,8 @@
 # C1148: Dark Pipeline Frequency Profiles Are Hyper-Modulated Across Sections
 
-**Tier:** 2
+**Tier:** 3 (was 2; demoted 2026-12-07, v7.49 — see INDEX.md row)
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): Tier 2 → 3. Mostly sparsity (post hoc population, descriptive): the dark MIDDLEs' mean pairwise section JS is 0.522 against 0.427 with section labels permuted among the same tokens (excess +0.095); at the same token count bridge MIDDLEs give +0.057 and other rare MIDDLEs +0.042. The 3.9× compares against a baseline of a different population and is not a test; 'hyper-modulated' and 'primary vehicle' are not supported. Whether dark MIDDLEs vary by section more than other vocabulary of their frequency is UNRESOLVED (no comparator matched on both tokens and types).
 **Status:** Active
 **Scope:** B vocabulary / section differentiation
 **Phase:** 409 (DARK_PIPELINE_INTERNAL_ARCHITECTURE)

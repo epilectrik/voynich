@@ -152,7 +152,7 @@ HT serves **two complementary functions**:
 
 This is NOT "doodling" or "scribbling" - the evidence shows highly structured, intentional practice.
 
-HT achieved 4/8 tests for **attentional pacing** function (C209 - UNDERDETERMINED):
+HT achieved 4/8 tests for **attentional pacing** function (C209 [C209 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802] - UNDERDETERMINED):
 - NOT sensory checkpoints (avoid hazards, don't cluster near them) [hazard layer withdrawn — C2081]
 - NOT quantitative markers (no counting behavior)
 - NOT scribal errors (too systematic, section-specific)
@@ -160,7 +160,7 @@ HT achieved 4/8 tests for **attentional pacing** function (C209 - UNDERDETERMINE
 
 ### Deliberate Skill Acquisition (Tier 3)
 
-4/5 tests confirm **intentional training** rather than random mark-making (C221):
+4/5 tests confirm **intentional training** rather than random mark-making (C221 [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]):
 
 | Evidence | Finding | Implication |
 |----------|---------|-------------|

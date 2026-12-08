@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** GLOBAL | **Status:** CLOSED
 
+> **Script-fault flag (v7.49, PHASE_797).** the contrast is built in by the parser: a MIDDLE such as edy exists only when the post-prefix remainder equals a suffix string, and that path assigns no suffix. With the registration-era parser every MIDDLE in the suffix list is at most 7.1% suffixed and every other one 76–99.6% (k 99.6%, so e is not special); "suffix saturation" restates the parser rule. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

@@ -1,6 +1,9 @@
 # C1214: Line Compositional Homogeneity
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Script-fault flag (v7.49, PHASE_797).** position quintiles are assigned after sorting line ids as text, which moves 77.5% of lines to another quintile. On a read-only reconstruction with today's library "no position gradient" does not hold: in file order ITERATION rises through the folio (r +0.109, p 2×10⁻⁶; today's library gives 1,891 lines, not the registered 2,101); a lead for a locked re-test. The homogeneity result (z −7.0) is unaffected. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** LINE_COMPOSITIONAL_MODES (Phase 431)
 **Relates to:** C1207 (atom correlation clusters), C1212 (cross-token chaining, MEDIAL co-occurrence), C1213 (axis switching), C678 (no discrete line types), C909 (section-specific MIDDLEs)

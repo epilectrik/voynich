@@ -1,4 +1,4 @@
-# Research Agenda — open questions and the tests that would move them (v7.39, 2026-09-30)
+# Research Agenda — open questions and the tests that would move them (v7.49, 2026-12-07)
 
 **Companion to** `SYSTEM/STATUS_BRIEF.md` (what stands) and `SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` (review record).
 **Principle:** after ~760 phases on one corpus there is no untouched holdout. New channels are the only genuinely
@@ -121,6 +121,13 @@ text made to look meaningful? And, if it carries content, what content?
    - Done (PHASE_791–794): A has B's junction coupling at about half the size, ordinary for language (C2106–C2108);
      by page group the rule-like properties follow the language descriptively, the vocabulary-like ones move with
      both language and subject (C2109, MIXED).
+   - Page-level rare words (PHASE_801, 804–806; exploratory): among the productions tested, only open-vocabulary
+     coinage (about 9% of tokens new forms) reaches B's page-private share; B's look-alike excess lies between
+     self-sourced and page-sourced coinage; no tested production reproduces the profile, and the generator line
+     now buys each match with a parameter. A further fit needs new held-out statistics chosen first.
+   - Genre by entry organisation (PHASE_800): stopped at Stage 1; in plain text organisation identifies genre above
+     chance but below the bar and no better than composition, and not once words are disguised. A narrower question (astrological/calendar book or not) would need new books
+     and its own plan; the PHASE_800 books are spent.
    - Next: B against the language range with its own pre-registered margin; more pages where one hand writes both
      A and B (hand 3 is two pages); the attested-join excess (7.3% of A's junctions join into a ZL word, language
      median 0.7%) against combinatorial vocabularies and the uncertain-space marks.
@@ -225,11 +232,34 @@ text made to look meaningful? And, if it carries content, what content?
   (C861 class 29 vs C609 'ol'); OPS correlations partly built in (C190, C180, C188).
 - **Rows resting on the Currier A "block" construct** (invalidated with C250): C256, C259, C263, C264 are live
   Tier 2 and have not been audited (seen during PHASE_790).
-- **Line ids sorted as text** (found PHASE_795): `token.line` is a string, and `sorted()` puts line 10 before line 2,
-  which scrambles adjacency and glues paragraphs together. It broke C1258–C1260 and C1259 [C1258 retracted v7.48; C1259/C1260 superseded by C2111, v7.48]'s re-tests (v7.48). A
-  rough grep matches about 127 scripts in 86 phases; a script-level sweep of the live Tier 2 rows is under way.
-- **C932/C933 [C932/C933 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)] headers** (PHASE_796): both replicate as folio-position measurements; test whether paragraph headers
-  or a folio's first lines carry them before any return to Tier 2 (which also needs human sign-off).
+- **Script faults (PHASE_797–798; flagged v7.49).** `token.line` is a string, and `sorted()` puts line 10 before line
+  2, which scrambles adjacency and glues paragraphs together. It broke C1258–C1260 and C1259 [C1258 retracted v7.48; C1259/C1260 superseded by C2111, v7.48]'s re-tests (v7.48).
+  - PHASE_797 reviewed 225 flag-selected live rows: 91 AFFECTED, 4 POSSIBLY AFFECTED, each flagged in its row.
+    PHASE_798 re-ran the 28 line-sort rows in numeric order: most verdicts held; C1400 and C963 were demoted;
+    C1403, C1200 and C1341 moved.
+  - Owed: locked re-tests of the rows whose conclusion fails or reverses on PHASE_797's reconstructions (C993, C1214,
+    C1257, C1295, C763/C764, C485/C487, C1007–C1009, C1292, C1311, C1384, C1160/C1167/C1168, C420, C1580) and of
+    C1400 (demoted to Tier 3 in v7.49) with a proper null; C963 (demoted to Tier 3 in v7.49): its own statistic
+    under a lock with enough permutations for its α (script 08), and scripts 02 and 04–07 (C2112 measured a
+    different qo statistic).
+  - Semantic faults recorded for some rows PHASE_797 called NOT AFFECTED (e.g. C677, C680, C681: trends inflated by
+    merged placements, directions survive) are in its verdict files and are not flagged.
+  - Not yet reviewed: 129 weakly linked rows with unflagged scripts; rows whose scripts were never flagged
+    (semantic faults are invisible to the scan); C934's source and PARAGRAPH_STATE_COLLAPSE scripts 02 and 04–07.
+  - Library faults to fix in `scripts/voynich.py`: `BFolioDecoder.analyze_folio_lines` orders lettered line ids
+    last; `RecordAnalyzer` sorts Currier A records by line id as text; lines keyed by `(folio, line)` without
+    placement merge separate text blocks.
+- **C932/C933 headers: done** (PHASE_807, C2113; C932 demoted v7.26). C933's te/pch/tch/lch MIDDLE set is not carried by paragraph
+  first lines, and C933 returned to Tier 2 (human sign-off); C932 (demoted v7.26, still Tier 3) is carried by the
+  folio's first line on the registered parser, a parser-dependent call. Open: whether te/lch/tch tokens also stand
+  early within their paragraphs (PHASE_796: below power), and why the two parsers differ on C932 (demoted v7.26).
+- **The first-line rare-word residual** (PHASE_803): after each text's own first-line glyphs are removed, B's
+  first-line rare share is still 1.16 (controls at most 1.05), spread over the whole line. Unresolved; it bears on
+  whether "and in the paragraph" belongs in Tier 0 (left out on 2026-12-07).
+- **Source-file defects found in PHASE_800:** `sources/brunschwig_1512/brunschwig_1512_assembled.txt` repeats
+  passages where page ranges overlap (earlier word counts on it counted them twice);
+  `sources/antidotarium_nicolai/antidotarium_nicolai_latin_plain.txt` keeps footnote digits and folio marks and
+  includes 7 recipes from the 1581 edition (earlier Section S matching used it).
 - **Rows using the Mode A/B label** (C1230, C1246, C1256, C1279, C1290, C1309, C1382 and others; scope-noted v7.48):
   re-test the most cited as associations with terminal share on a continuous scale, under a within-paragraph null.
 - **C1229 [C1229 demoted to Tier 3, v7.48]'s other measurements** (continuous suffix gradient, FL resets vs suffix changes) and C1227's own

@@ -1,6 +1,8 @@
 # C844: Folio Line 1 Double-Header Effect
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_802/803 (exploratory; 2026-12-07, v7.49): restated as rare-vocabulary position (HT = the rare words outside the manuscript's 480 most frequent). On the first line of folios and paragraphs the rare share is 1.68× / 1.69× the other lines, above three line controls (Aberdeen, Brunschwig 1500, Gaskell–Bowern gibberish: 0.81–1.08). About three quarters of the excess is carried by rare tokens containing p or f (C1788): with each text's own two most first-line-enriched units removed by one rule, B's ratio is 1.16 (controls at most 1.05). That residual stays above every line control at k = 1–3, runs through the whole first line, and is UNRESOLVED. The rare first-line words are mostly not one-glyph respellings of common words. Descriptive: three line controls without confidence intervals of their own; the symmetric-removal rule was written after PHASE_803's Parts A–C had been seen. PHASE_807 (C2113): rare MIDDLEs (found in 2–5 folios) are 8.5% of MIDDLE tokens on folio first lines, 6.6% on other paragraph first lines and 2.6% on body lines (registered parser; today's 8.0 / 6.7 / 3.1%).
 **Scope:** B
 **Phase:** B_PARAGRAPH_STRUCTURE
 

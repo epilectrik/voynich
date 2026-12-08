@@ -1,6 +1,9 @@
 # C1121: Folio-Level Domain Determination
 
 **Tier:** 2 (STRUCTURAL INFERENCE)
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; in numeric order folio ICC 0.393 → 0.468 (F 2.98 → 3.49), within-paragraph stability perm p 0.19 → 0.766, REGIME_1 Bio–Stars difference 0.158 → 0.176. PHASE_797's other fault stands: the "section predicts Bio-score" leg is built in, because the score is made of the features that separate Bio from Stars (C1116).
+
 **Scope:** B
 **Phase:** LIFECYCLE_DOMAIN_TEST (Phase 400)
 **Extends:** C860 (section paragraph organization), C1087 (Bio-REGIME_1 divergence)

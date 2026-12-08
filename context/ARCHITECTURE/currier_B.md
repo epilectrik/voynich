@@ -4,14 +4,13 @@
 
 > **Status note (v7.25, 2026-09-28).** This overview predates the September 2026 review. Where it conflicts with
 > `SYSTEM/STATUS_BRIEF.md` and the generated `CONSTRAINT_TABLE.txt`, those win. Tier 0 was restated on 2026-09-28
-> (human sign-off) to its measured core:
+> and again on 2026-12-07 (human sign-off) to its measured core:
 >
-> > Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line
-> > with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while
-> > carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher
-> > as published.
+> > Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next
+> > word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by
+> > copy-and-modify generation or by the Naibbe cipher as published.
 >
-> Basis: C121, C124 (as corrected); C956, C357; C1212, C1563 (with PHASE_761); C531, C1790; C2077, C2080. The earlier
+> Basis (Tier-2 measurements): C357, C956; C1212, C1563 (with PHASE_761); C2101–C2103; C2077, C2080. The 49-class map (C121, C124; now a defined tool at Tier 2) and folio vocabulary (C531: folio-private vocabulary, within the range of the tested real texts at word level; C1790: no duplicate lines or paragraphs, not compared with real texts) left the basis on 2026-12-07 (PHASE_802; human sign-off). The earlier
 > Tier-0 sentence ("closed-loop, kernel-centric control programs ... narrow viability regime") is now a Tier-3 working
 > interpretation with its supports withdrawn. Sections below that rest on the kernel, hazard topology, LINK monitoring
 > or convergence are bannered as historical and kept for traceability.
@@ -41,7 +40,9 @@ Currier B is the primary executable content of the Voynich Manuscript. Each foli
 
 ---
 
-## 49-Class Grammar (Tier 0)
+## 49-Class Grammar (historical heading: not Tier 0 since v7.49)
+
+> **v7.49 (2026-12-07).** The 49 classes are a defined partition (Phase 20A Ward clustering of the manuscript's 480 most frequent words; k = 49 is the end of the search loop) and a tool, not a finding; C121 and C124 moved from Tier 0 to Tier 2 (PHASE_802; human sign-off). "Zero loss of predictive power" below is not what the computation measured.
 
 All 479 token types reduce to 49 instruction classes with zero loss of predictive power.
 

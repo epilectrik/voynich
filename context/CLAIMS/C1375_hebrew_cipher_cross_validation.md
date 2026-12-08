@@ -1,6 +1,9 @@
 # C1375: Hebrew Cipher Cross-Validation
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; covered legs are unchanged in numeric order (entropy +0.218, MI −0.755, STRONG_FALSIFICATION); the T2 z does not reproduce (−14.9 vs −15.5) and the 3/7 tally is a source mismatch. PHASE_797's other faults stand: each word decodes to a fixed string, so token MI cannot rise under any decode and the "opposite of decipherment" drop is built in; T7's symmetry is guaranteed.
+
 **Scope:** B
 **Phase:** 488 (HEBREW_CIPHER_CROSS_VALIDATION)
 **Depends on:** C120, C130, C132, C109, C121, C124, C1250, C1365

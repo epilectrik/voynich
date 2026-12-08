@@ -1,6 +1,9 @@
 # C1291: Category-REGIME Association is Kernel-Mediated
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the χ² p (5.5×10⁻⁹⁸) treats tokens as independent although REGIME is a folio label. Permuting REGIME labels over folios gives a null χ² mean of 87.1 against the observed 526 (p ≤ 0.0005), so the association holds at folio level, and the mediation reading survives on the folio-level test (z 12.7); the residualisation drop is partly built in, as the claim acknowledges. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** CATEGORY_REGIME_INTEGRATION (Phase 456)
 **Date:** 2026-02-24

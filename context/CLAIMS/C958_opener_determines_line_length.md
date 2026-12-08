@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** LINE_CONTROL_BLOCK_GRAMMAR
 
+> **Script-fault flag (v7.49, PHASE_797).** the 24.9% partial R² is cell-count overfitting: folio × opener class has 818 cells, 465 with a single line, for 2,420 lines. On a read-only reconstruction the registered conclusion does not hold (a within-folio shuffle of line lengths gives a mean increment of 0.255 against the observed 0.249, and the script's own shuffle gave p 0.593, yet the row registers PASS); a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 The instruction class of a line's opening token explains 24.9% of line length variance beyond what folio and regime alone predict. The combination of folio + specific opener token explains 93.7% of all line length variance.

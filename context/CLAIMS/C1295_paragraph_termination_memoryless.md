@@ -1,6 +1,9 @@
 # C1295: Paragraph Termination is Memoryless
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** paragraphs are built from lines sorted as text (only 80 of 257 are real). On a read-only reconstruction with today's parser nothing passes the 0.00625 Bonferroni rule in file order, so the 7/7 count survives, but the mode gate goes p 0.64 → 0.011 (Mode A falls toward the paragraph end, as in C2111) and T3 p 0.184 → 0.047: "memoryless" is weaker than registered. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** PARAGRAPH_TERMINATION_TRIGGER (Phase 457)
 **Date:** 2026-02-24

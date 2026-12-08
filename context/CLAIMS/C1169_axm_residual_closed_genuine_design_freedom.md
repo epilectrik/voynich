@@ -1,6 +1,9 @@
 # C1169: AXM Residual Closed — ~27% Is Genuine Design Freedom
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the broken hand-written Spearman p turns "10 of 23 uncorrected significant" into 0 of 23 with correct p (Holm stays 0); "KW regime p 0.998" is guaranteed because the model already contains REGIME terms; and the lag-1 test misorders up to 9 multi-part folios. The closure verdict does not depend on these. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, folio, AXM residual, closure
 **Phase:** RESIDUAL_FREEDOM_CHARACTERIZATION (Phase 417)
 **Depends on:** C1035, C1168, C458, C980, C976

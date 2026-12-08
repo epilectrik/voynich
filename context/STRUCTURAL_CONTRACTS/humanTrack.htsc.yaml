@@ -11,6 +11,15 @@
 #   against those constructs (C166, C169, C217, C1078; C342, C802, C806) are still Tier 2 in the table.
 # Authority order: context/CONSTRAINT_TABLE.txt > context/CLAIMS/INDEX.md > STATUS_BRIEF.md > this file.
 # Drift report: context/SYSTEM/REGISTRY_INTEGRITY_REPORT.md
+# v7.49 (2026-12-07, PHASE_802-803): HT is defined by a frequency cut: every B word outside the manuscript's 480
+#   most frequent words (C124, C566, C740 as restated). Most HT row families measure what the rarest 30% of tokens
+#   does in every tested text (PHASE_802, exploratory; once-only use, one page, uneven spread, neighbour-page sharing, no runs). Specific to B and
+#   above three line controls: rare words on first lines (1.7x; three quarters carried by p/f tokens, C1788; residual
+#   UNRESOLVED) and at both ends of body lines (1.7x; carried by m-final and s/y/p-initial tokens). B's rare words are
+#   longer than its frequent ones by less than in any real text. The HT-as-a-layer readings in this contract
+#   (pacing, practice, compensation, causal decoupling, identification vocabulary, dual control) are WITHDRAWN:
+#   C209, C221 demoted to Tier 3; C341, C405, C459, C766, C796-C800 keep their measurements only. Read every
+#   guarantee below as a statement about rare vocabulary, not about a separate layer.
 # ============================================================
 
 meta:
@@ -95,7 +104,7 @@ guarantees:
       C404 evidence is UNCHANGED. What changed is the EXPLANATION:
       Old: "HT has no operational content" -> New: "HT has redundant operational content"
       The compound specification model (C935) is a simpler explanation than
-      attention pacing (C209) or calligraphy practice, both of which are WEAKENED.
+      attention pacing (C209) or calligraphy practice, both of which are WEAKENED.  # [C209 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
     provenance: "C404, C405, C935"
 
   - id: "CAUSAL_DECOUPLING"
@@ -254,7 +263,7 @@ cross_system_manifestation:
     morphology_b: "-edy complex forms favored (C347, C348)"
     dark_pipeline_substrate: "300 dark-pipeline PP MIDDLEs produce exclusively HT/UN tokens (1,696 tokens, 0 grammar) — identification vocabulary channel distinct from grammar channel (C1137, C1138)"
     dark_pipeline_line_position: "Dark-pipeline HT tokens are interior-enriched (73.2% MIDDLE vs general HT 67.7%, chi-sq p<0.0001) — fills line interior rather than anchoring boundaries (C1147)"
-    dark_pipeline_modulation: "Dark-pipeline MIDDLEs are 3.9x more section-differentiated than PP baseline (JS=0.483 vs 0.124); primary vehicle for section-level HT vocabulary modulation (C1148)"
+    dark_pipeline_modulation: "Dark-pipeline MIDDLEs are 3.9x more section-differentiated than PP baseline (JS=0.483 vs 0.124); primary vehicle for section-level HT vocabulary modulation (C1148)"  # [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]
     dark_bridge_tradeoff: "Dark-pipeline and bridge token rates anti-correlate (r=-0.865, within-section r=-0.82 to -0.88); folios allocate between identification and grammar channels (C1146)"
     provenance: "C341, C342, C348, C413, C488, C796, C797, C798, C800, C802, C806, C812, C1137, C1138, C1146, C1147, C1148"  # C488 demoted to Tier 3
 
@@ -361,8 +370,8 @@ operational_status:
     evidence: "Compound atoms predict body MIDDLEs at 71.6% hit (1.21x lift vs 59.2% random)"
     implication: "Removing HT doesn't change outcomes due to REDUNDANCY, not emptiness"
     weakens:
-      - "C209 (attention pacing) — not falsified, just simpler explanation available"
-      - "C221 (calligraphy practice) — not falsified, just simpler explanation available"
+      - "C209 (attention pacing) — not falsified, just simpler explanation available"  # [C209 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
+      - "C221 (calligraphy practice) — not falsified, just simpler explanation available"  # [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
 
   construction_channel:
     statement: "Dark-pipeline PP MIDDLEs are the mechanistic source of HT identification vocabulary"
@@ -411,7 +420,7 @@ disallowed_interpretations:
     refutation: "C415 (MAE worsens with HT conditioning), C416 (directional asymmetry)"
 
   - claim: "HT is scribal error or random mark-making"
-    refutation: "C221 (deliberate practice structure), C406 (Zipf distribution, R-sq=0.92)"
+    refutation: "C221 (deliberate practice structure), C406 (Zipf distribution, R-sq=0.92)"  # [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
 
   - claim: "HT encodes a separate message"
     refutation: "C415 (non-predictive), C418 (positional specialization without informativeness)"
@@ -528,7 +537,7 @@ provenance:
       - {id: "C1145", topic: "Atom slot uniformity (chi-sq p=0.421)"}
       - {id: "C1146", topic: "Bridge-dark anti-correlation (r=-0.865)"}
       - {id: "C1147", topic: "Dark pipeline interior-enriched (73.2% MIDDLE)"}
-      - {id: "C1148", topic: "Dark pipeline hyper-modulated (3.9x JS baseline)"}
+      - {id: "C1148", topic: "Dark pipeline hyper-modulated (3.9x JS baseline)"}  # [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]
     interaction_architecture:
       - {id: "C1078", topic: "Hazard avoidance vocabulary-level, not positional", status: "Tier 2 row; hazard layer withdrawn (C2081), historical"}
       - {id: "C1079", topic: "Line-1 exclusivity = folio-specificity tautology"}
@@ -549,8 +558,8 @@ provenance:
       - {id: "C459", topic: "Anticipatory compensation (HTSC OWNS the HT aspect; AZC-ACT owns the AZC mechanism)"}
       - {id: "C460", topic: "Entry orientation (elevated before AZC)"}
     from_ht_adjacent:
-      - {id: "C209", topic: "Attentional pacing (WEAKENED by C935)"}
-      - {id: "C221", topic: "Skill practice (WEAKENED by C935)"}
+      - {id: "C209", topic: "Attentional pacing (WEAKENED by C935)"}  # [C209 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
+      - {id: "C221", topic: "Skill practice (WEAKENED by C935)"}  # [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
       - {id: "C301", topic: "AZC 69.7% B-compatible, 65.4% A-compatible"}
       - {id: "C306", topic: "AZC placement-synchronous zones"}
       - {id: "C317", topic: "AZC positional grammar"}

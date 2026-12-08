@@ -5,12 +5,11 @@
 > **Status note (v7.25, 2026-09-28).** This is a Tier-3 interpretive synthesis written before the September 2026
 > review. `SYSTEM/STATUS_BRIEF.md` and the generated `CONSTRAINT_TABLE.txt` win on conflict. Its premise — that
 > Currier B consists of adaptive control programs keeping a system in a narrow viability regime — was the old Tier-0
-> sentence and is no longer Tier 0. Tier 0 was restated on 2026-09-28 (human sign-off):
+> sentence and is no longer Tier 0. Tier 0 was restated on 2026-09-28 and 2026-12-07 (human sign-off):
 >
-> > Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line
-> > with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while
-> > carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher
-> > as published.
+> > Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next
+> > word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by
+> > copy-and-modify generation or by the Naibbe cipher as published.
 >
 > The control reading is a Tier-3 working interpretation whose supports (kernel, closed loop, hazard avoidance,
 > convergence, recovery) are withdrawn (STATUS_BRIEF §3). The AZC–B decoupling evidence cited here (C454, C455,

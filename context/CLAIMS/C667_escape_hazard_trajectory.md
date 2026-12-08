@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** B
 
+> **Script-fault flag (v7.49, PHASE_797).** the Q4 escape-efficiency drop (0.579) has no null; on a read-only reconstruction a within-line shuffle falls the same way (observed/expected 0.905, 0.926, 0.938, 0.909 across Q1–Q4), so "late escape routes constrained" is line length; a lead for a locked re-test. "0 forbidden events" is true by definition; the density legs are unaffected. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Finding
 
 Hazard-class token density and escape event density are **stationary within folios**. Neither concentrates early or late. Forbidden token-pair transitions (the 17 forbidden pairs) produced zero events in the corpus.

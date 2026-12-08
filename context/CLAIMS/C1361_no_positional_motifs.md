@@ -1,6 +1,9 @@
 # C1361: No Positional Motifs — Class Bigrams Distribute Freely
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the Bonferroni divisor counts all 1,556 observed bigram types at α 0.001, but only 329 are tested. At 0.05/329 the same test finds 11 position-locked bigrams (BH-FDR 18; 5 beyond the source class's own position profile), so "no positional motifs" is not established, and "the gradient arises from class frequencies" was never tested. About 19.3% of the bigrams skip unclassified tokens. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, line, 49-class, bigrams
 **Phase:** LINE_MICRO_GRAMMAR (Phase 474)
 **Depends on:** C964, C961

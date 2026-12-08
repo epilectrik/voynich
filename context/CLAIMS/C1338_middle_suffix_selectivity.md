@@ -1,6 +1,9 @@
 # C1338: MIDDLE Suffix Selectivity
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; in numeric order I(MIDDLE; suffix) stays 0.697, I(line mode; suffix) 0.060 → 0.0605, ratio 11.57 → 11.51, verdict PASS. PHASE_797's other faults stand: line mode is built from the same suffixes it is compared with, I(MIDDLE; suffix) partly measures where the parser puts the MIDDLE/suffix boundary, and the 11.57× ratio has no null for either term.
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_ASSIGNMENT (469)
 

@@ -1,6 +1,11 @@
 # C1400: Paragraph State-Independent Ordering
 
-**Tier:** 2 (ESTABLISHED)
+**Tier:** 3 (was 2; demoted 2026-12-07, v7.49 — see INDEX.md row)
+
+> **Note (v7.49).** PHASE_797/798 (2026-12-07, v7.49): Tier 2 → 3. The '0/8' verdict depended on line ids sorted as text. Re-run unchanged with lines in numeric order (PHASE_798, pre-registered), 3 of 8 of the script's own tests pass after disambiguation, among them T3 (cross-zone transitions become STATE_PREDICTIVE) and T6 (the tail product predicts the next zone, χ² 10.1, p 0.12 → 23.8, p 0.0006; the old statistic and null, not a new finding); the thermal disambiguation moves from SHARED_ENVIRONMENT to MIXED (lag-1/2/3 e ρ 0.31, 0.26, 0.15 against 0.23, 0.18, 0.23). The shuffle and adjacent-vs-non-adjacent legs keep their verdicts. PHASE_797's code review reasons (not computed) that the folio-residualised −0.161 (now −0.196) is what removing each folio's mean from about 3.3 paragraphs gives under no dependence. 'Paragraph state does not predict the next paragraph' is not established; a locked re-test with a proper null is owed.
+
+> **Script-fault flag (v7.49, PHASE_797).** besides the line order, the folio-mode baseline (0.685) is scored in-sample. Same-model code review.
+
 **Scope:** B, paragraph, ordering, thermal, state
 **Phase:** PARAGRAPH_STATE_DEPENDENT_ORDERING (Phase 512)
 **Extends:** C1399 (paragraph ordering null), C1398 (paragraph operational gradient), C845 (paragraph self-containment)

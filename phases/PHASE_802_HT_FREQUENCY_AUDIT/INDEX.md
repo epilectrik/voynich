@@ -1,5 +1,7 @@
 # PHASE_802 — Human-track / dark-pipeline frequency audit; provenance of the 480-type grammar and its 49 classes
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). The Tier-0 sentence was restated (human sign-off). C121 and C124 Tier 0 → 2 (a defined partition; a coverage measurement); C209, C221, C1139 and C1148 Tier 2 → 3; notes on C331, C566, C740, the HT rows and the dark-pipeline rows. No constraint row. The status lines below are as recorded at the run.
+
 **Status:** EXPLORATORY audit, phase record only. Rigor-reviewed once by lean-expert; its findings are applied below,
 and nothing it raised is left open. No registry change. C121 and C124 are Tier 0, so changes to them need human
 sign-off. Bookkeeping not done.

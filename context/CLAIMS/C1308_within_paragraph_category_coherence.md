@@ -1,6 +1,9 @@
 # C1308: Within-Paragraph Category Coherence
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** paragraphs are built from lines sorted as text (the v7.48 flag), and cross-paragraph pairs are drawn from anywhere in the corpus. On a read-only reconstruction the coherence holds: true order gives 0.146 vs 0.167 (p 3.3×10⁻⁵), and against same-folio, size-matched paragraphs 0.164 (p 0.003, optimistic), about two-thirds of the registered contrast. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** CROSS_MODE_CATEGORY_COUPLING (460)
 **Date:** 2026-02-25

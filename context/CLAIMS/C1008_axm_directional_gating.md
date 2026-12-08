@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** B
 
+> **Script-fault flag (v7.49, PHASE_797).** run entry and exit are largely line start and line end (906 and 672 of 1,633 runs). On a read-only reconstruction interior runs keep some asymmetry (χ² 73.6), but "2–10× at exit" is a line-end effect (0.78–1.89× at mid-line exits), "survives mid-line control" uses an all-class χ², and the lower entropy disappears at matched sample size (p 0.72). Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

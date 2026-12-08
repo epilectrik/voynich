@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** B
 
+> **Script-fault flag (v7.49, PHASE_797).** the "approach to exit" counts back from every AXM run end, including 482 of 1,016 runs ended by the line end, and pools positions as independent. With today's library no HAZARD_TARGET gradient appears in any subset (rho −0.016, p 0.26), but the parser has changed since registration, so the registered rho −0.055 needs a locked re-run under the old parser on true exits. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

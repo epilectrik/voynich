@@ -1,6 +1,9 @@
 # C1152: Section-M2 Captures Vocabulary Composition but Not Sequential Dynamics
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** dynamics are never separated from composition. On a read-only reconstruction shuffling tokens within each folio reproduces the real per-folio AXM spread (P(shuffle ≥ real) 0.25–1.00 by section) and the self-rate tracks the folio's AXM share (+0.86 to +0.97), so the 1.76× "sequential dynamics" is class composition and the vocabulary-vs-dynamics split does not hold; a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, section differentiation, generative model
 **Phase:** SECTION_CONDITIONED_GENERATIVE_FIDELITY (Phase 411)
 **Depends on:** C1016, C1025, C1029, C1035, C1055

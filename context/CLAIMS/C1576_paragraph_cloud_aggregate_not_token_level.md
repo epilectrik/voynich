@@ -1,6 +1,9 @@
 # C1576: Paragraph cloud operates at aggregate geometric level not per-token level
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the predictor never uses a paragraph cloud: the "cloud recovery" (H 0.382, B 0.588) is each folio's own in-sample composition reproducing that folio, although the script calls the test leakage-safe. E3 = E2 is set in the code, and no script or result contains the kNN weight sweep the claim cites. Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** 562 (SECTION_TEMPLATE_TRACE_EXECUTOR)
 **Scope:** B, paragraph, cloud, folio, recovery, distributional, geometry, C1573
 

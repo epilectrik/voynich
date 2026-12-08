@@ -1,6 +1,9 @@
 # C1362: Position-Conditioned Model Improves Generation on All Metrics
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the conditioned model is scored in-sample, from one synthetic draw. On a read-only reconstruction fitted on half the folios and scored on the rest it wins 4 of 5 metrics and loses transition JSD, and another seed gives a class-KL gain of 1.05× instead of 2.4×; "5/5" and the factors do not hold as registered, though position still helps out of sample. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, line, generative model, position
 **Phase:** LINE_MICRO_GRAMMAR (Phase 474)
 **Depends on:** C1025, C1156, C1358, C1359

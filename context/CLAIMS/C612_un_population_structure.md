@@ -1,6 +1,8 @@
 # C612: UN Population Structure
 
 **Tier:** 2 (STRUCTURAL INFERENCE)
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): PHASE_802's S4 compares all HT words with the 480 grammar words: 1.32× in glyph units, longer, but by less than in any of 25 real works (1.52–2.08) or the Aberdeen (1.68) and Brunschwig 1500 (1.57) line controls, and level with Gaskell–Bowern gibberish (1.32). This row's own length leg (hapax against repeating UN types, 6.65 vs 5.84) is a different comparison and is not re-tested.
 **Status:** CLOSED
 **Source:** Phase UN_COMPOSITIONAL_MECHANICS
 **Scope:** B_INTERNAL | UN

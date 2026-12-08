@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Source:** HT_VARIANCE_DECOMPOSITION probe (2026-01-12)
 
+> **Script-fault flag (v7.49, PHASE_797).** the script reads every transcriber track, not only H: AZC folios are inflated 2.0–2.4× (zodiac) to 2.7–3.9× (A/C pages) and f116v enters with no H tokens, so HT density and tail pressure both absorb variant readings unevenly by section. The p is parametric over 30 folios from two sections with different HT levels, and both variables come from the same decomposer. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

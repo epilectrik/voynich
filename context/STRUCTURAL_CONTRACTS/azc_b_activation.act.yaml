@@ -198,7 +198,7 @@ correlation:
       Per C1140 four-way partition: 85 bridge + 4 matched + 300 dark pipeline + 15 phantom = 404 PP total.
       Channels are anti-correlated at folio level (r=-0.865, C1146): folios
       invest more in grammar execution OR identification, not both equally.
-    identification_channel_modulation: "Dark-pipeline MIDDLEs are 3.9x more section-differentiated than PP baseline (JS=0.483 vs 0.124); primary vehicle for section-level vocabulary modulation (C1148)"
+    identification_channel_modulation: "Dark-pipeline MIDDLEs are 3.9x more section-differentiated than PP baseline (JS=0.483 vs 0.124); primary vehicle for section-level vocabulary modulation (C1148)"  # [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]
     provenance: "C481, C502, C1137, C1140, C1146, C1148"  # C481 retracted 2026-05-19 (survivor sets are not unique); the rest are live
 
 # ============================================================

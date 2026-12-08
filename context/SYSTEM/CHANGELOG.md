@@ -4,6 +4,73 @@
 
 ---
 
+## Version 7.49 (2026-12-07) — PHASE_797–807 registered: Tier 0 restated (human sign-off); C2112–C2113; the class map, the human-track and dark-pipeline rows restated; script-fault flags
+
+### Summary
+Bookkeeping for eleven phases run 2026-12-03 to 2026-12-07 and held as phase records until now. Locked phases:
+`phase798-lock`, `phase799-lock`, `phase800-stage1-lock`, `phase805-lock`, `phase806-lock`, `phase807-lock`; PHASE_797
+(an audit), PHASE_801–804 (exploratory) and PHASE_802–803 (rigor-reviewed by lean-expert) carry no lock. A lean-expert
+check of the draft rows and notes against the result files was run before registration; its 16 required corrections are in the rows and documents: the PHASE_802/803 notes now say exploratory, post hoc and descriptive where they are; C2112's headline attribution, its blindness and a WITHIN no longer read as absence; C932's CARRIED call is reported as parser-dependent with its decomposition; C2113's headline names C933's MIDDLE set; the reason for leaving out "and in the paragraph" is restated; C531's comparison, C612/C618 (a different comparison), C748/C750/C842 (shape not compared with controls) and C1341 (reasoned, not measured) are corrected; C963's demotion is recorded on its named flaw (support not established), not as contradicted; C1139 is demoted for consistency with C115.
+
+**Tier 0 restated (human sign-off, 2026-12-07).**
+> Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next
+> word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by
+> copy-and-modify generation or by the Naibbe cipher as published.
+
+- **Class clause dropped** (PHASE_802). The 480 grammar types are the manuscript's 480 most frequent words, and the 49
+  classes are a Ward clustering of them on hand-coded features with k = 49 at the end of the search loop; the map in
+  use is a re-run whose Phase 19A input fell back silently to a constant (ARI 0.60 to the original). Coverage of
+  69.5% is ordinary for a text of this size. C121 and C124 move from Tier 0 to Tier 2 as a defined partition and a
+  coverage measurement.
+- **"Share these rules" and "carrying their own vocabulary" dropped.** Routing is set by section (C1029, C1721) and zone
+  exclusivity falls to 30–55% within sections (C1042); folio-private word types lie within the range of the tested real texts
+  (PHASE_802 B4, exploratory). C531 and C1790 stay Tier-2 measurements.
+- **Added:** the line-start avoidance (C2101–C2103). **Left out (human decision):** "and in the paragraph" (p/f on
+  paragraph first lines): the p/f clustering runs through the whole first line, a quarter of the first-line excess is
+  UNRESOLVED (PHASE_803), and whether paragraph delimitation contributes is not tested.
+- **Basis** (all Tier 2): C357, C956 (with PHASE_757), C1212, C1563 (with PHASE_761), C2101–C2103, C2077, C2080. No
+  registry row now carries Tier 0.
+
+| Row | Phase | Statement | Verdict |
+|---|---|---|---|
+| C2112 | 799 | Line composition drifts through B paragraph bodies beyond line length (today's parser; within-paragraph permutation and random-reversal nulls) | terminal share −0.185 and qo share −0.180 (p 0.0001, both nulls), surviving the line-edge cut; terminal share RESET OR PARTIAL; qo attribution UNRESOLVED; interior marginal; ch/sh UNRESOLVED; line length falls across paragraphs (−0.222) |
+| C2113 | 807 | Are C932's and C933's folio effects carried by paragraph first lines or the folio's first line? (registered parser decides) | C932: CARRIED BY THE FOLIO'S FIRST LINE (0.041 → 0.017, p 0.12, powered), residual parser-dependent; C933 MIDDLE-exact: NOT EXPLAINED BY PARAGRAPH FIRST LINES, present in body lines (both parsers); C933 PREFIX: UNRESOLVED; combined MIXED |
+
+**Tier changes.** C121, C124 Tier 0 → 2 (human sign-off). C933 Tier 3 → 2 as the folio-position measurement (human
+sign-off; C2113). C209, C221 Tier 2 → 3 (interpretive verdicts on HT as a layer; PHASE_802). C1148 Tier 2 → 3 (its
+3.9× compares against a baseline of another population and is mostly sparsity; PHASE_802 B5). C1139 Tier 2 → 3 (with its reading
+withdrawn, what is left holds by construction of C1140's partition, as C115). C963 Tier 2 → 3 (support not
+established: its paragraphs were built from line ids sorted as text, and in numeric order its flips are
+SEED-UNCERTAIN; PHASE_797/798). C1400 Tier 2 → 3 (its 0/8 verdict did not survive numeric line order; PHASE_798).
+
+**No constraint row:** PHASE_797 (script-fault sweep: 225 flag-selected rows reviewed, 91 AFFECTED, 4 POSSIBLY
+AFFECTED; flags only), PHASE_798 (the 28 line-sort rows re-run in numeric order; flags and the C963/C1400 demotions),
+PHASE_800 (genre by entry organisation: STOP at the Stage 1 gates, no Voynich value computed), PHASE_801 (head echo
+and page locality of rare words; exploratory), PHASE_802 (provenance of the class map; HT and dark-pipeline audit;
+restatements), PHASE_803 (carriers of the edge and first-line rare-word excess; notes), PHASE_804–806 (productions of
+B's page-level rare-word profile; exploratory: none reproduces it; a match now costs a parameter).
+
+**Limits.** C2112's interior results are marginal and its F set is mostly Section S; C2113 is decided by one parser,
+on which C932's result depends, and its paragraph-order null is post hoc. The HT and dark-pipeline restatements say
+the rows measure rare vocabulary; they do not show that rare words carry no structure (three B-specific facts stand).
+The PHASE_797 flags rest on same-model code review and read-only reconstructions with today's library; no row is
+demoted on them alone.
+
+### Changes
+| Item | Change |
+|---|---|
+| Registry | C2112, C2113 added (Tier 2). Tier changes as above |
+| Notes (PHASE_802/803) | C331 ("confirmed" dropped), C566 (a frequency cut, not a cosurvival threshold), C740 (480 types); HT rows C170, C341, C405, C453, C459, C610, C612, C618, C746, C747, C748, C750, C766, C796–C800, C803, C840, C842, C844, C851, C870 (rare-vocabulary position, generic rare-word properties, or HT-layer reading withdrawn); dark pipeline C1137 (by definition), C1139 (by construction), C1146 (closure); C531, C1790 (left the Tier-0 basis); Tier-0 basis markers on C357, C956, C1212, C1563, C2077, C2080, C2101–C2103 |
+| Notes (PHASE_798/799/807) | C1403, C1200 (order-sensitive in their own direction); corrections to the v7.48 notes on C1031 and C1341 (PHASE_797); C2111; C932 restated as a first-line effect |
+| Script-fault flags | 92 rows, in their INDEX rows and 91 claim files. The 28 rows PHASE_798 re-ran carry its outcome (ORDER-ROBUST, ORDER-SENSITIVE or PARTIAL) with PHASE_797's remaining faults (for C963, C1031, C1200, C1341, C1400 and C1403 through the notes above). 67 rows carry PHASE_797's fault alone (63 AFFECTED, 4 POSSIBLY AFFECTED), each saying whether the registered conclusion holds, changes or fails on a read-only reconstruction. Tiers are unchanged by the flags |
+| Claim files | v7.49 notes in 41 claim files and fault flags in 91; Tier lines of C121, C124, C933, C963, C1139, C1148, C1400; grouped registries: operations.md (C209, C221), organization.md (C331), human_track.md (C341), tier0_core.md header |
+| Tier-0 documents | CORE/frozen_conclusion.md (sentence, basis, history, metrics, what it rests on); the sentence and its basis in CLAUDE.md, README, WHAT_WE_CLAIM, PROJECT_SYNTHESIS, MODEL_CONTEXT, CLAUDE_INDEX, STATUS_BRIEF, ARCHITECTURE/currier_B.md, layer_separation_synthesis.md, CORE/model_boundary.md, CRAZY_EXPERT_STANCE, INTERPRETATION_SUMMARY and the agent generator's stance |
+| Living documents | STATUS_BRIEF §1–§4 (class map, rare vocabulary by position, body drift, C932/C933, four §3 rows, page-level productions); RESEARCH_AGENDA (script faults and owed re-tests, C932/C933 done, the first-line residual, source-file defects, page-level rare words, genre); BCSC (header, current_summary, body_homogeneity); HTSC header; MODEL_CONTEXT (what stands; body homogeneity withdrawn); ARCHITECTURE/currier_B.md (class heading); INTERPRETATION_SUMMARY (class system); CRAZY_EXPERT_STANCE (C1400); the PSC and BCSC C932/C933 entries; status notes beside every citation of a row demoted in this version (C209, C221, C963, C1139, C1148, C1400) in the contracts, synthesis, map and speculative files |
+| Phase records | PHASE_797–807 set to COMPLETE |
+| Integrity | Unannotated citations of non-live rows back to the 9 pre-existing ones (in two files outside this change) |
+| Not done | locked re-tests of the rows whose conclusion fails on PHASE_797's reconstructions (listed in RESEARCH_AGENDA) and of C1400; the library faults in `scripts/voynich.py`; 129 weakly linked rows not reviewed; the first-line rare-word residual (PHASE_803) |
+- Live: 1,911 (T0 0, T1 38, T2 1,695, T3 174, T4 4); 807 phases.
+
 ## Version 7.48 (2026-12-02) — PHASE_791–796 registered: C2106–C2111 (Currier A word-junction series; A against B by page group; the suffix modes and the C1259/C1260 re-test in numeric line order)
 
 ### Summary

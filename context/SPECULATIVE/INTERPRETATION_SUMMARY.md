@@ -33,7 +33,7 @@ This document consolidates all Tier 3-4 interpretations into a single reference.
 
 ## Frozen Conclusion (Tier 0 - Context Only)
 
-> Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
+> Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
 
 **Working interpretation (Tier 3, this document's starting point):** The grammar is read as a family of closed-loop, kernel-centric control programs. (Until 2026-09-28 this was the Tier-0 sentence; its kernel and closed-loop supports were withdrawn on re-check. The glyph-level kernel re-test, PHASE_763/C2082, returned MIXED: no kernel measurement; the cross-token signal is word-ending routing.) **[v7.25 wording (STATUS_BRIEF §1): procedural notation, a family of programs for a process; no current measurement distinguishes it from other constrained notations.]**
 
@@ -127,7 +127,7 @@ This framing applies to ALL interpretations below: each section explores what sp
 - Forbidden transitions (17 directional; the 5-class grouping was keyword-imposed, not clustered — C2060) **[withdrawn v7.25: the zero bigrams reduce to known effects, C2081]**
 - Macro-state automaton (6 states)
 - Sister-pair structure (ch/sh, ok/ot)
-- Closed instruction-class system (49 classes, 100% coverage) **[as restated at Tier 0: 69.5% of B tokens; 100% only of the grammar's own 480 types]**
+- Closed instruction-class system (49 classes, 100% coverage) **[as restated at Tier 0: 69.5% of B tokens; 100% only of the grammar's own 480 types. Since v7.49 not Tier 0: the classes are a defined partition with k at the end of the search loop, and the coverage is ordinary for a text's 480 most frequent words (PHASE_802)]**
 - Block-level paragraph specialization (C1961)
 - Within-line interleaving (C1964)
 
@@ -2728,9 +2728,9 @@ The inverted-U difficulty pattern (middle zone easier than early/late) is statis
 
 **Tier 3** because: Test 3 failed, Test 5 is confounded by rebinding, pattern is distributional regularity not architectural necessity.
 
-### Integration with C221
+### Integration with C221 [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
 
-This refines the existing "Deliberate Skill Practice" interpretation (C221) with specific curriculum mechanics: front-loading vocabulary establishment, prerequisite ordering, and periodic rotation.
+This refines the existing "Deliberate Skill Practice" interpretation (C221 [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]) with specific curriculum mechanics: front-loading vocabulary establishment, prerequisite ordering, and periodic rotation.
 
 ---
 
@@ -3329,7 +3329,7 @@ This is a classic human-factors pattern:
 |------------|---------------|
 | **C344** - HT-A Inverse Coupling | Direct instantiation: high A-complexity suppresses complex HT forms |
 | **C417** - HT Modular Additive | HT is composite: density = vigilance, form = engagement |
-| **C221** - Deliberate Skill Practice | Complex HT shapes occur during low-load intervals |
+| **C221 [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]** - Deliberate Skill Practice | Complex HT shapes occur during low-load intervals |
 | **C404/C405** - Non-operational | HT form reflects behavior, doesn't instruct it |
 | **C477** - Tail correlation | UNCHANGED - applies to density, not morphology |
 
@@ -6164,7 +6164,7 @@ Phase 407 functionally characterizes the 300 dark-pipeline PP MIDDLEs from C1135
 
 **Distinct construction grammar (C1138):** Dark-pipeline tokens use a morphological recipe distinct from both general HT and grammar tokens. Grammar-standard/extended PREFIX ratio is 3.39 (vs general HT 1.81, 87% higher) — dark tokens strongly prefer grammar-standard prefixes (ch, sh, qo, etc.) over extended/HT-specific ones. Suffix rate is 89.9% (vs HT 77.3%, grammar 38.7%). Articulator rate is 2.5% (vs HT 10.1%). The pattern is: simpler at the front (fewer articulators, more grammar-standard prefixes), more elaborated at the back (higher suffix rate). This constitutes a third morphological register within B's token inventory.
 
-**Bridge-disjoint (C1139):** The 300 dark-pipeline MIDDLEs and 85 bridge MIDDLEs (C1013) have zero overlap. The A-B vocabulary pipeline has three cleanly separated channels: (1) bridge MIDDLEs carrying dynamical/behavioral information, (2) ~4 non-bridge matched PPs, and (3) dark-pipeline MIDDLEs carrying identification/specification information. Neither population borrows from the other.
+**Bridge-disjoint (C1139 [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]):** The 300 dark-pipeline MIDDLEs and 85 bridge MIDDLEs (C1013) have zero overlap. The A-B vocabulary pipeline has three cleanly separated channels: (1) bridge MIDDLEs carrying dynamical/behavioral information, (2) ~4 non-bridge matched PPs, and (3) dark-pipeline MIDDLEs carrying identification/specification information. Neither population borrows from the other.
 
 ### Interpretation (Tier 3-4)
 
@@ -6182,17 +6182,17 @@ Phase 408 closes the PP pipeline architecture and discovers the construction hie
 
 **PP pipeline complete partition (C1140):** The 404 PP MIDDLEs partition into exactly four mutually exclusive populations: 85 bridge, 4 non-bridge matched (c, ch, cho, otc -- AUXILIARY-dominant edge cases), 300 dark pipeline, and 15 B-absent phantoms (all ch/sh-prefixed with zero A tokens). The partition is exhaustive and all six pairwise intersections are empty.
 
-**Dark pipeline compounds built from bridge atoms (C1141):** Despite zero MIDDLE-level overlap (C1139), 96.5% of dark-pipeline compounds contain at least one bridge atom as a building block. Of 50 unique atoms found in the 200 compound dark-pipeline MIDDLEs, 43 (86%) are bridge MIDDLEs. Bridge atoms account for 91.6% of all atom occurrences. The construction hierarchy is: bridge atoms (short, universal) -> compositional assembly (1-3 atoms per compound) -> dark-pipeline compounds (section-concentrated) -> HT/UN identification tokens.
+**Dark pipeline compounds built from bridge atoms (C1141):** Despite zero MIDDLE-level overlap (C1139 [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]), 96.5% of dark-pipeline compounds contain at least one bridge atom as a building block. Of 50 unique atoms found in the 200 compound dark-pipeline MIDDLEs, 43 (86%) are bridge MIDDLEs. Bridge atoms account for 91.6% of all atom occurrences. The construction hierarchy is: bridge atoms (short, universal) -> compositional assembly (1-3 atoms per compound) -> dark-pipeline compounds (section-concentrated) -> HT/UN identification tokens.
 
 **Modified construction grammar (C1142):** Dark-pipeline compounds follow a variant dialect of B's general atom ordering grammar (C1065). Agreement on asymmetric pair direction is 50% (7/14 matches), but gateway/terminal atom positioning is preserved (gateway mean position 0.083, terminal 0.352). The dark pipeline uses a larger atom vocabulary (50 vs 27 for grammar compounds), with 25 dark-exclusive atoms extending the construction alphabet. Section concentration (C1135 Herfindahl 0.716) is NOT atom-driven (permutation p = 0.303) -- the same atoms appear across sections, with specificity arising from combination rather than selection.
 
 ### Interpretation (Tier 3-4)
 
-The three A-B pipeline channels (C1139) are not independent -- they are connected through a **construction hierarchy**. Bridge MIDDLEs serve a dual role: they ARE the dynamical backbone of B's 49-class grammar (C1013, C1014 [C1014 demoted to Tier 3, PHASE_748]), and they are also the **morphological substrate** from which identification vocabulary is assembled. The dark pipeline does not have its own atomic vocabulary -- it reuses bridge atoms in novel combinations, using a modified grammar with additional atoms. This is the B-side analog of C913's finding that 90.9% of RI MIDDLEs contain PP substrings on the A side.
+The three A-B pipeline channels (C1139 [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]) are not independent -- they are connected through a **construction hierarchy**. Bridge MIDDLEs serve a dual role: they ARE the dynamical backbone of B's 49-class grammar (C1013, C1014 [C1014 demoted to Tier 3, PHASE_748]), and they are also the **morphological substrate** from which identification vocabulary is assembled. The dark pipeline does not have its own atomic vocabulary -- it reuses bridge atoms in novel combinations, using a modified grammar with additional atoms. This is the B-side analog of C913's finding that 90.9% of RI MIDDLEs contain PP substrings on the A side.
 
 The overlapping but non-identical atom pools (Jaccard 0.481) and modified ordering rules (50% agreement) suggest the dark pipeline represents a **specialized construction channel**: it shares the fundamental morphological building blocks with grammar compounds but applies different assembly rules to produce identification vocabulary rather than operational instructions. The 25 dark-exclusive atoms provide additional specificity not needed in the grammar channel.
 
-This resolves the apparent paradox of C1139: bridge and dark-pipeline MIDDLEs are disjoint as whole strings, but the dark pipeline is built FROM bridge atoms. Disjointness at the compound level coexists with dependency at the atom level.
+This resolves the apparent paradox of C1139 [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]: bridge and dark-pipeline MIDDLEs are disjoint as whole strings, but the dark pipeline is built FROM bridge atoms. Disjointness at the compound level coexists with dependency at the atom level.
 
 ### Tier 4: Operational-Profile Nomenclature
 
@@ -6215,7 +6215,7 @@ Phase 409 adds three structural signatures that sharpen the operational-profile 
 
 **1. Complementary budget (C1146, r = -0.865):** Dark-pipeline and bridge token rates are strongly anti-correlated at the folio level, and this holds within every section (r = -0.82 to -0.88). A folio that spends more tokens on operational instructions (bridge/grammar) spends fewer on material identification (dark pipeline), and vice versa. This is what you would expect from a recipe system: some procedures are complex to execute but involve few materials; others are operationally simple but require extensive material specification. The manuscript's "token budget" trades off between WHAT TO DO and WHAT TO USE.
 
-**2. Section-specific catalogs (C1148, 3.9x hyper-modulation):** Dark-pipeline MIDDLEs are nearly 4x more section-differentiated than grammar MIDDLEs. This means each section of the manuscript draws from a largely distinct material vocabulary. If sections correspond to material domains (herbs, minerals, waters, animal products), this is exactly what you'd expect: the operational grammar (heat, cool, distill, filter) is roughly universal across domains, but the things you name are domain-specific. Herbal sections name herbs; mineral sections name minerals. The grammar is shared; the catalog is local.
+**2. Section-specific catalogs (C1148 [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802], 3.9x hyper-modulation):** Dark-pipeline MIDDLEs are nearly 4x more section-differentiated than grammar MIDDLEs. This means each section of the manuscript draws from a largely distinct material vocabulary. If sections correspond to material domains (herbs, minerals, waters, animal products), this is exactly what you'd expect: the operational grammar (heat, cool, distill, filter) is roughly universal across domains, but the things you name are domain-specific. Herbal sections name herbs; mineral sections name minerals. The grammar is shared; the catalog is local.
 
 **3. Interior filling (C1147, 73.2% MIDDLE position):** Dark-pipeline tokens preferentially fill line interiors rather than anchoring boundaries. Grammar tokens are even more interior (83.5%), while general HT is less so (67.7%). This positions material-identification tokens as embedded content within the structural flow of each line — they are the nouns in the sentence, surrounded by the operational verbs. A line reads as: [grammar-opener] [material] [material] [operation] [material] [grammar-closer].
 
@@ -6455,7 +6455,7 @@ Paragraph termination is **memoryless**: no line-level feature predicts when a p
 
 ### Interpretation (Tier 3)
 
-The paragraph body is genuinely homogeneous until -am fires the termination signal (C1237, 5.19x enriched). This extends C963's body homogeneity finding from role fractions to thermal, modal, and categorical grain. The T1 result is particularly instructive: the apparent thermal enrichment in last lines is entirely a line-length confound (last lines are shorter, short lines have different e_frac distributions).
+The paragraph body is genuinely homogeneous until -am fires the termination signal (C1237, 5.19x enriched). This extends C963 [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798]'s body homogeneity finding from role fractions to thermal, modal, and categorical grain. The T1 result is particularly instructive: the apparent thermal enrichment in last lines is entirely a line-length confound (last lines are shorter, short lines have different e_frac distributions).
 
 In distillation terms: a paragraph is a batch operation that runs for a predetermined duration. The operator does not look at the material's state to decide when to stop — the duration was decided when the program was written (at the folio level, C1239). The -am suffix is the "batch complete" stamp, not a "conditions met" sensor. This is consistent with a reference manual rather than a real-time control system: the manual specifies HOW LONG to run each operation, not WHEN to stop based on observations.
 
@@ -7116,7 +7116,7 @@ The proposed genre's rarity follows from structural properties:
 | Safety architecture | C109, C783, C997 [withdrawn: C783 demoted, C109/C997 scoped, zeros reduce per C2081] |
 | Brunschwig alignment | F-BRU-001 through F-BRU-034 |
 | Expert audience | C197 [v7.26 status: C197 demoted to Tier 3 (invented archetype)] |
-| Paragraph non-sequentiality | C1399, C1400 |
+| Paragraph non-sequentiality | C1399, C1400 [C1400 demoted to Tier 3, v7.49: its 0/8 verdict did not survive numeric line order, PHASE_798] |
 | Full genre analysis | `phases/HISTORICAL_GENRE_PLACEMENT/GENRE_ANALYSIS.md` |
 
 ## XXVIII. Recipe-to-Folio Correspondence (Phase 628)

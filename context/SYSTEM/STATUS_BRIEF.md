@@ -1,4 +1,4 @@
-# Status Brief — what currently stands (v7.39, 2026-09-30)
+# Status Brief — what currently stands (v7.49, 2026-12-07)
 
 This page is the short, authoritative orientation to the current state of the model. Living documents written before
 the September 2026 review may still present withdrawn claims as structure; where they conflict with this brief, this
@@ -15,24 +15,33 @@ Full record of the review: `SYSTEM/STRATEGIC_REVIEW_2026-09-27.md`. Changelog: `
 
 ---
 
-## 1. Tier 0 (restated 2026-09-28, human sign-off)
-> Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line
-> with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while
-> carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher
-> as published.
+## 1. Tier 0 (restated 2026-09-28 and 2026-12-07, human sign-off)
+> Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next
+> word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by
+> copy-and-modify generation or by the Naibbe cipher as published.
 
-Basis: C121, C124 (as corrected); C956, C357; C1212, C1563 (with PHASE_761); C531, C1790; C2077, C2080.
-Only C121 and C124 carry Tier 0 in the registry; the other basis rows are Tier-2 measurements. Fifteen rows that
-still carried a leftover Tier-0 label (C670–C681, C747, C748, C750) were re-tiered to Tier 2 on 2026-09-28.
+Basis (Tier-2 measurements): C357, C956; C1212, C1563 (with PHASE_761); C2101–C2103; C2077, C2080. The 49-class map (C121, C124; now a defined tool at Tier 2) and folio vocabulary (C531: folio-private vocabulary, within the range of the tested real texts at word level; C1790: no duplicate lines or paragraphs, not compared with real texts) left the basis on 2026-12-07 (PHASE_802; human sign-off).
+No registry row carries Tier 0: the sentence is the Tier-0 statement and its basis rows are measurements. The
+2026-12-07 restatement dropped the class clause (the 49 classes are a Ward clustering whose k is the end of the search
+loop, and 69.5% coverage is within the range of real texts of this size: 0.52–0.95, median 0.79, 5 of 25 below B), "share these rules" (routing is set by
+section, C1029, C1721; zone exclusivity falls within sections, C1042) and "carrying their own vocabulary"; it added
+the line-start avoidance. "And in the paragraph" was left out (human decision). The p/f first-line clustering (C1788) runs through the first line, not only its opening word (PHASE_803 Part B, post hoc); about a quarter of the first-line rare-word excess is UNRESOLVED (PHASE_803 Part D); whether the way paragraphs are delimited (the transcript's par_initial marks; 81.5% gallows-initial, C864) contributes is not tested. Fifteen rows that still carried a leftover Tier-0 label (C670–C681,
+C747, C748, C750) were re-tiered to Tier 2 on 2026-09-28.
 
 **Working interpretation (Tier 3):** the grammar is read as procedural notation (a family of programs for a
 process). No current measurement distinguishes this reading from other constrained notations. The supports it used
 to have (a kernel of core operators, closed-loop control, hazard avoidance, convergence) are withdrawn (section 3).
 
 ## 2. Measurements that stand (Tier 2 unless noted)
-- **Grammar:** 49 classes, closed over the grammar's own 480-type vocabulary (the class map holds 480 types; some older
-  rows say 479) (69.5% of B tokens; HT/UN defined by
-  exclusion: C121, C124, C566, C740).
+- **The class map is a defined tool, not a finding** (C121, C124, Tier 2 since v7.49; PHASE_802).
+  - The 480 grammar types are the manuscript's 480 most frequent words; they cover 69.5% of B tokens, which is
+    ordinary for a text of this size (B 0.717 on its own top 480; real works median 0.790).
+  - The 49 classes are a Ward clustering of those words on hand-coded features (first two letters, frequency rank,
+    length, hand lists). k = 49 is the end of the search loop; no natural class count exists (C331). Held out, the
+    classes carry about as much context information as their first-two-letter groups.
+  - The map in use is a 2026-01-16 re-run with a silently missing input (ARI 0.60 to the original). Rows that use
+    classes (C2082, C2094 and others) use a defined grouping, which is legitimate as a control or a label.
+  - HT/UN is every B word outside those 480 words: a frequency cut (C566, C740 as restated).
 - **Line organisation:**
   - positional zones (C956);
   - line regularity (C357);
@@ -60,7 +69,24 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
   - qo tokens are rich in the gallows k, and ok tokens in e (C1313);
   - qo tokens alternate with ch/sh tokens above composition (C549);
   - qok→ok/oke above composition (C2056).
-- **Folio units:** shared grammar with folio-unique vocabulary (C531); no duplicate lines or paragraphs (C1790).
+- **Folio vocabulary:** 98.8% of B folios have a unique MIDDLE (C531); folio-private word types lie within the range
+  of the tested real texts (PHASE_802, exploratory, word level); no duplicate lines or paragraphs (C1790). Both left the Tier-0 basis on 2026-12-07.
+- **Rare vocabulary (the "human track") by position** (PHASE_802–803; v7.49; HT = the words outside the 480 most
+  frequent).
+  - Most HT row families measure what the rarest 30% of tokens does in every tested text (PHASE_802, exploratory;
+    25 works and three line controls): once-only use, confinement to one
+    page, uneven spread, sharing between neighbouring pages, no clustering into runs (C453, C566, C746, C870 as
+    restated). The HT-layer readings are withdrawn (section 3).
+  - Specific to B, above three line controls (Aberdeen Bestiary, Brunschwig 1500, Gaskell–Bowern gibberish): rare
+    words concentrate on the first line of folios and paragraphs (1.7×; C747, C840, C844, C851) and at both ends of
+    body lines (1.7×; C803).
+  - Carriers. About three quarters of the first-line excess is rare tokens containing p or f (C1788); a residual
+    (1.16 after each text's own first-line glyphs are removed, controls at most 1.05) is UNRESOLVED. The line-end
+    excess is carried by m-final tokens and the line-start excess by s-, y- and p-initial tokens; with each text's
+    own edge glyphs removed, both fall within the controls' range (the start only at k = 3).
+  - The rare edge and first-line words are mostly not one-glyph respellings of common words.
+  - B's rare words are longer than its frequent words by less than in any real text (1.32× against 1.52–2.08),
+    level with gibberish (C170, C610, C612, C618 as restated).
 - **The e-run dial is set above the word** (C2086, PHASE_769).
   - With the word frame, position, paragraph length, section and hand fixed, the choice of e vs ee still varies
     by folio, shared across different words (z 4.3; confirmed on ZL and on runs both transcribers read alike).
@@ -138,9 +164,22 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
   - Terminal-heavy lines thin out through the body (registered parser: terminal share rho −0.12, Mode A share
     −0.11, interior lines too; today's parser −0.08, marginal). Lines get shorter (rho −0.335 along the low-terminal
     lines, not only the last line).
-  - Measured at folio level, rare vocabulary and te/pch/tch/lch tokens sit early in the folio (C932, C933 [C932/C933 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]:
-    quintile r −0.97; MIDDLE-exact mean position 0.419). Inside paragraph bodies neither shows. Both rows stay Tier
-    3 until a human signs off; whether headers or a folio's first lines carry them is untested.
+  - **Composition drifts through paragraph bodies beyond line length** (C2112, PHASE_799; today's parser,
+    pre-registered): the terminal-suffix share falls (−0.185) and so does the qo-prefix share (−0.180), against both
+    a within-paragraph permutation and a random-reversal null (p 0.0001), surviving removal of each line's first and
+    last token. The terminal-share fall mostly restarts with each paragraph (today's parser; unresolved on the registered one); where the qo fall lives is unresolved;
+    interior lines alone are marginal. Later paragraphs of a folio have shorter lines (−0.222). The folio-level
+    differences may sit mainly in the folio's first paragraph (descriptive, below power). C963 (demoted v7.49; "body lines are
+    homogeneous") is demoted to Tier 3: its support is not established in numeric line order (PHASE_798).
+  - **te/pch/tch/lch tokens stand early in the folio, beyond paragraph first lines** (C933, Tier 2 again since v7.49
+    by human sign-off; C2113, PHASE_807). Body lines alone: 0.096 earlier than a within-folio permutation
+    (p 0.0001); with paragraph first lines held to their slots: 0.063 (p 0.0002); both parsers. te shows it most
+    clearly (post hoc, per MIDDLE); pch is a paragraph-first-line token. Post hoc, the paragraphs rich in them come early in the folio. The
+    "prep verb" reading is a gloss.
+  - **Rare vocabulary early in the folio: carried by the folio's first line on the registered parser** (C932, demoted v7.26,
+    Tier 3, restated; C2113): removing that one line takes the shift from 0.041 to 0.017 (p 0.12; a residual
+    below 0.037 is not excluded). The call is parser-dependent: under today's parser the effect survives removal
+    of that line (0.031, p 0.002) and in body lines (0.033, p 0.006).
   - The ch/sh-prefix share rises and the share of tokens with neither a k nor a ch/sh prefix falls across the
     body (C965, +0.10 and −0.086; Tier 3, the kernel reading withdrawn); the rise sits in the first and last body
     lines.
@@ -181,7 +220,11 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
 | Mensural-notation hypothesis | Falsified | project memory; C2032 axis |
 | Virtual-apparatus family as manuscript knowledge | Model diagnostics, not text facts | C1581–C1680 (review §5) |
 | Two suffix modes of B lines as line types; "parallel mode tracks"; the Mode B "thermal state track" | Withdrawn v7.48: the two-cluster evidence is reproduced by random lines; the track evidence was built in by the labelling and computed on line ids sorted as text (in numeric order nothing exceeds any null); Mode B carryover not detected (PHASE_795–796) | C1229, C1231 Tier 3; C1258 retracted; C1259, C1260 superseded by C2111 |
-| C1259's demotions of C932, C933, C965 ("not replicated", "Mode A artifact") | Reasons withdrawn v7.48: scrambled line order, a non-test p, a different variable, a different position unit; the originals replicate as measured (PHASE_796) | C932, C933, C965 (still Tier 3; see C2111) |
+| C1259's demotions of C932, C933, C965 ("not replicated", "Mode A artifact") | Reasons withdrawn v7.48: scrambled line order, a non-test p, a different variable, a different position unit; the originals replicate as measured (PHASE_796). v7.49: C933 back at Tier 2 (C2113, human sign-off); C932 is a first-line effect | C932, C965 Tier 3; C933 Tier 2 |
+| 49 classes as a discovered class structure; "49-class minimality confirmed"; the class clause of Tier 0 | Withdrawn v7.49: a Ward clustering of the 480 most frequent words with k at the end of the search loop; no natural class count; coverage ordinary (PHASE_802) | C121, C124 Tier 0 → 2 as a defined partition and a coverage measurement; C331 |
+| The human track as a separate layer (attentional pacing, skill practice, anticipatory compensation, causal decoupling, identification vocabulary, dual control); the dark pipeline as a separate A→B channel, "hyper-modulated" | Withdrawn v7.49: HT is a frequency cut and most HT row families are generic rare-word behaviour; the dark-pipeline rows are definition, construction, closure and sparsity (PHASE_802) | C209, C221, C1139, C1148 Tier 3; C341, C405, C459, C766, C796–C800, C1137, C1146 scope-noted |
+| Paragraph body lines are homogeneous (C963); paragraph state does not predict the next paragraph (C1400) | Demoted v7.49 on a named flaw (paragraphs built from line ids sorted as text): re-run in numeric order (PHASE_798), C1400's 0/8 becomes 3/8, and C963's support is not established (its flips are SEED-UNCERTAIN). C2112 measures body drift on a different statistic | C963, C1400 Tier 3 |
+| Rows whose scripts carry a known fault (line ids sorted as text, wrong or missing columns, unfiltered tracks, nulls at the wrong level, labels built from the compared tokens) | Flagged v7.49, not demoted: PHASE_797 reviewed 225 rows selected by flags (91 AFFECTED); PHASE_798 re-ran the 28 line-sort rows in numeric order, and most verdicts held | flags in the INDEX.md rows |
 | Rows resting on the constructs above (registry cascade, v7.26) | 31 demoted to Tier 3; 67 scope-tagged at Tier 2 (they measure a defined set, e.g. the 17 zero pairs or 'ol' tokens, not a hazard or monitoring layer) | See CHANGELOG v7.26 |
 
 ## 4. Rivals excluded (negative knowledge, scoped)
@@ -266,6 +309,14 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
     996 of 1,000), the C2056 qok→ok lane as defined there (z +1.8), and pair zeros in C2081's form (B 10 at the
     pooled maximum, tie inside; fewer zeros than the shuffle). Nothing is REPRODUCED: no registered row is shown
     to follow from composition, zones and routing. Not being outside the sampler is not evidence of generation.
+- **Productions of B's page-level rare-word profile** (PHASE_801, 804–806; exploratory, no rows). On five page
+  statistics (private share, private repeats, same-page pairs, same-page look-alikes, their closeness), memoryless
+  productions and the Naibbe cipher match B's low repeat but have no page locality; Timm's self-citation as fitted is
+  far too page-local; page drift and respelling within B's word list cannot give B's private share; open-vocabulary
+  coinage reaches it, but no tested setting reproduces all five, and further fits would cost a parameter each. B's
+  look-alikes differ at the front of the word about as often as at the back (Q 1.12, BALANCED), like Currier A's
+  herbal pages and gibberish; most real books lean to the back (Q > 1 in 40 of 44, median 1.58; 31 of 44 above
+  B's interval), although by the call rule 26 of 44 also read BALANCED.
 - **Untested:** syllables written with spelling variation (including homophonic syllable codebooks), morpheme-sized
   units, word-level codebooks with two or more spellings per word, modified verbose ciphers, grilles with boundary or
   line-position rules, and improvisation in a practised script at book scale. Excluding a rival is not evidence for

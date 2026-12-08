@@ -1,6 +1,8 @@
 # C124: 100% Grammar Coverage
 
-**Tier:** 0 | **Status:** FROZEN | **Phase:** Phase 20
+**Tier:** 2 (was 0; Tier-0 restatement 2026-12-07, v7.49, human sign-off: a coverage measurement — see INDEX.md row) | **Status:** RESTATED 2026-12-07 | **Phase:** Phase 20
+
+> **Note (v7.49).** Tier-0 restatement (2026-12-07, v7.49, human sign-off; PHASE_802, exploratory): Tier 0 → 2, as a coverage measurement. The grammar's 480 types are the manuscript's 480 most frequent words (most_common(480) over the whole H track, all languages, labels included; the cut falls inside a tie at frequency 11), so 100% coverage of that vocabulary holds by construction. Its 69.5% of Currier B tokens is ordinary: B's own 480 most frequent types cover 0.717 of its paragraph text, against 0.518–0.947 (median 0.790; 5 of 25 below B) in real works of the same length (sampled from their start, which biases their coverage upward). '479' in older wording is 480.
 
 ---
 

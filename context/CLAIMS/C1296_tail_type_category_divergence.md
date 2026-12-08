@@ -1,6 +1,9 @@
 # C1296: Tail Type Category Divergence
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the tail clusters and the 8 categories are computed from the same tail tokens' MIDDLEs, so their association is partly built in. On a read-only reconstruction the divergence is not tail-specific: the non-tail body lines of the same paragraphs show it as strongly (χ² 131.5 vs 121.9 for the tail). The line-order fault changes the data but not the verdict. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** PARAGRAPH_TERMINATION_TRIGGER (Phase 457)
 **Date:** 2026-02-24

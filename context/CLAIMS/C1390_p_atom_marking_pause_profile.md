@@ -1,6 +1,9 @@
 # C1390: p-Atom Marking Pause Profile
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the line-order sort does not change the registered numbers, but the "#1 carryover 8.126×" is 13 observed p–p pairs against a pooled-rate expectation of 1.60; on a read-only reconstruction a within-line shuffle expects 9.72 (1.34×, p 0.125). "Resets at line boundaries" is a zero where 0.13 pairs are expected, and MARKING 12.033× is built in, since p's category comes from p's own gloss. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** P_ATOM_SEMANTIC_DEEP_DIVE (Phase 500)
 **Depends on:** C1195 (atom gloss tiers), C1207 ({o,p} structural cluster), C1208 (p positive carryover), C1209 (p early-medial slot position), C1251 (p H-kernel affinity), C1216 (p->c junction), C1190 (MIDDLE additive composition), C1305 (MIDDLE determines category)

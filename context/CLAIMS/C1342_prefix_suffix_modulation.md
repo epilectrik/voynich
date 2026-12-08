@@ -1,6 +1,9 @@
 # C1342: PREFIX Modulates Suffix Choice for Flexible MIDDLEs
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; every covered leg holds in numeric order (conditional MI 0.097 → 0.098 bits, perm p 0.001, V 0.23, PREFIX the largest modulator); the "resolves C1339 THERMAL paradox" clause was not covered. PHASE_797 recorded no other fault for this row.
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_CONTEXT (470)
 

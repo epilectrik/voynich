@@ -1,6 +1,9 @@
 # C1346: Contextual Suffix Modulation Is PREFIX-Dominated
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; every covered leg holds in numeric order (PREFIX 0.097 → 0.098 bits, environment 0.057 → 0.056, position 0.024, opener 0.016 → 0.017, rank order unchanged); the 20% residual was not covered. PHASE_797's other faults stand: an operator-precedence bug makes the single-factor variance-explained values (PREFIX 0.42%, position 0.02%, opener 0.01%) incomparable with the combined 5.19%, and the 50/29/12/8% shares compare plug-in MI across predictors with different numbers of levels, with no bias correction.
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_CONTEXT (470)
 

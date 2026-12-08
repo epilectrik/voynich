@@ -2,6 +2,8 @@
 
 **Tier:** 2 (Structural) | **Scope:** A↔B | **Phase:** A_PP_INTERNAL_STRUCTURE
 
+> **Script-fault flag (v7.49, PHASE_797).** the corpus correlation (r 0.65) stands, but zone preservation is scored against 33% when the marginals give 77.6% by chance (permutation: 91.4% observed vs 77.5%, p 0.007), and the low folio-level r (0.149) is what sampling noise gives if every folio followed the corpus pattern (expected 0.154, 95% 0.06–0.25), so "corpus-level, not folio-level" is untested either way. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 PP MIDDLEs have consistent within-line positional roles across Currier A and Currier B. MIDDLEs that appear late within A lines also appear late within B lines, and vice versa. This is a property of the shared vocabulary grammar, not a record-to-program mapping.

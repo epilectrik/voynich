@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** CONTROL_LOOP_ARCHITECTURE (Phase 441)
 
+> **Script-fault flag (v7.49, PHASE_797).** the decoder's lettered-line placement is negligible here (about 3 of 1,611 transitions); the test is the problem: the three-way χ² asks whether three derived variables are mutually independent, not whether a line depends on the previous one, and "entropy 97.8% of maximum" is scored against 1 bit, not the marginal entropy. With the current parser P(A|A) is 0.82 vs P(A|B) 0.64. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 Cross-line FL regression (40.7%), suffix mode alternation (45.7%), and prefix channel switching (41.7%) are statistically independent AND near-random. Mode transition entropy = 97.8% of maximum. Three-way chi-squared = 23.56 (df=17, independent). Cramer's V = 0.12. Mutual information < 1% across all pairwise combinations. Cross-line sequencing is unstructured; each line is an independently composed extraction pass.

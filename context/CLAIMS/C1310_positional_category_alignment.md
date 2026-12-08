@@ -1,6 +1,9 @@
 # C1310: Positional Category Alignment Between Adjacent Mode Lines
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** AB pairs come from lines sorted as text (the v7.48 flag), and the null shuffles B lines across the whole corpus. On a read-only reconstruction true order gives 20.8% vs 16.9% (1.23×, p 0.001), but pairs at mismatched positions are already 1.09× over the same null, so about 40% of the excess is general pair association; the position-specific part (about 2 points) is untested. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** CROSS_MODE_CATEGORY_COUPLING (460)
 **Date:** 2026-02-25

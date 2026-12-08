@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** B
 
+> **Script-fault flag (v7.49, PHASE_797).** "exit boundary" includes AXM runs ended by the line end (672 of 1,633). On a read-only reconstruction with today's library the registered conclusion does not hold: at true exits classes 15, 20, 21 and 25 are 0.78–1.89× (χ² 58.42), at line ends 2.9–11.8×, so the 3–10× is mostly line-final position; a lead for a locked re-test. The FQ shares (57.1%, 55.1%) stand. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

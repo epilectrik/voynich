@@ -1,5 +1,7 @@
 # C708: Inter-Folio PP Discrimination
 
+> **Script-fault flag (v7.49, PHASE_797).** possibly affected. The Jaccard values are correct, but the labels rest on a fixed cut (mean Jaccard < 0.6) with no null: two random 40-of-49 class subsets already give an expected Jaccard of about 0.69, so most of the 0.830 is the saturation floor, and whether the PP 0.274 is below random pooling is untested. Same-model code review, not a locked re-test; tier unchanged.
+
 **Status:** VALIDATED | **Tier:** 2 | **Phase:** FOLIO_LEVEL_FILTERING | **Scope:** A-B
 
 ## Finding

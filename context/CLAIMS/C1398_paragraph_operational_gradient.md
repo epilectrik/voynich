@@ -1,6 +1,9 @@
 # C1398: Paragraph Operational Gradient
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; in numeric order the four zones match one to one (centroid r 0.91–0.99) and their signatures hold; silhouette 0.113 → 0.122, section V 0.408 → 0.414, REGIME V 0.371 → 0.353. PHASE_797's other faults stand: the section and REGIME χ² treat paragraphs as independent although both are folio labels, and "continuous, not discrete types" rests on a fixed silhouette cut (0.25) with no shuffle null.
+
 **Scope:** B, paragraph, clustering, section, REGIME
 **Phase:** PARAGRAPH_PROGRAM_TYPING (Phase 510)
 **Extends:** C862 (parallel programs verdict), C1288 (within-folio category coherence), C1378 (paragraph material differentiation NULL)

@@ -1,6 +1,9 @@
 # C1340: Suffix Stability Across Modes
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; in numeric order median cross-mode JSD 0.020 → 0.018, significant shifts 12.1% → 13.5%, perm p 0.003, verdict MIXED. PHASE_797's other faults stand: the "small real context effect" (0.035 vs null 0.026) is at least partly built in, because each token's suffix helps set its line's mode and the null shuffles mode labels across the whole corpus, ignoring folio and section.
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_ASSIGNMENT (469)
 

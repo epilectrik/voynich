@@ -1,6 +1,9 @@
 # C1393: Compound MIDDLE Composition Grammar
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; in numeric order the within-line χ² (1,144, V 0.077) is unchanged and the across-line test stays non-significant (p 0.209 → 0.263); the "resets at line boundary" leg is a source mismatch. PHASE_797's other faults stand: the across-line effect is larger (V 0.0863 vs 0.0772), so non-significance reflects an n six times smaller, not a reset; pairs skip non-compound tokens; the χ² null is analytic.
+
 **Scope:** B
 **Phase:** GLOSS_PREDICTION_TESTS (Phase 504)
 **Depends on:** C1065 (atom ordering grammar), C1200 (order encodes procedural state), C1209 (MIDDLE positional grammar), C1195 (atom gloss tiers)

@@ -1,6 +1,9 @@
 # C1344: Position Within Line Modulates Suffix Choice
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; in numeric order the MID-line terminal share is 40.6% → 40.5% (EARLY 34.6% → 34.4%), V 0.058, rho 0.095, verdict PASS. PHASE_797's other faults stand: the p values are token-level with no within-line shuffle null, and the 0.024 bits is plug-in MI with no bias correction or null.
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_CONTEXT (470)
 

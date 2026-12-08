@@ -1,6 +1,11 @@
 # C748: Line-1 Step Function
 
 **Tier:** 2 (was 0; re-tiered 2026-09-28 — Tier 0 holds only the restated conclusion, C121/C124) — FROZEN FACT
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): restated as rare-vocabulary position (HT = the rare words outside the manuscript's 480 most frequent). The first-line excess it rests on is above all three line controls (descriptive; about three quarters carried by p/f tokens, C747 as restated); its step-function shape is not compared with controls (PHASE_802, PHASE_803).
+
+> **Script-fault flag (v7.49, PHASE_797).** lettered line ids are sorted before line 1, so in 11 folios a lettered line takes position 1 and the true lines shift down. The fault smooths the profile: on a read-only reconstruction the step is sharper (position 1 52.3%, position 2 29.1% against the registered 31.7%) and table values move by up to 2.6 points; the conclusion holds with changed numbers. Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** B_LINE_POSITION_HT
 **Scope:** Currier B, all folios
 

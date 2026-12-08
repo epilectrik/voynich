@@ -1,6 +1,9 @@
 # C1120: Lifecycle Domain Progression Falsified
 
 **Tier:** 2 (STRUCTURAL INFERENCE)
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; with lines in numeric order the verdict is unchanged (LIFECYCLE_FALSIFIED, 0/5 battery tests): within-paragraph Bio-score rho −0.068 → −0.010 (Wilcoxon p 0.052 → 0.632), residualised −0.067 → −0.005, folio ICC 0.393 → 0.468. PHASE_797 recorded no other fault for this row.
+
 **Scope:** B
 **Phase:** LIFECYCLE_DOMAIN_TEST (Phase 400)
 **Extends:** C932 (body vocabulary gradient), C963 (body homogeneity)

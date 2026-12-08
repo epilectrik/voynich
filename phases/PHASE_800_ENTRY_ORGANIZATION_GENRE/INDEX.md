@@ -1,5 +1,7 @@
 # PHASE_800 — Which kind of book is each section organized like?
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). No constraint row: Stage 1 stopped at its pre-registered gates, and no Voynich value was computed. The status lines below are as recorded at the run.
+
 **Status:** STAGE 1 COMPLETE (2026-12-04): **STOP** at the pre-registered gates. Organization carries genre above
 chance in plain text, but below the bar, not within English, not under the encoding forms, and no better than
 composition alone. Stage 2 (the Voynich placement) is therefore not run, and no Voynich feature was ever computed in

@@ -1,6 +1,9 @@
 # C1257: Consecutive Paragraph Vocabulary Coupling
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** line ids are sorted as text (the v7.48 flag), gluing paragraphs and scrambling their order. On a read-only reconstruction (phase-era library) the registered conclusion does not hold at its own threshold: in true order the excess over the within-folio null halves (0.0116 → 0.0063) and p 0.000 → 0.011, above the phase's Bonferroni α 0.0056; a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** SEQUENTIAL_CONTENT_PREDICTION (Phase 450)
 **Date:** 2026-02-24

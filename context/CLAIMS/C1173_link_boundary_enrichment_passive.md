@@ -1,6 +1,9 @@
 # C1173: LINK Boundary Enrichment Is Passive
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the registered p values come from a hand-written Spearman p function that is wrong for small correlations; the true values are 0.71 (entry, registered 0.074) and 0.33 (exit, registered 0.108), so "not significant" holds and is stronger. Zone χ² 54.5 and the rates are unaffected. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, LINK, boundary, dynamics
 **Phase:** LINK_FUNCTIONAL_ARCHITECTURE (Phase 418)
 **Depends on:** C805, C609, C1168, C1170

@@ -1,5 +1,7 @@
 # C690: Line-Level Legality Distribution
 
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL. The two runs select different A records, so the per-record legs are not evaluable (their values are mostly identical); the line-position rho stays near zero in numeric order (0.005 → 0.037, p 0.87 → 0.23). PHASE_797's other fault stands: that rho pools 32 pairings that reuse the same four folios' lines, with an analytic p.
+
 **Status:** VALIDATED | **Tier:** 2 | **Phase:** A_RECORD_B_FILTERING | **Scope:** A-B
 
 ## Finding

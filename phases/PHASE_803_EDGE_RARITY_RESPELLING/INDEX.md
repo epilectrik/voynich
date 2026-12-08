@@ -1,5 +1,7 @@
 # PHASE_803 — Currier B's rare vocabulary at line edges and on first lines: respellings, or positional glyphs?
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). Notes on C747, C803, C840, C844 and C851 (the carriers of the edge and first-line rare-word excess). No constraint row. The status lines below are as recorded at the run.
+
 **Status:** EXPLORATORY, rigor-reviewed (lean-expert), with the review's findings applied. No registry change; no
 bookkeeping.
 - **Part A** was written in PLAN.md before its values were computed.

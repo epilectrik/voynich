@@ -1,6 +1,8 @@
 # C566: UN Token Resolution
 
 **Tier:** 2 (Structural Inference)
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): mechanism corrected. UN (= HT, C740) is every B word outside the 480 grammar types, which are the manuscript's 480 most frequent words (a frequency cut over the whole manuscript, all languages, labels included), not a cosurvival threshold. Its hapax and single-folio shares are what the rarest 30% of tokens does in real texts (B 0.741 / 0.747; 25 works 0.52–0.83, median 0.62 / 0.59–0.84, median 0.69): rare-word properties.
 **Scope:** B
 **Phase:** AUXILIARY_STRATIFICATION
 **Status:** VALIDATED

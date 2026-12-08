@@ -1,6 +1,9 @@
 # C1339: MIDDLE Mode Flexibility
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; covered legs hold in numeric order (mode-locked share 7.7% → 8.65%, verdict unchanged; THERMAL Mode A share 0.406); the "THERMAL enrichment in Mode A" clause was not covered. PHASE_797's other fault stands: if MIDDLEs were placed on lines at random each one's Mode A share would sit near the corpus share (about 40%), so the "flexible 40–60%" band is what independence predicts and the 7.7% has no null.
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_ASSIGNMENT (469)
 

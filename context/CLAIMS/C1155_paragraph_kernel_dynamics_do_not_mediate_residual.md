@@ -1,6 +1,9 @@
 # C1155: Paragraph Kernel Dynamics Do Not Mediate the AXM Residual
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the hand-written Spearman p function returns roughly 1 − p, so "all p > 0.89" and "all p > 0.85" are artefacts (true p 0.18–0.85); lines sorted as text in 44 of 250 paragraphs change the slope numbers but leave them null. The composite null stands, but SD(h) vs AXM self-transition (rho −0.419), reported as null, has a true p of 0.0018. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, paragraph, kernel, AXM residual
 **Phase:** PARAGRAPH_KERNEL_DYNAMICS (Phase 412)
 **Depends on:** C965, C893, C944, C1022, C1035, C1153

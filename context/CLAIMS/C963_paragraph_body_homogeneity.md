@@ -1,6 +1,8 @@
 # C963: Paragraph Body Homogeneity
 
-**Tier:** 2 | **Scope:** B | **Phase:** LINE_CONTROL_BLOCK_GRAMMAR, PARAGRAPH_STATE_COLLAPSE
+**Tier:** 3 (was 2; demoted 2026-12-07, v7.49 — see INDEX.md row) | **Scope:** B | **Phase:** LINE_CONTROL_BLOCK_GRAMMAR, PARAGRAPH_STATE_COLLAPSE
+
+> **Note (v7.49).** PHASE_797–799 (2026-12-07, v7.49): Tier 2 → 3, support not established (a named flaw). The registered scripts built paragraphs from lines sorted as text (40 of 174 real paragraphs in real order; PHASE_797), which biases toward the null. Re-run unchanged in numeric order (PHASE_798), script 08's verdict moves FAIL → PASS (3 of 7 features), led by the qo-prefix share (partial ρ −0.076 → −0.159, analytic p 6×10⁻⁹), but every flipped test is SEED-UNCERTAIN under the locked rule (α 0.00143, 1,000 shuffles); scripts 01 and 03 keep FAIL; scripts 02 and 04–07 were not re-run. Line length −0.333 (registered −0.229); line shortening stands. Separately, C2112 (a different statistic, which by its pre-registration bears on this row only as such) finds the terminal-suffix and qo shares falling with body position beyond length; its interior-only results are marginal.
 
 ## Statement
 

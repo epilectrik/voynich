@@ -1,6 +1,8 @@
 # C740: HT/UN Population Identity
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): the grammar has 480 types, not 479, and they are the manuscript's 480 most frequent words, so HT = UN = every B word outside them: a frequency cut (C124, C566 as restated).
 **Phase:** HT_RECONCILIATION
 **Test:** T1
 **Scope:** B

@@ -1,6 +1,9 @@
 # C1345: Paragraph Opener Mode Weakly Propagates to Flexible MIDDLEs
 
 **Tier:** 2
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST by its decision rule (verdict MIXED in both orders), but the effect shrinks in numeric order: A-opened minus B-opened terminal share 2.7 → 0.45 points, V 0.048 → 0.042, χ² p 0.018 → 0.050. PHASE_797's other fault stands: opener mode is one label per paragraph, but the χ² treats about 4,090 tokens as independent, so its p is anti-conservative.
+
 **Scope:** B
 **Phase:** SUFFIX_MODE_CONTEXT (470)
 

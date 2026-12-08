@@ -1,6 +1,6 @@
 # Voynich Manuscript Analysis - Context Index
 
-**Version:** 7.48 | **Status:** characterization ACTIVE | **Constraints:** 1,909 live in the generated table (T0 2, T1 38, T2 1,696, T3 169, T4 4) | **Phases:** 796 (784, 790: exploratory records only) | **Date:** 2026-12-02
+**Version:** 7.49 | **Status:** characterization ACTIVE | **Constraints:** 1,911 live in the generated table (T0 0, T1 38, T2 1,695, T3 174, T4 4) | **Phases:** 807 (784, 790, 797, 798, 800–806: phase records without rows) | **Date:** 2026-12-07
 
 *(Header previously read "Version 6.03 | FROZEN | 1907 constraints | 2026-03-29" — historical.)*
 
@@ -14,7 +14,7 @@
 
 ## Project Identity (Tier 0)
 
-**Tier 0 (restated 2026-09-28):** Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
+**Tier 0 (restated 2026-09-28 and 2026-12-07):** Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
 
 **Current status in one page:** [SYSTEM/STATUS_BRIEF.md](SYSTEM/STATUS_BRIEF.md) — read this before any other document; documents written before the September 2026 review may present withdrawn claims as structure.
 
@@ -297,7 +297,7 @@ See [CORE/model_boundary.md](CORE/model_boundary.md) for complete boundary.
 
 | Category | Count |
 |----------|-------|
-| Live constraints (generated table, v7.48) | 1,909 (T0 2, T1 38, T2 1,696, T3 169, T4 4) |
+| Live constraints (generated table, v7.49) | 1,911 (T0 0, T1 38, T2 1,695, T3 174, T4 4) |
 | Completed phases | 763 |
 | Folios enumerated | 83 |
 | Currier B tokens (H-track) | 23,243 (the legacy "75,248 instructions cataloged" appears to be a pre-H-filter count) |

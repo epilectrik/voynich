@@ -1,6 +1,9 @@
 # C1154: k-Kernel and e-Kernel Variance Are Universally Program-Specific
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** possibly affected. k, h and e are shares of one total, so with h small k ≈ 1 − e (per-folio correlation −0.85 to −1.00) and "e tracks k" is built in. The h split (0.74–1.29× vs 2.18×) rests on hand-set cut-offs inside the sampling error of a folio SD (about 13–35%). The k and e ratios stand as measurements. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, kernel, section differentiation
 **Phase:** SECTION_CONDITIONED_GENERATIVE_FIDELITY (Phase 411)
 **Depends on:** C1150, C1152

@@ -139,7 +139,7 @@ guarantees:
       Only length progression (rho=-0.229, p=0.001) is systematic.
       Extended to thermal/category grain (C1295): e_frac, ke_ratio, suffix mode,
       and 8-category profile are all position-independent in the body.
-    provenance: "C963, C1295"
+    provenance: "C963, C1295"  # [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798]
 
   - id: "POOL_RELATIONSHIP"
     statement: |
@@ -248,7 +248,7 @@ invariants:
 
   - id: "BODY_LENGTH_SHRINKAGE"
     statement: "Lines shrink toward paragraph end: rho=-0.229, p=0.001 — sole systematic body progression"
-    provenance: "C963"
+    provenance: "C963"  # [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798]
 
   - id: "TERMINATION_NO_TRIGGER"
     statement: "No line-level feature predicts termination: thermal (7 tests FAIL), modal, categorical all non-significant. Folio-programmed via C1239."
@@ -409,7 +409,7 @@ stability_properties:
     fl_rho: -0.050
     cc_rho: -0.049
     interpretation: "Paragraphs shrink toward end but each body line is structurally equivalent"
-    provenance: "C963"
+    provenance: "C963"  # [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798]
 
   macro_dynamics_neutral:
     statement: "6-state automaton does NOT differentiate paragraph position"
@@ -458,7 +458,7 @@ disallowed_interpretations:
 
   - id: "NOT_ROLE_DIFFERENTIATED_BODY"
     claim: "Body lines have different structural roles (e.g., setup vs execution)"
-    refutation: "C963: EN/FL/CC fractions collapse to rho~0 after length control; only length shrinks"
+    refutation: "C963: EN/FL/CC fractions collapse to rho~0 after length control; only length shrinks"  # [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798]
 
   - id: "NOT_ONE_TO_ONE_MAPPING"
     claim: "A paragraphs map 1:1 to B paragraphs"
@@ -516,7 +516,7 @@ provenance:
       - {id: "C854", topic: "Structural parallel (p=0.067, d=0.110, both k=5)"}
       - {id: "C885", topic: "Vocabulary correspondence (81.2% A-folio coverage)"}
     stability:
-      - {id: "C963", topic: "Body homogeneity (length only rho=-0.229)"}
+      - {id: "C963", topic: "Body homogeneity (length only rho=-0.229)"}  # [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798]
       - {id: "C1022", topic: "Macro-dynamics neutral (AXM delta +0.028, gallows-driven)"}
       - {id: "C1027", topic: "Hazard archaeology (no paragraph clustering p=0.320)", status: "Tier 2 row; class-level hazard layer withdrawn (C783, C2081), historical"}
     termination:
@@ -544,8 +544,8 @@ provenance:
         - {id: "C867", topic: "P-T transition paragraph dynamics"}
         - {id: "C869", topic: "Gallows function as paragraph/section delimiters", status: "demoted to Tier 3 (gallows functional model)"}
       execution_gradient:
-        - {id: "C932", topic: "Body vocabulary gradient -- NOT REPLICATED (header contamination)", status: "v7.48: demotion basis withdrawn; replicates as a folio-position measurement (C2111)"}  # [v7.26 status: C932 demoted to Tier 3 (not replicated (C1259))]  # [C932 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]
-        - {id: "C933", topic: "Prep verb early concentration -- ARTIFACT (Mode A vocabulary)", status: "v7.48: demotion basis withdrawn; replicates as a folio-position measurement (C2111)"}  # [v7.26 status: C933 demoted to Tier 3 (not replicated (C1259))]  # [C933 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]
+        - {id: "C932", topic: "Body vocabulary gradient -- NOT REPLICATED (header contamination)", status: "v7.48: demotion basis withdrawn; replicates as a folio-position measurement (C2111). v7.49: carried by the folio's first line on the registered parser (C2113); Tier 3, restated"}  # [v7.26 status: C932 demoted to Tier 3 (not replicated (C1259))]  # [C932 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]
+        - {id: "C933", topic: "Prep verb early concentration -- ARTIFACT (Mode A vocabulary)", status: "v7.48: demotion basis withdrawn; replicates as a folio-position measurement (C2111). v7.49: not carried by paragraph first lines (C2113); back at Tier 2 by human sign-off; the prep-verb gloss is untested"}  # [v7.26 status: C933 demoted to Tier 3 (not replicated (C1259))]  # [C933 demoted v7.26, non-replication basis withdrawn v7.48 (C2111)]
         - {id: "C934", topic: "Parallel startup -- WEAKENED (pillars undermined)"}
         - {id: "C935", topic: "Compound specification dual purpose (71.6% hit, 1.21x lift) -- SURVIVES"}
         - {id: "C1258", topic: "Parallel mode tracks (5/5 PASS, counterpoint architecture)", status: "RETRACTED v7.48 (C2110)"}

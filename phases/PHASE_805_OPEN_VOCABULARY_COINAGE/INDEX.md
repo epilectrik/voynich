@@ -1,5 +1,7 @@
 # PHASE_805 — Open-vocabulary coinage as a production of Currier B's page-level rare-word profile
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). No constraint row (exploratory). The status lines below are as recorded at the run.
+
 **Status:** EXPLORATORY. The reading rule (PLAN.md) was committed and tagged `phase805-lock` (0a9b68d9) before any
 generator was run. Not externally reviewed. Phase record only; no constraint; no bookkeeping.
 

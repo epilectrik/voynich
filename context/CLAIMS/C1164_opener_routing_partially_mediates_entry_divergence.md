@@ -1,6 +1,9 @@
 # C1164: Opener Routing Partially Mediates Entry Divergence
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the partial-rho p comes from the broken hand-written Spearman function with n − 2 degrees of freedom after 13 covariates; corrected, p 0.013 → about 0.035, so "entry divergence retains signal" holds only marginally at 0.05. One opener feature (AXM return rate) shares AXM occupancy with the outcome, and the "opener" is the first classified token. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B, line, opener, entry divergence, AXM residual
 **Phase:** ENTRY_RESET_MECHANISM (Phase 415)
 **Depends on:** C1158, C1163, C1035

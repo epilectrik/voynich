@@ -1,6 +1,9 @@
 # C1198: MIDDLE Order — Distributional Equivalence
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the section features compare letter codes with names, so they are always 0, and the other features are unstandardised, so frequent MIDDLEs all correlate near 0.96. On a read-only reconstruction with both fixed the registered conclusion does not hold (ke/ek r 0.999 → 0.666; kee/eke −0.444): reordered MIDDLEs are somewhat alike, not near-identical; a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** ATOM_EXTENSIBILITY (Phase 425)
 **Depends on:** C1190 (MIDDLE behavioral atomicity), C1192-C1194 (position-specific profiles)

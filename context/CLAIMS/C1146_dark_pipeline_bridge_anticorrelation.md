@@ -1,6 +1,8 @@
 # C1146: Dark Pipeline Token Density Anti-Correlates with Bridge Tokens
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): mostly closure. With dark tokens counted outside the grammar types (post hoc, descriptive), dark against bridge share across folios is r −0.685, and −0.357 with the bridge share taken among non-dark tokens; other rare tokens give −0.752 and −0.370. The anti-correlation is mostly the shares summing to nearly 1; the residual (about −0.36) is shared by all rare tokens (folios richer in rare words have fewer frequent ones). Nothing in it is specific to the dark list.
 **Status:** Active
 **Scope:** B vocabulary / A->B pipeline architecture
 **Phase:** 409 (DARK_PIPELINE_INTERNAL_ARCHITECTURE)

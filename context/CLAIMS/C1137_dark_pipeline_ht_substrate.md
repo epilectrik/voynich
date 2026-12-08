@@ -1,6 +1,8 @@
 # C1137: Dark Pipeline MIDDLEs Are 100% HT/UN Substrate
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): '100% HT/UN' is true by definition under the parser it was defined with. Under today's parser the dark MIDDLE list also matches frequent grammar types (qokeedy, qokeey, …); counted outside the 480 grammar types (a post hoc population) it is 1,476 tokens over 249 MIDDLEs. Its measured leg (positionally and sectionally indistinguishable from general HT) stands.
 **Status:** Active
 **Scope:** B vocabulary / A-B pipeline
 **Phase:** 407 (DARK_PIPELINE_FUNCTIONAL_TEST)

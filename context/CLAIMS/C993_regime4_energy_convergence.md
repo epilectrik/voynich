@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** CONSTRAINT_ENERGY_FUNCTIONAL
 
+> **Script-fault flag (v7.49, PHASE_797).** position quintiles follow a text sort of line ids, which moves 78% of lines to another quintile. On a read-only reconstruction (phase-era library) the registered conclusion does not hold: REGIME_4's trend goes −0.90 (p 0.037) → −0.30 (p 0.62), REGIME_3 falls monotonically, and the overall trend is −0.071 (p 4.6×10⁻⁴), not flat; a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 REGIME_4 is the only REGIME that shows within-folio energy convergence: trend ρ = -0.90 (p = 0.037), with variance dropping 3.6× from Q1 to Q5 (var ratio 0.28). All other REGIMEs show flat energy trajectories (|ρ| < 0.2) and stable variance (ratios 1.0-1.5). REGIME_4 also operates at the lowest mean energy (-0.014) and highest variance overall, consistent with its characterization as the precision axis (C494).

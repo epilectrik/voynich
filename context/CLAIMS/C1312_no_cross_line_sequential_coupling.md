@@ -1,6 +1,9 @@
 # C1312: No Cross-Line Sequential Category Coupling
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** pairs come from lines sorted as text (the v7.48 flag). On a read-only reconstruction the null conclusions hold in true order with changed numbers (zig-zag Z −3.39 → −2.33; T4 AB p 0.085 → 0.043, nominal only). "Every interleaving ratio raises entropy" is built in, since merged sequences are longer and plug-in entropy grows with sample size. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** CROSS_MODE_CATEGORY_COUPLING (460)
 **Date:** 2026-02-25

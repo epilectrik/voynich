@@ -1,6 +1,9 @@
 # C1402: No Sequential Convergence to AXM at Any Scale
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Line-order re-run (v7.49, PHASE_798).** ORDER-ROBUST; with lines in numeric order every test stays null: global rho −0.019 → −0.055 (p 0.78 → 0.42), within-paragraph −0.016 → +0.006, adjacent paragraphs 0.001 → 0.027 (perm p 0.983 → 0.789), and the position model stays worse than the folio mean. PHASE_797 recorded no other fault for this row.
+
 **Scope:** B, convergence, paragraph, line, AXM
 **Phase:** STATE_C_CONVERGENCE_REVISIT (Phase 513)
 **Reframes:** C074 (dominant convergence), C084 (MONOSTATE)

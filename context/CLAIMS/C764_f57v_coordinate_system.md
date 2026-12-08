@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** AZC
 
+> **Script-fault flag (v7.49, PHASE_797).** every f57v ring token has line id '1', and pandas' unstable sort on it scrambles the 69 R2 tokens; the registered sequence is that scramble. In file order the ring is one 12-glyph unit written four times, so on a read-only reconstruction "p/f 27 positions apart", the x positions and the "m n terminators" do not hold; the f/p split by halves stands. A lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 > **Flag (PHASE_784, 2026-11-28; exploratory, not re-tested).** This file describes the ring from the H track with its 19 uncertain tokens removed (50 of 69). In the ZL transcription the ring is a 17-glyph sequence written four times (68 glyphs). "p/f 27 positions apart" (two periods, 34 places, in the full ring) and the "1:1 token correspondence with R1" (50 = 50) depend on the removal. The four-fold repeat and the f/p split by halves stand. See `phases/PHASE_784_SINGLE_GLYPH_ORDER/INDEX.md`.
 
 ## Statement

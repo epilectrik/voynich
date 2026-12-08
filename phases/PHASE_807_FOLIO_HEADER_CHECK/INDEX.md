@@ -1,5 +1,7 @@
 # PHASE_807 — Are C932's and C933's folio effects carried by paragraph first lines?
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). Registered as C2113 (Tier 2). C933 Tier 3 → 2 (human sign-off); C932 restated, Tier 3. The status lines below are as recorded at the run.
+
 **Status:** RUN under a locked reading rule.
 - **Lock.** PLAN.md, the script, the reproduction check and the power run were committed and tagged `phase807-lock`
   (6a2aebdf) before any S1–S3 or SN statistic was computed.

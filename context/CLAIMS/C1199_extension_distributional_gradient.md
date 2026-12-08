@@ -1,6 +1,9 @@
 # C1199: Extension Distributional Gradient
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the "header" is the first token of each paragraph, not header lines; with today's parser header lines are 15.9% vs body 22.0%, same direction, about half as strong. The folio variation has no sampling null: Herbal's CV equals the null (0.36, p 0.43), while Bio and Stars/Recipe exceed it. The section effect stands. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** ATOM_EXTENSIBILITY (Phase 425)
 **Depends on:** C1197 (atom extensibility partition)

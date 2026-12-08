@@ -1,6 +1,8 @@
 # C842: B Paragraph HT Step Function
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): restated as rare-vocabulary position (HT = the rare words outside the manuscript's 480 most frequent). The first-line excess it rests on is above all three line controls (descriptive; about three quarters carried by p/f tokens, C747 as restated); its step-function shape is not compared with controls (PHASE_802, PHASE_803).
 **Scope:** B
 **Phase:** B_PARAGRAPH_STRUCTURE
 

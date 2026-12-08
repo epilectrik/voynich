@@ -1,6 +1,9 @@
 # C1206: Paragraph Kernel Gradient -- h Declines, k/e Rise
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL (all legs descriptive, no decision rule): in numeric order the h decline holds (r −0.920 → −0.852), k weakens (+0.727 → +0.452) and the e rise disappears (+0.881 → −0.006). PHASE_797's other fault stands: the quintiles are positions in the folio's line list, not paragraph positions, although the row is titled a paragraph gradient.
+
 **Scope:** B
 **Phase:** I_ATOM_CHARACTERIZATION (Phase 427)
 **Extends:** C965 (body kernel composition shift), C932 (body vocabulary gradient)

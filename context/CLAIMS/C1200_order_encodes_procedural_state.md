@@ -1,6 +1,11 @@
 # C1200: Order Encodes Procedural State
 
 **Tier:** 2
+
+> **Note (v7.49).** PHASE_798 (2026-12-07, v7.49): with lines in numeric order the across-line carryover is −0.106 (registered +0.021), and the script's verdict moves STRONGER_WITHIN → WITHIN_LINE_ONLY, the row's own wording; the within-line legs (+0.247, p < 0.001; 1.94×, 0.60×) are unchanged.
+
+> **Script-fault flag (v7.49, PHASE_797).** "K-DOM alternates 1.94×, E-DOM persists 0.60×" is the base-rate ratio and its inverse, not alternation (P(next = E-DOM) is about 30.5% after either), and the 70.6% vs 58.2% null shuffles across the whole corpus, not within lines. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** ATOM_EXTENSIBILITY (Phase 425)
 **Depends on:** C1198 (distributional equivalence of reordered MIDDLEs)

@@ -187,18 +187,18 @@ Use these to verify your filtering is correct:
 
 | Metric | Value |
 |--------|-------|
-| Version | 7.48 |
-| Constraints | 1909 live in the generated table (T0 2, T1 38, T2 1696, T3 169, T4 4); numbering through C2111 |
-| Phases | 796 (PHASE_752 v2 step 1 done as PHASE_759; steps 2–3 pending; PHASE_768 design stage only; PHASE_773 stopped at design; PHASE_781 stopped at its Stage 1 power gate; PHASE_782 UNRESOLVED, phase record only; PHASE_784 and PHASE_790 exploratory, phase records only — PHASE_790 is the source of the v7.46 retractions) |
+| Version | 7.49 |
+| Constraints | 1911 live in the generated table (T0 0, T1 38, T2 1695, T3 174, T4 4); numbering through C2113. No row carries Tier 0: the Tier-0 sentence rests on Tier-2 measurements |
+| Phases | 807 (PHASE_800 stopped at its Stage 1 gates; PHASE_797 (script-fault sweep), PHASE_801–806 (exploratory) and PHASE_798 (re-runs) are phase records without rows; PHASE_752 v2 step 1 done as PHASE_759; steps 2–3 pending; PHASE_768 design stage only; PHASE_773 stopped at design; PHASE_781 stopped at its Stage 1 power gate; PHASE_782 UNRESOLVED, phase record only; PHASE_784 and PHASE_790 exploratory, phase records only — PHASE_790 is the source of the v7.46 retractions) |
 | Folios | 83 (Currier B) |
-| Core model | Tier 0 restated 2026-09-28 to its measured core (grammar, line organisation, folio units, generators excluded); the control-program reading is Tier 3; the glyph-level kernel re-test is MIXED (C2082: word-ending routing, not a kernel). External tests: Timm (C2077) and Naibbe (C2080) excluded; hazard/forbidden-transition layer withdrawn (C2081); Testamentum chapter matching not evidence (PHASE_762) — see `context/SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` |
+| Core model | Tier 0 restated 2026-09-28 and again 2026-12-07 (human sign-off) to its measured core (line organisation, word-boundary coupling, line-start avoidance, generators excluded); the 49-class map is a defined tool, not a finding (PHASE_802); the control-program reading is Tier 3; the glyph-level kernel re-test is MIXED (C2082: word-ending routing, not a kernel). External tests: Timm (C2077) and Naibbe (C2080) excluded; hazard/forbidden-transition layer withdrawn (C2081); Testamentum chapter matching not evidence (PHASE_762) — see `context/SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` |
 | Characterization | ACTIVE |
 
 ---
 
 ## Frozen Conclusion (Tier 0)
 
-> Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
+> Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
 
 **Working interpretation (Tier 3):** the grammar is read as procedural notation — a family of programs for a process. No current measurement distinguishes this reading from other constrained notations. Until 2026-09-28 the Tier-0 sentence read "a family of closed-loop, kernel-centric control programs designed to maintain a system within a narrow viability regime"; each of those supports was withdrawn on re-check (hazard layer C783/C2060/C2081; closed-loop legs C171, C1401–C1403; kernel C089 → C2082, where the glyph-level re-test found word-ending routing, not a kernel). External tests: Timm & Schinner (C2077) and the Naibbe cipher as published (C2080) excluded. Current status: `context/SYSTEM/STATUS_BRIEF.md`; full record: `context/CORE/frozen_conclusion.md`; open questions and next tests: `context/SYSTEM/RESEARCH_AGENDA.md`.
 

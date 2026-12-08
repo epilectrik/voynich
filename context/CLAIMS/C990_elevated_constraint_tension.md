@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** A↔B | **Phase:** CONSTRAINT_ENERGY_FUNCTIONAL
 
+> **Script-fault flag (v7.49, PHASE_797).** the folio-position leg ranks lines sorted as text; on a read-only reconstruction (phase-era library) energy falls through the folio in numeric order (rho −0.068, p 8.2×10⁻⁴, registered flat 0.003), so the fault biased that leg toward the null. The headline values do not depend on order, but the null draws MIDDLE types uniformly and the embedding is built from A lines, so A's "above random" is built in. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 The line-level energy functional E(line) = mean pairwise residual cosine similarity is well-defined (std=0.022, 99.7% coverage) and reveals that Currier B lines operate at ELEVATED constraint tension: mean E = -0.011, significantly below random (shift -0.016, KS p = 10⁻¹⁰¹). B does not minimize compatibility energy — it operates at a specific tension level modulated by EN density (ρ=+0.216), lane identity (QO > CHSH), and REGIME (R4 lowest). Currier A lines are the opposite: E = +0.073, well above random.

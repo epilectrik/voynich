@@ -15,9 +15,9 @@ is audited and corrected in the open.
 
 ## What the text reliably shows
 
-**The project's Tier-0 conclusion** (restated 2026-09-28 by human sign-off) is itself a measurement:
+**The project's Tier-0 conclusion** (restated 2026-09-28 and 2026-12-07 by human sign-off) is itself a measurement:
 
-> Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
+> Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by copy-and-modify generation or by the Naibbe cipher as published.
 
 Until 2026-09-28 the Tier-0 sentence was the control-program reading; that is now a working interpretation (see Open hypotheses). The table lists the measurements behind it and others.
 

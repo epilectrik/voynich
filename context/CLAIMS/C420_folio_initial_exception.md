@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** A
 
+> **Script-fault flag (v7.49, PHASE_797).** the only comparison is with later tokens of line 1. On a read-only reconstruction across all Currier A the C+vowel forms occur 285 times outside the folio-first position, mostly at paragraph starts (41.2% folio-first vs 19.3% other paragraph-first), so "do not occur elsewhere" does not hold; the folio-first excess survives (odds ratio 2.9). A lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

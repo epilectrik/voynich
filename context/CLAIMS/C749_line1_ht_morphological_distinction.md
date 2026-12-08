@@ -1,6 +1,9 @@
 # C749: First-Line HT Morphological Distinction
 
 **Tier:** 2 — STRUCTURAL INFERENCE
+
+> **Script-fault flag (v7.49, PHASE_797).** the lettered-line fault is minor (414 → 456 first-line HT tokens). Larger: uniqueness is compared at 414 vs 6,628 tokens, and at matched size working lines reach 95.0%, so "95.9% vs 62.8%" is a sample-size artefact; the χ² pools each side to its own top four prefixes (496.37; 76.5 with consistent categories, p 3×10⁻⁹). A PREFIX difference remains (pch 6.6–7.0% vs 1.9%). Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** B_LINE_POSITION_HT
 **Scope:** Currier B, HT tokens
 

@@ -87,7 +87,7 @@ Leave-one-folio-out: max 0.25% entropy change.
 
 ### C331 - 49-Class Minimality
 **Tier:** 2 | **Status:** CLOSED
-Functional classification confirmed. Silhouette near zero for all k.
+**[PHASE_802 (2026-12-07, v7.49): "confirmed" dropped; no natural class count, and 49 is the upper bound of the Phase 20A search loop (C121 as restated).]** Silhouette near zero for all k.
 **Source:** ROBUST
 
 ---

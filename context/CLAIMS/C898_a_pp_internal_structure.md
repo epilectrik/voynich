@@ -2,6 +2,8 @@
 
 **Tier:** 2 (Structural) | **Scope:** A | **Phase:** A_PP_INTERNAL_STRUCTURE
 
+> **Script-fault flag (v7.49, PHASE_797).** positions are tested against uniform, but every A token gives the same "bimodal" shape; against all tokens the subset still differs (p 1.8×10⁻¹²), mostly by a late shift. The hub reading has no null: reshuffling the same MIDDLEs across lines gives CV 1.85 against 1.78. "PP" is a prefix filter (54.5% of A tokens), not the PP MIDDLE set. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 Currier A PP (procedural payload) vocabulary has significant internal organization that refines C234's aggregate "position-free" finding:

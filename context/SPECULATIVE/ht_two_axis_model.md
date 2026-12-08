@@ -75,7 +75,7 @@ This is a classic human-factors pattern:
 |------------|---------------|
 | **C344** - HT-A Inverse Coupling | Direct instantiation: high A-complexity suppresses complex HT forms |
 | **C417** - HT Modular Additive | HT is composite: density = vigilance, form = engagement |
-| **C221** - Deliberate Skill Practice | Complex HT shapes occur during low-load intervals |
+| **C221 [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]** - Deliberate Skill Practice | Complex HT shapes occur during low-load intervals |
 | **C404/C405** - Non-operational | HT form reflects behavior, doesn't instruct it |
 | **C477** - Tail correlation | UNCHANGED - applies to density, not morphology |
 

@@ -1,6 +1,9 @@
 # C1580: Paragraph domain composition does NOT predict line hazard envelope
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the paragraph key is read from a field name the corpus does not use, with a silent default, so every "paragraph" is a whole folio (82 groups); "within-paragraph std 0.563 vs between 0.090" then compares token values within folios with folio means, which holds for any data. The primary result (paragraph blend worse than E2 on hazard, −1.097 vs −1.092) uses correct keys and stands. Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** 562b (SECTION_TEMPLATE_TRACE_EXECUTOR closure+paragraph mini-audit)
 **Scope:** B, paragraph, hazard, envelope, cloud, blend, negative
 

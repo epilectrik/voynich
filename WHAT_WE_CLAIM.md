@@ -11,7 +11,7 @@ which re-tested the central claims against external controls. The generated
 
 The project's frozen conclusion is a measurement:
 
-> Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens, organised by line with positional zones and word-boundary glyph coupling, and applied in folio units that share the grammar while carrying their own vocabulary. This structure is not reproduced by copy-and-modify generation or by the Naibbe cipher as published. (C121, C124, C956, C1212, C1563, C531, C1790, C2077, C2080)
+> Currier B is organised by line: word forms depend on position in the line, a word's final glyph constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph. Currier B is not reproduced by copy-and-modify generation or by the Naibbe cipher as published. (C357, C956, C1212, C1563, C2101–C2103, C2077, C2080; restated 2026-12-07 by human sign-off: the 49-class clause and the folio-vocabulary clause were dropped, PHASE_802)
 
 Until 2026-09-28 the frozen conclusion was the control-program reading; it is now a working interpretation (section 3).
 

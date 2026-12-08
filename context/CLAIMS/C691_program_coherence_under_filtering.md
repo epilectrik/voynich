@@ -1,5 +1,7 @@
 # C691: Program Coherence Under Filtering
 
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL. The two runs select different A records, so the completeness and Max Gap legs are not evaluable; most values are identical, but the Max Gap ranges shift with lines in numeric order (Max-classes 5–13 → 6–15, High-PP 13–23 → 10–23). The three qualitative clauses were not covered. PHASE_797 recorded no other fault for this row.
+
 **Status:** VALIDATED | **Tier:** 2 | **Phase:** A_RECORD_B_FILTERING | **Scope:** A-B
 
 ## Finding

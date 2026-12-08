@@ -1079,11 +1079,11 @@ COMPACT_STANCE = """
 ## Cognitive Operating Stance
 
 This is a MAPPED BUT OPEN system: structure is mapped, referents are unrecovered. Tier 0 was
-restated 2026-09-28 (v7.24, human sign-off) to its measured core: Currier B is written in a single,
-compact token grammar (49 classes covering 69.5% of its tokens), organised by line with positional
-zones and word-boundary glyph coupling, applied in folio units that share the grammar while carrying
-their own vocabulary, and not reproduced by copy-and-modify generation or by the Naibbe cipher as
-published. The control-program / "operational notation" reading is Tier 3 (support withdrawn, not
+restated 2026-09-28 (v7.24) and again 2026-12-07 (v7.49), both by human sign-off, to its measured
+core: Currier B is organised by line: word forms depend on position in the line, a word's final glyph
+constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph;
+Currier B is not reproduced by copy-and-modify generation or by the Naibbe cipher as published. The
+49-class map (C121, C124) is a defined partition and a tool, not a finding (PHASE_802). The control-program / "operational notation" reading is Tier 3 (support withdrawn, not
 falsified). Authority order and the withdrawn list: context/SYSTEM/STATUS_BRIEF.md. Current forward
 plan: context/SYSTEM/STRATEGIC_REVIEW_2026-09-27.md (embedded below).
 - Tier 0-2 binding constraints ({constraint_count} registered; demoted rows appear at Tier 3, dead rows are dropped)
@@ -1374,7 +1374,7 @@ def generate_content(header, include_contracts=True, apply_filters=True, compact
     # Metadata (counts parsed dynamically from INDEX.md and FIT_TABLE.txt)
     mode_label = "COMPACT" if compact else "FULL"
     sections.append(f"""**Generated:** {datetime.now().strftime('%Y-%m-%d %H:%M')}
-**Version:** Tier 0 = measured core (restated 2026-09-28); control-program reading Tier 3; structure mapped, referents unrecovered ({constraint_count} registered constraints, {fit_count} fits) [{mode_label}]
+**Version:** Tier 0 = measured core (restated 2026-09-28 and 2026-12-07); control-program reading Tier 3; structure mapped, referents unrecovered ({constraint_count} registered constraints, {fit_count} fits) [{mode_label}]
 
 ---
 

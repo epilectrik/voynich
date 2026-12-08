@@ -1,5 +1,7 @@
 # PHASE_797 — Script-level sweep of the live registry for known fault patterns
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). Fault flags on the AFFECTED and POSSIBLY AFFECTED live rows, tiers unchanged (demotions wait for locked re-tests); the v7.48 notes on C1031 and C1341 corrected. No constraint row. The status lines below are as recorded at the run.
+
 **Status:** STAGES 1–3 COMPLETE (2026-12-03); audit (reading only). **Bookkeeping not done**: no registry change.
 Re-runs of the 28 line-sort rows with order corrected: PHASE_798.
 

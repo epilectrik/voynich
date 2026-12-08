@@ -26,18 +26,26 @@
 #   Tier 0 -> 2, measurement only: C074 (57.8% of folios end in their dominant macro-state)
 #   Scoped Tier 2 (forbidden-transition rows; zero excess reduces, C2081): C109, C789, C996, C997, C1000, C1528-C1533, C1546, C1547, C1551
 # Drift report: context/SYSTEM/REGISTRY_INTEGRITY_REPORT.md
+# v7.49 (2026-12-07): Tier 0 restated again (human sign-off; CORE/frozen_conclusion.md). C121 and C124 left Tier 0:
+#   the 49 classes are a defined partition (Phase 20A Ward clustering of the manuscript's 480 most frequent
+#   words; k = 49 is the end of the search loop) and a tool, not a finding (PHASE_802). Class-level entries below
+#   describe that defined grouping. C963 (body homogeneity) and C1400 demoted to Tier 3 (PHASE_797-799, C2112);
+#   C933 back at Tier 2 (C2113, human sign-off). Rows flagged by the script-fault sweep (PHASE_797) carry the
+#   flag in their INDEX.md row.
 # ============================================================
 
 current_summary:
   aligned_to: "context/SYSTEM/STATUS_BRIEF.md v7.25 (2026-09-28), sections 1-2"
   asserts_as_measured:
-    - "Grammar: 49 classes closed over the grammar's own 480-type vocabulary = 69.5% of Currier B tokens; HT/UN defined by exclusion (C121, C124 as corrected, C566, C740)"
+    - "Class map (a defined tool since v7.49, not Tier 0): 49 classes over the manuscript's 480 most frequent words, which cover 69.5% of Currier B tokens (ordinary for a text of this size); k = 49 is the end of the Phase 20A search loop; HT/UN is every word outside the 480 (C121, C124 as restated, C566, C740; PHASE_802)"
     - "Line organisation: positional zones (C956) and line regularity (C357)"
     - "Boundary glyph coupling: a token's last glyph predicts the next token's first glyph (C1212, C1563); robust to spacing uncertainty, replicated on ZL (PHASE_761)"
     - "Word-ending routing: a token's two-glyph ending predicts the next token's class beyond that coupling, above composition, zones and edge counts (C2082)"
     - "Common-token zero bigrams reduce to line composition, zones and boundary coupling; no prohibition layer remains (C2081)"
     - "Family preference: qo rich in k, ok in e (C1313); qo alternates with ch/sh above composition (C549); qok->ok/oke above composition (C2056; its qok->sh leg is demoted)"
-    - "Folio units: shared grammar with folio-unique vocabulary (C531); no duplicate lines or paragraphs (C1790). Occupancy: 57.8% of folios end in their dominant macro-state (C074, measurement only)"
+    - "Line-start avoidance: consecutive lines of a paragraph begin with the same glyph unit less often than chance, with line position held fixed (C2101-C2103; in the Tier-0 sentence since v7.49)"
+    - "Composition drifts through paragraph bodies beyond line length: terminal-suffix and qo-prefix shares fall (C2112); C963 demoted v7.49 (support not established in numeric line order)"
+    - "Folio vocabulary: folio-unique vocabulary (C531; folio-private word types lie within the range of the tested real texts, PHASE_802, exploratory); no duplicate lines or paragraphs (C1790). Occupancy: 57.8% of folios end in their dominant macro-state (C074, measurement only)"
     - "Not reproduced by copy-and-modify generation (C2077) or by the Naibbe cipher as published (C2080)"
   not_asserted: "Kernel k/h/e as the grammar's core, hazard topology / forbidden transitions, LINK as monitoring, convergence targets, recovery architecture and closed-loop control are withdrawn (STATUS_BRIEF §3). 'Program', 'control' and operational glosses below are the Tier-3 working interpretation."
 
@@ -1494,6 +1502,7 @@ program_structure:
       provenance: "C840, C935"
 
     body_homogeneity:
+      status_v7_49: "Historical as written. C963 is demoted to Tier 3 (v7.49): its support is not established in numeric line order (PHASE_798: script 08 flips to 3 of 7 features significant, led by the qo-prefix share, but every flip is SEED-UNCERTAIN under the locked rule; scripts 01 and 03 keep FAIL; 02 and 04-07 not re-run). Separately, PHASE_799 (C2112, a different statistic) finds terminal-suffix and qo shares falling with body position beyond length (-0.185, -0.180; both nulls; interior lines marginal). Line shortening stands."
       status_v7_48: "PHASE_795 (C2110): lines are not shown to fall into two suffix modes; the two-cluster and universal-centroid claims (C1229, C1231) are at Tier 3 and lines differ in terminal share only a little more than chance (two types and a continuum not separable). Read Mode A/B below as the high and low ends of terminal share. C1423's 50% baseline is not its null (its own shuffle gives 58.3% same-mode)."
       statement: "Body lines are compositionally homogeneous at ROLE level — only length progression (rho=-0.23), no role-composition change after length control (C963). However, at SUFFIX and MIDDLE-FAMILY level, two alternating modes cycle throughout the body (C1229-C1231)."  # [C1229/C1231 demoted to Tier 3, v7.48]
       length_progression: "rho = -0.229, p = 0.001"
@@ -1507,7 +1516,7 @@ program_structure:
         Token mode ~80% MIDDLE-determined (C1422), no sequential dependency (CMI=1.64%).
         Mode switching is TERMINAL-independent at line level (C1424).
         Universal centroids: silhouette 0.428, F=4.56 (C1231)  # [C1231 demoted to Tier 3, v7.48]
-      reconciliation: "C963 homogeneity is at role-fraction level (EN/FL/CC); mode variation operates at suffix-atom level — a finer grain below role resolution. Both are true simultaneously. The 'cycling' is vocabulary mixture, not sequential alternation."
+      reconciliation: "C963 [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798] homogeneity is at role-fraction level (EN/FL/CC); mode variation operates at suffix-atom level — a finer grain below role resolution. Both are true simultaneously. The 'cycling' is vocabulary mixture, not sequential alternation."
       provenance: "C963, C677, C1229, C1230, C1231, C1410, C1422, C1423, C1424"  # [C1229/C1231 demoted to Tier 3, v7.48]
 
     execution_gradient:
@@ -1689,7 +1698,7 @@ program_structure:
       combined_model: "Adding state features DEGRADES prediction (0.484 vs zone-only 0.566)"
       interpretation: |
         Paragraphs are independently composed within the folio's thematic envelope.
-        Ordering is driven neither by position (C1399) nor by terminal state (C1400).
+        Ordering is driven neither by position (C1399) nor by terminal state (C1400).  # [C1400 demoted to Tier 3, v7.49: its 0/8 verdict did not survive numeric line order, PHASE_798]
         Folio specifies operational character; paragraphs sample from it independently.
       provenance: "C1400, C1399, C1398, C1260, C1288, C1121"  # [C1260 superseded by C2111, v7.48]
 
@@ -2131,7 +2140,7 @@ three_compression_architecture:
     Bridge MIDDLEs serve dual function: grammar backbone (all 85 classified
     MIDDLEs are bridges, C1020) AND morphological substrate for dark-pipeline
     compounds (86% of atom types are bridges, C1141). MIDDLE-level disjointness
-    between bridge and dark pipeline (C1139) coexists with atom-level derivation
+    between bridge and dark pipeline (C1139) coexists with atom-level derivation  # [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]
     (C1141) — dark-pipeline compounds are built FROM bridge atoms but share no
     complete MIDDLEs with bridges.
 
@@ -2175,7 +2184,7 @@ three_compression_architecture:
     manifold_residual: "Best deployment model reproduces only 28.5% of real edges (Jaccard 0.285). The 0.234 clustering gap reflects line-level content specificity — which MIDDLEs each folio assigns to each line"
     provenance: "C1690, C1691, C1695, C1696, C1701"
 
-  provenance: "C1019, C1020, C1021, C1003, C1004, C1010, C1013, C1139, C1141, C1190, C1191, C1499, C1500, C1501, C1503, C1504, C1506, C1507, C1508, C1509, C1690, C1691, C1695, C1696, C1701"
+  provenance: "C1019, C1020, C1021, C1003, C1004, C1010, C1013, C1139, C1141, C1190, C1191, C1499, C1500, C1501, C1503, C1504, C1506, C1507, C1508, C1509, C1690, C1691, C1695, C1696, C1701"  # [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]
 
 # ============================================================
 design_freedom:
@@ -2474,7 +2483,7 @@ vocabulary_architecture:
     dark_pipeline: 300     # HT/UN identification substrate (C1137)
     phantom: 15            # A-present, B-absent artifacts (all ch-/sh- prefixed)
     total: 404
-    bridge_dark_disjointness: "0 shared MIDDLEs between bridge (85) and dark pipeline (300) — C1139"
+    bridge_dark_disjointness: "0 shared MIDDLEs between bridge (85) and dark pipeline (300) — C1139"  # [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]
     bridge_dark_anticorrelation:
       statement: "Dark-pipeline and bridge token rates are strongly anti-correlated at the folio level"
       overall_r: -0.865
@@ -2644,7 +2653,7 @@ vocabulary_architecture:
     a_to_b_flow:
       uniformity: "cosine 0.9997 (A folio distribution ≈ B grammar distribution)"
       concentration: "12 A folios cover 100% of B classified grammar; f58v alone at 60.7%"
-    provenance: "C1135, C1136, C1139, C1140"
+    provenance: "C1135, C1136, C1139, C1140"  # [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]
 
   grammatical_consistency:
     slot_match_rate: "75%"
@@ -2734,7 +2743,7 @@ ht_un_integration:
       C404 evidence is UNCHANGED. What changed is the EXPLANATION:
       Old: "HT has no operational content" → New: "HT has redundant operational content"
       The compound specification model (C935) is a simpler explanation than
-      attention pacing (C209) or calligraphy practice, both of which are WEAKENED.
+      attention pacing (C209) or calligraphy practice, both of which are WEAKENED.  # [C209 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802]
     compound_specification:
       ht_compound_rate: "45.8% (vs 31.5% grammar)"
       avg_middle_length: "2.64 (vs 2.04 grammar)"
@@ -2805,7 +2814,7 @@ ht_un_integration:
       ratio: "3.9x"
       mechanism: "ATOM_SELECTION_DOMINATED — multiplicative atom model R²=0.781 (C1176)"
       implication: "Atoms carry section signal; compounds inherit multiplicatively. No combination-emergent section effects."
-      provenance: "C1148, C1176"
+      provenance: "C1148, C1176"  # [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]
     combinatorics:
       # Phase 419: DARK_PIPELINE_COMBINATORICS (C1175-C1178)
       pair_space_occupancy: "7.9% (71/903 possible atom pairs)"
@@ -2850,12 +2859,12 @@ ht_un_integration:
       category_orthogonal: "Conditioned JS 1.13x raw JS, p=0.603 — category partition orthogonal to section identity"
       dark_vs_core: "WEAK dark compounds Jaccard=0.894 (nearly disjoint across sections) vs LOCKED/SOLID Jaccard=0.343 (universal)"
       unification: |
-        Unifies C1134 (frequency modulation), C1148 (3.9x hyper-modulation), C1176 (atom-selection-dominated):
+        Unifies C1134 (frequency modulation), C1148 (3.9x hyper-modulation), C1176 (atom-selection-dominated):  # [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]
         - Core grammar = equipment-independent operational toolkit (shared across all sections)
         - Dark compounds = equipment-specific identification vocabulary (section-specific selection)
         - Frequency modulation bridges the two layers
       provenance: "C1255"
-    provenance: "C1137, C1138, C1141, C1142, C1143, C1144, C1145, C1146, C1147, C1148, C1175, C1176, C1177, C1178, C1254, C1255"
+    provenance: "C1137, C1138, C1141, C1142, C1143, C1144, C1145, C1146, C1147, C1148, C1175, C1176, C1177, C1178, C1254, C1255"  # [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]
 
 # ============================================================
 robustness:
@@ -3201,7 +3210,7 @@ annotations:
 
 # ============================================================
 provenance:
-  tier_0_frozen:  # historical list — after the 2026-09-28 Tier-0 restatement only C121 and C124 here remain Tier 0
+  tier_0_frozen:  # historical list — after the 2026-09-28 Tier-0 restatement only C121 and C124 remained Tier 0; since v7.49 (2026-12-07) none does (C121, C124 -> Tier 2: a defined partition and a coverage measurement)
     - "C074"   # Dominant Convergence [Tier 0 -> 2: occupancy measurement only; convergence framing withdrawn]
     - "C079"   # Only STATE-C Essential [demoted to Tier 3, Tier-0 restatement]
     - "C084"   # System Targets MONOSTATE [demoted to Tier 3, Tier-0 restatement]
@@ -3273,7 +3282,7 @@ provenance:
     - "C1397"  # Headless compound functional grammar (pseudo-HEAD, V=0.503, suffix bifurcation, da=i-initial)
     - "C1398"  # Paragraph operational gradient (continuous space, 4 zones, section V=0.408, REGIME V=0.371, C1378 connection)
     - "C1399"  # Paragraph ordering null (7/8 FAIL, zone inertia O/E=2.02, no sequence)
-    - "C1400"  # Paragraph state-independent ordering (0/8 PASS, thermal continuity is shared environment, folio-mode baseline 0.685)
+    - "C1400 [C1400 demoted to Tier 3, v7.49: its 0/8 verdict did not survive numeric line order, PHASE_798]"  # Paragraph state-independent ordering (0/8 PASS, thermal continuity is shared environment, folio-mode baseline 0.685)
     - "C1472"  # Modifier co-occurrence avoidance dominates ordering (8/15 pairs never co-occur)
     - "C1473"  # Modifier avoidance is frame incompatibility (HEAD+TERM gate modifier palette)
     - "C1474"  # s-modifier universal connector (co-occurs with all other modifiers)
@@ -3362,11 +3371,11 @@ provenance:
     - "C1134"  # Section differentiation via PP frequency modulation (74% JS)
     - "C1135"  # Dark pipeline characterization (300 MIDDLEs, Herf 0.716)
     - "C1136"  # Uniform A→B vocabulary flow (cosine 0.9997, 12-folio concentration)
-    - "C1139"  # Bridge-dark pipeline MIDDLE-level disjointness
+    - "C1139"  # Bridge-dark pipeline MIDDLE-level disjointness  [C1139 demoted to Tier 3, v7.49: disjoint by construction of the C1140 partition, PHASE_802]
     - "C1140"  # PP pipeline four-way partition (85+4+300+15=404)
     - "C1143"  # Dark-exclusive atom equivalence (MW p=0.107)
     - "C1146"  # Bridge-dark anti-correlation (r=-0.865)
-    - "C1148"  # Dark pipeline hyper-modulation (3.9x JS baseline)
+    - "C1148"  # Dark pipeline hyper-modulation (3.9x JS baseline)  [C1148 demoted to Tier 3, v7.49: the 3.9x is mostly sparsity, PHASE_802]
     - "C1149"  # Balance orthogonal to dynamical archetypes (ARI=-0.002)
     - "C1150"  # Dark-dominant kernel shift (k 0.314→0.226, RECIPE_B p=0.002)
     - "C1151"  # Balance section-structured (chi-sq p<0.0001)
@@ -3410,7 +3419,7 @@ provenance:
     - "C960"   # Boundary vocabulary is open
     - "C961"   # WORK zone is unordered
     - "C962"   # Phase interleaving (tendencies, not blocks)
-    - "C963"   # Paragraph body homogeneity
+    - "C963"   # Paragraph body homogeneity  [C963 demoted to Tier 3, v7.49: support not established in numeric line order, PHASE_798]
     - "C964"   # Boundary-constrained free-interior grammar (synthesis)
 
   ax_architecture:
@@ -3741,8 +3750,8 @@ provenance:
     - "C975"   # Folio fingerprint AUC = 0.994
 
   paragraph_execution:
-    - "C932"   # Body vocabulary gradient (RARE r=-0.97, UNIVERSAL r=+0.92) [not replicated body-only, C1259] [v7.26 status: C932 demoted to Tier 3 (not replicated (C1259))]
-    - "C933"   # Prep verb early concentration (2-3x in Q0 vs Q4) [artifact of Mode A vocabulary, C1259] [v7.26 status: C933 demoted to Tier 3 (not replicated (C1259))]
+    - "C932"   # Body vocabulary gradient (RARE r=-0.97, UNIVERSAL r=+0.92) [v7.49: a folio-position effect carried by the folio's first line, C2113; Tier 3] [v7.26 status: C932 demoted to Tier 3 (not replicated (C1259))]
+    - "C933"   # Prep verb early concentration (2-3x in Q0 vs Q4) [v7.49: back at Tier 2 as a folio-position measurement, not carried by paragraph first lines, C2113; the prep-verb gloss is untested] [v7.26 status: C933 demoted to Tier 3 (not replicated (C1259))]
     - "C934"   # Parallel startup pattern (65% heat-first) [weakened, C1259]  # [C1259 superseded by C2111, v7.48]
     - "C935"   # Compound specification dual purpose (71.6% atom-body hit rate)
 

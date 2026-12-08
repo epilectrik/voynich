@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** B
 
+> **Script-fault flag (v7.49, PHASE_797).** the script's own result is a composite deviation of 1.427 with 6 of 9 metrics within CI (PARTIAL_SUCCESS); the registered 0.975 on 8 metrics was recomputed by hand after dropping the worst one. "No hidden accumulator, no cross-line memory" is a printed verdict string, not a test, and the cross-validation is in-sample. BIC 9166.3 and the 2nd-order result stand. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** B
 
+> **Script-fault flag (v7.49, PHASE_797).** the distance-to-hazard metric is not adjusted for line length or hazard count, and late lines are shorter (10.31 → 8.86 tokens). On a read-only reconstruction the registered conclusion does not hold: a within-line token shuffle gives rho −0.122 against the observed −0.104 (difference −0.008, p 0.73), so the "tightening" is line length; the QO and REGIME slopes use the same metric. A lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Finding
 
 Mean distance-to-nearest-hazard-class-token **decreases from early to late lines** within folios (rho=-0.104, p=8.3e-06, KW H=15.0, p=1.8e-03). Late-program lines pack non-hazard tokens closer to hazard-class tokens: Q1=2.75 tokens mean distance, Q4=2.45 tokens — a 0.30-token tightening.

@@ -1,6 +1,9 @@
 # C894: REGIME Recovery Specialization Concentration
 
 **Tier:** 3 (was 2; registry cascade 2026-09-28, v7.26 — see INDEX.md row)
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; every covered leg holds in numeric order: χ² 38.73 → 30.21 (p 10⁻⁶ → 3.6×10⁻⁵), Fisher REGIME_2 odds ratio 40.71 → 20.0 (p 0.0004 → 0.0011), Kruskal-Wallis H 33.49 → 32.71; f95r1 joins the recovery folios (5/6 → 5/7). The pre-reverification REGIME_4 values are a source mismatch. PHASE_797's other faults stand: "paragraphs" are gallows-initial line runs, not the transcript's paragraphs, and the χ² has cells with expected counts below 5.
+
 **Scope:** B
 **Phase:** BRUNSCHWIG_CLOSED_LOOP_DIMENSIONS (extended, reverified 2026-02-11)
 

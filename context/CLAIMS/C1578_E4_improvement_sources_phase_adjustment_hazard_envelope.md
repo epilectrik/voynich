@@ -1,6 +1,9 @@
 # C1578: E4 improvement sources are line-phase domain adjustment and hazard envelope
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** each line's hazard envelope is computed from the tokens it then predicts. On a read-only reconstruction about 60% of the hazard-envelope gain (+0.00234 of +0.00393) appears with token content shuffled within folios (no line structure); a residual (+0.0016) exceeds all 10 null draws. The ablation p values (E7 p ≈ 0, E5 p 3.7×10⁻⁵⁸) are token-level tests of in-sample line parameters. Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** 562 (SECTION_TEMPLATE_TRACE_EXECUTOR)
 **Scope:** B, line, phase, domain, hazard, envelope, routing, closure, ablation
 

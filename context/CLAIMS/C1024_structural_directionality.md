@@ -1,6 +1,9 @@
 # C1024: Structural Directionality — MIDDLE Carries Execution Asymmetry, PREFIX Is Symmetric Router
 
 **Tier:** 2 (Structural Inference)
+
+> **Script-fault flag (v7.49, PHASE_797).** possibly affected. Tokens outside the class map are dropped before lines are built, so 2,838 of 13,645 "within-line bigrams" (20.8%) bridge a removed token. The headline "MIDDLE carries 4× the asymmetry of PREFIX" has no shuffle null; forward and backward MI are taken on different positional populations and MIDDLE has far more types, so line-edge composition and estimator bias may carry it. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** STRUCTURAL_DIRECTIONALITY (Phase 347)
 **Depends on:** C391 (conditional entropy symmetry), C886 (transition probability directionality), C1023 (PREFIX load-bearing), C521 (kernel one-way valves)

@@ -1,6 +1,9 @@
 # C1388: o-Atom Arrangement Domain Marker
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the headline values do not depend on line order, but the category profile is built in: each MIDDLE gets one category from its atoms' glosses, so "100% compound determinism" and the o-initial enrichments follow from the o gloss. The p function omits a factor (rho −0.614 at p 0.113), the 52.1% has no shuffle null, and the "cycling" leg uses paragraphs built from lines sorted as text. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** O_ATOM_SEMANTIC_DEEP_DIVE (Phase 498)
 **Depends on:** C1195 (atom gloss tiers), C874 (ol=LINK operator), C1207 (k-o anti-correlation), C1381 (o-initial AZC enrichment), C1384 (k-initial AXM dwell), C1386 (ACTOR/RESPONDER timing split), C1190 (MIDDLE additive composition), C1305 (MIDDLE determines category)

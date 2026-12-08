@@ -1,6 +1,9 @@
 # C1577: Four permutation null models confirm non-trivial hierarchical structure
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the nulls keep line packets and folio priors fitted on the real data, so N3 compares an in-sample fit with an out-of-sample one: about 0.0034 of its hazard-envelope gap (0.0041 of 0.0065) appears with no line structure, so net of it N3 is at most about z 4.4 (registered 9.27); N4 (z 8.77) carries an unmeasured in-sample share. N1 (z 14.07) and N5 (z 14.18) are not materially affected. Same-model code review, not a locked re-test; tier unchanged.
+
 **Phase:** 562 (SECTION_TEMPLATE_TRACE_EXECUTOR)
 **Scope:** B, null, permutation, hierarchy, token, domain, terminal, routing, C1563
 

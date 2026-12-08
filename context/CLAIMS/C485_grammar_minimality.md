@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** CURRIER_B
 
+> **Script-fault flag (v7.49, PHASE_797).** the registered results predate the H-track filter and were never regenerated: 75,545 tokens from all transcribers (23,226 on H, with 44 k and 17 h), with transitions joining different readings of the same line. On a read-only reconstruction the registered conclusion does not hold: the h→k zero is what sparsity predicts (0.15 expected) and recovery is set to 0 by assignment; a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 The Currier B grammar is minimally necessary: both the e-operator (stability anchor) and hazard asymmetry (h->k suppression) are load-bearing. Removing either causes system collapse.

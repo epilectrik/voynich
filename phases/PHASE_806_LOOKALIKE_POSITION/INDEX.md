@@ -1,5 +1,7 @@
 # PHASE_806 — Where in the word do Currier B's same-page look-alikes differ?
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). No constraint row (exploratory). The status lines below are as recorded at the run.
+
 **Status:** EXPLORATORY.
 - **Reading rule.** PLAN.md was committed and tagged `phase806-lock` (97922a42) before any decomposition was
   computed.

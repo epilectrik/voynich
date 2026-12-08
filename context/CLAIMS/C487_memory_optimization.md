@@ -2,6 +2,8 @@
 
 **Tier:** 3 | **Status:** CLOSED | **Scope:** CURRIER_A
 
+> **Script-fault flag (v7.49, PHASE_797).** the registered results predate the H-track filter and were never regenerated; the unfiltered stream repeats each line once per transcriber, which a random shuffle cannot match. On a read-only reconstruction on H the registered conclusion does not hold: z −97.4 becomes −5.2 against a corpus shuffle and +0.3 against a within-folio shuffle (folio vocabulary, not ordering); a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 Currier A registry ordering is dramatically better than random for memory retention (z = -97, 0th percentile), demonstrating intentional cognitive optimization in manuscript structure.

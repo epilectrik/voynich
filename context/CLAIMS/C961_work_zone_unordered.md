@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** LINE_CONTROL_BLOCK_GRAMMAR
 
+> **Script-fault flag (v7.49, PHASE_797).** only tau against class number gets a shuffle test, and class numbers are arbitrary labels, so tau ≈ 0 cannot show the zone is unordered. The "not significant" prefix and kernel taus were never tested; from the stored means and SDs they are about z −6.6 and z −3.1, so "no prefix or kernel-content sequence" does not hold; a lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 ## Statement
 
 Within the WORK zone (medial positions), tokens of the same role show no systematic ordering. Neither ENERGY nor AUXILIARY tokens follow a class-number, prefix, or kernel-content sequence.

@@ -79,7 +79,7 @@ Look up phase to find constraints it produced.
 | EXT-6 | C201-C202 |
 | EXT-MAT-01 | C215 (demoted to Tier 3) |
 | EXT-ECO-02 | C216-C217 (C216 demoted to Tier 3: imposed hazard taxonomy, C2060) |
-| EXT-HF-01 | C221 |
+| EXT-HF-01 | C221 [C221 demoted to Tier 3, v7.49: an interpretive verdict on HT as a layer, PHASE_802] |
 
 ---
 

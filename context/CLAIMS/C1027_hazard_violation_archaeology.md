@@ -1,6 +1,9 @@
 # C1027 — Hazard Violation Archaeology: Forbidden Pair Violations Are Spatially Uniform but Structurally Conditioned
 
 **Tier:** 2 (Structural Inference)
+
+> **Script-fault flag (v7.49, PHASE_797).** tokens outside the class map are dropped before the paragraph-start test, so a paragraph whose first token is unclassified (441 of 583) is never opened: the "para-initial" set holds about 24% of real paragraph-initial lines and the "body" the other 76%, so the uniform result (p 0.32) compares wrong labels. About one classified-token pair in five is not adjacent in the text. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** HAZARD_VIOLATION_ARCHAEOLOGY (Phase 350)
 **Depends on:** C109, C789, C554, C624, C1026

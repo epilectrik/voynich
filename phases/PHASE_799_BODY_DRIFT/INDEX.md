@@ -1,5 +1,7 @@
 # PHASE_799 — Composition drift through Currier B paragraph bodies
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). Registered as C2112 (Tier 2). C963 Tier 2 → 3 on PHASE_798's ground (support not established in numeric line order; this phase's statistic is a different one); note on C2111. The status lines below are as recorded at the run.
+
 **Status:** RUN COMPLETE (2026-12-03); results recorded. **Bookkeeping not done**: no constraint row, no version
 bump, not pushed. Locked at `phase799-lock` (30f813c2).
 

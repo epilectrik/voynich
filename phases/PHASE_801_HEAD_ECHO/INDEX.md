@@ -1,5 +1,7 @@
 # PHASE_801 — Head echo and page locality of rare words (exploratory)
 
+**Bookkeeping:** COMPLETE (v7.49, 2026-12-07). No constraint row (exploratory). Cited in the C531 note. The status lines below are as recorded at the run.
+
 **Status:** EXPLORATORY, phase record only. No constraint, no lock and no expert audit. The reading rule for the
 head-echo statistic (`PLAN.md`) was written after the real-book calibration and before any Voynich value. The
 follow-ups (sections 3–6) were chosen after seeing the head-echo result. Bookkeeping not done.

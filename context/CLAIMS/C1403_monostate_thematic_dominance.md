@@ -1,6 +1,8 @@
 # C1403: MONOSTATE is Thematic Dominance Not Sequential Convergence
 
 **Tier:** 2 (ESTABLISHED)
+
+> **Note (v7.49).** PHASE_798 (2026-12-07, v7.49): order-sensitive, in the row's own direction. With lines in numeric order the folio ICC is 0.370 (registered 0.286) and the script's label moves MIXED → FOLIO_DOMINATED, so the '71% paragraph' split changes; the section AXM means and the reframe verdicts are unchanged.
 **Scope:** B, convergence, MONOSTATE, AXM, reframe
 **Phase:** STATE_C_CONVERGENCE_REVISIT (Phase 513)
 **Reframes:** C074 (dominant convergence), C079 (only STATE-C essential), C084 (system targets MONOSTATE)

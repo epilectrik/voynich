@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** LINE_CONTROL_BLOCK_GRAMMAR
 
+> **Note (v7.49).** Tier-0 basis (2026-12-07, v7.49, human sign-off): part of the basis of the restated Tier-0 sentence (CORE/frozen_conclusion.md); it stays a Tier-2 measurement. The basis is the measurement (zone-exclusive types; PHASE_757: line-zone dependence 0.172 bits beyond shuffle); the 'STRUCTURAL per negative control' clause rests on a synthetic corpus built from class roles (PHASE_802 B0).
+
 ## Statement
 
 192 out of 334 common token types (57.5%) are excluded from at least one positional zone (INITIAL, MEDIAL, or FINAL). This is 2.72x the shuffle expectation (70.6). The effect is STRUCTURAL — it survives when token identity is destroyed but role/position are preserved.

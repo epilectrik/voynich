@@ -1,6 +1,9 @@
 # C1022: Paragraph Macro-Dynamics — 6-State Automaton Does Not Differentiate Paragraph Structure
 
 **Tier:** 2 (STRUCTURAL INFERENCE)
+
+> **Script-fault flag (v7.49, PHASE_797).** tokens outside the class map are dropped before the paragraph-start check, so about 441 of 583 paragraph boundaries are lost and the script's 208 "paragraphs" are merged runs of real ones; headers, zones, ordinals and gallows openers (65 of about 425) are mislabelled. Every registered number rests on these units, including the sole PASS (entropy by ordinal), and the header and zone χ² pool tokens. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** PARAGRAPH_MACRO_DYNAMICS (Phase 345)
 **Extends:** C1010 (6-state partition scope), C1016 (folio-level decomposition)

@@ -2,6 +2,8 @@
 
 **Tier:** 2
 
+> **Note (v7.49).** Correction (2026-12-07, v7.49; PHASE_797/798): the v7.48 note's 'not contradicted' is withdrawn. Line mode is computed from the same suffixes the token-identity accuracy is scored on, so much of the ~80% may be built in (PHASE_797 code review, reasoned, not measured; the null it needs, suffixes resampled from each MIDDLE's own distribution, has not been run). Re-run in numeric line order the accuracy is 0.8063 (registered 0.7997), across the script's 0.80 cut: MIXED → PASS_IDENTITY, on a knife edge (PHASE_798).
+
 > **Note (v7.48).** PHASE_795/796 (2026-12-02, v7.48): Mode A/B is a split of lines by suffix profile, not a line type (C2110). The 'C1259 flat mode proportion' it resolves is withdrawn: with lines in order the Mode A share falls through the paragraph body under the registered parser (C2111; today's parser: flatness not established). The token-identity measurement is not re-tested and is not contradicted.
 **Scope:** B
 **Phase:** SUFFIX_MODE_ASSIGNMENT (469)

@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Status:** CLOSED | **Scope:** A
 
+> **Script-fault flag (v7.49, PHASE_797).** the C424.c refinement has no placement filter (144 of 453 Section P "entries" are labels) and its runs cross folio boundaries; without labels the early-line share of singletons falls from 74.0% (registered 76.7%) to 64.2%, against 34.1%, so the direction holds. The 57.8% exclusive vocabulary covers all sections, with no null. The core C424 figures were not checked. Same-model code review, not a locked re-test; tier unchanged.
+
 ---
 
 ## Statement

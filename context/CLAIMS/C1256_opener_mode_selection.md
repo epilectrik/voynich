@@ -1,6 +1,9 @@
 # C1256: Opener Mode Selection
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** line ids are sorted as text (the v7.48 flag); on a read-only reconstruction this moves "B-opening paragraphs do not cluster later" from p 0.662 to 0.016. Two labels include the compared tokens: without the opener in its own mode label V falls 0.299 → 0.238 (still p < 0.001), and without the opening line the 54.0% vs 28.9% contrast becomes 42.2% vs 36.5% (p 0.14). Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** SEQUENTIAL_CONTENT_PREDICTION (Phase 450)
 **Date:** 2026-02-24

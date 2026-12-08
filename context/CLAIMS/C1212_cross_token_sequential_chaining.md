@@ -2,6 +2,10 @@
 
 **Tier:** 2 (ESTABLISHED)
 
+> **Note (v7.49).** Tier-0 basis (2026-12-07, v7.49, human sign-off): part of the basis of the restated Tier-0 sentence (CORE/frozen_conclusion.md); it stays a Tier-2 measurement.
+
+> **Line-order re-run (v7.49, PHASE_798).** PARTIAL; all covered legs hold in numeric order (TERMINAL→INITIAL z 20.27, rank 1; cross-line MI ratio 1.262 → 1.264); the "MEDIAL→MEDIAL lowest z" leg is a source mismatch. PHASE_797's other fault stands: cross-line MI (n 2,334) is compared with within-line MI (n 13,737) as raw plug-in values with no shuffle null; plug-in bias is about 5.9× larger at the smaller n, so "cross-line not weaker" may be sample-size bias.
+
 > **Note (v7.48).** PHASE_791 (2026-11-30, v7.48, C2106): a last-unit -> first-unit junction coupling, measured the same way, is present inside Currier A lines (excess +0.085 bits, z +16.5), directional and aligned with B's junction table, about half B's size on that measure. A's coupling is, in size, within the range of written language (C2108); B's sits at or above the top of that range (descriptive).
 **Scope:** B
 **Phase:** CROSS_TOKEN_CHAINING (Phase 430)

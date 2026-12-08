@@ -1,6 +1,9 @@
 # C1292: Section-Independent Category-REGIME Association
 
 **Tier:** 2
+
+> **Script-fault flag (v7.49, PHASE_797).** the within-section χ² pools tokens although REGIME is a folio label. On a read-only reconstruction (REGIME permuted among folios within sections) "all three sections significant" does not hold: Section C p 0.004 → 0.93, H → 0.012, S → 0.002, combined → 0.001; "section is not the sole mediator" survives on S and H. A lead for a locked re-test. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** CATEGORY_REGIME_INTEGRATION (Phase 456)
 **Date:** 2026-02-24

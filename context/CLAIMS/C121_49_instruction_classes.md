@@ -1,6 +1,8 @@
 # C121: 49 Instruction Equivalence Classes
 
-**Tier:** 0 | **Status:** FROZEN | **Phase:** Phase 20
+**Tier:** 2 (was 0; Tier-0 restatement 2026-12-07, v7.49, human sign-off: a defined partition, a tool — see INDEX.md row) | **Status:** RESTATED 2026-12-07 | **Phase:** Phase 20
+
+> **Note (v7.49).** Tier-0 restatement (2026-12-07, v7.49, human sign-off; PHASE_802, exploratory): Tier 0 → 2, restated as a defined partition, a tool and not a finding. The 49 classes are the Phase 20A Ward clustering of the manuscript's 480 most frequent words on hand-coded features (a first-two-letter operator code, frequency rank, length capped at 8, hand lists, a constant); no transition feature is used. k = 49 is the upper bound of the search loop: the between/within ratio can only rise along a Ward tree, so the last k tried always wins. The partition in use is the 2026-01-16 re-run, whose Phase 19A input fell back silently to a constant (ARI 0.60 to the 2025-12-31 original on the 459 shared types). C330's cross-validation is word-level and involves no classes; C331 finds no natural class count; held out, the classes carry about as much context information as their first-two-letter groups (chance-corrected R² excess +0.069 against +0.080). Rows that use the classes use a defined grouping.
 
 ---
 

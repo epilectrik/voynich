@@ -1,6 +1,9 @@
 # C1372: Thermodynamic Arc Validation
 
 **Tier:** 2 (ESTABLISHED — falsification result)
+
+> **Script-fault flag (v7.49, PHASE_797).** the main falsification (0/7, rho 0.286) stands, but "after controlling for PREFIX the category gradient collapses" is contradicted by the script's own output: the residualised rho rises (0.286 → 0.333) and the residual category spread (0.40 quintiles) exceeds the raw one (0.36), with the same earliest and latest categories. The "uniform decay" null is a hand-made profile. Same-model code review, not a locked re-test; tier unchanged.
+
 **Scope:** B
 **Phase:** 485 (THERMODYNAMIC_ARC_VALIDATION)
 **Depends on:** C1371, C1361, C1047, C1001, C1012, C1305, C1250

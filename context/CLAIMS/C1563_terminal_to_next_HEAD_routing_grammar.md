@@ -1,6 +1,8 @@
 # C1563: Terminal-to-Next-HEAD Cross-Token Routing Grammar
 
 **Tier:** 2
+
+> **Note (v7.49).** Tier-0 basis (2026-12-07, v7.49, human sign-off): part of the basis of the restated Tier-0 sentence (CORE/frozen_conclusion.md); it stays a Tier-2 measurement.
 **Scope:** B, MIDDLE, atom, terminal, HEAD, routing, cross-token, sequential, instruction-phrases, C1212, C1440, C1475, C1483, C1484, C1487
 **Phase:** ATOM_ARCHITECTURE_CLEANUP (Phase 549)
 **Date:** 2026-03-06
