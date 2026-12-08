@@ -1,0 +1,104 @@
+{
+ "registered": {
+  "S0": {
+   "rare_tok": -0.04111653343468036,
+   "prep_mid": 0.4192521016328099,
+   "prep_pfx": 0.47549978125389963,
+   "rare_r_q": -0.9721511194515975
+  },
+  "phase796": {
+   "rare_tok": -0.04111653343468041,
+   "prep_mid": 0.41925210163280985,
+   "prep_pfx": 0.47549978125389963,
+   "rare_r_q": -0.9721511194515975
+  },
+  "match": {
+   "rare_tok": true,
+   "prep_mid": true,
+   "prep_pfx": true,
+   "rare_r_q": true
+  },
+  "structure": {
+   "folios": 79,
+   "lines": 2401,
+   "tokens": 22772,
+   "paragraph_first_lines": 533,
+   "folio_first_lines": 79,
+   "folio_first_with_par_initial_flag": 77,
+   "tokens_on_paragraph_first_lines": 5475,
+   "tokens_on_folio_first_lines": 845,
+   "header_line_share_by_quintile": [
+    0.3113,
+    0.1971,
+    0.2277,
+    0.2117,
+    0.1511
+   ],
+   "header_token_share_by_quintile": [
+    0.3328,
+    0.2087,
+    0.2451,
+    0.2289,
+    0.1603
+   ],
+   "other_header_line_share_by_quintile": [
+    0.1576,
+    0.1971,
+    0.2277,
+    0.2117,
+    0.1511
+   ]
+  }
+ },
+ "current": {
+  "S0": {
+   "rare_tok": -0.04780415001087984,
+   "prep_mid": 0.3976558929538576,
+   "prep_pfx": 0.47549978125389963,
+   "rare_r_q": -0.9623298985342704
+  },
+  "phase796": {
+   "rare_tok": -0.04780415001087984,
+   "prep_mid": 0.39765589295385756,
+   "prep_pfx": 0.47549978125389963,
+   "rare_r_q": -0.9623298985342704
+  },
+  "match": {
+   "rare_tok": true,
+   "prep_mid": true,
+   "prep_pfx": true,
+   "rare_r_q": true
+  },
+  "structure": {
+   "folios": 79,
+   "lines": 2401,
+   "tokens": 22772,
+   "paragraph_first_lines": 533,
+   "folio_first_lines": 79,
+   "folio_first_with_par_initial_flag": 77,
+   "tokens_on_paragraph_first_lines": 5475,
+   "tokens_on_folio_first_lines": 845,
+   "header_line_share_by_quintile": [
+    0.3113,
+    0.1971,
+    0.2277,
+    0.2117,
+    0.1511
+   ],
+   "header_token_share_by_quintile": [
+    0.3328,
+    0.2087,
+    0.2451,
+    0.2289,
+    0.1603
+   ],
+   "other_header_line_share_by_quintile": [
+    0.1576,
+    0.1971,
+    0.2277,
+    0.2117,
+    0.1511
+   ]
+  }
+ }
+}
