@@ -1,0 +1,742 @@
+{
+ "R": 10000,
+ "seed": 807,
+ "arms": {
+  "registered": {
+   "rows": {
+    "S0": {
+     "rare_tok": {
+      "observed": -0.04111653343468036,
+      "null_mean": -0.00010171150738182204,
+      "null_sd": 0.010774550464101675,
+      "early": 0.041014821927298536,
+      "p": 0.00019998000199980003,
+      "label": "EXCEEDS",
+      "mde80": 0.037408250005909215
+     },
+     "prep_mid": {
+      "observed": 0.4192521016328099,
+      "null_mean": 0.49997904363903634,
+      "null_sd": 0.017511740791549723,
+      "early": 0.08072694200622643,
+      "p": 9.999000099990002e-05,
+      "label": "EXCEEDS",
+      "mde80": 0.05603092385208073
+     },
+     "prep_pfx": {
+      "observed": 0.47549978125389963,
+      "null_mean": 0.49989856424638246,
+      "null_sd": 0.009849381035475979,
+      "early": 0.024398782992482826,
+      "p": 0.006399360063993601,
+      "label": "EXCEEDS",
+      "mde80": 0.03089076471404033
+     },
+     "rare_r_q": {
+      "observed": -0.9721511194515975,
+      "null_mean": 0.010345384017106841,
+      "null_sd": 0.4998220663880139,
+      "early": 0.9824965034687043,
+      "p": 0.0045995400459954,
+      "label": "EXCEEDS",
+      "mde80": 1.3859457881455985
+     }
+    },
+    "S1": {
+     "rare_tok": {
+      "observed": -0.017654729336474606,
+      "null_mean": -0.0005429455310510162,
+      "null_sd": 0.010902021242974616,
+      "early": 0.01711178380542359,
+      "p": 0.11658834116588342,
+      "label": "WITHIN",
+      "mde80": 0.037264673851504886
+     },
+     "prep_mid": {
+      "observed": 0.44582441793348093,
+      "null_mean": 0.5141320643714312,
+      "null_sd": 0.01755005701553709,
+      "early": 0.06830764643795029,
+      "p": 0.00019998000199980003,
+      "label": "EXCEEDS",
+      "mde80": 0.05542663776829691
+     },
+     "prep_pfx": {
+      "observed": 0.5051243716382503,
+      "null_mean": 0.5173798242224125,
+      "null_sd": 0.009872068595953784,
+      "early": 0.012255452584162163,
+      "p": 0.10768923107689231,
+      "label": "WITHIN",
+      "mde80": 0.031282231919868515
+     },
+     "rare_r_q": {
+      "observed": -0.7238682992295268,
+      "null_mean": 0.015472732284244136,
+      "null_sd": 0.506822291726733,
+      "early": 0.739341031513771,
+      "p": 0.16498350164983502,
+      "label": "WITHIN",
+      "mde80": 1.402556856754321
+     }
+    },
+    "S2": {
+     "rare_tok": {
+      "observed": -0.020669990992670362,
+      "null_mean": -0.0016336121750011217,
+      "null_sd": 0.013740170989141905,
+      "early": 0.01903637881766924,
+      "p": 0.17018298170182983,
+      "label": "WITHIN",
+      "mde80": 0.0480467486720364
+     },
+     "prep_mid": {
+      "observed": 0.42524211619423374,
+      "null_mean": 0.5210620700359787,
+      "null_sd": 0.02286472092289633,
+      "early": 0.09581995384174496,
+      "p": 9.999000099990002e-05,
+      "label": "EXCEEDS",
+      "mde80": 0.0719487550247852
+     },
+     "prep_pfx": {
+      "observed": 0.5145436186326938,
+      "null_mean": 0.522674644098716,
+      "null_sd": 0.012092531550091677,
+      "early": 0.00813102546602218,
+      "p": 0.24777522247775222,
+      "label": "WITHIN",
+      "mde80": 0.038146589575420706
+     },
+     "rare_r_q": {
+      "observed": -0.7897671193243487,
+      "null_mean": -0.05115763724563719,
+      "null_sd": 0.4925833575725542,
+      "early": 0.7386094820787116,
+      "p": 0.11898810118988101,
+      "label": "WITHIN",
+      "mde80": 1.4017915099400555
+     }
+    },
+    "S3": {
+     "rare_tok": {
+      "observed": -0.01920104600240613,
+      "null_mean": 0.011878728438284055,
+      "null_sd": 0.014589408675983656,
+      "early": 0.031079774440690183,
+      "p": 0.032996700329967,
+      "label": "MARGINAL",
+      "mde80": 0.049376097924884135
+     },
+     "prep_mid": {
+      "observed": 0.41222783995286677,
+      "null_mean": 0.4366447776419648,
+      "null_sd": 0.024279930360703264,
+      "early": 0.02441693768909803,
+      "p": 0.15948405159484053,
+      "label": "WITHIN",
+      "mde80": 0.07699280904208936
+     },
+     "prep_pfx": {
+      "observed": 0.408098902093217,
+      "null_mean": 0.4265631920262303,
+      "null_sd": 0.01423329915966574,
+      "early": 0.0184642899330133,
+      "p": 0.09549045095490451,
+      "label": "WITHIN",
+      "mde80": 0.0451699330702363
+     },
+     "rare_r_q": {
+      "observed": -0.7778081096581185,
+      "null_mean": 0.3331640789644244,
+      "null_sd": 0.44891974556008296,
+      "early": 1.110972188622543,
+      "p": 0.0235976402359764,
+      "label": "MARGINAL",
+      "mde80": 1.5904585601314116
+     }
+    },
+    "SN": {
+     "rare_tok": {
+      "observed": -0.04111653343468036,
+      "null_mean": -0.01655172198372665,
+      "null_sd": 0.010168094643465355,
+      "early": 0.024564811450953707,
+      "p": 0.015998400159984,
+      "label": "MARGINAL",
+      "mde80": 0.03552437967446317
+     },
+     "prep_mid": {
+      "observed": 0.4192521016328099,
+      "null_mean": 0.4822341475076705,
+      "null_sd": 0.01700067953345331,
+      "early": 0.06298204587486061,
+      "p": 0.00019998000199980003,
+      "label": "EXCEEDS",
+      "mde80": 0.053648054481138775
+     },
+     "prep_pfx": {
+      "observed": 0.47549978125389963,
+      "null_mean": 0.48749803161111493,
+      "null_sd": 0.009201609422760933,
+      "early": 0.011998250357215301,
+      "p": 0.09469053094690531,
+      "label": "WITHIN",
+      "mde80": 0.02955973678868433
+     },
+     "rare_r_q": {
+      "observed": -0.9721511194515975,
+      "null_mean": -0.45432080348352777,
+      "null_sd": 0.36652032371823945,
+      "early": 0.5178303159680697,
+      "p": 0.019198080191980802,
+      "label": "MARGINAL",
+      "mde80": 1.5060952071530003
+     }
+    }
+   },
+   "quintile_rare_share": {
+    "S0": [
+     0.0426,
+     0.0373,
+     0.0361,
+     0.0324,
+     0.0312
+    ],
+    "S1": [
+     0.0345,
+     0.0373,
+     0.0361,
+     0.0324,
+     0.0312
+    ],
+    "S2": [
+     0.028,
+     0.0281,
+     0.027,
+     0.0224,
+     0.0247
+    ],
+    "S3": [
+     0.072,
+     0.0724,
+     0.0641,
+     0.0664,
+     0.0655
+    ],
+    "SN": [
+     0.0426,
+     0.0373,
+     0.0361,
+     0.0324,
+     0.0312
+    ]
+   },
+   "calls": {
+    "S1": {
+     "rare_tok": "NOT DETECTED (powered)",
+     "prep_mid": "SURVIVES",
+     "prep_pfx": "NOT DETECTED (below power)"
+    },
+    "S2": {
+     "rare_tok": "NOT DETECTED (below power)",
+     "prep_mid": "SURVIVES",
+     "prep_pfx": "NOT DETECTED (below power)"
+    },
+    "SN": {
+     "rare_tok": "MARGINAL",
+     "prep_mid": "SURVIVES",
+     "prep_pfx": "NOT DETECTED (below power)"
+    }
+   },
+   "decomposition": {
+    "rare_tok": {
+     "S0_early": 0.041014821927298536,
+     "predicted_by_header_placement": 0.01645001047634483,
+     "beyond_header_placement": 0.024564811450953707
+    },
+    "prep_mid": {
+     "S0_early": 0.08072694200622643,
+     "predicted_by_header_placement": 0.017744896131365817,
+     "beyond_header_placement": 0.06298204587486061
+    },
+    "prep_pfx": {
+     "S0_early": 0.024398782992482826,
+     "predicted_by_header_placement": 0.012400532635267525,
+     "beyond_header_placement": 0.011998250357215301
+    }
+   },
+   "verdicts": {
+    "C932": {
+     "headers": "UNRESOLVED (marginal beyond paragraph first lines)",
+     "body_lines": "UNRESOLVED (not detected without paragraph first lines, below power)",
+     "folio_first_line": "CARRIED BY THE FOLIO'S FIRST LINE"
+    },
+    "C933": {
+     "headers": "MIXED (MIDDLE-exact: NOT EXPLAINED BY PARAGRAPH FIRST LINES; PREFIX: UNRESOLVED (not detected beyond paragraph first lines, below power))",
+     "body_lines": "MIXED (MIDDLE-exact: PRESENT WITHOUT PARAGRAPH FIRST LINES; PREFIX: UNRESOLVED (not detected without paragraph first lines, below power))",
+     "folio_first_line": "MIXED (MIDDLE-exact: PRESENT WITHOUT THE FOLIO'S FIRST LINE; PREFIX: UNRESOLVED (not detected without the folio's first line, below power))"
+    },
+    "C933_by_set": {
+     "MIDDLE-exact": {
+      "headers": "NOT EXPLAINED BY PARAGRAPH FIRST LINES",
+      "body_lines": "PRESENT WITHOUT PARAGRAPH FIRST LINES",
+      "folio_first_line": "PRESENT WITHOUT THE FOLIO'S FIRST LINE"
+     },
+     "PREFIX": {
+      "headers": "UNRESOLVED (not detected beyond paragraph first lines, below power)",
+      "body_lines": "UNRESOLVED (not detected without paragraph first lines, below power)",
+      "folio_first_line": "UNRESOLVED (not detected without the folio's first line, below power)"
+     }
+    }
+   },
+   "structure": {
+    "folios": 79,
+    "lines": 2401,
+    "tokens": 22772,
+    "paragraph_first_lines": 533,
+    "folio_first_lines": 79,
+    "folio_first_with_par_initial_flag": 77,
+    "tokens_on_paragraph_first_lines": 5475,
+    "tokens_on_folio_first_lines": 845,
+    "header_line_share_by_quintile": [
+     0.3113,
+     0.1971,
+     0.2277,
+     0.2117,
+     0.1511
+    ],
+    "header_token_share_by_quintile": [
+     0.3328,
+     0.2087,
+     0.2451,
+     0.2289,
+     0.1603
+    ],
+    "other_header_line_share_by_quintile": [
+     0.1576,
+     0.1971,
+     0.2277,
+     0.2117,
+     0.1511
+    ]
+   },
+   "line_classes": {
+    "folio first line": {
+     "lines": 79,
+     "tokens": 845,
+     "middle_tokens": 845,
+     "rare_share": 0.08520710059171598,
+     "rare_with_p_or_f_share_of_rare": 0.5555555555555556,
+     "prep_mid_per_100_middle": 2.1301775147928996,
+     "prep_pfx_per_100_tokens": 6.982248520710059,
+     "prep_mid_counts": {
+      "te": 1,
+      "pch": 14,
+      "tch": 2,
+      "lch": 1
+     }
+    },
+    "other paragraph first lines": {
+     "lines": 454,
+     "tokens": 4630,
+     "middle_tokens": 4630,
+     "rare_share": 0.06565874730021598,
+     "rare_with_p_or_f_share_of_rare": 0.4440789473684211,
+     "prep_mid_per_100_middle": 2.613390928725702,
+     "prep_pfx_per_100_tokens": 6.695464362850972,
+     "prep_mid_counts": {
+      "te": 24,
+      "pch": 50,
+      "tch": 24,
+      "lch": 23
+     }
+    },
+    "body lines": {
+     "lines": 1868,
+     "tokens": 17297,
+     "middle_tokens": 17297,
+     "rare_share": 0.026073885644909523,
+     "rare_with_p_or_f_share_of_rare": 0.057649667405764965,
+     "prep_mid_per_100_middle": 0.9423599468115859,
+     "prep_pfx_per_100_tokens": 3.68271954674221,
+     "prep_mid_counts": {
+      "te": 62,
+      "pch": 14,
+      "tch": 37,
+      "lch": 50
+     }
+    }
+   }
+  },
+  "current": {
+   "rows": {
+    "S0": {
+     "rare_tok": {
+      "observed": -0.04780415001087984,
+      "null_mean": -0.0002043695963888658,
+      "null_sd": 0.009775786772569933,
+      "early": 0.04759978041449098,
+      "p": 0.00019998000199980003,
+      "label": "EXCEEDS",
+      "mde80": 0.033226600041570055
+     },
+     "prep_mid": {
+      "observed": 0.3976558929538576,
+      "null_mean": 0.4997310079928814,
+      "null_sd": 0.020440828177350396,
+      "early": 0.10207511503902378,
+      "p": 9.999000099990002e-05,
+      "label": "EXCEEDS",
+      "mde80": 0.06370805716035467
+     },
+     "prep_pfx": {
+      "observed": 0.47549978125389963,
+      "null_mean": 0.49980442579708206,
+      "null_sd": 0.009939967311370116,
+      "early": 0.02430464454318243,
+      "p": 0.006399360063993601,
+      "label": "EXCEEDS",
+      "mde80": 0.031337441038940775
+     },
+     "rare_r_q": {
+      "observed": -0.9623298985342704,
+      "null_mean": 0.0065364490230638995,
+      "null_sd": 0.4982110095844695,
+      "early": 0.9688663475573344,
+      "p": 0.010998900109989001,
+      "label": "MARGINAL",
+      "mde80": 1.3894917818450603
+     }
+    },
+    "S1": {
+     "rare_tok": {
+      "observed": -0.03185212681098015,
+      "null_mean": -0.0006475977356476427,
+      "null_sd": 0.00990477642957757,
+      "early": 0.03120452907533251,
+      "p": 0.0017998200179982,
+      "label": "EXCEEDS",
+      "mde80": 0.03497245833118469
+     },
+     "prep_mid": {
+      "observed": 0.4191508060864986,
+      "null_mean": 0.5167737316611593,
+      "null_sd": 0.020214973964515666,
+      "early": 0.09762292557466068,
+      "p": 9.999000099990002e-05,
+      "label": "EXCEEDS",
+      "mde80": 0.06376135293902419
+     },
+     "prep_pfx": {
+      "observed": 0.5051243716382503,
+      "null_mean": 0.5174005738930657,
+      "null_sd": 0.010006976831036567,
+      "early": 0.012276202254815405,
+      "p": 0.11098890110988902,
+      "label": "WITHIN",
+      "mde80": 0.03165092699617536
+     },
+     "rare_r_q": {
+      "observed": -0.8563606578390727,
+      "null_mean": 0.01407506296094997,
+      "null_sd": 0.508912873090353,
+      "early": 0.8704357208000226,
+      "p": 0.06359364063593641,
+      "label": "WITHIN",
+      "mde80": 1.3966206728503843
+     }
+    },
+    "S2": {
+     "rare_tok": {
+      "observed": -0.035525373565636176,
+      "null_mean": -0.002168252553070456,
+      "null_sd": 0.012243885231426284,
+      "early": 0.03335712101256572,
+      "p": 0.0059994000599940004,
+      "label": "EXCEEDS",
+      "mde80": 0.04149523320699423
+     },
+     "prep_mid": {
+      "observed": 0.4195497437266081,
+      "null_mean": 0.5286354804143027,
+      "null_sd": 0.025773436962328106,
+      "early": 0.10908573668769467,
+      "p": 9.999000099990002e-05,
+      "label": "EXCEEDS",
+      "mde80": 0.08163057178914822
+     },
+     "prep_pfx": {
+      "observed": 0.5145436186326938,
+      "null_mean": 0.522710027461712,
+      "null_sd": 0.012151922814890649,
+      "early": 0.008166408829018201,
+      "p": 0.25347465253474655,
+      "label": "WITHIN",
+      "mde80": 0.03800114685193447
+     },
+     "rare_r_q": {
+      "observed": -0.8864581085229564,
+      "null_mean": -0.0893684402139623,
+      "null_sd": 0.5020186724067968,
+      "early": 0.7970896683089941,
+      "p": 0.0665933406659334,
+      "label": "WITHIN",
+      "mde80": 1.4659569052676122
+     }
+    },
+    "S3": {
+     "rare_tok": {
+      "observed": -0.02434727216970073,
+      "null_mean": 0.011496371534503792,
+      "null_sd": 0.014453980250171262,
+      "early": 0.03584364370420452,
+      "p": 0.014198580141985802,
+      "label": "MARGINAL",
+      "mde80": 0.04990612996592208
+     },
+     "prep_mid": {
+      "observed": 0.3693226743067687,
+      "null_mean": 0.4093531339341075,
+      "null_sd": 0.02882425070791621,
+      "early": 0.04003045962733881,
+      "p": 0.0836916308369163,
+      "label": "WITHIN",
+      "mde80": 0.09095942062497078
+     },
+     "prep_pfx": {
+      "observed": 0.408098902093217,
+      "null_mean": 0.42670291453549836,
+      "null_sd": 0.01416951101621666,
+      "early": 0.01860401244228138,
+      "p": 0.0958904109589041,
+      "label": "WITHIN",
+      "mde80": 0.045039731878700105
+     },
+     "rare_r_q": {
+      "observed": -0.9224414933862054,
+      "null_mean": 0.32793367440221377,
+      "null_sd": 0.4503335876654138,
+      "early": 1.2503751677884192,
+      "p": 0.004999500049995001,
+      "label": "EXCEEDS",
+      "mde80": 1.581491645210872
+     }
+    },
+    "SN": {
+     "rare_tok": {
+      "observed": -0.04780415001087984,
+      "null_mean": -0.013563772145776283,
+      "null_sd": 0.009289682908036645,
+      "early": 0.03424037786510356,
+      "p": 0.00039996000399960006,
+      "label": "EXCEEDS",
+      "mde80": 0.03159990405742197
+     },
+     "prep_mid": {
+      "observed": 0.3976558929538576,
+      "null_mean": 0.4762702058454561,
+      "null_sd": 0.019437034093253862,
+      "early": 0.07861431289159848,
+      "p": 9.999000099990002e-05,
+      "label": "EXCEEDS",
+      "mde80": 0.061289218384746866
+     },
+     "prep_pfx": {
+      "observed": 0.47549978125389963,
+      "null_mean": 0.4873467182901224,
+      "null_sd": 0.009264124085843218,
+      "early": 0.011846937036222749,
+      "p": 0.101989801019898,
+      "label": "WITHIN",
+      "mde80": 0.029020792163513498
+     },
+     "rare_r_q": {
+      "observed": -0.9623298985342704,
+      "null_mean": -0.42833578980814446,
+      "null_sd": 0.3871008791925496,
+      "early": 0.533994108726126,
+      "p": 0.029797020297970205,
+      "label": "MARGINAL",
+      "mde80": 1.5187667435630186
+     }
+    }
+   },
+   "quintile_rare_share": {
+    "S0": [
+     0.0481,
+     0.0429,
+     0.0429,
+     0.034,
+     0.032
+    ],
+    "S1": [
+     0.0419,
+     0.0429,
+     0.0429,
+     0.034,
+     0.032
+    ],
+    "S2": [
+     0.0356,
+     0.0344,
+     0.0343,
+     0.0256,
+     0.0265
+    ],
+    "S3": [
+     0.0731,
+     0.0755,
+     0.0695,
+     0.0624,
+     0.0607
+    ],
+    "SN": [
+     0.0481,
+     0.0429,
+     0.0429,
+     0.034,
+     0.032
+    ]
+   },
+   "calls": {
+    "S1": {
+     "rare_tok": "SURVIVES",
+     "prep_mid": "SURVIVES",
+     "prep_pfx": "NOT DETECTED (below power)"
+    },
+    "S2": {
+     "rare_tok": "SURVIVES",
+     "prep_mid": "SURVIVES",
+     "prep_pfx": "NOT DETECTED (below power)"
+    },
+    "SN": {
+     "rare_tok": "SURVIVES",
+     "prep_mid": "SURVIVES",
+     "prep_pfx": "NOT DETECTED (below power)"
+    }
+   },
+   "decomposition": {
+    "rare_tok": {
+     "S0_early": 0.04759978041449098,
+     "predicted_by_header_placement": 0.013359402549387417,
+     "beyond_header_placement": 0.03424037786510356
+    },
+    "prep_mid": {
+     "S0_early": 0.10207511503902378,
+     "predicted_by_header_placement": 0.023460802147425297,
+     "beyond_header_placement": 0.07861431289159848
+    },
+    "prep_pfx": {
+     "S0_early": 0.02430464454318243,
+     "predicted_by_header_placement": 0.012457707506959681,
+     "beyond_header_placement": 0.011846937036222749
+    }
+   },
+   "verdicts": {
+    "C932": {
+     "headers": "NOT EXPLAINED BY PARAGRAPH FIRST LINES",
+     "body_lines": "PRESENT WITHOUT PARAGRAPH FIRST LINES",
+     "folio_first_line": "PRESENT WITHOUT THE FOLIO'S FIRST LINE"
+    },
+    "C933": {
+     "headers": "MIXED (MIDDLE-exact: NOT EXPLAINED BY PARAGRAPH FIRST LINES; PREFIX: UNRESOLVED (not detected beyond paragraph first lines, below power))",
+     "body_lines": "MIXED (MIDDLE-exact: PRESENT WITHOUT PARAGRAPH FIRST LINES; PREFIX: UNRESOLVED (not detected without paragraph first lines, below power))",
+     "folio_first_line": "MIXED (MIDDLE-exact: PRESENT WITHOUT THE FOLIO'S FIRST LINE; PREFIX: UNRESOLVED (not detected without the folio's first line, below power))"
+    },
+    "C933_by_set": {
+     "MIDDLE-exact": {
+      "headers": "NOT EXPLAINED BY PARAGRAPH FIRST LINES",
+      "body_lines": "PRESENT WITHOUT PARAGRAPH FIRST LINES",
+      "folio_first_line": "PRESENT WITHOUT THE FOLIO'S FIRST LINE"
+     },
+     "PREFIX": {
+      "headers": "UNRESOLVED (not detected beyond paragraph first lines, below power)",
+      "body_lines": "UNRESOLVED (not detected without paragraph first lines, below power)",
+      "folio_first_line": "UNRESOLVED (not detected without the folio's first line, below power)"
+     }
+    }
+   },
+   "structure": {
+    "folios": 79,
+    "lines": 2401,
+    "tokens": 22772,
+    "paragraph_first_lines": 533,
+    "folio_first_lines": 79,
+    "folio_first_with_par_initial_flag": 77,
+    "tokens_on_paragraph_first_lines": 5475,
+    "tokens_on_folio_first_lines": 845,
+    "header_line_share_by_quintile": [
+     0.3113,
+     0.1971,
+     0.2277,
+     0.2117,
+     0.1511
+    ],
+    "header_token_share_by_quintile": [
+     0.3328,
+     0.2087,
+     0.2451,
+     0.2289,
+     0.1603
+    ],
+    "other_header_line_share_by_quintile": [
+     0.1576,
+     0.1971,
+     0.2277,
+     0.2117,
+     0.1511
+    ]
+   },
+   "line_classes": {
+    "folio first line": {
+     "lines": 79,
+     "tokens": 845,
+     "middle_tokens": 845,
+     "rare_share": 0.08047337278106509,
+     "rare_with_p_or_f_share_of_rare": 0.5588235294117647,
+     "prep_mid_per_100_middle": 1.4201183431952662,
+     "prep_pfx_per_100_tokens": 6.982248520710059,
+     "prep_mid_counts": {
+      "te": 9,
+      "pch": 3,
+      "tch": 0,
+      "lch": 0
+     }
+    },
+    "other paragraph first lines": {
+     "lines": 454,
+     "tokens": 4630,
+     "middle_tokens": 4630,
+     "rare_share": 0.06738660907127429,
+     "rare_with_p_or_f_share_of_rare": 0.40384615384615385,
+     "prep_mid_per_100_middle": 1.9438444924406046,
+     "prep_pfx_per_100_tokens": 6.695464362850972,
+     "prep_mid_counts": {
+      "te": 42,
+      "pch": 26,
+      "tch": 15,
+      "lch": 7
+     }
+    },
+    "body lines": {
+     "lines": 1868,
+     "tokens": 17297,
+     "middle_tokens": 17297,
+     "rare_share": 0.031392727062496385,
+     "rare_with_p_or_f_share_of_rare": 0.055248618784530384,
+     "prep_mid_per_100_middle": 0.7631381164363763,
+     "prep_pfx_per_100_tokens": 3.68271954674221,
+     "prep_mid_counts": {
+      "te": 86,
+      "pch": 8,
+      "tch": 27,
+      "lch": 11
+     }
+    }
+   }
+  }
+ },
+ "decides": "registered",
+ "runtime_s": 81.1
+}
