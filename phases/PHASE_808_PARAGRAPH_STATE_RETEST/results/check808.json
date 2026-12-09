@@ -1,0 +1,191 @@
+{
+ "provenance": {
+  "transcript": "13c9441d8cd1f6883b3b8f47aa88df84d8c5a6ef30606734e5665e98a2671915",
+  "library_current": "9d807cb42cab5ffa7c918e0beff0f4e3c7ae98e060d6d755605515dba328a84e",
+  "library_registered": "cc1ffad217c258db2a8b50882a15023b21c9241413558950b35f1fd68012aee3",
+  "p510_script": "99d92bd367a686334dd19e2323430ff06c491392e3405bb854789cae6dabddab",
+  "p512_script": "c81486516911ec3d347e8bfb1bb7afa6cf84d1c606ebd85c6c3faa31d3061c40",
+  "p510_json": "d7e6fe73ee559f3c9eddea67668f15b1925a3d72fa3c7a00c21afd498ccfa178",
+  "state808": "685dd0dbdee0ec824770936d00f4014a7141cf6766c1697a9b194bb208e66dd5"
+ },
+ "registered_library_equals_git_show": true,
+ "rank_avg_equals_scipy": true,
+ "tokens": {
+  "currier_b_default": 23096,
+  "currier_b_with_uncertain": 23127
+ },
+ "par_initial": {
+  "tokens": 586,
+  "not_line_initial": 0,
+  "on_uncertain_word": 3
+ },
+ "partition": {
+  "old_paragraphs": 588,
+  "new_paragraphs": 588,
+  "new_identical_to_an_old_paragraph": 237
+ },
+ "folios_first_line_not_par_initial": 2,
+ "reproduce_p510": {
+  "paragraphs": 264,
+  "registered_paragraphs": 264,
+  "best_k": 4,
+  "registered_best_k": 4,
+  "labels_equal": 264,
+  "centroid_max_abs_diff": 0.0
+ },
+ "reproduce_c1400": {
+  "n_pairs": 184,
+  "registered_n_pairs": 184,
+  "e_rho": 0.23030363121163203,
+  "registered_e_rho": 0.23030363121163203,
+  "folio_mode_baseline": 0.6847826086956522,
+  "registered_baseline": 0.6847826086956522,
+  "resid_e_rho": -0.16099532226661722,
+  "registered_resid_e_rho": -0.16099532226661722,
+  "disamb_folios": 57,
+  "registered_disamb_folios": 57
+ },
+ "corrected": {
+  "registered": {
+   "paragraphs_total": 588,
+   "eligible": 270,
+   "excluded": {
+    "short": 192,
+    "non_P_text": 126
+   },
+   "folios_with_eligible": 78,
+   "eligible_per_folio": {
+    "2": 24,
+    "3": 10,
+    "1": 9,
+    "4": 11,
+    "5": 9,
+    "8": 1,
+    "6": 12,
+    "7": 2
+   },
+   "pairs": {
+    "1": 109,
+    "2": 85,
+    "3": 54
+   },
+   "cross_block_adjacent_excluded": 6,
+   "lag1_pairs_from_two_paragraph_folios": 19,
+   "lag1_pairs_with_first_paragraph_as_N": 39,
+   "lag1_pairs_fixed_under_EXCH_F": 18,
+   "lag1_pairs_fixed_under_EXCH_S": 30,
+   "slot_classes": {
+    "0": 62,
+    "2": 120,
+    "1": 88
+   },
+   "k_primary": 4,
+   "silhouette_best_k": 4,
+   "silhouettes": {
+    "2": 0.1192721777714025,
+    "3": 0.1207999154346835,
+    "4": 0.12099604042638522,
+    "5": 0.11626674681351781,
+    "6": 0.10353179731736628,
+    "7": 0.09802691660527911,
+    "8": 0.09770183418399075
+   },
+   "zone_sizes": {
+    "3": 70,
+    "0": 80,
+    "1": 59,
+    "2": 61
+   },
+   "zhat_sizes": {
+    "1": 63,
+    "3": 46,
+    "2": 60,
+    "0": 101
+   },
+   "zhat_self_rate": 0.6111111111111112,
+   "gap_paragraphs": 128,
+   "sections": {
+    "H": 56,
+    "B": 76,
+    "T": 4,
+    "C": 17,
+    "S": 117
+   },
+   "k4_ari_across_seeds": {
+    "mean": 0.9700269587542945,
+    "min": 0.9140108809014302
+   }
+  },
+  "current": {
+   "paragraphs_total": 588,
+   "eligible": 270,
+   "excluded": {
+    "short": 192,
+    "non_P_text": 126
+   },
+   "folios_with_eligible": 78,
+   "eligible_per_folio": {
+    "2": 24,
+    "3": 10,
+    "1": 9,
+    "4": 11,
+    "5": 9,
+    "8": 1,
+    "6": 12,
+    "7": 2
+   },
+   "pairs": {
+    "1": 109,
+    "2": 85,
+    "3": 54
+   },
+   "cross_block_adjacent_excluded": 6,
+   "lag1_pairs_from_two_paragraph_folios": 19,
+   "lag1_pairs_with_first_paragraph_as_N": 39,
+   "lag1_pairs_fixed_under_EXCH_F": 18,
+   "lag1_pairs_fixed_under_EXCH_S": 30,
+   "slot_classes": {
+    "0": 62,
+    "2": 120,
+    "1": 88
+   },
+   "k_primary": 4,
+   "silhouette_best_k": 2,
+   "silhouettes": {
+    "2": 0.13919402571435832,
+    "3": 0.1363274333096018,
+    "4": 0.12698261549425968,
+    "5": 0.11611115037099293,
+    "6": 0.10719430733661534,
+    "7": 0.10197724385505534,
+    "8": 0.09840448896474759
+   },
+   "zone_sizes": {
+    "3": 62,
+    "0": 87,
+    "1": 54,
+    "2": 67
+   },
+   "zhat_sizes": {
+    "1": 58,
+    "3": 46,
+    "2": 63,
+    "0": 103
+   },
+   "zhat_self_rate": 0.6222222222222222,
+   "gap_paragraphs": 128,
+   "sections": {
+    "H": 56,
+    "B": 76,
+    "T": 4,
+    "C": 17,
+    "S": 117
+   },
+   "k4_ari_across_seeds": {
+    "mean": 0.9739833896092529,
+    "min": 0.9587690220824835
+   }
+  }
+ },
+ "seconds": 41.5704460144043
+}

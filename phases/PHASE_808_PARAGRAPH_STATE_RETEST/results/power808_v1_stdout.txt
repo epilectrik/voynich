@@ -1,0 +1,51 @@
+arm registered
+  EXCH null: T mean +0.1674 sd 0.0238; H mean 50.95 sd 4.20 of 122 pairs
+  P1 plant (routing on terminal-initial similarity)
+   beta 0.0: effect +0.0014 power 0.024
+   beta 0.25: effect +0.0262 power 0.126
+   beta 0.5: effect +0.0471 power 0.408
+   beta 0.75: effect +0.0677 power 0.742
+   beta 1.0: effect +0.0812 power 0.900
+   beta 1.5: effect +0.0989 power 0.980
+   beta 2.0: effect +0.1108 power 1.000
+   beta 3.0: effect +0.1215 power 1.000
+   beta 4.0: effect +0.1278 power 1.000
+   beta 6.0: effect +0.1309 power 1.000
+  P2 plant (routing on terminal zone = next zone)
+   beta 0.0: effect +0.0003 power 0.020
+   beta 0.25: effect +0.0181 power 0.068
+   beta 0.5: effect +0.0317 power 0.174
+   beta 0.75: effect +0.0468 power 0.252
+   beta 1.0: effect +0.0624 power 0.418
+   beta 1.5: effect +0.0880 power 0.736
+   beta 2.0: effect +0.1070 power 0.868
+   beta 3.0: effect +0.1300 power 0.972
+   beta 4.0: effect +0.1392 power 0.984
+   beta 6.0: effect +0.1443 power 0.996
+  power at reference: P1 0.9817883174961007, P2 0.8193684210526316
+arm current
+  EXCH null: T mean +0.1706 sd 0.0256; H mean 48.40 sd 4.13 of 122 pairs
+  P1 plant (routing on terminal-initial similarity)
+   beta 0.0: effect +0.0014 power 0.028
+   beta 0.25: effect +0.0294 power 0.146
+   beta 0.5: effect +0.0518 power 0.400
+   beta 0.75: effect +0.0757 power 0.780
+   beta 1.0: effect +0.0892 power 0.912
+   beta 1.5: effect +0.1075 power 0.984
+   beta 2.0: effect +0.1213 power 1.000
+   beta 3.0: effect +0.1354 power 0.998
+   beta 4.0: effect +0.1433 power 1.000
+   beta 6.0: effect +0.1480 power 1.000
+  P2 plant (routing on terminal zone = next zone)
+   beta 0.0: effect -0.0006 power 0.020
+   beta 0.25: effect +0.0176 power 0.078
+   beta 0.5: effect +0.0347 power 0.204
+   beta 0.75: effect +0.0520 power 0.350
+   beta 1.0: effect +0.0665 power 0.492
+   beta 1.5: effect +0.0935 power 0.776
+   beta 2.0: effect +0.1159 power 0.904
+   beta 3.0: effect +0.1422 power 0.990
+   beta 4.0: effect +0.1553 power 0.998
+   beta 6.0: effect +0.1629 power 0.996
+  power at reference: P1 0.9546513011240899, P2 0.813348169838946
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808.json

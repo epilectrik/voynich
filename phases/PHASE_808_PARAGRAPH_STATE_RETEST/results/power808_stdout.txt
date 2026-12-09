@@ -1,0 +1,93 @@
+arm registered
+  references {'own_window_rho_mean': 0.38042768911058306, 'own_window_rho_kernel': 0.39471917694713143, 'exchf_null_mean': 0.17623230612403576, 'exchf_null_mean_kernel': 0.22431966930024969, 'zhat_self_rate': 0.6111111111111112, 'exchs_null_hit_share': 0.4043302752293578, 'P1': 0.10209769149327365, 'P3': 0.08519975382344087, 'P2': 0.10339041794087667}
+   P1 plant beta -6.00: effect -0.0548 power 0.780 (all {'P1': 0.78, 'P2': 0.0, 'P3': 0.12})
+   P1 plant beta -3.00: effect -0.0508 power 0.720 (all {'P1': 0.72, 'P2': 0.005, 'P3': 0.13})
+   P1 plant beta -2.00: effect -0.0470 power 0.585 (all {'P1': 0.585, 'P2': 0.01, 'P3': 0.11})
+   P1 plant beta -1.00: effect -0.0319 power 0.235 (all {'P1': 0.235, 'P2': 0.01, 'P3': 0.055})
+   P1 plant beta -0.50: effect -0.0181 power 0.070 (all {'P1': 0.07, 'P2': 0.005, 'P3': 0.035})
+   P1 plant beta +0.00: effect -0.0020 power 0.030 (all {'P1': 0.03, 'P2': 0.015, 'P3': 0.01})
+   P1 plant beta +0.50: effect +0.0201 power 0.095 (all {'P1': 0.095, 'P2': 0.005, 'P3': 0.02})
+   P1 plant beta +1.00: effect +0.0337 power 0.275 (all {'P1': 0.275, 'P2': 0.015, 'P3': 0.05})
+   P1 plant beta +2.00: effect +0.0486 power 0.605 (all {'P1': 0.605, 'P2': 0.015, 'P3': 0.055})
+   P1 plant beta +3.00: effect +0.0529 power 0.765 (all {'P1': 0.765, 'P2': 0.035, 'P3': 0.08})
+   P1 plant beta +6.00: effect +0.0603 power 0.880 (all {'P1': 0.88, 'P2': 0.025, 'P3': 0.045})
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+   P2 plant beta -6.00: effect -0.0868 power 0.825 (all {'P1': 0.03, 'P2': 0.825, 'P3': 0.02})
+   P2 plant beta -3.00: effect -0.0804 power 0.710 (all {'P1': 0.03, 'P2': 0.71, 'P3': 0.045})
+   P2 plant beta -2.00: effect -0.0675 power 0.465 (all {'P1': 0.02, 'P2': 0.465, 'P3': 0.02})
+   P2 plant beta -1.00: effect -0.0412 power 0.150 (all {'P1': 0.01, 'P2': 0.15, 'P3': 0.025})
+   P2 plant beta -0.50: effect -0.0206 power 0.045 (all {'P1': 0.01, 'P2': 0.045, 'P3': 0.02})
+   P2 plant beta +0.00: effect -0.0005 power 0.025 (all {'P1': 0.005, 'P2': 0.025, 'P3': 0.015})
+   P2 plant beta +0.50: effect +0.0192 power 0.050 (all {'P1': 0.02, 'P2': 0.05, 'P3': 0.025})
+   P2 plant beta +1.00: effect +0.0387 power 0.165 (all {'P1': 0.03, 'P2': 0.165, 'P3': 0.015})
+   P2 plant beta +2.00: effect +0.0651 power 0.430 (all {'P1': 0.01, 'P2': 0.43, 'P3': 0.005})
+   P2 plant beta +3.00: effect +0.0773 power 0.655 (all {'P1': 0.065, 'P2': 0.655, 'P3': 0.02})
+   P2 plant beta +6.00: effect +0.0810 power 0.680 (all {'P1': 0.025, 'P2': 0.68, 'P3': 0.005})
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+   P3 plant beta -6.00: effect -0.0818 power 0.550 (all {'P1': 0.045, 'P2': 0.0, 'P3': 0.55})
+   P3 plant beta -3.00: effect -0.0686 power 0.325 (all {'P1': 0.05, 'P2': 0.0, 'P3': 0.325})
+   P3 plant beta -2.00: effect -0.0502 power 0.165 (all {'P1': 0.03, 'P2': 0.015, 'P3': 0.165})
+   P3 plant beta -1.00: effect -0.0367 power 0.100 (all {'P1': 0.035, 'P2': 0.01, 'P3': 0.1})
+   P3 plant beta -0.50: effect -0.0249 power 0.055 (all {'P1': 0.03, 'P2': 0.01, 'P3': 0.055})
+   P3 plant beta +0.00: effect +0.0016 power 0.025 (all {'P1': 0.035, 'P2': 0.01, 'P3': 0.025})
+   P3 plant beta +0.50: effect +0.0227 power 0.025 (all {'P1': 0.01, 'P2': 0.035, 'P3': 0.025})
+   P3 plant beta +1.00: effect +0.0404 power 0.110 (all {'P1': 0.06, 'P2': 0.02, 'P3': 0.11})
+   P3 plant beta +2.00: effect +0.0677 power 0.365 (all {'P1': 0.08, 'P2': 0.02, 'P3': 0.365})
+   P3 plant beta +3.00: effect +0.0780 power 0.500 (all {'P1': 0.055, 'P2': 0.02, 'P3': 0.5})
+   P3 plant beta +6.00: effect +0.0887 power 0.695 (all {'P1': 0.03, 'P2': 0.015, 'P3': 0.695})
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+   trend sigma 0.5: rejection {'P0': 0.07, 'P1': 0.015, 'P2': 0.01, 'P3': 0.01}
+   trend sigma 1.0: rejection {'P0': 0.075, 'P1': 0.045, 'P2': 0.01, 'P3': 0.025}
+   trend sigma 2.0: rejection {'P0': 0.035, 'P1': 0.025, 'P2': 0.005, 'P3': 0.025}
+  MDE80 {'P1': {'positive': 0.05511898877931061, 'negative': None}, 'P2': {'positive': None, 'negative': 0.08542068607897886}, 'P3': {'positive': None, 'negative': None}}
+  powered {'P1': False, 'P2': False, 'P3': False}
+  trend max {'P1': 0.045, 'P2': 0.01, 'P3': 0.025}
+  certified {'P1': False, 'P2': True, 'P3': True}
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+arm current
+  references {'own_window_rho_mean': 0.3729578540694989, 'own_window_rho_kernel': 0.41098690697491175, 'exchf_null_mean': 0.18885118961370714, 'exchf_null_mean_kernel': 0.26269738050603314, 'zhat_self_rate': 0.6222222222222222, 'exchs_null_hit_share': 0.400697247706422, 'P1': 0.09205333222789587, 'P3': 0.0741447632344393, 'P2': 0.11076248725790011}
+   P1 plant beta -6.00: effect -0.0756 power 0.980 (all {'P1': 0.98, 'P2': 0.0, 'P3': 0.56})
+   P1 plant beta -3.00: effect -0.0714 power 0.925 (all {'P1': 0.925, 'P2': 0.0, 'P3': 0.475})
+   P1 plant beta -2.00: effect -0.0603 power 0.765 (all {'P1': 0.765, 'P2': 0.0, 'P3': 0.325})
+   P1 plant beta -1.00: effect -0.0445 power 0.390 (all {'P1': 0.39, 'P2': 0.0, 'P3': 0.2})
+   P1 plant beta -0.50: effect -0.0243 power 0.110 (all {'P1': 0.11, 'P2': 0.0, 'P3': 0.085})
+   P1 plant beta +0.00: effect +0.0015 power 0.020 (all {'P1': 0.02, 'P2': 0.0, 'P3': 0.005})
+   P1 plant beta +0.50: effect +0.0270 power 0.145 (all {'P1': 0.145, 'P2': 0.025, 'P3': 0.05})
+   P1 plant beta +1.00: effect +0.0430 power 0.380 (all {'P1': 0.38, 'P2': 0.02, 'P3': 0.08})
+   P1 plant beta +2.00: effect +0.0596 power 0.750 (all {'P1': 0.75, 'P2': 0.035, 'P3': 0.235})
+   P1 plant beta +3.00: effect +0.0651 power 0.890 (all {'P1': 0.89, 'P2': 0.025, 'P3': 0.24})
+   P1 plant beta +6.00: effect +0.0700 power 0.970 (all {'P1': 0.97, 'P2': 0.005, 'P3': 0.285})
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+   P2 plant beta -6.00: effect -0.0811 power 0.645 (all {'P1': 0.01, 'P2': 0.645, 'P3': 0.01})
+   P2 plant beta -3.00: effect -0.0701 power 0.470 (all {'P1': 0.02, 'P2': 0.47, 'P3': 0.005})
+   P2 plant beta -2.00: effect -0.0602 power 0.335 (all {'P1': 0.02, 'P2': 0.335, 'P3': 0.025})
+   P2 plant beta -1.00: effect -0.0331 power 0.075 (all {'P1': 0.025, 'P2': 0.075, 'P3': 0.015})
+   P2 plant beta -0.50: effect -0.0230 power 0.060 (all {'P1': 0.02, 'P2': 0.06, 'P3': 0.01})
+   P2 plant beta +0.00: effect -0.0026 power 0.015 (all {'P1': 0.04, 'P2': 0.015, 'P3': 0.01})
+   P2 plant beta +0.50: effect +0.0165 power 0.035 (all {'P1': 0.015, 'P2': 0.035, 'P3': 0.03})
+   P2 plant beta +1.00: effect +0.0374 power 0.125 (all {'P1': 0.005, 'P2': 0.125, 'P3': 0.005})
+   P2 plant beta +2.00: effect +0.0622 power 0.335 (all {'P1': 0.03, 'P2': 0.335, 'P3': 0.01})
+   P2 plant beta +3.00: effect +0.0753 power 0.525 (all {'P1': 0.065, 'P2': 0.525, 'P3': 0.005})
+   P2 plant beta +6.00: effect +0.0814 power 0.640 (all {'P1': 0.045, 'P2': 0.64, 'P3': 0.015})
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+   P3 plant beta -6.00: effect -0.1205 power 0.900 (all {'P1': 0.475, 'P2': 0.01, 'P3': 0.9})
+   P3 plant beta -3.00: effect -0.1032 power 0.720 (all {'P1': 0.31, 'P2': 0.0, 'P3': 0.72})
+   P3 plant beta -2.00: effect -0.0934 power 0.630 (all {'P1': 0.22, 'P2': 0.015, 'P3': 0.63})
+   P3 plant beta -1.00: effect -0.0653 power 0.250 (all {'P1': 0.09, 'P2': 0.0, 'P3': 0.25})
+   P3 plant beta -0.50: effect -0.0426 power 0.105 (all {'P1': 0.045, 'P2': 0.01, 'P3': 0.105})
+   P3 plant beta +0.00: effect -0.0025 power 0.015 (all {'P1': 0.015, 'P2': 0.02, 'P3': 0.015})
+   P3 plant beta +0.50: effect +0.0383 power 0.105 (all {'P1': 0.065, 'P2': 0.025, 'P3': 0.105})
+   P3 plant beta +1.00: effect +0.0590 power 0.165 (all {'P1': 0.15, 'P2': 0.035, 'P3': 0.165})
+   P3 plant beta +2.00: effect +0.0802 power 0.390 (all {'P1': 0.265, 'P2': 0.025, 'P3': 0.39})
+   P3 plant beta +3.00: effect +0.0899 power 0.540 (all {'P1': 0.29, 'P2': 0.01, 'P3': 0.54})
+   P3 plant beta +6.00: effect +0.0942 power 0.645 (all {'P1': 0.335, 'P2': 0.035, 'P3': 0.645})
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+   trend sigma 0.5: rejection {'P0': 0.1, 'P1': 0.0, 'P2': 0.01, 'P3': 0.03}
+   trend sigma 1.0: rejection {'P0': 0.145, 'P1': 0.015, 'P2': 0.0, 'P3': 0.015}
+   trend sigma 2.0: rejection {'P0': 0.07, 'P1': 0.015, 'P2': 0.015, 'P3': 0.025}
+  MDE80 {'P1': {'positive': 0.06154343396205259, 'negative': 0.06270588734193135}, 'P2': {'positive': None, 'negative': None}, 'P3': {'positive': None, 'negative': 0.11091957985727839}}
+  powered {'P1': True, 'P2': False, 'P3': False}
+  trend max {'P1': 0.015, 'P2': 0.015, 'P3': 0.03}
+  certified {'P1': True, 'P2': True, 'P3': True}
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808_partial.json
+wrote C:\git\epilectrik\voynich\phases\PHASE_808_PARAGRAPH_STATE_RETEST\results\power808.json

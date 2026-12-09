@@ -1,0 +1,34 @@
+PHASE_808 pre-lock diagnostics on surrogate orders (no statistic of the manuscript's paragraph adjacency).
+Printed output, copied from the runs of scripts/diag808_size.py and scripts/diag808_nulls.py (registered parser).
+
+1. diag808_size.py, P1/P3 under residualise-then-permute with EXCH-F, window size in the slot design
+   (150 beta = 0 class-preserving surrogates, R 300):
+P1 mean excess +0.0017 (se 0.0016); reject@0.0167 0.007; reject@0.05 0.040; p deciles [0.143 0.547 0.93 ]
+P2 mean excess +0.0005 (se 0.0022); reject@0.0167 0.007; reject@0.05 0.040; p deciles [0.134 0.553 1.   ]
+P3 mean excess +0.0280 (se 0.0028); reject@0.0167 0.020; reject@0.05 0.087; p deciles [0.078 0.414 0.878]
+   (that run already used the Freedman-Lane null under EXCH-F; the P3 bias led to the next two runs)
+
+2. diag808_size.py, window size moved to paragraph level, Freedman-Lane under EXCH-F:
+P1 mean excess +0.0037 (se 0.0016); reject@0.0167 0.007; reject@0.05 0.040; p deciles [0.122 0.535 0.918]
+P2 mean excess +0.0005 (se 0.0022); reject@0.0167 0.007; reject@0.05 0.040; p deciles [0.134 0.553 1.   ]
+P3 mean excess +0.0292 (se 0.0028); reject@0.0167 0.033; reject@0.05 0.093; p deciles [0.062 0.404 0.865]
+
+3. diag808_nulls.py (100 surrogates per cell, R 300):
+EXCH-F random      null EXCH-F: P1 excess +0.0006 (0.0021)  P3 excess -0.0067 (0.0045)  P3 reject@0.05 0.08
+EXCH-F random      null EXCH-S: P1 excess -0.0024 (0.0022)  P3 excess -0.0020 (0.0036)  P3 reject@0.05 0.06
+class-preserving   null EXCH-F: P1 excess +0.0067 (0.0018)  P3 excess +0.0322 (0.0029)  P3 reject@0.05 0.05
+class-preserving   null EXCH-S: P1 excess +0.0001 (0.0019)  P3 excess +0.0009 (0.0033)  P3 reject@0.05 0.03
+term class 0 k/e/h residual means [0.188  0.3382 0.0533]
+term class 1 k/e/h residual means [0.1877 0.3791 0.053 ]
+term class 2 k/e/h residual means [0.1976 0.3565 0.0558]
+init class 0 k/e/h residual means [0.1978 0.3145 0.0504]
+init class 1 k/e/h residual means [0.1908 0.3528 0.0586]
+init class 2 k/e/h residual means [0.2046 0.3541 0.05  ]
+   Reading: surrogates that keep the real early/late class composition (as the manuscript's own order does) bias
+   the EXCH-F null for P3; the EXCH-S (stratified) null is unbiased. All primaries therefore use EXCH-S.
+
+4. diag808_size.py, final design (Freedman-Lane under EXCH-S for P1/P3; EXCH-S for P2; vectorised ranks):
+P1 mean excess +0.0008 (se 0.0017); reject@0.0167 0.020; reject@0.05 0.073; p deciles [0.069 0.449 0.884]
+P2 mean excess -0.0023 (se 0.0024); reject@0.0167 0.027; reject@0.05 0.060; p deciles [0.096 0.596 1.   ]
+P3 mean excess -0.0045 (se 0.0029); reject@0.0167 0.007; reject@0.05 0.073; p deciles [0.076 0.488 0.914]
+seconds 22.2 per evaluate 0.148
