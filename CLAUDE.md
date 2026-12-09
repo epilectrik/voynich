@@ -164,6 +164,7 @@ for i in range(10000):
 
 ### 4. Edge Cases
 
+- **Line identity and order:** a line is a (placement, line_number) unit; some folios reuse line numbers across blocks (14 B folios, 9 A). Group lines by `token.line_key`, order them by `token.line_seq` (transcript order), and never sort line ids as text ('10' before '2'); `line_sort_key()` gives numeric order within one block (fixed in the library v7.50; PHASE_797)
 - **Empty words:** 17 tokens in H track (all section B) - skip with `word.strip()`
 - **Asterisk tokens:** 172 uncertain tokens - filter with `'*' not in word`
 - **language=NA:** Not missing data - these are AZC tokens (sections A, Z, C)

@@ -178,6 +178,15 @@ class Token:
     line_final: bool
     par_initial: bool
     par_final: bool
+    # Order of this token's line within its folio, counted in transcript (file) order for its transcriber.
+    # A "line" here is one (line_number, placement) unit: blocks such as P3 and P4 on f75v reuse the same
+    # line numbers, so line_number alone does not identify a line (PHASE_797 library faults, fixed v7.50).
+    line_seq: int = -1
+
+    @property
+    def line_key(self) -> Tuple[str, str, str]:
+        """Key identifying this token's line: (folio, placement, line). Group lines by this, not (folio, line)."""
+        return (self.folio, self.placement, self.line)
 
     @property
     def is_label(self) -> bool:
@@ -188,6 +197,26 @@ class Token:
     def is_uncertain(self) -> bool:
         """Check if token contains uncertain reading."""
         return '*' in self.word
+
+
+# ============================================================
+# LINE ORDER
+# ============================================================
+def line_sort_key(line_id: str) -> Tuple[int, str]:
+    """
+    Numeric order for a transcript line id: '2' < '9' < '9a' < '10' (as text, '10' sorts before '2').
+
+    Lettered ids ('9a', '0b') are lines the transcription inserts after their base number. Ids without a
+    leading number sort last. Within one block this matches transcript order; across blocks that reuse
+    line numbers it does not, so order lines by Token.line_seq (transcript order) where possible.
+    """
+    s = str(line_id)
+    i = 0
+    while i < len(s) and s[i].isdigit():
+        i += 1
+    if i == 0:
+        return (10 ** 9, s)
+    return (int(s[:i]), s[i:])
 
 
 # ============================================================
@@ -206,21 +235,38 @@ class Transcript:
             return self._tokens
 
         tokens = []
+        # (transcriber, folio) -> ((line, placement) of the current line, its line_seq)
+        last_unit: Dict[Tuple[str, str], Tuple[Tuple[str, str], int]] = {}
         with open(self.path, 'r', encoding='utf-8') as f:
             reader = csv.DictReader(f, delimiter='\t')
             for row in reader:
+                folio = row.get('folio', '').strip()
+                line = row.get('line_number', '').strip()
+                transcriber = row.get('transcriber', '').strip().strip('"')
+                placement = row.get('placement', '').strip()
+                key = (transcriber, folio)
+                unit = (line, placement)
+                prev = last_unit.get(key)
+                if prev is None:
+                    seq = 0
+                elif prev[0] != unit:
+                    seq = prev[1] + 1
+                else:
+                    seq = prev[1]
+                last_unit[key] = (unit, seq)
                 tokens.append(Token(
                     word=row.get('word', '').strip(),
-                    folio=row.get('folio', '').strip(),
-                    line=row.get('line_number', '').strip(),
+                    folio=folio,
+                    line=line,
                     language=row.get('language', '').strip(),
-                    transcriber=row.get('transcriber', '').strip().strip('"'),
-                    placement=row.get('placement', '').strip(),
+                    transcriber=transcriber,
+                    placement=placement,
                     section=row.get('section', '').strip(),
                     line_initial=row.get('line_initial', '').strip() == '1',
                     line_final=row.get('line_final', '').strip() == '1',
                     par_initial=row.get('par_initial', '').strip() == '1',
                     par_final=row.get('par_final', '').strip() == '1',
+                    line_seq=seq,
                 ))
         self._tokens = tokens
         return tokens
@@ -712,6 +758,8 @@ class RecordAnalysis:
     folio: str
     line: str
     tokens: List[TokenAnalysis]
+    placement: Optional[str] = None  # the record's block; line ids repeat across blocks on some folios
+    line_seq: int = -1               # order within the folio, in transcript order
 
     @property
     def ri_count(self) -> int:
@@ -769,15 +817,28 @@ class RecordAnalyzer:
         self._records_cache: Optional[dict] = None
 
     def _build_records_cache(self):
-        """Build cache of records indexed by (folio, line)."""
+        """
+        Build cache of records indexed by (folio, placement, line), in transcript order.
+
+        Records were keyed by (folio, line) and sorted as text until v7.50 (PHASE_797 library faults): '10'
+        came before '2', and blocks that reuse line numbers (f88r, f101v2, ...) were merged into one record.
+        """
         if self._records_cache is not None:
             return
 
-        self._records_cache = {}
+        self._records_cache = {}           # (folio, placement, line) -> tokens; insertion = transcript order
+        self._units_by_line = defaultdict(list)  # (folio, line) -> [placement, ...]
+        self._record_seq = {}
+        self._folio_order = []
         for token in self.transcript.currier_a(exclude_uncertain=False):
-            key = (token.folio, token.line)
+            key = (token.folio, token.placement, token.line)
             if key not in self._records_cache:
                 self._records_cache[key] = []
+                self._units_by_line[(token.folio, token.line)].append(token.placement)
+                self._record_seq[key] = token.line_seq
+                if not self._folio_order or self._folio_order[-1] != token.folio:
+                    if token.folio not in self._folio_order:
+                        self._folio_order.append(token.folio)
             self._records_cache[key].append(token)
 
     def classify_token(self, word: str, morph: MorphAnalysis) -> str:
@@ -805,11 +866,27 @@ class RecordAnalyzer:
         token_class = self.classify_token(word, morph)
         return TokenAnalysis(word, morph, token_class)
 
-    def analyze_record(self, folio: str, line: str) -> Optional[RecordAnalysis]:
-        """Analyze a complete record (line)."""
+    def analyze_record(self, folio: str, line: str,
+                       placement: Optional[str] = None) -> Optional[RecordAnalysis]:
+        """
+        Analyze a complete record (line).
+
+        Pass placement when the folio has more than one block with this line id (f42v, f88r, f88v, f89r1,
+        f89v1, f100v, f101v2, f102r2, f102v2); without it such a line id is ambiguous and raises ValueError.
+        """
         self._build_records_cache()
 
-        key = (folio, line)
+        if placement is None:
+            units = self._units_by_line.get((folio, line), [])
+            if not units:
+                return None
+            if len(units) > 1:
+                raise ValueError(
+                    f"{folio} line {line} occurs in {len(units)} blocks ({', '.join(units)}); "
+                    f"pass placement= to choose one")
+            placement = units[0]
+
+        key = (folio, placement, line)
         if key not in self._records_cache:
             return None
 
@@ -819,31 +896,32 @@ class RecordAnalyzer:
                 analysis = self.analyze_token(t.word)
                 tokens.append(analysis)
 
-        return RecordAnalysis(folio, line, tokens)
+        return RecordAnalysis(folio, line, tokens, placement=placement,
+                              line_seq=self._record_seq[key])
 
     def analyze_folio(self, folio: str) -> List[RecordAnalysis]:
-        """Analyze all records in a folio."""
+        """Analyze all records in a folio, in transcript order."""
         self._build_records_cache()
 
         records = []
-        for (f, line) in sorted(self._records_cache.keys()):
+        for (f, placement, line) in self._records_cache.keys():
             if f == folio:
-                record = self.analyze_record(f, line)
+                record = self.analyze_record(f, line, placement=placement)
                 if record:
                     records.append(record)
+        records.sort(key=lambda r: r.line_seq)
         return records
 
     def get_folios(self) -> List[str]:
-        """Get list of all Currier A folios."""
+        """Get list of all Currier A folios, in transcript (manuscript) order."""
         self._build_records_cache()
-        return sorted(set(f for f, _ in self._records_cache.keys()))
+        return list(self._folio_order)
 
     def iter_records(self) -> Iterator[RecordAnalysis]:
-        """Iterate all Currier A records."""
+        """Iterate all Currier A records: folios in transcript order, records in transcript order within each."""
         self._build_records_cache()
-        for key in sorted(self._records_cache.keys()):
-            record = self.analyze_record(key[0], key[1])
-            if record:
+        for folio in self._folio_order:
+            for record in self.analyze_folio(folio):
                 yield record
 
 
@@ -2950,6 +3028,11 @@ class BLineAnalysis:
     loop_markers: Dict[str, str] = field(default_factory=dict)  # {'setup': 'daiin', 'check': 'okaiin'}
     line_final_type: Optional[str] = None  # FINALIZE/LOOP_CHECK/TERMINAL/CLOSE/ROUTE/OPEN
 
+    # The line's block and its order within the folio (transcript order). Line ids repeat across blocks
+    # on 14 B folios (f66r, f75v, f77r, ...), so line_id alone does not identify a line.
+    placement: Optional[str] = None
+    line_seq: int = -1
+
     def structural(self) -> str:
         """Tier 0-2 technical line summary."""
         parts = []
@@ -4118,21 +4201,26 @@ class BFolioDecoder:
         if not folio_tokens:
             return []
 
-        # Group by line
+        # Group by line: one (placement, line) unit per line. Until v7.50 lines were keyed by line id
+        # alone, which merged blocks that reuse line numbers, and lettered ids ('9a') were ordered after
+        # every numbered line (PHASE_797 library faults).
         lines = defaultdict(list)
+        seq = {}
         for t in folio_tokens:
             analysis = self.analyze_token(t.word, t.line_initial, t.line_final)
-            lines[t.line].append(analysis)
+            unit = (t.placement, t.line)
+            lines[unit].append(analysis)
+            seq.setdefault(unit, t.line_seq)
 
-        # Analyze each line (sort numerically by line ID)
-        def line_sort_key(item):
-            line_id = item[0]
-            try:
-                return (0, int(line_id))
-            except (ValueError, TypeError):
-                return (1, str(line_id))
-        return [self.analyze_line(tokens, line_id)
-                for line_id, tokens in sorted(lines.items(), key=line_sort_key)]
+        # Analyze each line in transcript order
+        out = []
+        for unit in sorted(lines, key=lambda u: seq[u]):
+            placement, line_id = unit
+            la = self.analyze_line(lines[unit], line_id)
+            la.placement = placement
+            la.line_seq = seq[unit]
+            out.append(la)
+        return out
 
     def _analyze_paragraph(self, lines: List[BLineAnalysis], para_id: str,
                            boundary_token: Optional[str]) -> BParagraphAnalysis:
@@ -4452,11 +4540,11 @@ class BFolioDecoder:
         if not folio_tokens:
             return None
 
-        # Analyze each token
+        # Analyze each token (lines keyed by (placement, line): blocks reuse line numbers on some folios)
         analyses = []
         lines = defaultdict(list)
         for t in folio_tokens:
-            lines[t.line].append(t)
+            lines[(t.placement, t.line)].append(t)
 
         for line_id, line_tokens in lines.items():
             for i, t in enumerate(line_tokens):
