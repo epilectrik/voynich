@@ -1,0 +1,19 @@
+B primary z +0.68 (winsorised, raw)
+size set (no-message, 168 runs): share with z >= B 0.435; median +0.48
+CB-S at the B-matched k: 29 runs, median z +4.36, share z <= B 0.034; works with any stretch <= B: 1 of 17
+    k  1: runs 29, median z +10.05, share z <= B 0.000
+    k  2: runs 29, median z +9.30, share z <= B 0.000
+    k  4: runs 29, median z +7.98, share z <= B 0.000
+    k  8: runs 29, median z +6.57, share z <= B 0.000
+    k 12: runs 29, median z +4.70, share z <= B 0.034
+    k 16: runs 29, median z +4.53, share z <= B 0.034
+    k 24: runs 29, median z +3.70, share z <= B 0.138
+    k 32: runs 29, median z +3.08, share z <= B 0.103
+CB-SR at the B-matched k: 29 runs, median z +4.08, share z <= B 0.000; works with any stretch <= B: 0 of 17
+    k  2: runs 29, median z +8.92, share z <= B 0.000
+    k  4: runs 29, median z +8.21, share z <= B 0.000
+    k  8: runs 29, median z +5.19, share z <= B 0.000
+    k 12: runs 29, median z +4.90, share z <= B 0.034
+    k 16: runs 29, median z +3.89, share z <= B 0.103
+    k 24: runs 29, median z +2.59, share z <= B 0.103
+    k 32: runs 29, median z +2.51, share z <= B 0.138
