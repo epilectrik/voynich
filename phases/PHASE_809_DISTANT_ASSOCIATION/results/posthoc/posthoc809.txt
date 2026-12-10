@@ -17,3 +17,7 @@ CB-SR at the B-matched k: 29 runs, median z +4.08, share z <= B 0.000; works wit
     k 16: runs 29, median z +3.89, share z <= B 0.103
     k 24: runs 29, median z +2.59, share z <= B 0.103
     k 32: runs 29, median z +2.51, share z <= B 0.138
+band top (CB-S median rep <= 0.02; 17 of 17 works reach it by k 32): CB-S runs 29, median z +4.36, at or below B by split seed {'809': 1, '8091': 1, '8092': 1}; CB-SR runs 29, median z +4.08, at or below B by split seed {'809': 0, '8091': 2, '8092': 0}
+band middle (CB-S median rep <= 0.016; 15 of 17 works reach it by k 32): CB-S runs 23, median z +3.31, at or below B by split seed {'809': 2, '8091': 4, '8092': 2}; CB-SR runs 23, median z +2.66, at or below B by split seed {'809': 3, '8091': 5, '8092': 3}
+band bottom (CB-S median rep <= 0.012; 11 of 17 works reach it by k 32): CB-S runs 18, median z +2.85, at or below B by split seed {'809': 3, '8091': 5, '8092': 3}; CB-SR runs 18, median z +2.23, at or below B by split seed {'809': 3, '8091': 4, '8092': 2}
+size-set share at or above B by split seed: {'809': 0.43452380952380953, '8091': 0.20833333333333334, '8092': 0.5119047619047619}

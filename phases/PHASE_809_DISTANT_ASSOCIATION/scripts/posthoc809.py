@@ -53,6 +53,34 @@ def main():
                 d['by_k'][k] = {'runs': int(len(v)), 'median_z': float(np.median(v)), 'share_le_B': float(np.mean(v <= zB))}
                 lines.append(f'    k {k:2d}: runs {len(v):2d}, median z {np.median(v):+.2f}, share z <= B {np.mean(v <= zB):.3f}')
         out['coded'][code] = d
+    # added after the lean-expert results check (results/audit/lean_results_check.md section 3.1): B's z at each
+    # locked split seed, and the coded placement at the k where CB-S rep reaches the middle (0.016) and the bottom
+    # (0.012) of B's band, not only its top (0.020)
+    run = json.load(open(PH / 'results' / 'locked' / 'run809.json', encoding='utf-8'))
+    zseeds = {'809': run['primary']['winsor']['z'], '8091': run['split_seed_8091']['winsor']['z'],
+              '8092': run['split_seed_8092']['winsor']['z']}
+    rep = defaultdict(lambda: defaultdict(list))
+    for r in power:
+        m = r['meta']
+        if m['code'] == 'CB-S':
+            rep[m['work']][m['k']].append(r['page_stats']['rep'])
+    out['split_seeds'] = {}
+    out['band_positions'] = {}
+    for cut, name in ((0.020, 'top'), (0.016, 'middle'), (0.012, 'bottom')):
+        kk = {w: next((k for k in sorted(d) if np.median(d[k]) <= cut), None) for w, d in rep.items()}
+        res = {'works_reaching': sum(v is not None for v in kk.values()), 'works': len(kk)}
+        for code in ('CB-S', 'CB-SR'):
+            v = np.array([r['W']['winsor']['z'] for r in power
+                          if r['meta']['code'] == code and kk.get(r['meta']['work']) == r['meta']['k']])
+            res[code] = {'runs': int(len(v)), 'median_z': float(np.median(v)) if len(v) else None,
+                         'le_B_by_seed': {sd: int((v <= zz).sum()) for sd, zz in zseeds.items()}}
+        out['band_positions'][name] = res
+        lines.append(f"band {name} (CB-S median rep <= {cut}; {res['works_reaching']} of {res['works']} works reach it "
+                     f"by k 32): " + '; '.join(f"{c} runs {res[c]['runs']}, median z {res[c]['median_z']:+.2f}, "
+                                               f"at or below B by split seed {res[c]['le_B_by_seed']}"
+                                               for c in ('CB-S', 'CB-SR')))
+    out['split_seeds']['size_share_ge_B'] = {sd: float(np.mean(zs >= zz)) for sd, zz in zseeds.items()}
+    lines.append(f"size-set share at or above B by split seed: {out['split_seeds']['size_share_ge_B']}")
     (OUT / 'posthoc809.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
     (OUT / 'posthoc809.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print('\n'.join(lines))
