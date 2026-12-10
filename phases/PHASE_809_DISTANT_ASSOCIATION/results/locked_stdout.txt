@@ -1,0 +1,7 @@
+primary                W +0.0179  null -0.0003 (sd 0.0268)  z +0.68  per-block [0.015, 0.02]  fits {'fits': 80, 'iters': 65925}
+split_seed_8091        W +0.0377  null -0.0004 (sd 0.0259)  z +1.47  per-block [0.045, 0.033]  fits {'fits': 80, 'iters': 67280}
+split_seed_8092        W +0.0124  null +0.0004 (sd 0.0257)  z +0.47  per-block [0.018, 0.009]  fits {'fits': 80, 'iters': 64890}
+CALL: NOT DETECTED (bounded: k <= 4; unpowered at the B-matched k, 8 of 17 works)   (z +0.68 against 4.41; split-seed z [1.47, 0.47])
+expanded_model         W +0.0110  null +0.0001 (sd 0.0251)  z +0.43  per-block [0.0, 0.018]  fits {'fits': 80, 'iters': 180030, 'nonconverged': 32, 'max_err': 0.09308304357294617, 'err_ge_0.05': 1}
+block_H2               W -0.0487  null -0.0021 (sd 0.0343)  z -1.36  per-block [-0.049]  fits {'fits': 40, 'iters': 16395}
+runtime 1184 s

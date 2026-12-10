@@ -1,0 +1,13 @@
+corpus: Currier B; library sha256 9d807cb42cab5ffa
+primary                W +0.0179  null -0.0003 (sd 0.0268)  z +0.68  per-block [0.015, 0.02]  fits {'fits': 80, 'iters': 65925}
+split_seed_8091        W +0.0377  null -0.0004 (sd 0.0259)  z +1.47  per-block [0.045, 0.033]  fits {'fits': 80, 'iters': 67280}
+split_seed_8092        W +0.0124  null +0.0004 (sd 0.0257)  z +0.47  per-block [0.018, 0.009]  fits {'fits': 80, 'iters': 64890}
+B null sd 0.0268: inside ['size set'] of {'size set': (0.0222, 0.0292), 'boundary productions': (0.0331, 0.0384), 'coded k <= 4 (transfer reference)': (0.0275, 0.0376)}
+transfer: {'B_null_sd': 0.02683421606631264, 'power_k_le_4_range': [0.02751952348243142, 0.037550566857568815], 'K_star_used': 4}
+CALL: NOT DETECTED (bounded: k <= 4; unpowered at the B-matched k, 8 of 17 works)   (z +0.68 against 4.41; split-seed z [1.47, 0.47])
+expanded_model         W +0.0110  null +0.0001 (sd 0.0251)  z +0.43  per-block [0.0, 0.018]  fits {'fits': 80, 'iters': 180030, 'nonconverged': 32, 'max_err': 0.09308304357294617, 'err_ge_0.05': 1}
+expansion: ratio 0.60: outside the coded controls' range (0.66, 1.09) (at LEAN z > 4.41: (0.7, 0.91)); a ratio in that range does not exclude registers on features outside the expanded model (reading applies only to a DETECTED)
+block_H2               W -0.0487  null -0.0021 (sd 0.0343)  z -1.36  per-block [-0.049]  fits {'fits': 40, 'iters': 16395}
+distant pairs (|d| >= 5, n 276): W +0.0440 z +1.33 (descriptive)
+pair products (descriptive): {"B-2": {"adjacent_mean": -0.023884857862800996, "distant_mean": -0.009843879830988828, "same_leaf_or_conjugate_mean": -0.005512361670330041, "other_mean": 0.018996730199778197, "n_same_leaf_or_conjugate": 27}, "S-3": {"adjacent_mean": -0.09417888054086937, "distant_mean": 0.07209979789964874, "same_leaf_or_conjugate_mean": 0.2137903004016525, "other_mean": -0.00936574005393756, "n_same_leaf_or_conjugate": 33}}
+runtime 1184 s
