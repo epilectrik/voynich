@@ -1,0 +1,19 @@
+B-matched k (CB-S median rep <= 0.020): brunschwig_1500_herbal 32, brunschwig_1512_v 12, byrth_mankynde_1540 16, carbon_comadres_1541 8, elyot_castel_1539 12, henslow_1899 16, hildegard_physica 16, livre_des_simples 16, mendez_exercicio_1553 12, nunez_parto_1580 12, paynell_regimen_1528 24, pseudo_lull_testamentum 8, roesslin_rosengarten 16, sevillana_medicina_1545 32, theophilus_diversis_artibus 12, treasure_pore_men_1526 24, turner_herbal_1568 16
+pearson      Z_CRIT 4.52 (q99 3.26; worst 4.52, AR-F kappa=0.25 rho=0.95 order=bound); pooled sd 1.51; pooled rejection 0.000; worst-setting normal rejection 0.020; K* {'CB-S': 4, 'CB-SR': 4}; at B-matched k {'CB-S': [7, 17], 'CB-SR': [7, 17]}
+      CB-S 1:1.00 2:1.00 4:1.00 8:0.65 12:0.47 16:0.41 24:0.29 32:0.29
+      CB-SR 2:1.00 4:0.94 8:0.65 12:0.59 16:0.35 24:0.18 32:0.18
+ft           Z_CRIT 4.55 (q99 3.20; worst 4.55, G2 kappa=0.5); pooled sd 1.62; pooled rejection 0.000; worst-setting normal rejection 0.020; K* {'CB-S': 4, 'CB-SR': 4}; at B-matched k {'CB-S': [7, 17], 'CB-SR': [8, 17]}
+      CB-S 1:1.00 2:1.00 4:1.00 8:0.65 12:0.59 16:0.35 24:0.29 32:0.29
+      CB-SR 2:1.00 4:0.82 8:0.59 12:0.59 16:0.41 24:0.24 32:0.18
+winsor       Z_CRIT 4.41 (q99 2.98; worst 4.41, G2 kappa=1.0); pooled sd 1.49; pooled rejection 0.000; worst-setting normal rejection 0.020; K* {'CB-S': 4, 'CB-SR': 4}; at B-matched k {'CB-S': [8, 17], 'CB-SR': [8, 17]}
+      CB-S 1:1.00 2:1.00 4:1.00 8:0.65 12:0.53 16:0.47 24:0.29 32:0.29
+      CB-SR 2:1.00 4:0.94 8:0.65 12:0.65 16:0.41 24:0.24 32:0.18
+pearson_std  Z_CRIT 4.48 (q99 3.34; worst 4.48, AR-F kappa=0.25 rho=0.95 order=bound); pooled sd 1.48; pooled rejection 0.000; worst-setting normal rejection 0.020; K* {'CB-S': 4, 'CB-SR': 4}; at B-matched k {'CB-S': [5, 17], 'CB-SR': [7, 17]}
+      CB-S 1:1.00 2:1.00 4:1.00 8:0.59 12:0.47 16:0.35 24:0.29 32:0.06
+      CB-SR 2:1.00 4:0.82 8:0.53 12:0.59 16:0.35 24:0.12 32:0.06
+ft_std       Z_CRIT 4.59 (q99 3.31; worst 4.59, G2 kappa=0.5); pooled sd 1.59; pooled rejection 0.000; worst-setting normal rejection 0.020; K* {'CB-S': 4, 'CB-SR': 2}; at B-matched k {'CB-S': [5, 17], 'CB-SR': [5, 17]}
+      CB-S 1:1.00 2:1.00 4:0.88 8:0.71 12:0.53 16:0.35 24:0.12 32:0.12
+      CB-SR 2:1.00 4:0.76 8:0.53 12:0.47 16:0.35 24:0.18 32:0.06
+winsor_std   Z_CRIT 4.52 (q99 3.14; worst 4.52, G2 kappa=1.0); pooled sd 1.47; pooled rejection 0.000; worst-setting normal rejection 0.020; K* {'CB-S': 4, 'CB-SR': 4}; at B-matched k {'CB-S': [5, 17], 'CB-SR': [5, 17]}
+      CB-S 1:1.00 2:1.00 4:1.00 8:0.59 12:0.47 16:0.35 24:0.29 32:0.06
+      CB-SR 2:0.94 4:0.82 8:0.47 12:0.47 16:0.35 24:0.12 32:0.06

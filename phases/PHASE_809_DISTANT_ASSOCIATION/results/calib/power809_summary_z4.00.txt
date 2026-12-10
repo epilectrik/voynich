@@ -1,0 +1,131 @@
+--- residual pearson, rule z > 4.00
+CB-S   k   1: works 17 detected 1.00  median z +9.86
+CB-S   k   2: works 17 detected 1.00  median z +9.11
+CB-S   k   4: works 17 detected 1.00  median z +7.90
+CB-S   k   8: works 17 detected 0.76  median z +6.41
+CB-S   k  12: works 17 detected 0.71  median z +4.68
+CB-S   k  16: works 17 detected 0.47  median z +4.46
+CB-S   k  24: works 17 detected 0.35  median z +3.75
+CB-S   k  32: works 17 detected 0.41  median z +3.05
+CB-SR  k   2: works 17 detected 1.00  median z +8.67
+CB-SR  k   4: works 17 detected 0.94  median z +8.14
+CB-SR  k   8: works 17 detected 0.71  median z +5.38
+CB-SR  k  12: works 17 detected 0.76  median z +5.01
+CB-SR  k  16: works 17 detected 0.47  median z +3.81
+CB-SR  k  24: works 17 detected 0.24  median z +2.65
+CB-SR  k  32: works 17 detected 0.24  median z +2.32
+--- residual ft, rule z > 4.00
+CB-S   k   1: works 17 detected 1.00  median z +10.39
+CB-S   k   2: works 17 detected 1.00  median z +9.46
+CB-S   k   4: works 17 detected 1.00  median z +8.28
+CB-S   k   8: works 17 detected 0.76  median z +6.64
+CB-S   k  12: works 17 detected 0.76  median z +4.77
+CB-S   k  16: works 17 detected 0.41  median z +3.77
+CB-S   k  24: works 17 detected 0.41  median z +3.79
+CB-S   k  32: works 17 detected 0.29  median z +2.86
+CB-SR  k   2: works 17 detected 1.00  median z +9.32
+CB-SR  k   4: works 17 detected 0.88  median z +7.69
+CB-SR  k   8: works 17 detected 0.65  median z +5.17
+CB-SR  k  12: works 17 detected 0.59  median z +4.86
+CB-SR  k  16: works 17 detected 0.41  median z +3.66
+CB-SR  k  24: works 17 detected 0.24  median z +2.37
+CB-SR  k  32: works 17 detected 0.18  median z +2.33
+--- residual winsor, rule z > 4.00
+CB-S   k   1: works 17 detected 1.00  median z +10.05
+CB-S   k   2: works 17 detected 1.00  median z +9.30
+CB-S   k   4: works 17 detected 1.00  median z +7.98
+CB-S   k   8: works 17 detected 0.76  median z +6.57
+CB-S   k  12: works 17 detected 0.71  median z +4.70
+CB-S   k  16: works 17 detected 0.47  median z +4.53
+CB-S   k  24: works 17 detected 0.35  median z +3.70
+CB-S   k  32: works 17 detected 0.41  median z +3.08
+CB-SR  k   2: works 17 detected 1.00  median z +8.92
+CB-SR  k   4: works 17 detected 0.94  median z +8.21
+CB-SR  k   8: works 17 detected 0.71  median z +5.19
+CB-SR  k  12: works 17 detected 0.76  median z +4.90
+CB-SR  k  16: works 17 detected 0.41  median z +3.89
+CB-SR  k  24: works 17 detected 0.24  median z +2.59
+CB-SR  k  32: works 17 detected 0.24  median z +2.51
+--- residual pearson_std, rule z > 4.00
+CB-S   k   1: works 17 detected 1.00  median z +9.07
+CB-S   k   2: works 17 detected 1.00  median z +8.37
+CB-S   k   4: works 17 detected 1.00  median z +7.66
+CB-S   k   8: works 17 detected 0.71  median z +5.68
+CB-S   k  12: works 17 detected 0.47  median z +4.47
+CB-S   k  16: works 17 detected 0.41  median z +3.98
+CB-S   k  24: works 17 detected 0.35  median z +3.54
+CB-S   k  32: works 17 detected 0.18  median z +3.02
+CB-SR  k   2: works 17 detected 1.00  median z +7.77
+CB-SR  k   4: works 17 detected 0.88  median z +7.32
+CB-SR  k   8: works 17 detected 0.65  median z +4.87
+CB-SR  k  12: works 17 detected 0.71  median z +4.59
+CB-SR  k  16: works 17 detected 0.41  median z +3.64
+CB-SR  k  24: works 17 detected 0.18  median z +2.77
+CB-SR  k  32: works 17 detected 0.12  median z +2.47
+--- residual ft_std, rule z > 4.00
+CB-S   k   1: works 17 detected 1.00  median z +9.35
+CB-S   k   2: works 17 detected 1.00  median z +9.16
+CB-S   k   4: works 17 detected 1.00  median z +7.54
+CB-S   k   8: works 17 detected 0.71  median z +6.04
+CB-S   k  12: works 17 detected 0.71  median z +4.61
+CB-S   k  16: works 17 detected 0.41  median z +3.21
+CB-S   k  24: works 17 detected 0.24  median z +3.58
+CB-S   k  32: works 17 detected 0.18  median z +2.56
+CB-SR  k   2: works 17 detected 1.00  median z +8.06
+CB-SR  k   4: works 17 detected 0.82  median z +7.23
+CB-SR  k   8: works 17 detected 0.65  median z +4.40
+CB-SR  k  12: works 17 detected 0.53  median z +4.27
+CB-SR  k  16: works 17 detected 0.47  median z +3.48
+CB-SR  k  24: works 17 detected 0.18  median z +2.13
+CB-SR  k  32: works 17 detected 0.18  median z +2.21
+--- residual winsor_std, rule z > 4.00
+CB-S   k   1: works 17 detected 1.00  median z +9.30
+CB-S   k   2: works 17 detected 1.00  median z +8.34
+CB-S   k   4: works 17 detected 1.00  median z +7.77
+CB-S   k   8: works 17 detected 0.71  median z +5.71
+CB-S   k  12: works 17 detected 0.53  median z +4.57
+CB-S   k  16: works 17 detected 0.47  median z +4.12
+CB-S   k  24: works 17 detected 0.35  median z +3.47
+CB-S   k  32: works 17 detected 0.18  median z +2.96
+CB-SR  k   2: works 17 detected 1.00  median z +7.96
+CB-SR  k   4: works 17 detected 0.88  median z +7.36
+CB-SR  k   8: works 17 detected 0.65  median z +4.74
+CB-SR  k  12: works 17 detected 0.65  median z +4.50
+CB-SR  k  16: works 17 detected 0.41  median z +3.59
+CB-SR  k  24: works 17 detected 0.18  median z +2.81
+CB-SR  k  32: works 17 detected 0.12  median z +2.47
+--- B-matched k per work (smallest k with median rep <= 0.020)
+CB-S   brunschwig_1500_herbal           B-matched k 32  rep by k 1:0.084 2:0.069 4:0.056 8:0.043 12:0.031 16:0.027 24:0.023 32:0.017
+CB-S   brunschwig_1512_v                B-matched k 12  rep by k 1:0.065 2:0.046 4:0.033 8:0.024 12:0.019 16:0.018 24:0.014 32:0.011
+CB-S   byrth_mankynde_1540              B-matched k 16  rep by k 1:0.058 2:0.044 4:0.032 8:0.025 12:0.021 16:0.016 24:0.010 32:0.010
+CB-S   carbon_comadres_1541             B-matched k 8  rep by k 1:0.056 2:0.040 4:0.027 8:0.018 12:0.015 16:0.014 24:0.011 32:0.010
+CB-S   elyot_castel_1539                B-matched k 12  rep by k 1:0.063 2:0.043 4:0.030 8:0.021 12:0.017 16:0.016 24:0.012 32:0.011
+CB-S   henslow_1899                     B-matched k 16  rep by k 1:0.058 2:0.044 4:0.033 8:0.023 12:0.020 16:0.015 24:0.012 32:0.012
+CB-S   hildegard_physica                B-matched k 16  rep by k 1:0.124 2:0.077 4:0.046 8:0.027 12:0.020 16:0.015 24:0.011 32:0.011
+CB-S   livre_des_simples                B-matched k 16  rep by k 1:0.073 2:0.057 4:0.044 8:0.027 12:0.023 16:0.018 24:0.014 32:0.012
+CB-S   mendez_exercicio_1553            B-matched k 12  rep by k 1:0.058 2:0.042 4:0.030 8:0.022 12:0.018 16:0.014 24:0.011 32:0.009
+CB-S   nunez_parto_1580                 B-matched k 12  rep by k 1:0.058 2:0.040 4:0.029 8:0.022 12:0.015 16:0.013 24:0.011 32:0.010
+CB-S   paynell_regimen_1528             B-matched k 24  rep by k 1:0.100 2:0.072 4:0.050 8:0.034 12:0.027 16:0.022 24:0.018 32:0.014
+CB-S   pseudo_lull_testamentum          B-matched k 8  rep by k 1:0.058 2:0.040 4:0.029 8:0.019 12:0.015 16:0.013 24:0.010 32:0.008
+CB-S   roesslin_rosengarten             B-matched k 16  rep by k 1:0.076 2:0.055 4:0.040 8:0.033 12:0.026 16:0.020 24:0.015 32:0.015
+CB-S   sevillana_medicina_1545          B-matched k 32  rep by k 1:0.101 2:0.074 4:0.049 8:0.036 12:0.029 16:0.025 24:0.021 32:0.016
+CB-S   theophilus_diversis_artibus      B-matched k 12  rep by k 1:0.072 2:0.049 4:0.032 8:0.023 12:0.017 16:0.015 24:0.011 32:0.010
+CB-S   treasure_pore_men_1526           B-matched k 24  rep by k 1:0.080 2:0.056 4:0.042 8:0.026 12:0.022 16:0.020 24:0.016 32:0.013
+CB-S   turner_herbal_1568               B-matched k 16  rep by k 1:0.087 2:0.068 4:0.046 8:0.027 12:0.024 16:0.020 24:0.014 32:0.012
+CB-SR  brunschwig_1500_herbal           B-matched k None  rep by k 2:0.070 4:0.059 8:0.045 12:0.042 16:0.035 24:0.030 32:0.028
+CB-SR  brunschwig_1512_v                B-matched k None  rep by k 2:0.053 4:0.043 8:0.032 12:0.030 16:0.027 24:0.023 32:0.021
+CB-SR  byrth_mankynde_1540              B-matched k 24  rep by k 2:0.048 4:0.039 8:0.027 12:0.024 16:0.025 24:0.019 32:0.019
+CB-SR  carbon_comadres_1541             B-matched k 24  rep by k 2:0.044 4:0.034 8:0.027 12:0.023 16:0.022 24:0.020 32:0.018
+CB-SR  elyot_castel_1539                B-matched k 32  rep by k 2:0.047 4:0.038 8:0.028 12:0.024 16:0.021 24:0.021 32:0.018
+CB-SR  henslow_1899                     B-matched k None  rep by k 2:0.052 4:0.043 8:0.031 12:0.030 16:0.027 24:0.022 32:0.023
+CB-SR  hildegard_physica                B-matched k 32  rep by k 2:0.080 4:0.055 8:0.039 12:0.030 16:0.027 24:0.022 32:0.019
+CB-SR  livre_des_simples                B-matched k None  rep by k 2:0.061 4:0.048 8:0.036 12:0.031 16:0.026 24:0.023 32:0.020
+CB-SR  mendez_exercicio_1553            B-matched k 32  rep by k 2:0.046 4:0.034 8:0.028 12:0.022 16:0.022 24:0.020 32:0.016
+CB-SR  nunez_parto_1580                 B-matched k 24  rep by k 2:0.044 4:0.035 8:0.025 12:0.023 16:0.022 24:0.019 32:0.018
+CB-SR  paynell_regimen_1528             B-matched k None  rep by k 2:0.077 4:0.058 8:0.043 12:0.037 16:0.034 24:0.029 32:0.024
+CB-SR  pseudo_lull_testamentum          B-matched k 24  rep by k 2:0.042 4:0.033 8:0.026 12:0.021 16:0.020 24:0.017 32:0.015
+CB-SR  roesslin_rosengarten             B-matched k None  rep by k 2:0.062 4:0.047 8:0.039 12:0.035 16:0.031 24:0.025 32:0.023
+CB-SR  sevillana_medicina_1545          B-matched k None  rep by k 2:0.078 4:0.058 8:0.049 12:0.041 16:0.037 24:0.029 32:0.026
+CB-SR  theophilus_diversis_artibus      B-matched k 32  rep by k 2:0.053 4:0.040 8:0.028 12:0.028 16:0.022 24:0.022 32:0.018
+CB-SR  treasure_pore_men_1526           B-matched k 32  rep by k 2:0.061 4:0.046 8:0.035 12:0.033 16:0.030 24:0.024 32:0.019
+CB-SR  turner_herbal_1568               B-matched k None  rep by k 2:0.068 4:0.050 8:0.036 12:0.030 16:0.029 24:0.023 32:0.021
