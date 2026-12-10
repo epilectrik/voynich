@@ -1,0 +1,1097 @@
+[
+ {
+  "label": "HI REG R=3 kappa=0.5",
+  "meta": {
+   "family": "HI",
+   "kind": "REG",
+   "R": 3,
+   "kappa": 0.5
+  },
+  "res": {
+   "V5": {
+    "obs": 0.18996375988507833,
+    "null_mean": 0.09397027450965188,
+    "null_sd": 0.03846680525634635,
+    "z": 2.495488895834135,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HI REG R=5 kappa=0.25",
+  "meta": {
+   "family": "HI",
+   "kind": "REG",
+   "R": 5,
+   "kappa": 0.25
+  },
+  "res": {
+   "V5": {
+    "obs": 0.082102413894091,
+    "null_mean": 0.12648354565890235,
+    "null_sd": 0.04535257253284147,
+    "z": -0.9785802499444402,
+    "p_upper": 0.8514851485148515
+   }
+  }
+ },
+ {
+  "label": "HI REGX R=3 kappa=0.5",
+  "meta": {
+   "family": "HI",
+   "kind": "REGX",
+   "R": 3,
+   "kappa": 0.5
+  },
+  "res": {
+   "V5": {
+    "obs": 0.18583456844746365,
+    "null_mean": 0.09019898076943766,
+    "null_sd": 0.03661210097985938,
+    "z": 2.612130555704408,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HI G0",
+  "meta": {
+   "family": "HI",
+   "kind": "G0"
+  },
+  "res": {
+   "V5": {
+    "obs": -0.029952556485883935,
+    "null_mean": 0.015960257281874068,
+    "null_sd": 0.039294866210985865,
+    "z": -1.168417612652971,
+    "p_upper": 0.8613861386138614
+   }
+  }
+ },
+ {
+  "label": "HI G2 kappa=0.25",
+  "meta": {
+   "family": "HI",
+   "kind": "G2",
+   "kappa": 0.25
+  },
+  "res": {
+   "V5": {
+    "obs": 0.10106260607859667,
+    "null_mean": 0.013939295981665774,
+    "null_sd": 0.04202779765346201,
+    "z": 2.0729925183161284,
+    "p_upper": 0.019801980198019802
+   }
+  }
+ },
+ {
+  "label": "HI COIN",
+  "meta": {
+   "family": "HI",
+   "kind": "COIN"
+  },
+  "res": {
+   "V5": {
+    "obs": -0.00786400226254419,
+    "null_mean": 0.009408384937516006,
+    "null_sd": 0.030031730721206393,
+    "z": -0.5751379219667682,
+    "p_upper": 0.7326732673267327
+   }
+  }
+ },
+ {
+  "label": "HI REGX R=5 kappa=0.25",
+  "meta": {
+   "family": "HI",
+   "kind": "REGX",
+   "R": 5,
+   "kappa": 0.25
+  },
+  "res": {
+   "V5": {
+    "obs": 0.44845512582097813,
+    "null_mean": 0.12457489449643948,
+    "null_sd": 0.03757784605995436,
+    "z": 8.618914208328949,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HI AR-T kappa=0.25 rho=0.9 order=bound",
+  "meta": {
+   "family": "HI",
+   "kind": "AR-T",
+   "kappa": 0.25,
+   "rho": 0.9,
+   "order": "bound"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.17292470270965513,
+    "null_mean": 0.013821877312910291,
+    "null_sd": 0.03500726116853929,
+    "z": 4.544852127413186,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HI AR-T kappa=1.0 rho=0.7 order=bound",
+  "meta": {
+   "family": "HI",
+   "kind": "AR-T",
+   "kappa": 1.0,
+   "rho": 0.7,
+   "order": "bound"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.06363689237750556,
+    "null_mean": 0.008561250189794051,
+    "null_sd": 0.037235034599009315,
+    "z": 1.479134980827354,
+    "p_upper": 0.07920792079207921
+   }
+  }
+ },
+ {
+  "label": "HI AR-F kappa=0.25 rho=0.9 order=quire",
+  "meta": {
+   "family": "HI",
+   "kind": "AR-F",
+   "kappa": 0.25,
+   "rho": 0.9,
+   "order": "quire"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.40753004726035486,
+    "null_mean": 0.010045972968914631,
+    "null_sd": 0.038423713742759484,
+    "z": 10.344759409580538,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HI AR-T kappa=0.25 rho=0.9 order=quire",
+  "meta": {
+   "family": "HI",
+   "kind": "AR-T",
+   "kappa": 0.25,
+   "rho": 0.9,
+   "order": "quire"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.5220106874123612,
+    "null_mean": 0.007214776597006243,
+    "null_sd": 0.03569672135024515,
+    "z": 14.421377968142712,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HI MOOD R=3 kappa=1.0",
+  "meta": {
+   "family": "HI",
+   "kind": "MOOD",
+   "R": 3,
+   "kappa": 1.0
+  },
+  "res": {
+   "V5": {
+    "obs": 0.5168848576949261,
+    "null_mean": 0.007118779962775535,
+    "null_sd": 0.03738541971784474,
+    "z": 13.635424761296179,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=1 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 1,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.3870072026879271,
+    "null_mean": 0.01314787113307059,
+    "null_sd": 0.03720595644400014,
+    "z": 10.048373090947521,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HI REG-B",
+  "meta": {
+   "family": "HI",
+   "kind": "REG-B"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.032543604327999,
+    "null_mean": 0.005318066346446103,
+    "null_sd": 0.029018331739359044,
+    "z": 0.9382185794170073,
+    "p_upper": 0.16831683168316833
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=4 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 4,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.21926638874136617,
+    "null_mean": 0.002825969363200816,
+    "null_sd": 0.03273655656921165,
+    "z": 6.61158173189556,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=4 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 4,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.22997225759461654,
+    "null_mean": 0.010930483201082837,
+    "null_sd": 0.034655211361517536,
+    "z": 6.320601311835195,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=4 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 4,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.4354285399120877,
+    "null_mean": 0.026063494800489428,
+    "null_sd": 0.03443302799059369,
+    "z": 11.8887320982467,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=16 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 16,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.1276557790363584,
+    "null_mean": 0.09387679915816366,
+    "null_sd": 0.03890377587448281,
+    "z": 0.8682699588640846,
+    "p_upper": 0.21782178217821782
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=16 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 16,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.1757394060004876,
+    "null_mean": 0.003126857210518848,
+    "null_sd": 0.03814833327416722,
+    "z": 4.524773010380933,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=1 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 1,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.32172593313013886,
+    "null_mean": 0.015301475331432154,
+    "null_sd": 0.03483826820860084,
+    "z": 8.795628300578297,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=16 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 16,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.13443599732980702,
+    "null_mean": 0.006019893017762318,
+    "null_sd": 0.03384101737323921,
+    "z": 3.794688052540452,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-D k=4 treasure_pore_men_1526",
+  "meta": {
+   "family": "HC",
+   "code": "CB-D",
+   "k": 4,
+   "work": "treasure_pore_men_1526"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.2048888745454799,
+    "null_mean": 0.012343088992386057,
+    "null_sd": 0.0356007272277689,
+    "z": 5.408478998791528,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=4 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 4,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.25215606554022846,
+    "null_mean": 0.005078095086312114,
+    "null_sd": 0.03621912426460808,
+    "z": 6.821754403801291,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=4 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 4,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.16130483924988043,
+    "null_mean": 0.0028630510651620677,
+    "null_sd": 0.036917220341993094,
+    "z": 4.291812512343782,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=4 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 4,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.3723247691935983,
+    "null_mean": 0.008520770747986857,
+    "null_sd": 0.036118518281452454,
+    "z": 10.072506175659806,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=16 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 16,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.08588869622220338,
+    "null_mean": 0.0027395180634903317,
+    "null_sd": 0.03727211498118778,
+    "z": 2.2308682563541304,
+    "p_upper": 0.019801980198019802
+   }
+  }
+ },
+ {
+  "label": "HC CB-D k=4 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-D",
+   "k": 4,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.13114080733470018,
+    "null_mean": 0.009676096444255643,
+    "null_sd": 0.0353585434201279,
+    "z": 3.4352294846314453,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=16 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 16,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.026352080539800725,
+    "null_mean": 0.03795390670106347,
+    "null_sd": 0.03324888159491472,
+    "z": -0.3489388395860266,
+    "p_upper": 0.6831683168316832
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=16 brunschwig_1512_v",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 16,
+   "work": "brunschwig_1512_v"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.046600902122417256,
+    "null_mean": -0.0005295216021361668,
+    "null_sd": 0.038111410474343445,
+    "z": 1.2366486345678958,
+    "p_upper": 0.07920792079207921
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=1 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 1,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.22914383992591675,
+    "null_mean": 0.009937920976897656,
+    "null_sd": 0.031900728979970316,
+    "z": 6.871501873410263,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=4 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 4,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.14946646005071626,
+    "null_mean": 0.0048081136981742295,
+    "null_sd": 0.03414074624005716,
+    "z": 4.237117294841528,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=4 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 4,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.18455191757545342,
+    "null_mean": 0.007571031353148353,
+    "null_sd": 0.03452549190897608,
+    "z": 5.126093110820902,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=4 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 4,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.31761148210322304,
+    "null_mean": 0.028378021401461898,
+    "null_sd": 0.033727455484667365,
+    "z": 8.575608700551033,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-D k=4 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-D",
+   "k": 4,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.01948083431983676,
+    "null_mean": 0.011504565153116826,
+    "null_sd": 0.036162480843230024,
+    "z": 0.22056753244608135,
+    "p_upper": 0.4158415841584158
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=16 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 16,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.058651944079529984,
+    "null_mean": 0.046824989005267846,
+    "null_sd": 0.03632373790070625,
+    "z": 0.32559851374855847,
+    "p_upper": 0.37623762376237624
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=1 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 1,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.31067192749947525,
+    "null_mean": 0.012741760144529707,
+    "null_sd": 0.037368169284801175,
+    "z": 7.972832842954477,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=4 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 4,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.2125313500674538,
+    "null_mean": 0.010248890726039716,
+    "null_sd": 0.034805730840086035,
+    "z": 5.811757272697282,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=16 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 16,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.07866074706931704,
+    "null_mean": -0.00121257231486949,
+    "null_sd": 0.036706726209736876,
+    "z": 2.1759859195233604,
+    "p_upper": 0.019801980198019802
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=16 hildegard_physica",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 16,
+   "work": "hildegard_physica"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.10427658532875246,
+    "null_mean": 0.008148701342657787,
+    "null_sd": 0.036293556415773504,
+    "z": 2.6486212286519444,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=4 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 4,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.2339261419719146,
+    "null_mean": 0.010999189798939919,
+    "null_sd": 0.036588284461679985,
+    "z": 6.092850633826596,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=16 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 16,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.2539290280793912,
+    "null_mean": 0.006413281266343421,
+    "null_sd": 0.038547266811209756,
+    "z": 6.421097195432514,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=4 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 4,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.35302812064917377,
+    "null_mean": 0.025148208591821982,
+    "null_sd": 0.03902977856297342,
+    "z": 8.40076280546473,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-D k=4 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-D",
+   "k": 4,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.1854720953632496,
+    "null_mean": 0.00777649494322579,
+    "null_sd": 0.032742103386376155,
+    "z": 5.427128438363009,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=16 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 16,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.1355715519016787,
+    "null_mean": 0.00489519801702915,
+    "null_sd": 0.034866076099563506,
+    "z": 3.7479512610335153,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=1 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 1,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.431017391075678,
+    "null_mean": 0.011878281986174943,
+    "null_sd": 0.034875232553337625,
+    "z": 12.018245568641825,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=16 brunschwig_1500_herbal",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 16,
+   "work": "brunschwig_1500_herbal"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.21267294965887334,
+    "null_mean": 0.26428278415776985,
+    "null_sd": 0.054556267709562026,
+    "z": -0.9459927642713524,
+    "p_upper": 0.801980198019802
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=4 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 4,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.2324673410638201,
+    "null_mean": 0.0037665697659328102,
+    "null_sd": 0.032180064733368444,
+    "z": 7.106908366804521,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=4 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 4,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.17873068468995523,
+    "null_mean": 0.007351228639234296,
+    "null_sd": 0.035978764607642336,
+    "z": 4.763350212817419,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=4 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 4,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.22453211107180074,
+    "null_mean": 0.02031856331379268,
+    "null_sd": 0.032282886097929855,
+    "z": 6.325752509813653,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=16 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 16,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.09270463835199472,
+    "null_mean": 0.005744761952580314,
+    "null_sd": 0.03532073782540341,
+    "z": 2.4620062250475145,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=16 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 16,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.0846973388207635,
+    "null_mean": 1.3855965398467189e-06,
+    "null_sd": 0.03565149370791215,
+    "z": 2.375663525296474,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-D k=4 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-D",
+   "k": 4,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.1316478260045883,
+    "null_mean": 0.011240461953160035,
+    "null_sd": 0.0351508294081103,
+    "z": 3.4254487327586887,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=16 paynell_regimen_1528",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 16,
+   "work": "paynell_regimen_1528"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.10560481729877742,
+    "null_mean": 0.09483417694330566,
+    "null_sd": 0.0401523617461312,
+    "z": 0.2682442548104793,
+    "p_upper": 0.3564356435643564
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=1 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 1,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.2717422122867566,
+    "null_mean": 0.004066941278360436,
+    "null_sd": 0.03958603787753963,
+    "z": 6.761860629660794,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=4 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 4,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.14391550115121213,
+    "null_mean": 0.0009792223795946976,
+    "null_sd": 0.04112445005077048,
+    "z": 3.475700674298488,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=4 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 4,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.33876919539600536,
+    "null_mean": 0.013789872711321514,
+    "null_sd": 0.03636110800397344,
+    "z": 8.937552800898448,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=4 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 4,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.13722750000391187,
+    "null_mean": 0.002803478546822245,
+    "null_sd": 0.03621831623281741,
+    "z": 3.711492842267693,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-D k=4 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-D",
+   "k": 4,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.07799840296503088,
+    "null_mean": 0.0075470546894269306,
+    "null_sd": 0.03565392900450932,
+    "z": 1.9759771291038821,
+    "p_upper": 0.009900990099009901
+   }
+  }
+ },
+ {
+  "label": "HC CB-RX k=16 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-RX",
+   "k": 16,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.10944448235704507,
+    "null_mean": 0.13345191780230597,
+    "null_sd": 0.04126466113609583,
+    "z": -0.5817916537853416,
+    "p_upper": 0.7029702970297029
+   }
+  }
+ },
+ {
+  "label": "HC CB-S k=16 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-S",
+   "k": 16,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.07752649635018359,
+    "null_mean": -0.000952071194855452,
+    "null_sd": 0.036817646898968395,
+    "z": 2.1315476179233483,
+    "p_upper": 0.039603960396039604
+   }
+  }
+ },
+ {
+  "label": "HC CB-SR k=16 pseudo_lull_testamentum",
+  "meta": {
+   "family": "HC",
+   "code": "CB-SR",
+   "k": 16,
+   "work": "pseudo_lull_testamentum"
+  },
+  "res": {
+   "V5": {
+    "obs": 0.09829260812683474,
+    "null_mean": -0.0008003410698624472,
+    "null_sd": 0.03873049443996535,
+    "z": 2.558525281682044,
+    "p_upper": 0.019801980198019802
+   }
+  }
+ }
+]
