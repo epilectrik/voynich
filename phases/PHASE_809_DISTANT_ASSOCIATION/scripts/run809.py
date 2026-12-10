@@ -47,7 +47,16 @@ def key(kind, variant):
 
 
 def main():
-    guard()
+    global VARIANT, RESID_KIND, Z_CRIT, R_NULL, OUT
+    dry = '--dry' in sys.argv
+    if dry:                                   # code-path check on a no-message control (G0), never on B
+        VARIANT = VARIANT or 'raw'
+        RESID_KIND = RESID_KIND or 'winsor'
+        Z_CRIT = Z_CRIT or 4.0
+        R_NULL = 200
+        OUT = HERE.parents[1] / 'results' / 'dry'
+    else:
+        guard()
     try:
         import psutil
         psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
@@ -58,7 +67,11 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
     sk = G.skeleton()
-    pages = G.pages_of(sk['B'], sk['folios'], sk['order'])
+    if dry:
+        lines = G.Backbone(sk).make('G0', np.random.default_rng(8099))
+        pages = G.pages_of(lines, sk['folios'], sk['order'])
+    else:
+        pages = G.pages_of(sk['B'], sk['folios'], sk['order'])
     pos = {i: i for i in range(len(sk['order']))}
     blocks = [sk['blocks'][sk['block_keys'].index(k)] for k in (('B', '2'), ('S', '3'))]
     h2 = [sk['blocks'][sk['block_keys'].index(('H', '2'))]]
@@ -87,10 +100,36 @@ def main():
                        'split_seed_agree': all((out[f'split_seed_{s}'][k]['z'] > Z_CRIT) == (zp > Z_CRIT)
                                                for s in SPLIT_SEEDS[1:])}
     # secondaries
-    rec('expanded_model', W.mantel(pages, blocks, pos, fk, seed=SPLIT_SEEDS[0], R=2000, m_splits=M_SPLITS,
+    rec('expanded_model', W.mantel(pages, blocks, pos, fk, seed=SPLIT_SEEDS[0], R=min(2000, R_NULL), m_splits=M_SPLITS,
                                    resid=(RESID_KIND,), model='expanded',
                                    bigrams=W.common_bigrams(sorted({t for p in pages for t in p}))))
-    rec('block_H2', W.mantel(pages, h2, pos, fk, seed=SPLIT_SEEDS[0], R=2000, m_splits=M_SPLITS, resid=(RESID_KIND,)))
+    rec('block_H2', W.mantel(pages, h2, pos, fk, seed=SPLIT_SEEDS[0], R=min(2000, R_NULL), m_splits=M_SPLITS, resid=(RESID_KIND,)))
+    dist = W.subset_mantel(pages, blocks, pos, fk, SPLIT_SEEDS[0], lambda b: b['dist'] >= 5, R=min(2000, R_NULL),
+                           m_splits=M_SPLITS, resid=(RESID_KIND,))
+    out['distant_pairs'] = dist
+    log.append(f"distant pairs (|d| >= 5, n {dist['n_pairs']}): W {dist[k]['obs']:+.4f} z {dist[k]['z']:+.2f}")
+    # descriptive pair products: local excess and same-bifolium pairs (nested-quire assumption)
+    pp = W.pair_products(pages, blocks, pos, fk, SPLIT_SEEDS[0], RESID_KIND, VARIANT, m_splits=M_SPLITS)
+    import re as _re
+    leaf = {i: int(_re.match(r'f(\d+)', f).group(1)) for i, f in enumerate(sk['order'])}
+    desc = {}
+    for name, b in zip(('B-2', 'S-3'), pp):
+        pr, d, prod, pg = np.array(b['pairs']), np.array(b['dist']), np.array(b['prod']), b['pages']
+        leaves = sorted({leaf[p] for p in pg})
+        conj = {lf: leaves[len(leaves) - 1 - i] for i, lf in enumerate(leaves)}
+        same_bif = np.array([conj[leaf[pg[i]]] == leaf[pg[j]] or leaf[pg[i]] == leaf[pg[j]] for i, j in pr])
+        desc[name] = {'adjacent_mean': float(prod[d == 1].mean()), 'distant_mean': float(prod[d >= 5].mean()),
+                      'same_bifolium_mean': float(prod[same_bif].mean()) if same_bif.any() else None,
+                      'other_mean': float(prod[~same_bif].mean()), 'n_same_bifolium': int(same_bif.sum())}
+    out['pair_products'] = desc
+    log.append(f"pair products (standardised half-1 x half-2 residuals): {json.dumps(desc)}")
+    # transfer check against the power panel's null sds
+    pw = json.load(open(HERE.parents[1] / 'results' / 'calib' / 'power809.json', encoding='utf-8'))
+    sds = [r['W'][k]['null_sd'] for r in pw]
+    out['transfer'] = {'B_null_sd': out['primary'][k]['null_sd'], 'panel_null_sd_min': float(min(sds)),
+                       'panel_null_sd_max': float(max(sds))}
+    log.append(f"transfer: B null sd {out['primary'][k]['null_sd']:.4f}; power panel null sd "
+               f"{min(sds):.4f}-{max(sds):.4f}")
     log.append(f"decision: z {zp:+.2f} vs z_crit {Z_CRIT} -> {'DETECTED' if zp > Z_CRIT else 'NOT DETECTED'}; "
                f"split seeds agree: {out['decision']['split_seed_agree']}")
     log.append(f'runtime {time.time() - t0:.0f} s')
