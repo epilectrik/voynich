@@ -74,6 +74,7 @@ def main():
     import gen809 as G
     sk = G.skeleton()
     bprof = json.load(open(OUT / 'b_register_profile.json', encoding='utf-8'))['profile']
+    btprof = json.load(open(OUT / 'b_register_profile_type.json', encoding='utf-8'))['profile']
     bb = G.Backbone(sk)
     tasks = []
     for kind, kw in SETTINGS:
@@ -86,10 +87,12 @@ def main():
             acts = ACTS.get(kind, [])
             ratio = max([prof[i][f] / bprof[b][f] for i, b in enumerate(('B-2', 'S-3')) for f in acts], default=None)
             allr = {b: {f: prof[i][f] / bprof[b][f] for f in prof[i]} for i, b in enumerate(('B-2', 'S-3'))}
-            out.append({'label': label, 'kind': kind, 'kw': kw, 'profile': prof, 'type_profile': tprof, 'ratio_acted_max': ratio,
+            tratio = max([tprof[i][f] / btprof[b][f] for i, b in enumerate(('B-2', 'S-3')) for f in acts], default=None)
+            out.append({'label': label, 'kind': kind, 'kw': kw, 'profile': prof, 'type_profile': tprof, 'ratio_acted_max': ratio, 'type_ratio_acted_max': tratio,
                         'ratio_all': allr, 'W': res})
             mx_all = max(v for d in allr.values() for v in d.values())
-            msg = (f"{label:26s} acted/B max {ratio if ratio is None else round(ratio, 2)!s:>5s}  all/B max "
+            msg = (f"{label:26s} acted/B max {ratio if ratio is None else round(ratio, 2)!s:>5s} (types "
+                   f"{tratio if tratio is None else round(tratio, 2)!s:>5s})  all/B max "
                    f"{mx_all:5.2f}  " + '  '.join(f"{k} z {res[k]['z']:+5.2f}" for k in RESID) +
                    f"  nonconv {res['fit_log'].get('nonconverged', 0)}/{res['fit_log']['fits']}  ({dt:.0f}s)")
             print(msg, flush=True)
