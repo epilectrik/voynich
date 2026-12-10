@@ -1,12 +1,19 @@
 {
+ "corpus": "G0 control (dry run)",
  "locked": {
   "variant": "raw",
   "resid": "winsor",
-  "z_crit": 4.0,
+  "z_crit": 4.41,
   "M": 20,
-  "R": 200
+  "R": 200,
+  "R_secondary": 200,
+  "split_seeds": [
+   809,
+   8091,
+   8092
+  ]
  },
- "library_commit": "611bf55a5a4abb8d2b3577e63f2625d079d0e407",
+ "library_sha256": "9d807cb42cab5ffa7c918e0beff0f4e3c7ae98e060d6d755605515dba328a84e",
  "primary": {
   "winsor": {
    "obs": -0.005259919231546842,
@@ -99,41 +106,82 @@
  },
  "decision": {
   "z": -0.280092015202849,
-  "z_crit": 4.0,
+  "z_crit": 4.41,
   "detected": false,
-  "split_seed_agree": true
+  "split_seed_agree": true,
+  "primary_bad_fits": 0,
+  "call": "NOT DETECTED (bounded: k <= 4; unpowered at the B-matched k, 8 of 17 works)"
+ },
+ "transfer": {
+  "B_null_sd": 0.026219259526995106,
+  "power_k_le_4_range": [
+   0.02751952348243142,
+   0.037550566857568815
+  ],
+  "K_star_used": 4,
+  "dry_exercise_K_star_at_1.6x_max_sd": {
+   "CB-S": 1,
+   "CB-SR": 0
+  }
+ },
+ "null_sd_position": {
+  "B_null_sd": 0.026219259526995106,
+  "inside": [
+   "size set"
+  ],
+  "ranges": {
+   "size set": [
+    0.0222,
+    0.0292
+   ],
+   "boundary productions": [
+    0.0331,
+    0.0384
+   ],
+   "coded k <= 4 (transfer reference)": [
+    0.0275,
+    0.0376
+   ]
+  },
+  "above_size_set": false
  },
  "expanded_model": {
   "winsor": {
-   "obs": 0.015274776250425694,
-   "null_mean": 0.002142193369803165,
-   "null_sd": 0.02469818484276347,
-   "z": 0.5317225927422904,
+   "obs": 0.01527484665847871,
+   "null_mean": 0.002142204608676497,
+   "null_sd": 0.024698185502462618,
+   "z": 0.5317249742290898,
    "p": 0.29850746268656714,
    "per_block": [
-    -0.06918233997789602,
-    0.0723584397881451
+    -0.06918227071544494,
+    0.07235851097049828
    ],
-   "split_sd": 0.03540898065743958
+   "split_sd": 0.035409101589446906
   },
   "winsor_std": {
-   "obs": 0.018980147125495186,
-   "null_mean": 0.0021680921497447786,
-   "null_sd": 0.024165206095415923,
-   "z": 0.6957132874997334,
+   "obs": 0.01898014961182213,
+   "null_mean": 0.002168101345698724,
+   "null_sd": 0.024165208355101064,
+   "z": 0.6957129447871915,
    "p": 0.24875621890547264,
    "per_block": [
-    -0.07575832481245864,
-    0.08301286926537706
+    -0.07575838653267224,
+    0.08301291514821948
    ],
-   "split_sd": 0.03473250556401488
+   "split_sd": 0.034732610345470934
   },
   "fit_log": {
    "fits": 80,
-   "iters": 141810,
+   "iters": 141825,
    "nonconverged": 9,
-   "max_err": 0.020296913738764744
+   "max_err": 0.020252527844284884
   }
+ },
+ "expansion": {
+  "ratio": -1.7882612112004532,
+  "bad_fits": 0,
+  "reading": "ratio -1.79: outside the coded controls' range (0.66, 1.09) (at LEAN z > 4.41: (0.7, 0.91)); a ratio in that range does not exclude registers on features outside the expanded model",
+  "applies": false
  },
  "block_H2": {
   "winsor": {
@@ -184,21 +232,16 @@
   "B-2": {
    "adjacent_mean": -0.09242174925030017,
    "distant_mean": -0.09325065470899274,
-   "same_bifolium_mean": -0.10582611782256252,
+   "same_leaf_or_conjugate_mean": -0.10582611782256252,
    "other_mean": -0.10025777455495137,
-   "n_same_bifolium": 27
+   "n_same_leaf_or_conjugate": 27
   },
   "S-3": {
    "adjacent_mean": 0.09527293226210493,
    "distant_mean": 0.07663708706864635,
-   "same_bifolium_mean": -0.0444156475686228,
+   "same_leaf_or_conjugate_mean": -0.0444156475686228,
    "other_mean": 0.07513606969414036,
-   "n_same_bifolium": 33
+   "n_same_leaf_or_conjugate": 33
   }
- },
- "transfer": {
-  "B_null_sd": 0.026219259526995106,
-  "panel_null_sd_min": 0.02523741174459841,
-  "panel_null_sd_max": 0.03681040248654348
  }
 }

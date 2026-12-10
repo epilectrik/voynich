@@ -207,6 +207,8 @@ class W:
         if err >= TOL:
             self.fit_log['nonconverged'] += 1
             self.fit_log['max_err'] = max(self.fit_log['max_err'], err)
+        if err >= 0.05:
+            self.fit_log['err_ge_0.05'] += 1                    # audit v2 required edits 6-7 (reporting only)
         out = {}
         for kind in self.resid_kinds:
             R = residuals(N, E, kind)[:, h['ana']]
