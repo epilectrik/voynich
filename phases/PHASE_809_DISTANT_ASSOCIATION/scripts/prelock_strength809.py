@@ -8,7 +8,9 @@ before any calibration run, and fixes the strength up to which register generato
 Features: the register model's partitions (LEAN + EXPANDED_EXTRA) and the declared out-of-model list (core809b
 OOM_BIGRAMS, OOM_TRIGRAMS, MIDDLE length).
 Blocks: B-2 and S-3 (primary), H-2 (reported).
-Output: results/prelock/b_register_profile.json, b_register_profile_log.txt
+Output: results/prelock/b_register_profile.json, b_register_profile_log.txt (tokens); with --type,
+b_register_profile_type.* (each distinct type counted once per page; added after the token run, before any
+calibration, because within-page repetition inflates the token measure)
 """
 import hashlib
 import json
@@ -32,20 +34,22 @@ def main():
     want = [('B', '2'), ('S', '3'), ('H', '2')]
     blocks = [sk['blocks'][sk['block_keys'].index(k)] for k in want]
     fk = W.FormKeys()
-    prof = W.register_profile(pages, blocks, fk)
+    unit = 'type' if '--type' in sys.argv else 'token'
+    prof = W.register_profile(pages, blocks, fk, unit=unit)
+    tag = 'b_register_profile' + ('_type' if unit == 'type' else '')
     lib = ROOT / 'scripts' / 'voynich.py'
     commit = subprocess.run(['git', 'log', '-1', '--format=%H', '--', 'scripts/voynich.py'], cwd=ROOT,
                             capture_output=True, text=True).stdout.strip()
     out = {'blocks': ['-'.join(k) for k in want], 'profile': {'-'.join(k): prof[i] for i, k in enumerate(want)},
            'library_commit': commit, 'library_sha256': hashlib.sha256(lib.read_bytes()).hexdigest(),
-           'pages': {'-'.join(k): len(b) for k, b in zip(want, blocks)}}
-    (OUT / 'b_register_profile.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
+           'pages': {'-'.join(k): len(b) for k, b in zip(want, blocks)}, 'unit': unit}
+    (OUT / f'{tag}.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
     lines = [f"library {commit} sha256 {out['library_sha256'][:16]}"]
     feats = sorted(prof[0])
     lines.append('feature'.ljust(18) + ''.join(f"{'-'.join(k):>9s}" for k in want))
     for f in feats:
         lines.append(f.ljust(18) + ''.join(f"{prof[i].get(f, float('nan')):9.2f}" for i in range(len(want))))
-    (OUT / 'b_register_profile_log.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    (OUT / f'{tag}_log.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print('\n'.join(lines))
 
 

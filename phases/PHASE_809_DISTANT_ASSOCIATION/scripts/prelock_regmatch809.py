@@ -28,9 +28,14 @@ ACTS = {  # features each register family acts on (register_profile names)
     'REGX': ['bench', 'len', 'has_a', 'oom_bg_o+l'],
     'REGY': ['oom_tri_oke', 'oom_tri_edy', 'oom_tri_che', 'oom_tri_dai', 'oom_tri_eey', 'oom_midlen'],
 }
-SETTINGS = ([('G0', {})] +
-            [(k, {'kappa': x}) for k in ('G1', 'G2') for x in (0.25, 0.5, 1.0)] +
-            [(k, {'R': r, 'kappa': x}) for k in ('REG', 'REGX', 'REGY') for r in (3, 5) for x in (0.25, 0.5, 1.0, 2.0)])
+SETTINGS_V1 = ([('G0', {})] +
+               [(k, {'kappa': x}) for k in ('G1', 'G2') for x in (0.25, 0.5, 1.0)] +
+               [(k, {'R': r, 'kappa': x}) for k in ('REG', 'REGX', 'REGY') for r in (3, 5)
+                for x in (0.25, 0.5, 1.0, 2.0)])
+# v2 (after v1 showed every register setting 3.6-55x B's strength on its features): weaker registers
+SETTINGS_V2 = [(k, {'R': r, 'kappa': x}) for k in ('REG', 'REGX', 'REGY') for r in (3, 5) for x in (4.0, 8.0, 16.0, 32.0, 64.0)]
+SETTINGS = SETTINGS_V2 if '--v2' in sys.argv else SETTINGS_V1
+TAG = 'regmatch809_v2' if '--v2' in sys.argv else 'regmatch809'
 _ST = {}
 
 
@@ -58,8 +63,9 @@ def task(args):
     import core809b as W
     t0 = time.time()
     prof = W.register_profile(pages, _ST['blocks'], _ST['fk'])
+    tprof = W.register_profile(pages, _ST['blocks'], _ST['fk'], unit='type')
     res = W.mantel(pages, _ST['blocks'], _ST['pos'], _ST['fk'], seed=809, R=500, m_splits=10, resid=RESID)
-    return label, kind, kw, prof, res, time.time() - t0
+    return label, kind, kw, prof, tprof, res, time.time() - t0
 
 
 def main():
@@ -76,11 +82,11 @@ def main():
         tasks.append((lab, kind, kw, G.pages_of(lines, sk['folios'], sk['order'])))
     out, log = [], []
     with Pool(WORKERS, initializer=init_worker) as pool:
-        for label, kind, kw, prof, res, dt in pool.imap_unordered(task, tasks):
+        for label, kind, kw, prof, tprof, res, dt in pool.imap_unordered(task, tasks):
             acts = ACTS.get(kind, [])
             ratio = max([prof[i][f] / bprof[b][f] for i, b in enumerate(('B-2', 'S-3')) for f in acts], default=None)
             allr = {b: {f: prof[i][f] / bprof[b][f] for f in prof[i]} for i, b in enumerate(('B-2', 'S-3'))}
-            out.append({'label': label, 'kind': kind, 'kw': kw, 'profile': prof, 'ratio_acted_max': ratio,
+            out.append({'label': label, 'kind': kind, 'kw': kw, 'profile': prof, 'type_profile': tprof, 'ratio_acted_max': ratio,
                         'ratio_all': allr, 'W': res})
             mx_all = max(v for d in allr.values() for v in d.values())
             msg = (f"{label:26s} acted/B max {ratio if ratio is None else round(ratio, 2)!s:>5s}  all/B max "
@@ -88,8 +94,8 @@ def main():
                    f"  nonconv {res['fit_log'].get('nonconverged', 0)}/{res['fit_log']['fits']}  ({dt:.0f}s)")
             print(msg, flush=True)
             log.append(msg)
-            (OUT / 'regmatch809.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
-    (OUT / 'regmatch809_log.txt').write_text('\n'.join(sorted(log)) + '\n', encoding='utf-8')
+            (OUT / f'{TAG}.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
+    (OUT / f'{TAG}_log.txt').write_text('\n'.join(sorted(log)) + '\n', encoding='utf-8')
 
 
 if __name__ == '__main__':

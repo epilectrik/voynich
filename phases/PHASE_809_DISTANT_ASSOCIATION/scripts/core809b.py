@@ -345,12 +345,16 @@ def strength_features(t, fk):
     return f
 
 
-def register_profile(pages, blocks, fk):
-    """Per block and feature: Pearson chi2/df of the page x level token table (levels beyond the 13 commonest pooled).
-    Returns {block index: {feature: chi2/df}}."""
+def register_profile(pages, blocks, fk, unit='token'):
+    """Per block and feature: Pearson chi2/df of the page x level table (levels beyond the 13 commonest pooled).
+    unit 'token' counts every token; unit 'type' counts each distinct type once per page (vocabulary composition,
+    insensitive to within-page repetition). Returns {block index: {feature: chi2/df}}."""
     out = {}
     for bi, blk in enumerate(blocks):
-        toks = [(a, t) for a, p in enumerate(blk) for t in pages[p]]
+        if unit == 'type':
+            toks = [(a, t) for a, p in enumerate(blk) for t in sorted(set(pages[p]))]
+        else:
+            toks = [(a, t) for a, p in enumerate(blk) for t in pages[p]]
         feats = {}
         for _, t in toks:
             if t not in feats:
