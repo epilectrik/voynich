@@ -306,6 +306,31 @@ class Backbone:
         order = self.sk['order']
         if order_kind == 'bound':
             return {f: i for i, f in enumerate(order)}
+        if order_kind == 'sheet':
+            # pages written on unfolded sheets: within a quire, leaves paired outer-to-inner (nested bifolia) and each
+            # bifolium's pages consecutive in production (a stated assumption; missing leaves are simply absent)
+            prod = []
+            qpages = defaultdict(list)
+            for f in order:
+                qpages[self.sk['meta'][f][2]].append(f)
+            seenq = []
+            for f in order:
+                q = self.sk['meta'][f][2]
+                if q in seenq:
+                    continue
+                seenq.append(q)
+                leaves = []
+                for g in qpages[q]:
+                    m = re.match(r'f(\d+)', g)
+                    lf = int(m.group(1)) if m else -1
+                    if lf not in leaves:
+                        leaves.append(lf)
+                leaves.sort()
+                pairs = [(leaves[i], leaves[len(leaves) - 1 - i]) for i in range((len(leaves) + 1) // 2)]
+                for a_, b_ in pairs:
+                    for lf in dict.fromkeys((a_, b_)):
+                        prod += [g for g in qpages[q] if re.match(r'f(\d+)', g) and int(re.match(r'f(\d+)', g).group(1)) == lf]
+            return {f: i for i, f in enumerate(prod)}
         groups = defaultdict(list)
         for f in order:
             groups[self.sk['meta'][f][2]].append(f)

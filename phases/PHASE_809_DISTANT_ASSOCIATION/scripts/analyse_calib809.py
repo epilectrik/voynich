@@ -16,7 +16,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve()
 CAL = HERE.parents[1] / 'results' / 'calib'
-RESID = ('pearson', 'ft', 'winsor')
+RESID = ('pearson', 'ft', 'winsor', 'pearson_std', 'ft_std', 'winsor_std')
 B_REP = (0.012, 0.020)
 B_LOC2 = (2.03, 3.22)
 
@@ -34,7 +34,7 @@ def size():
         for k in RESID:
             z = np.array([x['W'][k]['z'] for x in rs])
             p = np.array([x['W'][k]['p'] for x in rs])
-            cells.append(f"{k[:4]} mean {z.mean():+5.2f} sd {z.std(ddof=1):4.2f} max {z.max():+5.2f} rej {np.mean(p < 0.01):.2f}")
+            cells.append(f"{k[:4] + ('s' if k.endswith('_std') else '')} mean {z.mean():+5.2f} sd {z.std(ddof=1):4.2f} max {z.max():+5.2f} rej {np.mean(p < 0.01):.2f}")
             if not bnd:
                 pooled[k] += list(z)
         rep = np.median([x['page_stats']['rep'] for x in rs])

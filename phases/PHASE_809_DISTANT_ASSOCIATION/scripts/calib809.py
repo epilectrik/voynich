@@ -37,13 +37,15 @@ SEEDS = 8
 K_GRID = (1, 2, 4, 8, 12, 16, 24, 32)
 GENRES = ('HERBAL', 'RECIPE', 'REGIMEN', 'TREATISE')
 SIZE_SETTINGS = [
-    ('G0', {}), ('G1', {'kappa': 0.5}), ('G1', {'kappa': 1.0}), ('G2', {'kappa': 0.5}), ('G2', {'kappa': 1.0}),
+    ('G0', {}), ('G1', {'kappa': 0.25}), ('G1', {'kappa': 0.5}), ('G1', {'kappa': 1.0}), ('G2', {'kappa': 0.25}),
+    ('G2', {'kappa': 0.5}), ('G2', {'kappa': 1.0}),
     ('G3', {'lam': 0.15}), ('COIN', {}), ('REG-B', {}),
     ('AR-T', {'kappa': 0.25, 'rho': 0.9, 'order': 'bound'}), ('AR-T', {'kappa': 0.25, 'rho': 0.95, 'order': 'bound'}),
     ('AR-F', {'kappa': 0.25, 'rho': 0.9, 'order': 'bound'}), ('AR-F', {'kappa': 0.25, 'rho': 0.95, 'order': 'bound'}),
 ]
 BOUNDARY_SETTINGS = [
     ('MOOD', {'R': 3, 'kappa': 1.0}), ('AR-T', {'kappa': 0.25, 'rho': 0.9, 'order': 'quire'}),
+    ('AR-T', {'kappa': 0.25, 'rho': 0.9, 'order': 'sheet'}),
 ]
 _ST = {}
 
@@ -139,7 +141,7 @@ def run(tasks, name, log):
     with Pool(WORKERS, initializer=init_worker) as pool:
         for label, meta, res, ps, prof, dt in pool.imap_unordered(task, tasks):
             out.append({'label': label, 'meta': meta, 'W': res, 'page_stats': ps, 'type_profile': prof})
-            msg = (f"{label:44s} " + '  '.join(f"{k} z {res[k]['z']:+5.2f} p {res[k]['p']:.3f}" for k in RESID) +
+            msg = (f"{label:44s} " + '  '.join(f"{k} z {res[k]['z']:+5.2f}" for k in RESID + tuple(x + '_std' for x in RESID)) +
                    f"  rep {ps['rep']:.4f} loc2 {ps['loc2']:.2f}  ({dt:.0f}s)")
             print(msg, flush=True)
             log.append(msg)

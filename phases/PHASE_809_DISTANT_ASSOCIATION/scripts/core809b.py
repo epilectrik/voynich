@@ -288,11 +288,31 @@ def mantel(pages, blocks, order_pos, fk, seed, R=1000, **kw):
     rng = np.random.default_rng(seed + 7)
     perms = [[rng.permutation(len(b['blk'])) for b in st.blocks] for _ in range(R)]
     out = {}
-    for kind, ck in comps.items():
+    for kind, ck in list(comps.items()) + [(k + '_std', standardise(st, c)) for k, c in comps.items()]:
         obs, per_split = st.value_from(ck)
         nul = np.array([st.value_from(ck, pm)[0] for pm in perms])
         out[kind] = summarise(obs, nul, {'per_block': st.per_block(ck), 'split_sd': float(np.std(per_split))})
     out['fit_log'] = dict(st.fit_log)
+    return out
+
+
+def standardise(st, comps_kind):
+    """Page-scaled variant: each half's residual pair matrix divided by the outer product of its pages' RMS pair
+    values, so that pages with large residual variance do not align across the halves."""
+    out = []
+    for per in comps_kind:
+        new = []
+        for (r1, M2), b in zip(per, st.blocks):
+            M1 = st.to_matrix(r1, b)
+            n = M1.shape[0]
+            s1 = np.sqrt((M1 ** 2).sum(1) / (n - 1))
+            s2 = np.sqrt((M2 ** 2).sum(1) / (n - 1))
+            s1[s1 == 0] = 1.0
+            s2[s2 == 0] = 1.0
+            M1s = M1 / np.outer(s1, s1)
+            M2s = M2 / np.outer(s2, s2)
+            new.append((M1s[b['pr'][:, 0], b['pr'][:, 1]], M2s))
+        out.append(new)
     return out
 
 
