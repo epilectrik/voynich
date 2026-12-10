@@ -189,7 +189,7 @@ class W:
                     hs.append({'types': ht, 'idx': {t: i for i, t in enumerate(ht)}, 'ana': ana,
                                'parts': onehots(ht, fk, self.names, self.bigrams)})
                 halves.append(hs)
-            self.blocks.append({'blk': blk, 'pr': pr, 'Q': Q, 'halves': halves, 'n_pairs': len(pr)})
+            self.blocks.append({'blk': blk, 'pr': pr, 'Q': Q, 'halves': halves, 'n_pairs': len(pr), 'dist': dist})
 
     def counts(self, pages, blk, h):
         N = np.zeros((len(blk), len(h['types'])))
@@ -394,4 +394,54 @@ def register_profile(pages, blocks, fk, unit='token'):
             chi2 = float(((T - Ex) ** 2 / Ex).sum())
             res[nm] = chi2 / ((T.shape[0] - 1) * (T.shape[1] - 1))
         out[bi] = res
+    return out
+
+
+# ------------------------------------------------------------------------------------------------ secondaries
+def subset_mantel(pages, blocks, order_pos, fk, seed, mask_fn, R=2000, **kw):
+    """W restricted to the pairs selected by mask_fn(block dict) -> bool array (the residualisation still uses every
+    pair of the block); Mantel null with the same restriction."""
+    st = W(pages, blocks, order_pos, fk, seed, **kw)
+    comps, _ = st.components(pages)
+    masks = [mask_fn(b) for b in st.blocks]
+    rng = np.random.default_rng(seed + 7)
+    perms = [[rng.permutation(len(b['blk'])) for b in st.blocks] for _ in range(R)]
+
+    def val(ck, pm=None):
+        vals = []
+        for per in ck:
+            num, den = 0.0, 0
+            for kk, ((r1, M2), b, msk) in enumerate(zip(per, st.blocks, masks)):
+                pr = b['pr']
+                r2 = M2[pr[:, 0], pr[:, 1]] if pm is None else M2[pm[kk][pr[:, 0]], pm[kk][pr[:, 1]]]
+                a, c = r1[msk], r2[msk]
+                if len(a) < 3:
+                    continue
+                a, c = a - a.mean(), c - c.mean()
+                sa, sc = np.sqrt((a * a).sum()), np.sqrt((c * c).sum())
+                num += len(a) * (float((a * c).sum() / (sa * sc)) if sa > 0 and sc > 0 else 0.0)
+                den += len(a)
+            vals.append(num / den if den else 0.0)
+        return float(np.mean(vals))
+    out = {}
+    for kind, ck in list(comps.items()) + [(k + '_std', standardise(st, c)) for k, c in comps.items()]:
+        out[kind] = summarise(val(ck), np.array([val(ck, pm) for pm in perms]))
+    out['n_pairs'] = int(sum(m.sum() for m in masks))
+    return out
+
+
+def pair_products(pages, blocks, order_pos, fk, seed, kind, variant, **kw):
+    """Per block: mean over splits of the standardised product of the two halves' pair residuals (descriptive)."""
+    st = W(pages, blocks, order_pos, fk, seed, resid=(kind,), **kw)
+    comps, _ = st.components(pages)
+    ck = comps[kind] if variant == 'raw' else standardise(st, comps[kind])
+    out = []
+    for kk, b in enumerate(st.blocks):
+        prods = []
+        for per in ck:
+            r1, M2 = per[kk]
+            r2 = M2[b['pr'][:, 0], b['pr'][:, 1]]
+            prods.append((r1 - r1.mean()) / (r1.std() or 1) * (r2 - r2.mean()) / (r2.std() or 1))
+        out.append({'pairs': b['pr'].tolist(), 'dist': b['dist'].tolist(), 'prod': np.mean(prods, axis=0).tolist(),
+                    'pages': list(b['blk'])})
     return out
