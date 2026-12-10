@@ -1,0 +1,22 @@
+transfer reference: power-panel Mantel null sd at k <= 4 (winsor): 0.0275 - 0.0376
+expanded model bigrams (20 commonest within-token unit bigrams of B's type list): [('ch', 'e'), ('d', 'y'), ('e', 'e'), ('e', 'd'), ('o', 'l'), ('e', 'o'), ('d', 'a'), ('k', 'e'), ('a', 'l'), ('q', 'o'), ('a', 'r'), ('o', 'k'), ('e', 'y'), ('sh', 'e'), ('o', 'd'), ('o', 't'), ('k', 'a'), ('o', 'r'), ('l', 'k'), ('a', 'iin')]
+CB-SR k=32 brunschwig_1500_herbal s0           lean z +2.66  expanded z +2.01  excess ratio 0.71  nonconv 0  (376s)
+CB-SR k=12 brunschwig_1512_v s0                lean z +1.89  expanded z +0.70  excess ratio 0.36  nonconv 0  (430s)
+CB-SR k=8 carbon_comadres_1541 s0              lean z +10.62  expanded z +10.06  excess ratio 0.91  nonconv 0  (445s)
+CB-SR k=16 byrth_mankynde_1540 s0              lean z +7.38  expanded z +6.99  excess ratio 0.89  nonconv 0  (457s)
+CB-SR k=12 elyot_castel_1539 s0                lean z +4.12  expanded z +3.73  excess ratio 0.86  nonconv 0  (488s)
+CB-SR k=16 henslow_1899 s0                     lean z +6.84  expanded z +5.21  excess ratio 0.7  nonconv 0  (508s)
+CB-SR k=16 hildegard_physica s0                lean z +3.89  expanded z +3.93  excess ratio 0.99  nonconv 0  (449s)
+CB-SR k=24 paynell_regimen_1528 s0             lean z +3.58  expanded z +2.56  excess ratio 0.66  nonconv 0  (430s)
+CB-SR k=16 livre_des_simples s0                lean z +0.95  expanded z +0.35  excess ratio 0.35  nonconv 0  (503s)
+CB-SR k=12 nunez_parto_1580 s0                 lean z +6.24  expanded z +5.34  excess ratio 0.81  nonconv 0  (497s)
+CB-SR k=12 mendez_exercicio_1553 s0            lean z +4.55  expanded z +4.00  excess ratio 0.84  nonconv 0  (536s)
+CB-SR k=8 pseudo_lull_testamentum s0           lean z +3.95  expanded z +3.59  excess ratio 0.86  nonconv 0  (515s)
+CB-SR k=16 roesslin_rosengarten s0             lean z +8.62  expanded z +8.22  excess ratio 0.89  nonconv 0  (545s)
+CB-SR k=32 sevillana_medicina_1545 s0          lean z +2.91  expanded z +3.29  excess ratio 1.09  nonconv 0  (503s)
+CB-SR k=12 theophilus_diversis_artibus s0      lean z +4.57  expanded z +3.74  excess ratio 0.77  nonconv 0  (505s)
+CB-SR k=24 treasure_pore_men_1526 s0           lean z +1.00  expanded z +0.91  excess ratio 0.86  nonconv 0  (491s)
+CB-SR k=16 turner_herbal_1568 s0               lean z +3.56  expanded z +3.64  excess ratio 1.01  nonconv 0  (501s)
+REGX R=5 kappa=0.25 (leaking register)         lean z +15.60  expanded z +8.33  excess ratio 0.38  nonconv 78  (858s)
+REGY R=3 kappa=4.0 (leaking register)          lean z +3.97  expanded z +0.42  excess ratio 0.09  nonconv 15  (685s)
+CB-SR at B-matched k with lean z > 2: n 14, excess ratio median 0.86, range 0.66-1.09

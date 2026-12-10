@@ -27,9 +27,9 @@ sys.path.insert(0, str(HERE.parent))
 
 LOCK_TAG = 'phase809-lock'
 # ---- locked parameters (filled from PRE_REGISTRATION v2 before the lock commit) ----
-VARIANT = None            # 'raw' or 'std'
-RESID_KIND = None         # 'pearson' | 'ft' | 'winsor'
-Z_CRIT = None             # calibrated critical z (section 6)
+VARIANT = 'raw'           # pre-registration v2 section 6
+RESID_KIND = 'winsor'     # Pearson residuals winsorised at +-4
+Z_CRIT = 4.41             # calibrated critical z (results/calib/zrule809.txt)
 SPLIT_SEEDS = (809, 8091, 8092)
 M_SPLITS = 20
 R_NULL = 10000
@@ -125,11 +125,41 @@ def main():
     log.append(f"pair products (standardised half-1 x half-2 residuals): {json.dumps(desc)}")
     # transfer check against the power panel's null sds
     pw = json.load(open(HERE.parents[1] / 'results' / 'calib' / 'power809.json', encoding='utf-8'))
-    sds = [r['W'][k]['null_sd'] for r in pw]
+    sds = [r['W'][k]['null_sd'] for r in pw if r['meta']['k'] <= 4]          # the K* = 4 power runs
     out['transfer'] = {'B_null_sd': out['primary'][k]['null_sd'], 'panel_null_sd_min': float(min(sds)),
                        'panel_null_sd_max': float(max(sds))}
     log.append(f"transfer: B null sd {out['primary'][k]['null_sd']:.4f}; power panel null sd "
                f"{min(sds):.4f}-{max(sds):.4f}")
+    # section 6: if B's null sd exceeds the panel's, recompute power at B's sd and re-read K*
+    sd_b = out['primary'][k]['null_sd']
+    verdict_extra = 'transfer passed'
+    if sd_b > max(sds):
+        from collections import defaultdict as _dd
+        det = _dd(lambda: _dd(list))
+        for r in pw:
+            m = r['meta']
+            det[(m['code'], m['k'])][m['work']].append((r['W'][k]['obs'] - r['W'][k]['null_mean']) / sd_b > Z_CRIT)
+        kstar = {}
+        for c in ('CB-S', 'CB-SR'):
+            ok = 0
+            for kk in (1, 2, 4, 8, 12, 16, 24, 32):
+                if (c, kk) not in det:
+                    continue
+                if np.mean([np.mean(v) > 0.5 for v in det[(c, kk)].values()]) >= 0.8:
+                    ok = kk
+                else:
+                    break
+            kstar[c] = ok
+        out['transfer']['K_star_at_B_sd'] = kstar
+        verdict_extra = f'transfer: K* at B sd {kstar}'
+        if min(kstar.values()) < 2:
+            out['decision']['unresolved'] = True
+    log.append(verdict_extra)
+    d = out['decision']
+    d['call'] = ('UNRESOLVED' if d.get('unresolved') else
+                 'SEED-UNCERTAIN' if not d['split_seed_agree'] else
+                 'DETECTED' if d['detected'] else 'NOT DETECTED')
+    log.append(f"CALL: {d['call']}")
     log.append(f"decision: z {zp:+.2f} vs z_crit {Z_CRIT} -> {'DETECTED' if zp > Z_CRIT else 'NOT DETECTED'}; "
                f"split seeds agree: {out['decision']['split_seed_agree']}")
     log.append(f'runtime {time.time() - t0:.0f} s')

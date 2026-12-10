@@ -1,8 +1,8 @@
 # PHASE_809 — Recurring vocabulary across pages beyond glyph habit: content under a multi-spelling code, or habit?
 
 **Status: DRAFT v2 (not locked)**, after the lean-expert design audit v1 (`results/audit/lean_audit_v1.md`, NOT
-LOCKABLE AS DRAFTED, 14 required edits; responses in §11). Calibration numbers marked [CAL] are filled from the
-controls-only panels in `results/calib/` before the confirmation audit.
+LOCKABLE AS DRAFTED, 14 required edits; responses in §11). Calibration values are filled from the controls-only
+panels in `results/calib/` (size809, power809, zrule809) and `results/prelock/` (expansion809).
 
 **What B has supplied so far:** the P-text skeleton (80 pages, line lengths, uncertain-token blockers); page blocks
 (section, Davis hand, quire); global marginals (token and glyph-unit counts; the PHASE_804 class-Markov tables); its
@@ -30,8 +30,8 @@ model, the hand block and transcript-order distance. It does not identify words.
 
 | Production (controls) | W |
 |---|---|
-| Coded topical text, k spellings per word (CB-S, CB-SR) | positive; power falls with k [CAL §6] |
-| Class grammar, per-page word or family weights, local respelling, coinage, bound-order drift, B-matched registers | certified size set [CAL §6] |
+| Coded topical text, k spellings per word (CB-S, CB-SR) | positive; detected in ≥ 94% of works up to k = 4, in 41–65% at k = 8–16 (§6) |
+| Class grammar, per-page word or family weights, local respelling, coinage, bound-order drift, B-matched registers | size set: pooled z mean +0.32, sd 1.49; 0 of 168 runs above Z_CRIT 4.41 |
 | Recurring moods over word families; drift with pages out of production order (quire shuffle, sheet order) | strongly positive (boundary) |
 | Registers on glyph features outside the model, stronger than B's | positive (boundary) |
 
@@ -60,11 +60,12 @@ For each of M = 20 random family splits (split seed 809) and each primary block:
    (k/t/pf/none), bench (ch/sh/both/none), length in units (2..7+), presence of o, a, d, l, y. Convergence: largest
    page × level margin error < 0.01 tokens, cap 3,000 iterations; non-converged fits are counted and reported (audit
    required edit 3; at 60 iterations the draft's fit was 0.9 tokens off).
-3. Residuals [CAL: Pearson / Freeman–Tukey / winsorised Pearson chosen in §6]; S_h[p, q] = Σ over the half's
-   analysed types of r_pt r_qt.
+3. Residuals: **Pearson residuals winsorised at ±4** (chosen in §6); S_h[p, q] = Σ over the half's analysed types of
+   r_pt r_qt.
 4. Pair values residualised on an intercept, page main effects and **one dummy per transcript-order distance**
    (audit required edit 2).
-5. [CAL: raw, or page-scaled: each half's pair matrix divided by the outer product of its pages' RMS pair values.]
+5. Raw pair residuals (the page-scaled variant did not narrow the null: pooled z sd 1.47 against 1.49; it is a
+   secondary).
 6. Per block, the correlation of the two halves' pair residuals; W = pair-count-weighted mean over the two blocks,
    averaged over the 20 splits.
 
@@ -79,8 +80,8 @@ setting); REG-B (M1 reweighted by B's page × signature profile); AR-T and AR-F 
 in bound order, κ 0.25, ρ 0.9 and 0.95; registers at B-matched strength (the strongest setting per family whose
 token register strength is ≤ B's on every feature it acts on, `results/prelock/regmatch809_v2`): REG R 3 κ 16, REG
 R 5 κ 32, REGX R 3 κ 16, REGX R 5 κ 64, REGY R 3 κ 32, REGY R 5 κ 32, and REGY R 3 κ 64. The page statistics rep and
-loc2 of PHASE_801/804 are reported for every setting; the set must reach the top of B's published band (rep 0.020,
-loc2 3.22) [CAL].
+loc2 of PHASE_801/804 are reported for every setting; the set reaches beyond the top of B's published band (rep 0.020,
+loc2 3.22): G1 κ 0.25 rep 0.058, loc2 4.19; G2 κ 0.25 rep 0.059, loc2 4.16 (`results/calib/size809_summary.txt`).
 
 **Boundary productions** (3 seeds; reported, not certifying): MOOD R 3 κ 1; AR-T κ 0.25 ρ 0.9 with pages shuffled
 within quires; the same in sheet order (conjugate leaves written consecutively, nested-quire assumption).
@@ -91,28 +92,49 @@ CB-SR (spelling choice following B's page signature profile), k ∈ {1, 2, 4, 8,
 control, rep and loc2 (median over PHASE_804's 100 half-samples); the **B-matched k** of a work is the smallest k at
 which its CB-S median rep ≤ 0.020.
 
-## 6. Certification and choices fixed before the lock [CAL]
-- **Variant and residual:** [CAL] chosen by: z dispersion of the size set nearest 1 and the lower critical z, then
-  power at the B-matched k.
-- **Critical z (Z_CRIT):** [CAL] the larger of (a) the size set's pooled 99th percentile and (b) the largest
-  per-setting mean + 2.054 × per-setting sd (normal tail 0.02 in the worst setting).
-- **Size criteria at Z_CRIT:** pooled rejection ≤ 0.01; normal-approximated rejection ≤ 0.02 in every setting.
-- **Power:** a work is detected at k when the majority of its stretches have z > Z_CRIT. K*(code) = the largest k
-  with ≥ 80% of works detected. Power at each work's B-matched k is reported as the headline scope number.
-- **Transfer:** B's Mantel null sd must lie within the range of the power panel's null sds at k ≤ K*; if it is
-  larger, power is recomputed at B's null sd (share of runs with (obs − null mean)/sd_B > Z_CRIT) and K* is re-read.
-  If K* < 2 after that, the primary is UNRESOLVED.
-- **Split seeds:** the primary is recomputed at split seeds 8091 and 8092; if the call differs, SEED-UNCERTAIN.
+## 6. Certification and choices fixed before the lock (controls only; `results/calib/zrule809.*`)
+- **Rule for the critical z** (written before the power panel was read): Z_CRIT = the larger of (a) the size set's
+  pooled 99th percentile and (b) the largest per-setting mean + 2.054 × per-setting sd (normal tail 0.02 in the worst
+  setting), over the 21 size settings × 8 seeds.
+- **Variant and residual.** Rule: z dispersion of the size set nearest 1 and the lower critical z, then power at the
+  B-matched k. Results (pooled z sd; Z_CRIT; works detected at the B-matched k, CB-S / CB-SR):
+
+  | Variant | sd | Z_CRIT (binding setting) | at B-matched k |
+  |---|---|---|---|
+  | Pearson | 1.51 | 4.52 (AR-F κ 0.25 ρ 0.95) | 7/17, 7/17 |
+  | Freeman–Tukey | 1.62 | 4.55 (G2 κ 0.5) | 7/17, 8/17 |
+  | **winsorised Pearson** | **1.49** | **4.41 (G2 κ 1)** | **8/17, 8/17** |
+  | Pearson, page-scaled | 1.48 | 4.48 | 5/17, 7/17 |
+  | Freeman–Tukey, page-scaled | 1.59 | 4.59 | 5/17, 5/17 |
+  | winsorised, page-scaled | 1.47 | 4.52 | 5/17, 5/17 |
+
+  **Locked: winsorised Pearson, raw (not page-scaled), Z_CRIT = 4.41.** Its dispersion is within 0.02 of the
+  smallest, its critical z is the lowest and its power the highest.
+- **Size at Z_CRIT:** pooled rejection 0/168; worst-setting normal-approximated rejection 0.020 (by construction).
+  No size setting has an observed z above 3.56. The boundary productions lie at 10.4–14.4.
+- **Power at Z_CRIT (works detected; CB-S / CB-SR):** k 1: 1.00 / –; k 2: 1.00 / 1.00; k 4: 1.00 / 0.94; k 8: 0.65 /
+  0.65; k 12: 0.53 / 0.65; k 16: 0.47 / 0.41; k 24: 0.29 / 0.24; k 32: 0.29 / 0.18. **K* = 4 for both codes.**
+- **B-matched k** (smallest k whose CB-S median rep ≤ 0.020) by work: 8 (2 works), 12 (5), 16 (6), 24 (2), 32 (2);
+  median 16. **Power at the B-matched k: 8 of 17 works (0.47) for both codes.** So a NOT DETECTED excludes codes up to
+  four spellings per word, which already repeat page-private words far more often than B (audit Q5); for codes
+  matched to B's page repeat rate it is a coin flip and excludes nothing.
+- **Transfer:** B's Mantel null sd must lie within the power panel's null-sd range at k ≤ 4, 0.0275–0.0376
+  (`results/prelock/expansion809_log.txt`). If it is larger, power is recomputed at B's null sd (share of k ≤ 4 runs
+  with (obs − null mean)/sd_B > 4.41) and K* re-read; if K* < 2, the primary is UNRESOLVED. If it is smaller, the
+  primary stands (a smaller null sd only raises power).
+- **Split seeds:** the primary is recomputed at split seeds 8091 and 8092; if either call differs, SEED-UNCERTAIN.
 
 ## 7. Decision rule on B
-- **DETECTED** (z > Z_CRIT, split seeds agree): "Page pairs alike in one half of B's MIDDLE families are alike in the
+- **DETECTED** (z > 4.41, split seeds agree): "Page pairs alike in one half of B's MIDDLE families are alike in the
   other half beyond the fitted glyph-register model, hand block and distance (W = …, z = …). The coded-text controls,
   recurring moods, disordered or sheet-order drift and registers on unmodelled features stronger than B's show this
   property; the certified no-message productions do not." No mechanism verb; echo-class: no tier above the
   measurement without the human's sign-off. The model-expansion secondary is reported beside it.
-- **NOT DETECTED** (z ≤ Z_CRIT, transfer passed, K* ≥ 2): "Topical text written as a word code with up to K* random
+- **NOT DETECTED** (z ≤ 4.41, transfer passed, K* ≥ 2): "Topical text written as a word code with up to four random
   B-like spellings per word (uniform or steered by B's page signature profile), in the tested genres and languages,
-  is excluded, on the assumption that the manuscript's content would be topical like the controls." Not covered:
+  is excluded, on the assumption that the manuscript's content would be topical like the controls. Codes whose
+  spelling count matches B's page repeat rate (8–32 per word in these texts) are not excluded: the test detects them
+  in about half of the works." Not covered:
   codes with more spellings, stem codes whose spellings share a MIDDLE, spelling steered by registers on unmodelled
   features (CB-RX k 16: 0/6 in pilot v4), homophone codes (CB-D), letter- or syllable-level ciphers, non-topical
   content (lists, tables, labels), meaningless text.
@@ -121,9 +143,12 @@ which its CB-S median rep ≤ 0.020.
 ## 8. Secondaries (no verdict)
 - Per-block W and z (B-2, S-3).
 - **Model expansion** (audit required edit 7): W under the EXPANDED model (LEAN + second and second-last unit, minim
-  run, presence of r, s, k, t, and the 20 commonest within-token unit bigrams of B's type list). A register leak
-  shrinks toward the null as its feature is added; content-like association shrinks only by the CB-calibrated ratio
-  [CAL: expected ratio from CB-SR at the B-matched k].
+  run, presence of r, s, k, t, and the 20 commonest within-token unit bigrams of B's type list), as the ratio of the
+  excess (obs − null mean) under EXPANDED to that under LEAN. Calibration (`results/prelock/expansion809.*`, controls):
+  coded text (CB-SR at each work's B-matched k, the 14 works with LEAN z > 2) keeps 0.86 of its excess (range
+  0.66–1.09); registers on features outside LEAN keep 0.38 (REGX R 5 κ 0.25; 78 of 80 expanded fits did not converge)
+  and 0.09 (REGY R 3 κ 4). **Reading, only if DETECTED:** ratio ≥ 0.66 "keeps its excess like the coded controls";
+  ≤ 0.40 "shrinks like a register leak"; in between, indeterminate. Descriptive; it does not change the call.
 - H-2 block alone.
 - Distant pairs only (|d| ≥ 5), descriptive.
 - Same-bifolium pairs (nested-quire assumption) against other pairs, and the local excess (|d| = 1 against ≥ 5),
@@ -141,6 +166,9 @@ which its CB-S median rep ≤ 0.020.
 | timing | exact IPF per bootstrap draw | 8–13 s per fit at 2,000 iterations without convergence: a refitted bootstrap is infeasible; hence the smoothed lean model, tolerance 0.01 tokens and the Mantel null with a calibrated critical z |
 | register matching v1/v2 | per-feature strength against B | every register setting of the pilots was 3.6–55× B's strength; B-matched settings κ 16–64 |
 | size panel v1 | 152 runs, raw Mantel | pooled z mean +0.24, sd 1.50, q99 3.05; G2 κ 0.5 mean 1.51 |
+| size panel v2 | + G1/G2 κ 0.25, page-scaled variant, sheet-order drift; 168 size + 9 boundary runs | page scaling does not narrow the null (sd 1.47–1.59 across variants); the set brackets B's rep/loc2 band |
+| power panel | 17 works, 25 stretches, CB-S/CB-SR, k 1–32 (435 runs) | §6 |
+| expansion calibration | CB-SR at each work's B-matched k and two leaking registers, LEAN vs EXPANDED | §8 |
 
 ## 10. Scope and limits
 - The no-message panel is computational: no book-length human improvisation exists in usable form (the Gaskell–Bowern
