@@ -1,0 +1,5 @@
+POST HOC: n-gram estimators on the PHASE_691 corpora and splits (PHASE_691.6 transformer: Voynich 0.207, Latin 0.362, English 0.299)
+VOY-691       G0  causal/h1 0.552  cloze/h1 0.256  cloze bits 0.987  cloze/log2V 0.228  cloze/log2(V fixed as 691.6) 0.228  bits/word 11.78
+VOY-691       G2  causal/h1 0.674  cloze/h1 0.414  cloze bits 1.598  cloze/log2V 0.302  bits/word 11.81
+LAT-691-orig  G0  causal/h1 0.594  cloze/h1 0.318  cloze bits 1.286  cloze/log2V 0.274  cloze/log2(V fixed as 691.6) 0.274  bits/word 13.03
+ENG-691-orig  G0  causal/h1 0.472  cloze/h1 0.213  cloze bits 0.892  cloze/log2V 0.190  cloze/log2(V fixed as 691.6) 0.190  bits/word 10.09

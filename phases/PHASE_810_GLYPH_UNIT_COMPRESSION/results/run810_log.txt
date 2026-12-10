@@ -1,0 +1,70 @@
+set full
+  VOY-ALL      G0  V  20  h1 3.858  u/w 5.06  causal n=4 2.128 b/u (11.79 b/w) ratio/h1 0.552  cloze k=2 b=8 0.984 ratio/h1 0.255 /log2V 0.228  oov 0
+  VOY-ALL      G1  V  26  h1 3.873  u/w 4.54  causal n=4 2.410 b/u (11.80 b/w) ratio/h1 0.622  cloze k=2 b=16 1.344 ratio/h1 0.347 /log2V 0.286  oov 0
+  VOY-ALL      G2  V  39  h1 3.859  u/w 4.23  causal n=4 2.602 b/u (11.81 b/w) ratio/h1 0.674  cloze k=2 b=16 1.594 ratio/h1 0.413 /log2V 0.302  oov 0
+  VOY-ALL      G3  V  42  h1 3.986  u/w 4.10  causal n=4 2.670 b/u (11.81 b/w) ratio/h1 0.670  cloze k=2 b=16 1.646 ratio/h1 0.413 /log2V 0.305  oov 0
+  LAT-691      G0  V  26  h1 4.047  u/w 4.75  causal n=8 2.426 b/u (12.89 b/w) ratio/h1 0.599  cloze k=4 b=2 1.274 ratio/h1 0.315 /log2V 0.271  oov 0
+  ENG-691      G0  V  26  h1 4.178  u/w 4.52  causal n=8 2.035 b/u (10.06 b/w) ratio/h1 0.487  cloze k=4 b=1 0.883 ratio/h1 0.211 /log2V 0.188  oov 0
+  LAT-EBEN     G0  V  26  h1 4.056  u/w 6.00  causal n=6 2.183 b/u (14.40 b/w) ratio/h1 0.538  cloze k=4 b=2 0.969 ratio/h1 0.239 /log2V 0.206  oov 0
+  LAT-PICC     G0  V  26  h1 4.058  u/w 5.67  causal n=6 2.449 b/u (15.21 b/w) ratio/h1 0.603  cloze k=4 b=2 1.223 ratio/h1 0.301 /log2V 0.260  oov 0
+  GER-BR1500   G0  V  26  h1 4.180  u/w 4.56  causal n=8 1.792 b/u (9.41 b/w) ratio/h1 0.429  cloze k=4 b=2 0.873 ratio/h1 0.209 /log2V 0.186  oov 0
+  ITA-DANTE    G0  V  23  h1 4.012  u/w 3.92  causal n=6 2.529 b/u (11.02 b/w) ratio/h1 0.630  cloze k=4 b=2 1.252 ratio/h1 0.312 /log2V 0.277  oov 0
+set B-size
+  VOY-ALL__B   G0  V  20  h1 3.857  u/w 5.16  causal n=4 2.034 b/u (11.40 b/w) ratio/h1 0.528  cloze k=2 b=8 0.915 ratio/h1 0.237 /log2V 0.212  oov 0
+  VOY-ALL__B   G1  V  26  h1 3.847  u/w 4.68  causal n=4 2.260 b/u (11.42 b/w) ratio/h1 0.587  cloze k=2 b=8 1.200 ratio/h1 0.312 /log2V 0.255  oov 0
+  VOY-ALL__B   G2  V  38  h1 3.829  u/w 4.37  causal n=4 2.461 b/u (11.46 b/w) ratio/h1 0.643  cloze k=2 b=8 1.468 ratio/h1 0.383 /log2V 0.280  oov 0
+  VOY-ALL__B   G3  V  41  h1 3.976  u/w 4.20  causal n=3 2.523 b/u (11.42 b/w) ratio/h1 0.635  cloze k=2 b=8 1.520 ratio/h1 0.382 /log2V 0.284  oov 0
+  LAT-691__B   G0  V  26  h1 4.046  u/w 4.72  causal n=8 2.488 b/u (13.29 b/w) ratio/h1 0.615  cloze k=4 b=2 1.410 ratio/h1 0.349 /log2V 0.300  oov 0
+  ENG-691__B   G0  V  26  h1 4.175  u/w 4.51  causal n=8 2.085 b/u (10.59 b/w) ratio/h1 0.499  cloze k=4 b=2 1.032 ratio/h1 0.247 /log2V 0.219  oov 0
+  LAT-EBEN__B  G0  V  26  h1 4.057  u/w 5.98  causal n=6 2.251 b/u (14.83 b/w) ratio/h1 0.555  cloze k=4 b=2 1.093 ratio/h1 0.269 /log2V 0.233  oov 0
+  LAT-PICC__B  G0  V  26  h1 4.053  u/w 5.77  causal n=6 2.508 b/u (16.20 b/w) ratio/h1 0.619  cloze k=4 b=2 1.335 ratio/h1 0.329 /log2V 0.284  oov 0
+  GER-BR1500__B G0  V  26  h1 4.174  u/w 4.56  causal n=8 1.763 b/u (8.87 b/w) ratio/h1 0.422  cloze k=4 b=2 0.804 ratio/h1 0.193 /log2V 0.171  oov 0
+  ITA-DANTE__B G0  V  22  h1 4.018  u/w 3.91  causal n=5 2.679 b/u (11.61 b/w) ratio/h1 0.667  cloze k=4 b=2 1.459 ratio/h1 0.363 /log2V 0.327  oov 0
+== FULL (VOY-ALL, primary)
+corpus        seg    V     h1   u/w  n  causal  b/word   c/h1  95% CI         k  beta  cloze   z/h1  95% CI         z/log2V
+VOY-ALL       G0    20  3.858  5.06  4   2.128   11.79  0.552  [0.530,0.585]  2     8  0.984  0.255  [0.234,0.285]    0.228
+VOY-ALL       G1    26  3.873  4.54  4   2.410   11.80  0.622  [0.597,0.672]  2    16  1.344  0.347  [0.318,0.395]    0.286
+VOY-ALL       G2    39  3.859  4.23  4   2.602   11.81  0.674  [0.643,0.726]  2    16  1.594  0.413  [0.381,0.459]    0.302
+VOY-ALL       G3    42  3.986  4.10  4   2.670   11.81  0.670  [0.639,0.719]  2    16  1.646  0.413  [0.382,0.457]    0.305
+LAT-691       G0    26  4.047  4.75  8   2.426   12.89  0.599  [0.584,0.615]  4     2  1.274  0.315  [0.297,0.335]    0.271
+ENG-691       G0    26  4.178  4.52  8   2.035   10.06  0.487  [0.475,0.499]  4     1  0.883  0.211  [0.196,0.226]    0.188
+LAT-EBEN      G0    26  4.056  6.00  6   2.183   14.40  0.538  [0.525,0.552]  4     2  0.969  0.239  [0.226,0.252]    0.206
+LAT-PICC      G0    26  4.058  5.67  6   2.449   15.21  0.603  [0.588,0.620]  4     2  1.223  0.301  [0.281,0.323]    0.260
+GER-BR1500    G0    26  4.180  4.56  8   1.792    9.41  0.429  [0.407,0.451]  4     2  0.873  0.209  [0.190,0.227]    0.186
+ITA-DANTE     G0    23  4.012  3.92  6   2.529   11.02  0.630  [0.620,0.640]  4     2  1.252  0.312  [0.299,0.324]    0.277
+instrument check (G0 cloze/log2V): voynich 0.228, LAT-691 0.271, ENG-691 0.188 (C2015: 0.207 / 0.362 / 0.299) -> FAIL
+call G0 (six NL): UNIT EFFECT  causal/h1 voy 0.552 vs NL 0.429-0.630; cloze/h1 voy 0.255 vs NL 0.209-0.315
+call G1 (six NL): UNIT EFFECT  causal/h1 voy 0.622 vs NL 0.429-0.630; cloze/h1 voy 0.347 vs NL 0.209-0.315
+call G2 (six NL): UNIT EFFECT  causal/h1 voy 0.674 vs NL 0.429-0.630; cloze/h1 voy 0.413 vs NL 0.209-0.315
+call G3 (six NL): UNIT EFFECT  causal/h1 voy 0.670 vs NL 0.429-0.630; cloze/h1 voy 0.413 vs NL 0.209-0.315
+call G0 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.552 vs NL 0.429-0.630; cloze/h1 voy 0.255 vs NL 0.209-0.315
+call G1 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.622 vs NL 0.429-0.630; cloze/h1 voy 0.347 vs NL 0.209-0.315
+call G2 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.674 vs NL 0.429-0.630; cloze/h1 voy 0.413 vs NL 0.209-0.315
+call G3 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.670 vs NL 0.429-0.630; cloze/h1 voy 0.413 vs NL 0.209-0.315
+gap causal_h1: NL median 0.569; NL/voy G0 1.03, G1 0.91, G2 0.84, G3 0.85; share of G0 excess removed by G2 6.00
+gap cloze_h1: NL median 0.270; NL/voy G0 1.06, G1 0.78, G2 0.65, G3 0.65; share of G0 excess removed by G2 6.81
+gap cloze_log2V: NL median 0.233; NL/voy G0 1.02, G1 0.82, G2 0.77, G3 0.76; share of G0 excess removed by G2 10.26
+== B-SIZE (VOY-B, secondary)
+corpus        seg    V     h1   u/w  n  causal  b/word   c/h1  95% CI         k  beta  cloze   z/h1  95% CI         z/log2V
+VOY-ALL__B    G0    20  3.857  5.16  4   2.034   11.40  0.528  [0.499,0.564]  2     8  0.915  0.237  [0.212,0.277]    0.212
+VOY-ALL__B    G1    26  3.847  4.68  4   2.260   11.42  0.587  [0.562,0.620]  2     8  1.200  0.312  [0.286,0.346]    0.255
+VOY-ALL__B    G2    38  3.829  4.37  4   2.461   11.46  0.643  [0.604,0.690]  2     8  1.468  0.383  [0.345,0.434]    0.280
+VOY-ALL__B    G3    41  3.976  4.20  3   2.523   11.42  0.635  [0.597,0.684]  2     8  1.520  0.382  [0.347,0.434]    0.284
+LAT-691__B    G0    26  4.046  4.72  8   2.488   13.29  0.615  [0.598,0.634]  4     2  1.410  0.349  [0.325,0.376]    0.300
+ENG-691__B    G0    26  4.175  4.51  8   2.085   10.59  0.499  [0.474,0.524]  4     2  1.032  0.247  [0.226,0.269]    0.219
+LAT-EBEN__B   G0    26  4.057  5.98  6   2.251   14.83  0.555  [0.537,0.572]  4     2  1.093  0.269  [0.253,0.286]    0.233
+LAT-PICC__B   G0    26  4.053  5.77  6   2.508   16.20  0.619  [0.591,0.651]  4     2  1.335  0.329  [0.299,0.359]    0.284
+GER-BR1500__B G0    26  4.174  4.56  8   1.763    8.87  0.422  [0.397,0.446]  4     2  0.804  0.193  [0.174,0.210]    0.171
+ITA-DANTE__B  G0    22  4.018  3.91  5   2.679   11.61  0.667  [0.654,0.681]  4     2  1.459  0.363  [0.346,0.381]    0.327
+instrument check (G0 cloze/log2V): voynich 0.212, LAT-691 0.300, ENG-691 0.219 (C2015: 0.207 / 0.362 / 0.299) -> PASS
+call G0 (six NL): UNIT EFFECT  causal/h1 voy 0.528 vs NL 0.422-0.667; cloze/h1 voy 0.237 vs NL 0.193-0.363
+call G1 (six NL): UNIT EFFECT  causal/h1 voy 0.587 vs NL 0.422-0.667; cloze/h1 voy 0.312 vs NL 0.193-0.363
+call G2 (six NL): UNIT EFFECT  causal/h1 voy 0.643 vs NL 0.422-0.667; cloze/h1 voy 0.383 vs NL 0.193-0.363
+call G3 (six NL): UNIT EFFECT  causal/h1 voy 0.635 vs NL 0.422-0.667; cloze/h1 voy 0.382 vs NL 0.193-0.363
+call G0 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.528 vs NL 0.422-0.667; cloze/h1 voy 0.237 vs NL 0.193-0.363
+call G1 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.587 vs NL 0.422-0.667; cloze/h1 voy 0.312 vs NL 0.193-0.363
+call G2 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.643 vs NL 0.422-0.667; cloze/h1 voy 0.383 vs NL 0.193-0.363
+call G3 (without LAT-PICC): UNIT EFFECT  causal/h1 voy 0.635 vs NL 0.422-0.667; cloze/h1 voy 0.382 vs NL 0.193-0.363
+gap causal_h1: NL median 0.585; NL/voy G0 1.11, G1 1.00, G2 0.91, G3 0.92; share of G0 excess removed by G2 1.83
+gap cloze_h1: NL median 0.299; NL/voy G0 1.26, G1 0.96, G2 0.78, G3 0.78; share of G0 excess removed by G2 1.84
+gap cloze_log2V: NL median 0.258; NL/voy G0 1.22, G1 1.01, G2 0.92, G3 0.91; share of G0 excess removed by G2 1.35
