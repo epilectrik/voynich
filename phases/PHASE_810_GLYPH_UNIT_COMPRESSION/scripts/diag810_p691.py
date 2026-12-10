@@ -7,6 +7,8 @@ PHASE_810 corpora. Is that the estimator (n-gram vs the PHASE_691 masked transfo
 own train/val/test files, in EVA letters (and G2 for Voynich), and report cloze/log2V with V fixed at 20/26/26 as in
 PHASE_691.6.
 Output: results/posthoc/diag810_p691.json, .txt
+Note (lean-expert R14): the PHASE_691 NL test lines all carry one folio id, so the bootstrap intervals in the JSON for
+LAT-691-orig and ENG-691-orig rest on a single unit and are degenerate; do not cite them.
 """
 import json
 import math

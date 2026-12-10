@@ -1,0 +1,79 @@
+{
+ "R3": {
+  "VOY-691": {
+   "positions": 11792,
+   "K": 2,
+   "beta": 8,
+   "ngram_cloze_bits": 1.011647007147538,
+   "transformer_bits": 0.893086368567342,
+   "ngram_minus_transformer": 0.11856063858019605,
+   "best_bound_bits": 0.893086368567342,
+   "best_bound_over_log2V": 0.20664072815644968
+  },
+  "LAT-691-orig": {
+   "positions": 12804,
+   "K": 4,
+   "beta": 2,
+   "ngram_cloze_bits": 1.267418155358076,
+   "transformer_bits": 1.7036584587578618,
+   "ngram_minus_transformer": -0.4362403033997859,
+   "best_bound_bits": 1.267418155358076,
+   "best_bound_over_log2V": 0.26963821075431393
+  },
+  "ENG-691-orig": {
+   "positions": 11453,
+   "K": 4,
+   "beta": 2,
+   "ngram_cloze_bits": 0.9088808164000908,
+   "transformer_bits": 1.4033979613489627,
+   "ngram_minus_transformer": -0.4945171449488719,
+   "best_bound_bits": 0.9088808164000908,
+   "best_bound_over_log2V": 0.19336080683947812
+  }
+ },
+ "R3_ratios": {
+  "LAT/VOY (/log2V)": 1.3048647919502503,
+  "ENG/VOY (/log2V)": 0.9357342502833362,
+  "C2015 LAT/VOY (/log2V)": 1.7539940791784683,
+  "C2015 ENG/VOY (/log2V)": 1.4448622036202798,
+  "LAT/VOY (bits)": 1.4191439931965637,
+  "ENG/VOY (bits)": 1.0176852411912698
+ },
+ "R8": {
+  "LAT-691": {
+   "letters_cloze_h1": 0.31488519798683834,
+   "digraphs_cloze_h1": 0.3299996715331907,
+   "letters_causal_h1": 0.5993576978506583,
+   "digraphs_causal_h1": 0.6082284355540258,
+   "digraph_set": "qu|ae|oe|ch|ph|th|."
+  },
+  "LAT-EBEN": {
+   "letters_cloze_h1": 0.23892028959617198,
+   "digraphs_cloze_h1": 0.24608269614728584,
+   "letters_causal_h1": 0.5382820988224523,
+   "digraphs_causal_h1": 0.5438477500215442,
+   "digraph_set": "qu|ae|oe|ch|ph|th|."
+  },
+  "LAT-PICC": {
+   "letters_cloze_h1": 0.30131033047897493,
+   "digraphs_cloze_h1": 0.314377215666868,
+   "letters_causal_h1": 0.60337707580026,
+   "digraphs_causal_h1": 0.6138024481940896,
+   "digraph_set": "qu|ae|oe|ch|ph|th|."
+  },
+  "GER-BR1500": {
+   "letters_cloze_h1": 0.20892714595358422,
+   "digraphs_cloze_h1": 0.22394473065833584,
+   "letters_causal_h1": 0.42855075212991856,
+   "digraphs_causal_h1": 0.44186689284964137,
+   "digraph_set": "sch|ch|ck|qu|."
+  },
+  "ENG-691": {
+   "letters_cloze_h1": 0.21139455478829594,
+   "digraphs_cloze_h1": 0.22637620248363596,
+   "letters_causal_h1": 0.48698458414309664,
+   "digraphs_causal_h1": 0.4973284261385536,
+   "digraph_set": "th|sh|ch|ph|wh|qu|ck|."
+  }
+ }
+}

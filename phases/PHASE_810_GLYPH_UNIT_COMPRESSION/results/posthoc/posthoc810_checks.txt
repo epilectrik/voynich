@@ -1,0 +1,12 @@
+POST HOC (lean-expert R3, R8)
+R3 like-for-like with PHASE_691.6 (same scored positions):
+  VOY-691       positions  11792  n-gram cloze 1.012  transformer 0.893  n-gram - transformer +0.119  best bound 0.893 (/log2V 0.207)
+  LAT-691-orig  positions  12804  n-gram cloze 1.267  transformer 1.704  n-gram - transformer -0.436  best bound 1.267 (/log2V 0.270)
+  ENG-691-orig  positions  11453  n-gram cloze 0.909  transformer 1.403  n-gram - transformer -0.495  best bound 0.909 (/log2V 0.193)
+  best-bound ratios: LAT/VOY (/log2V) 1.30, ENG/VOY (/log2V) 0.94, C2015 LAT/VOY (/log2V) 1.75, C2015 ENG/VOY (/log2V) 1.44, LAT/VOY (bits) 1.42, ENG/VOY (bits) 1.02
+R8 NL digraph merges (full-size set):
+  LAT-691     cloze/h1 0.315 -> 0.330; causal/h1 0.599 -> 0.608  (qu|ae|oe|ch|ph|th|.)
+  LAT-EBEN    cloze/h1 0.239 -> 0.246; causal/h1 0.538 -> 0.544  (qu|ae|oe|ch|ph|th|.)
+  LAT-PICC    cloze/h1 0.301 -> 0.314; causal/h1 0.603 -> 0.614  (qu|ae|oe|ch|ph|th|.)
+  GER-BR1500  cloze/h1 0.209 -> 0.224; causal/h1 0.429 -> 0.442  (sch|ch|ck|qu|.)
+  ENG-691     cloze/h1 0.211 -> 0.226; causal/h1 0.487 -> 0.497  (th|sh|ch|ph|wh|qu|ck|.)
