@@ -17,7 +17,10 @@ speculation):
   pair. The interior pairs are 41% of its pairs. Its INDEX quoted B `q`→`sh` 2.7.
 - PHASE_788 printed three rows (t, p, k) of interior-like transitions.
 - The omnibus G2 under N had never been computed.
-- **The user may still demote T1-B to descriptive at bookkeeping.**
+- **Decision (2026-12-10, delegated by the user):** T1-B stays confirmatory, and the row below enters at Tier 2 with
+  the "partly not blind" label at the next bookkeeping. The exposure bears on the cells, not on the omnibus G2, and
+  the calls hold with every pair involving a `q` start removed (309 pairs, which takes out the pre-exposed
+  `q`→`sh` and `q`→`ch` cells): G2 p 0.005, ASYM p 0.004 (post hoc; "Other routes" table).
 - Not blind, and therefore descriptive: the look-alike counts, ZL B's ALIKE, and Currier A.
 
 ## Calls (pre-registered, ZL B)
@@ -215,7 +218,7 @@ calibration did not store G2L2.
      (C4 w 0.5 detected in 19%).
    - A's LOOK is low (2 against 8.1), but A was not blind and its look-alike pairs are also word-family pairs.
 
-## Proposed registry entry (bookkeeping only on the user's word)
+## Registry entry (decided 2026-12-10 under the user's delegation; entered at the next bookkeeping)
 
 New Tier-2 row (measurement):
 

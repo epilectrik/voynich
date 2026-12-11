@@ -1,6 +1,6 @@
 # PHASE_810 — Character compression in glyph units (re-measurement of C2015)
 
-**Status:** RUN COMPLETE 2026-12-10. The write-up was revised after the lean-expert results check (`results/audit/lean_results_check.md`): the locked reading stands, and the must-fixes R5–R7 and should-fixes R3, R4, R9–R11, R15 and R17 are applied. Bookkeeping is not done; the C2015 decision is the user's (see the last section).
+**Status:** RUN COMPLETE 2026-12-10. The write-up was revised after the lean-expert results check (`results/audit/lean_results_check.md`): the locked reading stands, and the must-fixes R5–R7 and should-fixes R3, R4, R9–R11, R15 and R17 are applied. Bookkeeping is not done. C2015 decision: option (b), demote to Tier 3 (decided 2026-12-10 under the user's delegation; see the last section).
 
 **Records:**
 
@@ -166,7 +166,13 @@ The flaw is a named methodological one (unequal fit of the comparison estimators
 - **(b) Demote C2015 to Tier 3 now**, on explicit sign-off for the deviation, with the same row note. The project has demoted rows on exploratory evidence with human sign-off before (v7.49, PHASE_802).
 - **(c) The §5.1 transformer re-run.** Pre-register it with a fit gate: train the PHASE_691 architecture on each corpus until its validation cloze is at or below the n-gram's on the same positions, or report that it cannot. Then score G0 and G2 on identical positions. This is the locked route to a tier decision. It needs GPU training.
 
-**Only if (b) is chosen** (R17):
+**Decision (2026-12-10): (b).** The user delegated the choice. C2015 goes to Tier 3 at the next bookkeeping, with the row note from (a) minus its last sentence, plus: "Demoted on a named flaw (unequal fit of the comparison estimators; PHASE_810, post hoc, declared deviation from §5.1). Route back: the §5.1 transformer re-run with a fit gate."
+- **Why not (a).** The post hoc check tests the same claim, on the same corpora, scored positions and normalisation, and it names a baseline flaw in C2015's own evidence. A Tier-2 row known to rest on an unequal comparison would keep feeding the rival-exclusion list as live (the stale-row failure).
+- **Why not wait for (c).** The demotion does not claim the opposite (it does not say Voynich is as predictable as NL), so it needs no positive measurement. It only withdraws support that is shown to be unequal. Option (c) stays open as the route to restore the row, and nothing in this decision blocks it.
+- **Asymmetry check.** §5.1 would equally have barred a pro-C2015 reading from this phase. The deviation is declared here, and it runs in the self-correcting direction. It is not used to support any new claim.
+- **What still stands.** The natural-language exclusion in STATUS_BRIEF §4 keeps C132 (Tier 1). C2022 stays under its review flag below.
+
+**Consequent edits at bookkeeping** (R17):
 
 - **Rival-exclusion documents.** Remove C2015 from the basis of "natural language written one token per word: excluded" in STATUS_BRIEF §4, `CORE/frozen_conclusion.md`, `CORE/falsifications.md` and `CORE/model_boundary.md`. The remaining citations (C132, C2022) are not examined here.
 - **Speculative triad and pointers.** Mark the C2015 axis in `SPECULATIVE/engineered_substrate_triad.md` as not reproduced, and add pointer notes to C2032, C2033 and C2055, which cite C2015 as a companion axis.
