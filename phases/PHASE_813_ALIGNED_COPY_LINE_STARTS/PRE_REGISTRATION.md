@@ -528,8 +528,19 @@ One blocking item remained:
     already known (§2).
   - Claude Code then stopped it because the machine was critically low on memory. The cause was in `run813.py`: the
     main process held all 5,000 members (about 1 GB of JSON; 8.7 GB resident).
-  - **No member was measured.** There is no progress line and no members file. The orphaned process tree was
-    terminated.
+  - **Correction (made the same day).** The first version of this section said that no member was measured. That was
+    wrong. It was based on a check made before the orphaned main process had finished its first save.
+    - That process kept running for a short while after Claude Code's stop notice. Before the phase author terminated
+      it, its workers had measured 250 members of **ts_page** (the released default; member indices 0–251, all status
+      ok).
+    - The run's periodic save wrote them to `results/run813_members.json`, and the log reached "250 of 5000 members
+      (641 s)". These files were committed in the amendment commit by mistake. They are now kept only as
+      `results/audit/attempt1/run813_attempt1_members.json` and `run813_attempt1_log.txt`.
+    - **The phase author has not read these statistics.** Only the first 300 characters of the file were displayed,
+      which hold one member's source shares and no statistic, plus row counts by ensemble and status.
+    - **No choice depends on them.** The run is deterministic by seed, so the rerun recomputes the same 250 members.
+      Their statistics must equal attempt 1's, and this is checked and reported after the run. Attempt 1's partial
+      result can be neither selected nor discarded.
 - **The change** (`run813.py` only):
   - members are streamed: the main process keeps each member's seed, byte offset, error flag and line hash, and each
     worker reads its own member from the file;
