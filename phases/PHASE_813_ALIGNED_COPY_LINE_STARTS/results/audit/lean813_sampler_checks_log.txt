@@ -1,0 +1,10 @@
+A  skeleton lines 2299; readable words per line min 1 max 36; lines with 0 readable words: 0 []
+   folios 80; lines per folio mean 28.7 median 32 max 54
+   interiors 82; interior length median 5, max 26, top 5 [17, 21, 21, 22, 26]; distinct raw start glyphs per interior max 10
+   non-paragraph-initial lines whose line above has 0 readable words: 0
+B  lsq812.measure vs lsq813.measure on Currier B, nnull 200, same seed: 0 differences []; keys only in lsq813: []; exact paragraphs 0/0; G2_FK z +6.004 ASYM_FK z +3.318
+C  DP count vs brute force on 60 random cases (m 6-11, 2-4 glyphs, runs, unreadable slots, N and N_B4): 0 mismatches
+D  hybrid mixture s=[0, 0, 0, 0, 1, 2, 3] size=1000000 n=5 budget=40: 4608 calls, 2361 fell back (0.51); 23040 draws over 576 permutations; outside 0; chi2 627.8 df 575 p 0.063
+D  hybrid mixture s=[0, 0, 1, 1, 0, 0, 2, 2] size=4 n=5 budget=25: 640 calls, 465 fell back (0.73); 3200 draws over 80 permutations; outside 0; chi2 64.7 df 79 p 0.877
+D  hybrid mixture s=[0, 0, 0, 1, 1, -1, 2, 2] size=1000000 n=5 budget=30: 768 calls, 768 fell back (1.00); 3840 draws over 96 permutations; outside 0; chi2 85.7 df 95 p 0.742
+runtime 7 s

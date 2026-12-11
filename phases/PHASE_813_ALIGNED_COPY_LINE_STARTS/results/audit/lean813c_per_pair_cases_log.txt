@@ -1,0 +1,19 @@
+P  per_pair_reading branches (TAIL for the section 7 implication only when the string says so):
+   z: G2 outside; per pair G2 in band
+      -> 'per pair not distinguished on G2_FK (counts as TAIL for the section 7 implication)'; counts as TAIL for the implication: True
+   z: G2 outside; per pair G2 outside B above
+      -> 'B above per pair too (outside on G2_FK)'; counts as TAIL for the implication: False
+   z: G2 outside; per pair G2 tail, B high
+      -> 'per pair partly distinguished: G2_FK tail, B above'; counts as TAIL for the implication: False
+   z: G2 outside; per pair G2 tail, B low
+      -> 'per pair partly distinguished: G2_FK tail, B below'; counts as TAIL for the implication: False
+   z: G2 outside; per pair G2 outside B BELOW (members exceed B per pair)
+      -> 'per pair partly distinguished: G2_FK outside, B below'; counts as TAIL for the implication: False
+   z: both outside; per pair G2 out B above, ASYM in band (ALIGN_50 pattern)
+      -> 'per pair partly distinguished: G2_FK outside, B above; ASYM_FK in band'; counts as TAIL for the implication: False
+   z: both outside; per pair G2 out B above, ASYM out B below (per-pair mixed)
+      -> 'per pair partly distinguished: G2_FK outside, B above; ASYM_FK outside, B below'; counts as TAIL for the implication: False
+   z: both outside; per pair G2 in band, ASYM tail B high
+      -> 'per pair partly distinguished: G2_FK in band; ASYM_FK tail, B above'; counts as TAIL for the implication: False
+D  predicted_dp_size vs actual DP memo size (random sequences, 8-18 slots, 2-5 glyphs, planted runs):
+   800 cases; prediction below the actual memo size in 0 (worst actual/predicted 0.00)

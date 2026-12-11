@@ -1,0 +1,14 @@
+B reference (run instrument): G2 z +5.76, ASYM z +3.07, off-diagonal FK pairs 448, per-pair G2 0.174, ASYM 0.052
+== SUB_35: LABEL TAIL scale-dependent (FK NOT REPRODUCED B above; R15 TAIL B high) ['SCALE-DEPENDENT: R15 coding gives TAIL B high']; per-pair reading: per pair: G2_FK in band; ASYM_FK in band
+   G2_FK: z B +5.76 vs members median +2.36 [+0.71, +4.09], p2 0.0100 | per pair B 0.174 vs median 0.155 [0.050, 0.252], in band True, p2 0.8159
+   ASYM_FK: z B +3.07 vs members median +0.91 [-0.73, +2.86], p2 0.0597 | per pair B 0.052 vs median 0.032 [-0.028, 0.093], in band True, p2 0.5970
+   off-diagonal pairs [89, 234]; members using the exact branch 0 of 200; largest DP 0; seconds median/max [0.49631237983703613, 0.6981987953186035]; errors 0
+== ALIGN_25: LABEL TAIL B high []; per-pair reading: per pair: G2_FK tail, B high; ASYM_FK in band
+   G2_FK: z B +5.76 vs members median +2.31 [+0.69, +4.05], p2 0.0199 | per pair B 0.174 vs median 0.087 [0.026, 0.151], in band False, p2 0.0398
+   ASYM_FK: z B +3.07 vs members median +1.20 [-0.06, +2.75], p2 0.0498 | per pair B 0.052 vs median 0.026 [-0.001, 0.057], in band True, p2 0.1592
+   off-diagonal pairs [300, 349]; members using the exact branch 138 of 200; largest DP 898664; seconds median/max [2.453213095664978, 14.265583992004395]; errors 0
+== ALIGN_50: LABEL NOT REPRODUCED B above []; per-pair reading: separation stands: B outside (B above) on z and per pair on G2_FK; per pair: G2_FK outside, B above; ASYM_FK in band
+   G2_FK: z B +5.76 vs members median +0.67 [-1.06, +2.36], p2 0.0100 | per pair B 0.174 vs median 0.033 [-0.054, 0.129], in band False, p2 0.0100
+   ASYM_FK: z B +3.07 vs members median +0.49 [-1.08, +2.32], p2 0.0100 | per pair B 0.052 vs median 0.015 [-0.034, 0.070], in band True, p2 0.2687
+   off-diagonal pairs [176, 241]; members using the exact branch 200 of 200; largest DP 1168181; seconds median/max [8.431618452072144, 60.76058888435364]; errors 0
+runtime 815 s

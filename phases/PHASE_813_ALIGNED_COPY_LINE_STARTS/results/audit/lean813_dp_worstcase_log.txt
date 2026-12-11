@@ -1,0 +1,6 @@
+g 7: m 26, same-start pairs 15, counts [1, 3, 1, 1, 14, 5, 1]: DP states 142717, 1.0 s, peak memory 69 MB
+g 8: m 26, same-start pairs 13, counts [1, 9, 1, 6, 4, 1, 3, 1]: DP states 798309, 6.4 s, peak memory 238 MB
+g 9: m 26, same-start pairs 14, counts [4, 1, 3, 3, 1, 6, 4, 1, 3]: DP states 3189931, 32.7 s, peak memory 800 MB
+g 10: m 26, same-start pairs 11, counts [3, 1, 4, 1, 1, 3, 4, 1, 5, 3]: DP states 6928261, 80.3 s, peak memory 1825 MB
+g 11: m 26, same-start pairs 13, counts [3, 3, 1, 2, 1, 4, 2, 1, 1, 7, 1]: DP states 7080617, 82.6 s, peak memory 1793 MB
+g 12: m 26, same-start pairs 6, counts [1, 1, 4, 1, 3, 1, 1, 7, 2, 1, 1, 3]: NOT DONE within 90 s

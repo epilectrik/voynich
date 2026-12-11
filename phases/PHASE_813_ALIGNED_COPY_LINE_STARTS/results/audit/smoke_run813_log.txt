@@ -1,0 +1,16 @@
+generated 12 members x 5 ensembles (18 s); generator errors {'ts_page': 0, 'ts_position': 0, 'ts_align25': 0, 'ts_align50': 0, 'ts_align100': 0}
+Java determinism (forward vs reverse seed order, separate JVMs): {'ts_page': 12, 'ts_position': 12, 'ts_align25': 12, 'ts_align50': 12, 'ts_align100': 12} of 12 identical per ensemble
+B (H skeleton): interiors 82, pairs 494, K FK 11, labels ['q', 's', 'd', 'y', 't', 'o', 'sh', 'l', 'ch', 'p', 'OTHER']
+measurement determinism: 60 of 60 (ensemble, member) pairs give the same statistics twice; 58 pairs ran in two different workers
+== ts_page [Timm & Schinner generator as released (sourceChooser=page, all defaults)]
+   SCRAMBLED members: status {'ok': 12}; median z G2 +0.01, ASYM +0.12; pairs [493, 497]; unreadable [0, 1, 2]; exact-count paragraphs median 0.0; 1.3 s per member
+== ts_position [Timm & Schinner generator, released option sourceChooser=position]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.47, ASYM -0.55; pairs [493, 496]; unreadable [1, 2]; exact-count paragraphs median 0.0; 1.4 s per member
+== ts_align25 [stress: one aligned offer per line start (start above as source) with p 0.25, else page chooser]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.47, ASYM +0.01; pairs [493, 497]; unreadable [0, 1, 2]; exact-count paragraphs median 0.0; 1.3 s per member
+== ts_align50 [stress: one aligned offer per line start (start above as source) with p 0.50, else page chooser]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.01, ASYM +0.22; pairs [493, 497]; unreadable [0, 1, 2]; exact-count paragraphs median 0.0; 1.5 s per member
+== ts_align100 [stress: one aligned offer at every line start (start above as source), else page chooser]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.14, ASYM -0.15; pairs [493, 496]; unreadable [1, 2]; exact-count paragraphs median 0.0; 1.3 s per member
+B cell excess, top 6 off-diagonal: d->q +8.66; q->sh +7.93; y->d +6.70; q->ch +5.97; q->o +2.83; t->p +2.81
+runtime 77 s

@@ -1,0 +1,328 @@
+{
+ "R": 200,
+ "nnull": 500,
+ "B": {
+  "G2_FK": {
+   "obs": 180.496689189052,
+   "null_mean": 102.73668741778454,
+   "null_sd": 13.510688151520462,
+   "z": 5.755443460703113,
+   "ratio": 1.756886402761382,
+   "p_high": 0.001996007984031936,
+   "p_low": 1.0,
+   "excess": 77.76000177126747,
+   "excess_per_pair": 0.1735714325251506
+  },
+  "ASYM_FK": {
+   "obs": 63.41937528587684,
+   "null_mean": 40.2216849503011,
+   "null_sd": 7.546757749352359,
+   "z": 3.073861796818176,
+   "ratio": 1.5767458614486034,
+   "p_high": 0.001996007984031936,
+   "p_low": 1.0,
+   "excess": 23.197690335575736,
+   "excess_per_pair": 0.05178055878476727
+  }
+ },
+ "plants": {
+  "SUB_35": {
+   "label": "TAIL",
+   "direction": "scale-dependent (FK NOT REPRODUCED B above; R15 TAIL B high)",
+   "notes": [
+    "SCALE-DEPENDENT: R15 coding gives TAIL B high"
+   ],
+   "per_pair_reading": {
+    "separated": false,
+    "counts_as_tail": true,
+    "separated_stats": [],
+    "status": {
+     "G2_FK": "in band",
+     "ASYM_FK": "in band"
+    },
+    "text": "per pair: G2_FK in band; ASYM_FK in band"
+   },
+   "placement": {
+    "G2_FK": {
+     "R": 200,
+     "B": 5.755443460703113,
+     "n_ge_B": 0,
+     "n_le_B": 200,
+     "p_two_sided": 0.009950248756218905,
+     "side": "B above",
+     "outside": true,
+     "in_band": false,
+     "q05": 0.7067261112565209,
+     "median": 2.358503872674532,
+     "q95": 4.094169165280462,
+     "min": -0.46965588821673526,
+     "max": 5.300930544278109,
+     "sd": 1.0787190247143195,
+     "n_nonfinite": 0
+    },
+    "ASYM_FK": {
+     "R": 200,
+     "B": 3.073861796818176,
+     "n_ge_B": 5,
+     "n_le_B": 195,
+     "p_two_sided": 0.05970149253731343,
+     "side": "B above",
+     "outside": false,
+     "in_band": false,
+     "q05": -0.7316331245690344,
+     "median": 0.9063751063824268,
+     "q95": 2.856376367660356,
+     "min": -1.562884125204501,
+     "max": 4.060389917939761,
+     "sd": 1.0588803576313484,
+     "n_nonfinite": 0
+    }
+   },
+   "per_pair": {
+    "G2_FK": {
+     "R": 200,
+     "B": 0.1735714325251506,
+     "n_ge_B": 81,
+     "n_le_B": 119,
+     "p_two_sided": 0.8159203980099502,
+     "side": "B above",
+     "outside": false,
+     "in_band": true,
+     "q05": 0.04954124778316666,
+     "median": 0.15513497139213986,
+     "q95": 0.25189407132753616,
+     "min": -0.03225719946403215,
+     "max": 0.3453007834745407,
+     "sd": 0.06541078300198205,
+     "n_nonfinite": 0
+    },
+    "ASYM_FK": {
+     "R": 200,
+     "B": 0.05178055878476727,
+     "n_ge_B": 59,
+     "n_le_B": 141,
+     "p_two_sided": 0.5970149253731343,
+     "side": "B above",
+     "outside": false,
+     "in_band": true,
+     "q05": -0.02804784091866304,
+     "median": 0.03194050626743666,
+     "q95": 0.09345238663107754,
+     "min": -0.06194611728343287,
+     "max": 0.14046177665871537,
+     "sd": 0.037296317461669594,
+     "n_nonfinite": 0
+    }
+   },
+   "offdiag_range": [
+    89,
+    234
+   ],
+   "exact_members": 0,
+   "max_dp": 0,
+   "sec": [
+    0.49631237983703613,
+    0.6981987953186035
+   ],
+   "errors": 0
+  },
+  "ALIGN_25": {
+   "label": "TAIL",
+   "direction": "B high",
+   "notes": [],
+   "per_pair_reading": {
+    "separated": false,
+    "counts_as_tail": true,
+    "separated_stats": [],
+    "status": {
+     "G2_FK": "tail, B high",
+     "ASYM_FK": "in band"
+    },
+    "text": "per pair: G2_FK tail, B high; ASYM_FK in band"
+   },
+   "placement": {
+    "G2_FK": {
+     "R": 200,
+     "B": 5.755443460703113,
+     "n_ge_B": 1,
+     "n_le_B": 199,
+     "p_two_sided": 0.01990049751243781,
+     "side": "B above",
+     "outside": false,
+     "in_band": false,
+     "q05": 0.6853121757269007,
+     "median": 2.3090761743087995,
+     "q95": 4.051368770409439,
+     "min": -0.41640049416564273,
+     "max": 5.897608559311275,
+     "sd": 1.0980464464993367,
+     "n_nonfinite": 0
+    },
+    "ASYM_FK": {
+     "R": 200,
+     "B": 3.073861796818176,
+     "n_ge_B": 4,
+     "n_le_B": 196,
+     "p_two_sided": 0.04975124378109453,
+     "side": "B above",
+     "outside": false,
+     "in_band": false,
+     "q05": -0.060333541752514576,
+     "median": 1.2008433306496087,
+     "q95": 2.753375407089397,
+     "min": -0.9614277001678821,
+     "max": 4.433190404497459,
+     "sd": 0.8542485369844572,
+     "n_nonfinite": 0
+    }
+   },
+   "per_pair": {
+    "G2_FK": {
+     "R": 200,
+     "B": 0.1735714325251506,
+     "n_ge_B": 3,
+     "n_le_B": 197,
+     "p_two_sided": 0.03980099502487562,
+     "side": "B above",
+     "outside": false,
+     "in_band": false,
+     "q05": 0.025550327971537678,
+     "median": 0.08712246448965226,
+     "q95": 0.15081278706912607,
+     "min": -0.014994179643976589,
+     "max": 0.2018037269345617,
+     "sd": 0.03984715316008213,
+     "n_nonfinite": 0
+    },
+    "ASYM_FK": {
+     "R": 200,
+     "B": 0.05178055878476727,
+     "n_ge_B": 15,
+     "n_le_B": 185,
+     "p_two_sided": 0.15920398009950248,
+     "side": "B above",
+     "outside": false,
+     "in_band": true,
+     "q05": -0.0012739666483379953,
+     "median": 0.026418787657678848,
+     "q95": 0.05655424816733713,
+     "min": -0.02212827088979378,
+     "max": 0.09620856968440845,
+     "sd": 0.01808909359040846,
+     "n_nonfinite": 0
+    }
+   },
+   "offdiag_range": [
+    300,
+    349
+   ],
+   "exact_members": 138,
+   "max_dp": 898664,
+   "sec": [
+    2.453213095664978,
+    14.265583992004395
+   ],
+   "errors": 0
+  },
+  "ALIGN_50": {
+   "label": "NOT REPRODUCED",
+   "direction": "B above",
+   "notes": [],
+   "per_pair_reading": {
+    "separated": true,
+    "counts_as_tail": false,
+    "separated_stats": [
+     "G2_FK"
+    ],
+    "status": {
+     "G2_FK": "outside, B above",
+     "ASYM_FK": "in band"
+    },
+    "text": "separation stands: B outside (B above) on z and per pair on G2_FK; per pair: G2_FK outside, B above; ASYM_FK in band"
+   },
+   "placement": {
+    "G2_FK": {
+     "R": 200,
+     "B": 5.755443460703113,
+     "n_ge_B": 0,
+     "n_le_B": 200,
+     "p_two_sided": 0.009950248756218905,
+     "side": "B above",
+     "outside": true,
+     "in_band": false,
+     "q05": -1.0581500903915537,
+     "median": 0.667179322387209,
+     "q95": 2.3561321744360173,
+     "min": -1.6008058383230355,
+     "max": 2.73655380707719,
+     "sd": 1.012496460561236,
+     "n_nonfinite": 0
+    },
+    "ASYM_FK": {
+     "R": 200,
+     "B": 3.073861796818176,
+     "n_ge_B": 0,
+     "n_le_B": 200,
+     "p_two_sided": 0.009950248756218905,
+     "side": "B above",
+     "outside": true,
+     "in_band": false,
+     "q05": -1.0785142879129301,
+     "median": 0.4863176278001964,
+     "q95": 2.3182153995187424,
+     "min": -1.6726545813317761,
+     "max": 2.8148212497650467,
+     "sd": 1.0041368550731404,
+     "n_nonfinite": 0
+    }
+   },
+   "per_pair": {
+    "G2_FK": {
+     "R": 200,
+     "B": 0.1735714325251506,
+     "n_ge_B": 0,
+     "n_le_B": 200,
+     "p_two_sided": 0.009950248756218905,
+     "side": "B above",
+     "outside": true,
+     "in_band": false,
+     "q05": -0.053602150366296106,
+     "median": 0.03278032451807516,
+     "q95": 0.12946413832258244,
+     "min": -0.08823046375411744,
+     "max": 0.15404237450100242,
+     "sd": 0.05299520581294863,
+     "n_nonfinite": 0
+    },
+    "ASYM_FK": {
+     "R": 200,
+     "B": 0.05178055878476727,
+     "n_ge_B": 26,
+     "n_le_B": 174,
+     "p_two_sided": 0.26865671641791045,
+     "side": "B above",
+     "outside": false,
+     "in_band": true,
+     "q05": -0.03439397460948316,
+     "median": 0.014953500103669248,
+     "q95": 0.06966646005381467,
+     "min": -0.051773144482453626,
+     "max": 0.08598613155712724,
+     "sd": 0.030884234254735906,
+     "n_nonfinite": 0
+    }
+   },
+   "offdiag_range": [
+    176,
+    241
+   ],
+   "exact_members": 200,
+   "max_dp": 1168181,
+   "sec": [
+    8.431618452072144,
+    60.76058888435364
+   ],
+   "errors": 0
+  }
+ }
+}

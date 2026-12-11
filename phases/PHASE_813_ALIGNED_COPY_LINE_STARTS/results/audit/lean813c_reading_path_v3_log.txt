@@ -1,0 +1,5 @@
+R1 B reference, run seed, 500 draws: 20 of 20 statistics identical between lsq812.measure and lsq813.measure; differing: none; exact-count paragraphs (N, N_B4) 0, 0; G2_FK z +5.76, ASYM_FK z +3.07 (B values, known)
+R2 rows built: 40, status ['ok']
+R2 pass a: all rows ok: the reporting block ran to the end; labels {'ts_page': 'TAIL', 'ts_position': 'TAIL', 'ts_align25': 'TAIL', 'ts_align50': 'TAIL', 'ts_align100': 'TAIL'}
+R2 pass b: one error row per ensemble: the reporting block ran to the end; labels {'ts_page': 'UNRESOLVED', 'ts_position': 'UNRESOLVED', 'ts_align25': 'UNRESOLVED', 'ts_align50': 'UNRESOLVED', 'ts_align100': 'UNRESOLVED'}
+runtime 47 s

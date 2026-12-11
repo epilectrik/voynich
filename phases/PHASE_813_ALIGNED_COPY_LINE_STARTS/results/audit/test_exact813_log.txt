@@ -1,0 +1,32 @@
+T1/T2 exact counts and uniformity on enumerable cases
+  s=[0, 0, 1, 1, 2, 0] size=1000000: k=2  DP count 18 vs enumerated 18 glyph sequences; 216 permutations; 20000 draws, outside 0, chi2 226.4 df 215 p 0.283  ok
+  s=[0, 0, 0, 1, 1, 2, 2] size=1000000: k=4  DP count 6 vs enumerated 6 glyph sequences; 144 permutations; 20000 draws, outside 0, chi2 168.4 df 143 p 0.072  ok
+  s=[0, 0, 0, 0, 1, 2, 3] size=1000000: k=3  DP count 24 vs enumerated 24 glyph sequences; 576 permutations; 60000 draws, outside 0, chi2 611.9 df 575 p 0.139  ok
+  s=[0, -1, 0, 1, 1, 0, 2] size=1000000: k=1  DP count 28 vs enumerated 28 glyph sequences; 336 permutations; 20000 draws, outside 0, chi2 340.6 df 335 p 0.405  ok
+  s=[0, 0, 1, 1, 0, 0, 2, 2] size=4: k=4  DP count 5 vs enumerated 5 glyph sequences; 80 permutations; 20000 draws, outside 0, chi2 70.1 df 79 p 0.752  ok
+  s=[1, 1, 1, 0, 0, -1, 2, 2, 2] size=4: k=5  DP count 1 vs enumerated 1 glyph sequences; 72 permutations; 20000 draws, outside 0, chi2 88.9 df 71 p 0.074  ok
+T3 agreement with lsq811 rejection on Currier B
+  N R15 G2: rejection mean 102.67 sd 12.93 | exact mean 102.93 sd 12.73 | mean diff z +0.78, sd ratio 0.984  ok
+  N R15 ASYM: rejection mean 40.34 sd 7.14 | exact mean 40.42 sd 7.18 | mean diff z +0.44, sd ratio 1.005  ok
+  N FK G2: rejection mean 102.67 sd 12.93 | exact mean 102.93 sd 12.73 | mean diff z +0.78, sd ratio 0.984  ok
+  N FK ASYM: rejection mean 40.34 sd 7.14 | exact mean 40.42 sd 7.18 | mean diff z +0.44, sd ratio 1.005  ok
+  N: same-start count kept in every draw: rejection True, exact True (46); time rejection 0.9 s, exact 15.7 s for 3000 draws
+  N_B4 R15 G2: rejection mean 108.99 sd 12.38 | exact mean 109.42 sd 12.45 | mean diff z +1.36, sd ratio 1.006  ok
+  N_B4 R15 ASYM: rejection mean 41.37 sd 7.06 | exact mean 41.48 sd 7.08 | mean diff z +0.62, sd ratio 1.003  ok
+  N_B4 FK G2: rejection mean 108.99 sd 12.38 | exact mean 109.42 sd 12.45 | mean diff z +1.36, sd ratio 1.006  ok
+  N_B4 FK ASYM: rejection mean 41.37 sd 7.06 | exact mean 41.48 sd 7.08 | mean diff z +0.62, sd ratio 1.003  ok
+  N_B4: same-start count kept in every draw: rejection True, exact True (46); time rejection 0.8 s, exact 6.8 s for 3000 draws
+T4 hybrid against the pure exact sampler on aligned members
+  ts_align25 seed 1 G2: hybrid mean 101.14 sd 12.06 | exact mean 100.74 sd 12.15 | diff z -1.04, sd ratio 1.007  ok
+  ts_align25 seed 1 ASYM: hybrid mean 36.52 sd 6.81 | exact mean 36.51 sd 6.88 | diff z -0.02, sd ratio 1.010  ok
+  ts_align25 seed 1: 0 of 82 paragraphs used the exact count in the hybrid; same-start count kept True; time hybrid 0.6 s, exact 15.9 s
+  ts_align25 seed 2 G2: hybrid mean 101.12 sd 12.03 | exact mean 100.39 sd 11.96 | diff z -1.90, sd ratio 0.994  ok
+  ts_align25 seed 2 ASYM: hybrid mean 34.85 sd 6.52 | exact mean 34.50 sd 6.43 | diff z -1.74, sd ratio 0.987  ok
+  ts_align25 seed 2: 1 of 82 paragraphs used the exact count in the hybrid; same-start count kept True; time hybrid 2.3 s, exact 12.4 s
+  ts_align100 seed 1 G2: hybrid mean 94.49 sd 11.24 | exact mean 94.38 sd 11.28 | diff z -0.30, sd ratio 1.004  ok
+  ts_align100 seed 1 ASYM: hybrid mean 33.45 sd 6.28 | exact mean 33.30 sd 6.22 | diff z -0.78, sd ratio 0.990  ok
+  ts_align100 seed 1: 3 of 82 paragraphs used the exact count in the hybrid; same-start count kept True; time hybrid 7.1 s, exact 18.6 s
+  ts_align100 seed 2 G2: hybrid mean 104.79 sd 12.30 | exact mean 104.73 sd 12.12 | diff z -0.15, sd ratio 0.986  ok
+  ts_align100 seed 2 ASYM: hybrid mean 36.21 sd 6.53 | exact mean 36.45 sd 6.88 | diff z +1.12, sd ratio 1.053  ok
+  ts_align100 seed 2: 5 of 82 paragraphs used the exact count in the hybrid; same-start count kept True; time hybrid 12.3 s, exact 11.1 s
+RESULT: T1/T2 PASS; T3 PASS; T4 PASS

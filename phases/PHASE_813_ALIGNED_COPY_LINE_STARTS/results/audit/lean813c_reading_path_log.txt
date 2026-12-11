@@ -1,0 +1,17 @@
+R1 B reference, run seed, 500 draws: 20 of 20 statistics identical between lsq812.measure and lsq813.measure; differing: none; exact-count paragraphs (N, N_B4) 0, 0; G2_FK z +5.76, ASYM_FK z +3.07 (B values, known)
+R2 rows built: 40, status ['ok']
+R2 pass a: all rows ok: FAILED
+Traceback (most recent call last):
+  File "C:\git\epilectrik\voynich\phases\PHASE_813_ALIGNED_COPY_LINE_STARTS\scripts\audit\lean813c_reading_path.py", line 92, in main
+    exec(code, ns)
+  File "run813.main[labels and readings]", line 18, in <module>
+NameError: name 'share_summary' is not defined
+
+R2 pass b: one error row per ensemble: FAILED
+Traceback (most recent call last):
+  File "C:\git\epilectrik\voynich\phases\PHASE_813_ALIGNED_COPY_LINE_STARTS\scripts\audit\lean813c_reading_path.py", line 92, in main
+    exec(code, ns)
+  File "run813.main[labels and readings]", line 18, in <module>
+NameError: name 'share_summary' is not defined
+
+runtime 47 s
