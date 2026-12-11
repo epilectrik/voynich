@@ -1,0 +1,125 @@
+== provenance
+run git_head 3525fc1998, lock_tag at run 3525fc1998, tag now 3525fc1998, changed_since_lock_checksums []
+run checksums == input_checksums812.json at the lock tag: True (38 files)
+input files unchanged in the working tree since the lock: 38 of 38
+files touched by the results commit 7a56d3eb: phases/PHASE_812_LINE_START_GENERATORS/results/run812.json, phases/PHASE_812_LINE_START_GENERATORS/results/run812_log.txt, phases/PHASE_812_LINE_START_GENERATORS/results/run812_members.json
+B reference (500 draws) G2 z +5.949, ASYM z +3.149; record (5000) G2 +5.996, ASYM +3.168; FK labels == R15 labels for B: True
+B excess: G2 77.87, ASYM 23.24 (record G2 77.56)
+
+== labels re-derived (independent implementation of section 5)
+-- [0] timm: n_total 1000, measured 1000, bad 0
+   FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above') -> ('NOT REPRODUCED', 'B above'); stored NOT REPRODUCED B above; AGREE True
+   G2_FK     B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med -0.09 q95 +1.70 max +3.05 | margin B - max +2.89
+   ASYM_FK   B +3.15 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med -0.11 q95 +1.60 max +3.14 | margin B - max +0.01
+   G2_R15    B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med -0.04 q95 +1.72 max +3.48 | margin B - max +2.47
+   ASYM_R15  B +3.15 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med -0.11 q95 +1.51 max +2.65 | margin B - max +0.50
+   skip bound FK fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 0 p2 0.00200
+   skip bound R15 fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 0 p2 0.00200
+   skip bound FK fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 0 p2 0.00200
+   skip bound R15 fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 0 p2 0.00200
+   excess guard (in band?, members >= B, q95, max): {'G2_FK': (False, 0, np.float64(22.41), 41.54), 'ASYM_FK': (False, 0, np.float64(11.5), 22.34), 'G2_R15': (False, 0, np.float64(30.73), 61.09), 'ASYM_R15': (False, 5, np.float64(14.57), 25.46)}
+   pipeline medians |G2| 0.09, |ASYM| 0.11
+-- [1] naibbe: n_total 1000, measured 999, bad 1
+   FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above') -> ('NOT REPRODUCED', 'B above'); stored NOT REPRODUCED B above; AGREE True
+   G2_FK     B +5.95 | n>=B    0 n<=B  999 p2 0.0020 outside True | med +0.00 q95 +1.57 max +4.14 | margin B - max +1.81
+   ASYM_FK   B +3.15 | n>=B    6 n<=B  993 p2 0.0140 outside False | med -0.01 q95 +1.62 max +4.82 | margin B - max -1.67
+   G2_R15    B +5.95 | n>=B    0 n<=B  999 p2 0.0020 outside True | med +0.01 q95 +1.58 max +4.14 | margin B - max +1.81
+   ASYM_R15  B +3.15 | n>=B    5 n<=B  994 p2 0.0120 outside False | med +0.02 q95 +1.63 max +5.38 | margin B - max -2.23
+   skip bound FK fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 1 p2 0.0040; ASYM n>=B 7 p2 0.01598
+   skip bound R15 fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 1 p2 0.0040; ASYM n>=B 6 p2 0.01399
+   skip bound FK fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 6 p2 0.01399
+   skip bound R15 fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 5 p2 0.01199
+   excess guard (in band?, members >= B, q95, max): {'G2_FK': (False, 0, np.float64(20.9), 53.87), 'G2_R15': (False, 0, np.float64(21.83), 53.87)}
+   pipeline medians |G2| 0.00, |ASYM| 0.01
+-- [2] minimal_device: n_total 1000, measured 1000, bad 0
+   FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above') -> ('NOT REPRODUCED', 'B above'); stored NOT REPRODUCED B above; AGREE True
+   G2_FK     B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med -0.10 q95 +1.64 max +4.09 | margin B - max +1.86
+   ASYM_FK   B +3.15 | n>=B    2 n<=B  998 p2 0.0060 outside True | med -0.08 q95 +1.76 max +3.17 | margin B - max -0.03
+   G2_R15    B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med -0.09 q95 +1.73 max +3.98 | margin B - max +1.97
+   ASYM_R15  B +3.15 | n>=B    3 n<=B  997 p2 0.0080 outside True | med -0.09 q95 +1.84 max +3.43 | margin B - max -0.28
+   skip bound FK fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 2 p2 0.00599
+   skip bound R15 fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 3 p2 0.00799
+   skip bound FK fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 2 p2 0.00599
+   skip bound R15 fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 3 p2 0.00799
+   excess guard (in band?, members >= B, q95, max): {'G2_FK': (False, 0, np.float64(21.42), 47.6), 'ASYM_FK': (False, 1, np.float64(13.08), 24.57), 'G2_R15': (False, 0, np.float64(21.0), 43.6), 'ASYM_R15': (False, 2, np.float64(13.43), 25.36)}
+   pipeline medians |G2| 0.10, |ASYM| 0.08
+-- [3] grille:EXTENDED/random/d2/continue/keep/noredraw/full/V0: n_total 1000, measured 1000, bad 0
+   FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above') -> ('NOT REPRODUCED', 'B above'); stored NOT REPRODUCED B above; AGREE True
+   G2_FK     B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med +0.02 q95 +1.72 max +3.74 | margin B - max +2.20
+   ASYM_FK   B +3.15 | n>=B    1 n<=B  999 p2 0.0040 outside True | med -0.06 q95 +1.67 max +3.60 | margin B - max -0.45
+   G2_R15    B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med -0.01 q95 +1.73 max +3.74 | margin B - max +2.20
+   ASYM_R15  B +3.15 | n>=B    1 n<=B  999 p2 0.0040 outside True | med -0.06 q95 +1.67 max +3.24 | margin B - max -0.09
+   skip bound FK fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   skip bound R15 fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   skip bound FK fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   skip bound R15 fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   excess guard (in band?, members >= B, q95, max): {'G2_FK': (False, 0, np.float64(23.08), 50.0), 'ASYM_FK': (False, 3, np.float64(13.86), 29.81), 'G2_R15': (False, 0, np.float64(24.07), 50.0), 'ASYM_R15': (False, 4, np.float64(14.29), 27.98)}
+   pipeline medians |G2| 0.02, |ASYM| 0.06
+-- [4] grille:STEELMAN/chain/d2/continue/keep/noredraw/full/V0: n_total 1000, measured 1000, bad 0
+   FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above') -> ('NOT REPRODUCED', 'B above'); stored NOT REPRODUCED B above; AGREE True
+   G2_FK     B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med +0.21 q95 +2.13 max +4.13 | margin B - max +1.82
+   ASYM_FK   B +3.15 | n>=B    1 n<=B  999 p2 0.0040 outside True | med -0.04 q95 +1.74 max +3.44 | margin B - max -0.29
+   G2_R15    B +5.95 | n>=B    0 n<=B 1000 p2 0.0020 outside True | med +0.24 q95 +2.15 max +4.08 | margin B - max +1.87
+   ASYM_R15  B +3.15 | n>=B    1 n<=B  999 p2 0.0040 outside True | med -0.06 q95 +1.78 max +3.55 | margin B - max -0.40
+   skip bound FK fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   skip bound R15 fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   skip bound FK fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   skip bound R15 fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   excess guard (in band?, members >= B, q95, max): {'G2_FK': (False, 0, np.float64(32.96), 62.54), 'ASYM_FK': (False, 2, np.float64(13.96), 25.79), 'G2_R15': (False, 1, np.float64(35.13), 78.11), 'ASYM_R15': (False, 3, np.float64(14.58), 28.89)}
+   pipeline medians |G2| 0.21, |ASYM| 0.04
+-- [5] grille:PUBLISHED/random/d2/reset/keep/noredraw/restricted/V0: n_total 1000, measured 998, bad 2
+   FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above') -> ('NOT REPRODUCED', 'B above'); stored NOT REPRODUCED B above; AGREE True
+   G2_FK     B +5.95 | n>=B    0 n<=B  998 p2 0.0020 outside True | med +0.02 q95 +1.84 max +3.20 | margin B - max +2.75
+   ASYM_FK   B +3.15 | n>=B    1 n<=B  997 p2 0.0040 outside True | med -0.11 q95 +1.51 max +3.34 | margin B - max -0.20
+   G2_R15    B +5.95 | n>=B    0 n<=B  998 p2 0.0020 outside True | med +0.05 q95 +1.87 max +3.20 | margin B - max +2.75
+   ASYM_R15  B +3.15 | n>=B    1 n<=B  997 p2 0.0040 outside True | med -0.13 q95 +1.54 max +3.34 | margin B - max -0.20
+   skip bound FK fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 2 p2 0.0060; ASYM n>=B 3 p2 0.00799
+   skip bound R15 fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 2 p2 0.0060; ASYM n>=B 3 p2 0.00799
+   skip bound FK fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   skip bound R15 fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 1 p2 0.00400
+   excess guard (in band?, members >= B, q95, max): {'G2_FK': (False, 0, np.float64(24.15), 45.87), 'ASYM_FK': (False, 1, np.float64(11.81), 28.11), 'G2_R15': (False, 0, np.float64(24.24), 45.87), 'ASYM_R15': (False, 1, np.float64(12.46), 28.11)}
+   pipeline medians |G2| 0.02, |ASYM| 0.11
+-- [6] grille:EXTENDED/random/d2/reset/keep/noredraw/full/V0: n_total 1000, measured 998, bad 2
+   FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above') -> ('NOT REPRODUCED', 'B above'); stored NOT REPRODUCED B above; AGREE True
+   G2_FK     B +5.95 | n>=B    0 n<=B  998 p2 0.0020 outside True | med +0.06 q95 +1.78 max +3.87 | margin B - max +2.08
+   ASYM_FK   B +3.15 | n>=B    2 n<=B  996 p2 0.0060 outside True | med -0.19 q95 +1.71 max +3.77 | margin B - max -0.62
+   G2_R15    B +5.95 | n>=B    0 n<=B  998 p2 0.0020 outside True | med +0.07 q95 +1.82 max +3.87 | margin B - max +2.08
+   ASYM_R15  B +3.15 | n>=B    3 n<=B  995 p2 0.0080 outside True | med -0.17 q95 +1.67 max +3.77 | margin B - max -0.62
+   skip bound FK fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 2 p2 0.0060; ASYM n>=B 4 p2 0.00999
+   skip bound R15 fill +1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 2 p2 0.0060; ASYM n>=B 5 p2 0.01199
+   skip bound FK fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 2 p2 0.00599
+   skip bound R15 fill -1e9: ('NOT REPRODUCED', 'B above'); G2 n>=B 0 p2 0.0020; ASYM n>=B 3 p2 0.00799
+   excess guard (in band?, members >= B, q95, max): {'G2_FK': (False, 0, np.float64(23.38), 50.54), 'ASYM_FK': (False, 3, np.float64(13.44), 26.88), 'G2_R15': (False, 0, np.float64(24.37), 50.54), 'ASYM_R15': (False, 3, np.float64(13.59), 28.06)}
+   pipeline medians |G2| 0.06, |ASYM| 0.19
+
+== pooled: 6995 measured members; G2_FK max +4.14 (B +5.95); members >= B on G2: 0; on ASYM: 13 (N(0,1) expectation at B ASYM 5.7)
+
+== descriptives
+-- timm
+   SAME_RATIO B 0.555: members min 0.832, median 1.097; members <= B 0
+   X_ROW_S_FK median +1.63 [q05 -0.07, q95 +3.57], share > 0 0.940, share > B(+0.74) 0.797; X_L_S median +0.53; X_W2_S median +0.46; rank r(X_ROW_S, X_L_S) +0.27
+   G2_FK z median -0.086, share > 0 0.462; G2 excess FK median -1.15 (share > 0 0.462, max 41.5), R15 median -0.76; median as % of B excess -1.5%
+-- naibbe
+   SAME_RATIO B 0.555: members min 0.713, median 1.002; members <= B 0
+   X_ROW_S_FK median -0.03 [q05 -1.66, q95 +1.76], share > 0 0.489, share > B(+0.74) 0.217; X_L_S median +0.09; X_W2_S median +0.02; rank r(X_ROW_S, X_L_S) +0.12
+   G2_FK z median +0.000, share > 0 0.501; G2 excess FK median +0.00 (share > 0 0.501, max 53.9), R15 median +0.12; median as % of B excess 0.0%
+-- minimal_device
+   SAME_RATIO B 0.555: members min 0.735, median 0.997; members <= B 0
+   X_ROW_S_FK median +0.05 [q05 -1.66, q95 +1.74], share > 0 0.523, share > B(+0.74) 0.232; X_L_S median -0.05; X_W2_S median -0.04; rank r(X_ROW_S, X_L_S) +0.15
+   G2_FK z median -0.095, share > 0 0.461; G2 excess FK median -1.22 (share > 0 0.461, max 47.6), R15 median -1.04; median as % of B excess -1.6%
+-- grille:EXTENDED/random/d2/continue/keep/noredraw/full/V0
+   SAME_RATIO B 0.555: members min 0.710, median 0.994; members <= B 0
+   X_ROW_S_FK median +0.14 [q05 -1.46, q95 +1.93], share > 0 0.560, share > B(+0.74) 0.250; X_L_S median +0.07; X_W2_S median +0.01; rank r(X_ROW_S, X_L_S) +0.08
+   G2_FK z median +0.020, share > 0 0.510; G2 excess FK median +0.28 (share > 0 0.510, max 50.0), R15 median -0.19; median as % of B excess 0.4%
+-- grille:STEELMAN/chain/d2/continue/keep/noredraw/full/V0
+   SAME_RATIO B 0.555: members min 0.685, median 1.009; members <= B 0
+   X_ROW_S_FK median +1.20 [q05 -0.91, q95 +4.15], share > 0 0.817, share > B(+0.74) 0.620; X_L_S median +0.60; X_W2_S median +0.26; rank r(X_ROW_S, X_L_S) +0.48
+   G2_FK z median +0.215, share > 0 0.579; G2 excess FK median +3.35 (share > 0 0.579, max 62.5), R15 median +3.68; median as % of B excess 4.3%
+-- grille:PUBLISHED/random/d2/reset/keep/noredraw/restricted/V0
+   SAME_RATIO B 0.555: members min 0.947, median 1.178; members <= B 0
+   X_ROW_S_FK median +0.09 [q05 -1.55, q95 +1.93], share > 0 0.535, share > B(+0.74) 0.269; X_L_S median +0.03; X_W2_S median +0.14; rank r(X_ROW_S, X_L_S) +0.08
+   G2_FK z median +0.018, share > 0 0.507; G2 excess FK median +0.25 (share > 0 0.507, max 45.9), R15 median +0.60; median as % of B excess 0.3%
+-- grille:EXTENDED/random/d2/reset/keep/noredraw/full/V0
+   SAME_RATIO B 0.555: members min 0.893, median 1.177; members <= B 0
+   X_ROW_S_FK median -0.05 [q05 -1.49, q95 +1.85], share > 0 0.473, share > B(+0.74) 0.229; X_L_S median +0.02; X_W2_S median +0.01; rank r(X_ROW_S, X_L_S) +0.12
+   G2_FK z median +0.056, share > 0 0.518; G2 excess FK median +0.75 (share > 0 0.518, max 50.5), R15 median +0.95; median as % of B excess 1.0%
