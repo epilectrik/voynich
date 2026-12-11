@@ -60,6 +60,6 @@
  "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/java/de/voynich/text/sourcechooser/AlignStartChooser.java": "cc580c989e1c8eca568bc4babc98fdbe68919dea08dc6d2a69b712d4fa8dc7f1",
  "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/exact813.py": "0fee133d382d19c8e1758cbf38bf15b48a6cb7367cd2a83dbc304ab617c42170",
  "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/lsq813.py": "71bae9c6245feb42d9c401e9ee3a92780dc4b56e5e865236c0a1dc6a3489bf60",
- "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/run813.py": "4b11d64ff4164433a86b505fc2c63533a18b54afd3c291155b130f4e20ad161f",
+ "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/run813.py": "a932e02e0660396e367d28157d65bdfb66a26c9f41f53082f6e7b36a9b2ca802",
  "scripts/voynich.py": "9d807cb42cab5ffa7c918e0beff0f4e3c7ae98e060d6d755605515dba328a84e"
 }

@@ -518,3 +518,28 @@ One blocking item remained:
 | E10 | note | §8: the one-offer dose is selective; I contains the page chooser's own aligned copies |
 | E11 | note | checksum write step (§9); `maxtasksperchild=50`; per-pair FK only stated in §8 |
 | E12 | note | §7: named per-pair statistics, UNRESOLVED handling, qualifiers for B above counted as TAIL, per-pair placement in every reading |
+
+## 11. Lock amendment 1 (2026-12-11, after the first locked attempt; tag `phase813-lock2`)
+
+- **What happened.** Attempt 1 ran from `phase813-lock` (afe9730a).
+  - It generated all 5,000 members (0 generator errors). The file SHA-256 hashes are recorded in
+    `results/audit/attempt1/run813_attempt1.json`.
+  - It measured B's reference: G2 z +5.76, ASYM z +3.07, G2L2 z +0.10, SAME_RATIO 0.555. These are B's values,
+    already known (§2).
+  - Claude Code then stopped it because the machine was critically low on memory. The cause was in `run813.py`: the
+    main process held all 5,000 members (about 1 GB of JSON; 8.7 GB resident).
+  - **No member was measured.** There is no progress line and no members file. The orphaned process tree was
+    terminated.
+- **The change** (`run813.py` only):
+  - members are streamed: the main process keeps each member's seed, byte offset, error flag and line hash, and each
+    worker reads its own member from the file;
+  - `LOCK_TAG` = `phase813-lock2`.
+
+  Nothing else changed: generator, seeds, statistics, sampler, labels, readings, R and NNULL.
+- **Checks:**
+  - the scrambled smoke gives identical statistics before and after the change (120 of 120 rows, `results/audit/
+    attempt1/smoke_run813_members_before_amendment.json` against `results/audit/smoke_run813_members.json`);
+  - Java determinism 12 of 12 per ensemble; measurement determinism 60 of 60;
+  - indexing attempt 1's 5,000 members takes 38 MB in the main process.
+- **The rerun regenerates the members from the same seeds.** Their file hashes must equal attempt 1's. This is a
+  further determinism check, reported in the write-up.

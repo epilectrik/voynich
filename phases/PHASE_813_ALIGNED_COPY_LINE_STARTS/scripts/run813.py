@@ -49,6 +49,7 @@ TIMING_OFFSET = 5000                          # timing members use member indice
 OUT = PHD / 'results' / ('audit' if (SMOKE or TIMING) else '')
 STEM = 'smoke_run813' if SMOKE else 'timing_run813' if TIMING else 'run813'
 CHECKSUMS = PHD / 'results' / 'input_checksums813.json'
+LOCK_TAG = 'phase813-lock2'      # lock amendment 1 (PRE_REGISTRATION section 11): members streamed from file offsets
 PROFILE = ('G2L2_FK', 'X_ROW_S_FK')
 _G = {}
 
@@ -76,7 +77,7 @@ def provenance():
     cs = checksums()
     locked = json.loads(CHECKSUMS.read_text(encoding='utf-8')) if CHECKSUMS.exists() else {}
     changed = sorted(k for k in set(cs) | set(locked) if cs.get(k) != locked.get(k))
-    return {'git_head': git('rev-parse', 'HEAD'), 'lock_tag': git('rev-parse', 'phase813-lock^{commit}'),
+    return {'git_head': git('rev-parse', 'HEAD'), 'lock_tag': git('rev-parse', f'{LOCK_TAG}^{{commit}}'), 'lock_tag_name': LOCK_TAG,
             'timm_selfcitation_commit': T._git_head(T.TS_DIR), 'root_resolved': str(S.ROOT.resolve()),
             'allow_unlocked': os.environ.get('ALLOW_UNLOCKED', ''),
             'checksums': cs, 'changed_since_lock_checksums': changed}
@@ -89,7 +90,8 @@ def _init(sk, merged, cells):
 
 
 def one(task):
-    e, m, rep, gen = task
+    e, m, rep, ref = task
+    gen = read_member_at(*ref) if isinstance(ref, tuple) else ref    # amendment 1: the worker reads its own member
     name = T.ENSEMBLES[e]
     t0 = time.time()
     row = {'e': e, 'm': m, 'rep': rep, 'pid': os.getpid(), 'seed': gen.get('seed')}
@@ -163,9 +165,30 @@ def share_summary(ok):
     return out
 
 
-def read_members(path):
-    with open(path, encoding='utf-8') as f:
-        return [json.loads(x) for x in f if x.strip()]
+def index_members(path):
+    """Amendment 1: one pass over a generated JSONL file, keeping only each member's seed, byte offset, error flag and
+    line hash. The main process never holds the members (attempt 1 held all 5,000, about 1 GB of JSON, and was stopped
+    for low system memory before any member was measured)."""
+    out = []
+    with open(path, 'rb') as f:
+        while True:
+            off = f.tell()
+            raw = f.readline()
+            if not raw:
+                break
+            if not raw.strip():
+                continue
+            x = json.loads(raw.decode('utf-8'))
+            out.append({'seed': x['seed'], 'offset': off, 'error': 'error' in x,
+                        'sha': hashlib.sha256(raw.rstrip(b'\r\n')).hexdigest()})
+            del x
+    return out
+
+
+def read_member_at(path, offset):
+    with open(path, 'rb') as f:
+        f.seek(offset)
+        return json.loads(f.readline().decode('utf-8'))
 
 
 def main():
@@ -183,7 +206,7 @@ def main():
     pv = res['provenance']
     if not (SMOKE or TIMING) and not os.environ.get('ALLOW_UNLOCKED'):
         if not pv['lock_tag']:
-            raise SystemExit('tag phase813-lock not found: the locked run needs the lock')
+            raise SystemExit(f'tag {LOCK_TAG} not found: the locked run needs the lock')
         if pv['changed_since_lock_checksums']:
             raise SystemExit(f'input files differ from the lock checksums: {pv["changed_since_lock_checksums"]}')
     t0 = time.time()
@@ -196,24 +219,25 @@ def main():
     paths = generate_all(sk, nm)
     res['generated'] = {n: {'file': str(p.relative_to(S.ROOT)).replace('\\', '/'), 'sha256': T.file_sha256(p)}
                         for n, p in paths.items()}
-    members = {n: read_members(p) for n, p in paths.items()}
-    for n, ms in members.items():
+    index = {n: index_members(p) for n, p in paths.items()}
+    for n, ms in index.items():
         assert [x['seed'] for x in ms] == [T.gen_seed(T.ENSEMBLES.index(n), m + M0) for m in range(nm)], n
-        res['generated'][n]['errors'] = sum('error' in x for x in ms)
+        res['generated'][n]['errors'] = sum(x['error'] for x in ms)
+        res['generated'][n]['member_sha256'] = [x['sha'] for x in ms]
     log(f'generated {nm} members x {len(T.ENSEMBLES)} ensembles ({time.time() - t0:.0f} s); generator errors '
         f'{ {n: v["errors"] for n, v in res["generated"].items()} }')
     if SMOKE:
         rev = generate_all(sk, nm, '_rev')
         same = {}
         for n in T.ENSEMBLES:
-            a = {x['seed']: json.dumps(x.get('lines', x.get('error'))) for x in members[n]}
-            b = {x['seed']: json.dumps(x.get('lines', x.get('error'))) for x in read_members(rev[n])}
+            a = {x['seed']: x['sha'] for x in index[n]}
+            b = {x['seed']: x['sha'] for x in index_members(rev[n])}
             same[n] = sum(a[s] == b[s] for s in a)
         log(f'Java determinism (forward vs reverse seed order, separate JVMs): {same} of {nm} identical per ensemble')
         res['java_determinism'] = same
 
     if TIMING:
-        return timing_report(res, sk, merged, members, nm, log, fh, t0)
+        return timing_report(res, sk, merged, paths, index, nm, log, fh, t0)
 
     # 2. Currier B reference
     pB = S.paragraphs(sk, sk['lines'], merged)
@@ -230,13 +254,15 @@ def main():
 
     # 3. measurement
     reps = (0, 1) if SMOKE else (0,)
-    tasks = [(e, m, rep, members[n][m]) for rep in reps for e, n in enumerate(T.ENSEMBLES) for m in range(nm)]
+    ntasks = len(reps) * len(T.ENSEMBLES) * nm
+    tasks = ((e, m, rep, (str(paths[n]), index[n][m]['offset'])) for rep in reps for e, n in enumerate(T.ENSEMBLES)
+             for m in range(nm))
     rows = []
     with Pool(WORKERS, initializer=_init, initargs=(sk, merged, cells), maxtasksperchild=50) as pool:   # E11 b
         for r in pool.imap_unordered(one, tasks, chunksize=2):
             rows.append(r)
             if len(rows) % 250 == 0:
-                log(f'  {len(rows)} of {len(tasks)} members ({time.time() - t0:.0f} s)')
+                log(f'  {len(rows)} of {ntasks} members ({time.time() - t0:.0f} s)')
                 (OUT / f'{STEM}_members.json').write_text(json.dumps(rows), encoding='utf-8')
     (OUT / f'{STEM}_members.json').write_text(json.dumps(rows), encoding='utf-8')
     if SMOKE:
@@ -341,9 +367,9 @@ def main():
     fh.close()
 
 
-def timing_report(res, sk, merged, members, nm, log, fh, t0):
+def timing_report(res, sk, merged, paths, index, nm, log, fh, t0):
     """Timing smoke (D13 d): unscrambled members at pool scale; writes timing, memory and source shares only."""
-    tasks = [(e, m, 0, members[n][m]) for e, n in enumerate(T.ENSEMBLES) for m in range(nm)]
+    tasks = [(e, m, 0, (str(paths[n]), index[n][m]['offset'])) for e, n in enumerate(T.ENSEMBLES) for m in range(nm)]
     cells = S.recode(S.build(S.paragraphs(sk, sk['lines'], merged))[0])['table_labels']
     rows = []
     with Pool(WORKERS, initializer=_init, initargs=(sk, merged, cells)) as pool:

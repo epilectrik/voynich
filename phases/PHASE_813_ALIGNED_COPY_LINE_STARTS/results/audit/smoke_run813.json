@@ -5,15 +5,16 @@
  "seed": 813,
  "smoke": true,
  "provenance": {
-  "git_head": "aae4ce940c6bccc03c4ec6799576a8996629f626",
-  "lock_tag": "phase813-lock^{commit}",
+  "git_head": "afe9730a5739d137887023de17786df9f2b2e5b9",
+  "lock_tag": "phase813-lock2^{commit}",
+  "lock_tag_name": "phase813-lock2",
   "timm_selfcitation_commit": "a6ede2202dd7ad6285ce2c007bf22c2a0e7709b7",
   "root_resolved": "C:\\git\\epilectrik\\voynich",
   "allow_unlocked": "",
   "checksums": {
    "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/lsq813.py": "71bae9c6245feb42d9c401e9ee3a92780dc4b56e5e865236c0a1dc6a3489bf60",
    "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/exact813.py": "0fee133d382d19c8e1758cbf38bf15b48a6cb7367cd2a83dbc304ab617c42170",
-   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/run813.py": "4b11d64ff4164433a86b505fc2c63533a18b54afd3c291155b130f4e20ad161f",
+   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/run813.py": "a932e02e0660396e367d28157d65bdfb66a26c9f41f53082f6e7b36a9b2ca802",
    "phases/PHASE_812_LINE_START_GENERATORS/scripts/lsq812.py": "9e3bb4b6c9e3a22062692482e7d071b3cfc1cca012a5717cfef92bb697f93a30",
    "scripts/voynich.py": "9d807cb42cab5ffa7c918e0beff0f4e3c7ae98e060d6d755605515dba328a84e",
    "data/transcriptions/interlinear_full_words.txt": "13c9441d8cd1f6883b3b8f47aa88df84d8c5a6ef30606734e5665e98a2671915",
@@ -76,69 +77,7 @@
    "external/jdk17/jdk-17.0.21.1+2/release": "c7ad72e2c96c8f5fcf75ed77a1aa725c92656fac727a6e223b50bfda59bbcbad"
   },
   "changed_since_lock_checksums": [
-   "data/transcriptions/interlinear_full_words.txt",
-   "external/jdk17/jdk-17.0.21.1+2/release",
-   "external/timm-selfcitation/executable/conf.properties",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/Constants.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/Glyph.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/GlyphGroup.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/SelfCitationTextGenerator.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/StatisticHelper.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/Substitution.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/CurveLineCanFollow.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/DummyCanFollow.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/I_CanFollow.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/StatisticCanFollow.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/VoynichCanFollow.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/vms/CalcGephiElements.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/vms/FollowMatrix.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/vms/VoynichGroups.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/vms/VoynichGroupsThree.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/canfollow/vms/VoynichGroupsTwo.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/morph/AbstractBaseGroupMorpher.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/morph/I_GroupMorpher.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/morph/MorphTester.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/morph/SlimGroupMorpher.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/sourcechooser/ChooserHelper.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/sourcechooser/I_SourceGroupChooser.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/sourcechooser/PageSourceGroupChooser.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/sourcechooser/PositionSourceGroupChooser.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/sourcechooser/RandomSourceGroupChooser.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/Config.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/Converter.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/FileTools.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/GephiNode.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/Levenshtein.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/PropertiesLoader.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/StringUtil.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/random/I_RandomNumberGenerator.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/random/PseudoRandomNumberGenerator.java",
-   "external/timm-selfcitation/source/src/main/java/de/voynich/text/util/random/RealRandomNumberGenerator.java",
-   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/band778.py",
-   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/fit778.py",
-   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/fit_extend778.py",
-   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/gates778.py",
-   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/grille778.py",
-   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/prelock_controls778.py",
-   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/run778.py",
-   "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/cal786.py",
-   "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ctl786.py",
-   "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py",
-   "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/run786.py",
-   "phases/PHASE_788_LINE_START_POSITION/scripts/cal788.py",
-   "phases/PHASE_788_LINE_START_POSITION/scripts/ls788.py",
-   "phases/PHASE_788_LINE_START_POSITION/scripts/run788.py",
-   "phases/PHASE_811_LINE_START_SEQUENCE/scripts/cal811.py",
-   "phases/PHASE_811_LINE_START_SEQUENCE/scripts/lsq811.py",
-   "phases/PHASE_811_LINE_START_SEQUENCE/scripts/place811.py",
-   "phases/PHASE_811_LINE_START_SEQUENCE/scripts/run811.py",
-   "phases/PHASE_812_LINE_START_GENERATORS/scripts/lsq812.py",
-   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/java/de/voynich/text/SkeletonDriver.java",
-   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/java/de/voynich/text/sourcechooser/AlignStartChooser.java",
-   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/exact813.py",
-   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/lsq813.py",
-   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/run813.py",
-   "scripts/voynich.py"
+   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/run813.py"
   ]
  },
  "skeleton_sha256": "19bbf6965dce98e90d4e29533586d600be786a275141b9178a7fe90d44d42ea4",
@@ -147,27 +86,97 @@
   "ts_page": {
    "file": "external/phase813_gen/smoke_run813_ts_page.jsonl",
    "sha256": "c51f31fbc76b07a537dacd0ab05eb85371d707693e08285a8ce3f6b78cc0f24d",
-   "errors": 0
+   "errors": 0,
+   "member_sha256": [
+    "a0877fb487bf3d6533739584cf9433c6c4cb0f05be9938085dbc126b593a31e8",
+    "f8f52568e0058c998e77279a93f036196990f005f96fb29efbdfc36629bfba60",
+    "2922b5d01f9b02565d805b0c67c3d28b8238a9109bbd33aaf25e6488cd514e41",
+    "8351745c8d3cdb8ca36d23cfa7f9d7b0be7b7de220342ff8a16c3ba9c018c40b",
+    "0f29579ec38da657054b8e814fcfe35c63f6d3d8b46a2c2f715f4bbe6606b0eb",
+    "c197a10c9c9eeb9a4debf292fe9b425223164a46ee27d0375c89eff548b95b19",
+    "d3aaf57325d7df201f8fc38f566ef90b05759617ab56d9d4c936439162fd2fc9",
+    "6240e51830e00d71d33be0e245646dbc87c77f3094b2572feb7e8a95a14afb96",
+    "8db393abe99dd7648c5faa7085d20d4ec1854ba9e0021a9da862c735ba95f9da",
+    "8230d1192ee5ce7a78f75a1bc68d3e2c829ae9da993d0af9ae09aa3b00deb132",
+    "6e176602210ff432689a6879d866dda5bfc0766d6ea0a360f61ec73c9dd88b23",
+    "9debe27844621f3e6593ec3a1fbc3786150a63c201f4b8c0ea1da09a58c00dfe"
+   ]
   },
   "ts_position": {
    "file": "external/phase813_gen/smoke_run813_ts_position.jsonl",
    "sha256": "d7fb39c5d4501e41139b38352017e6850b2971667825dcfb5289ce61e05269d6",
-   "errors": 0
+   "errors": 0,
+   "member_sha256": [
+    "3a68c095d81bd9435012e8fa8a1af2641476882a9ae84f8fb7c9fba2a8e6ea19",
+    "6e7dc022b66ccbc9692c01aa1ed63af1ae290607b78a46c3408bd93d87cbf287",
+    "37e209cf231d155a094823de98f2eac4de1075491b62d36f3632490f36471a61",
+    "3d694c925901b8df2dd433d7bba96841484e64de146c7418d68a46a99f934799",
+    "7274a5fc9269a900adabfdb004eea2e22d92c2bb0bec2b60b8b719e84b46ca4d",
+    "2e3da7cd1f9461820e1243f4175d56dfd776b7b9df38d4d11a260b5cad28b54b",
+    "4695b9bc6b0eb63a455cc5b6f68c551c6005d709d728e8fd1324c37248c8cee8",
+    "bf1175167eef77670b9097f2c228b31fa6a24ba0437831a31f069509ae7a3e55",
+    "434cd27689b7cc500e7158d9e13ee907787c095143334c00ea829345433d929a",
+    "c89b8d975f6cc92c93cf76d53a3d1a6419b5b5b69d217158bb4e0799cc81f0cb",
+    "cf88d61b13e9bd8a7a6f3acf151906434cb54da359058211c2362f809cbc3705",
+    "60f76d05c59cecf1ed35abb2a5cd715fb421c76eebb254332b721dcbf787578a"
+   ]
   },
   "ts_align25": {
    "file": "external/phase813_gen/smoke_run813_ts_align25.jsonl",
    "sha256": "d2bb8e6195b56f8db726c41f6d462361eadc647a78e5e0958ce93951bd59bca3",
-   "errors": 0
+   "errors": 0,
+   "member_sha256": [
+    "988123221625875966fc78d73a754ac1a356b31baee41e1387a545ee5355306c",
+    "f327bca0032eb486b86df9e16f0e733faa22988ae22c24219c50e84b4cebb09d",
+    "89f146d918a6469a679f7a87eb72e91b1b37667dfb7468134d67f0c057a08dbc",
+    "f9194facb277627bdbe02dc204a079b59c86f40ea0620a094f6860e0af7aa6c3",
+    "bf90f5e8be1a13c5fd29c2ad0fb7043f7c657e7818c0aaf3dc022971b68dd9bd",
+    "9d9a347adad45ba1ad660a42a375ce1531fcd4ff6e8d76eb62f49e25146057e0",
+    "4b7e31f32ed7a66c4243db523f9bd64c6f01292f34812d045dd202441c6f75d0",
+    "a561fa18adfa288766cd3a36302ae71f761afc94a92345f29c1e2f6cbeac8776",
+    "af96883f17beb42ea83b486dbfa86a7878c423fbc0b9790896d38e6bd63663b4",
+    "e1319baf445b7dfcda72cab3658766782e6dd36f300a064ebda03208b2a2ce40",
+    "0231aa8490f11352554dea346f7c6b7537ae4bbc3de7fc808e7041498a8fd765",
+    "d569aa661f609e84be88bdfafa1902e66186e19ca9d7942ee7fb4d39986012f1"
+   ]
   },
   "ts_align50": {
    "file": "external/phase813_gen/smoke_run813_ts_align50.jsonl",
    "sha256": "c15f1a7d0480b105fe4e4233e4f668f1f05edda0cd2019ecbc4e8ecdf8ad377b",
-   "errors": 0
+   "errors": 0,
+   "member_sha256": [
+    "ef797631bc57139051cf4d1379f8611fef8fba2095a7fbd055b7b4c95354b424",
+    "58a04734c94d8a028c558c0c577c56f75d8ac5d3bc59d262b9f4ac2fd71d9a6e",
+    "bd7cbb8082b4e792c117ce85e0ea77023b32625694c8b74bfb8ed3533bb41c49",
+    "715ea01a841f5835f0b0a3f6532b8d47681bcc2d4b76533f9fa95c26d1e48740",
+    "6e23c4bcb9c7b839274b79571e6d3bdeb72ccb8fed615c7476b12b031f680d39",
+    "eaf8cf5d25d81917c059cccbb7d0943eb155ca4f988114c1fda4cf11d9ad6f7b",
+    "6c1d1f7ad014568d5a62cf0b4691b01181fb700faab4b14c8dcd06668979300d",
+    "025387eca2fb07dcfed359da53857693e5dc1a387cce76126730dd640c67b76c",
+    "fc73947e8921167872344d25594f6e27a8f0076a4e9f85a89d03109dd68b5757",
+    "50b52e04b707377652a01e69da2e2bc82fc4fb0a0bfde8edcad3f47575d8e14a",
+    "36cdd982fdef74d23093f50a98ade82879bde9f5931ce86b1c0831a537c65f2c",
+    "6bced4aff9a93ad1c9b8fdeb68f81fafe78a66c7ebc6ef6599ff18e7a6c7735a"
+   ]
   },
   "ts_align100": {
    "file": "external/phase813_gen/smoke_run813_ts_align100.jsonl",
    "sha256": "37418d07cb6f8039ddebf9fd51b2334f672e31d51ad5e0722d34bc5eb7c21412",
-   "errors": 0
+   "errors": 0,
+   "member_sha256": [
+    "db7acad09959ecdbb9757f82d38dd6eb8bb408b7af1170c7bddac902ccb49548",
+    "1370f31aa13a9f00d15326a4ecbef05ddd5162c5f2611743d3a1dd78de727e2d",
+    "9bb4edfea04ed66dfdd178276024b616ca17e3cd581bf80c4c572889f2db780e",
+    "3fb1149f51cbb00806850833b6f7bcae0764cc7e4cf95d0ecaac0bb20f167b04",
+    "6dbd8e0b5794c7331913457b8f3998e21128a3b9d942bb9b575de656ccec5422",
+    "58864df5843dd339260112405aed28fc0dd96e81f35aa078bbba7340e8cbac17",
+    "d6b369d52317033c1c62a40c119bf17445c9b602061614a835e437232c456650",
+    "31ae6f44c56830383f71c345b38b60c8b929b8839a0020e3c60a1bb9b6553e3f",
+    "3b83cce7b9350d1e9defffdac2dfd2d3724b4bf06cbef6956d22c8b1fcfb627a",
+    "ab2f5445baada6cb7d7fa77f8f6219b8ce9b6f5f0b0c110f1910b82ea41bea70",
+    "9a19a2f65384f8979a47b08586273dfd77a1ab073cc4a8674a952060e274e999",
+    "e0322a72d306586022663260951a41fad61dd9173ed00234b637c540b8afef9c"
+   ]
   }
  },
  "java_determinism": {
@@ -1423,13 +1432,13 @@
      -0.928,
      0.005,
      0.0,
-     1.155,
+     1.156,
      -0.269,
      0.412
     ],
     [
      -0.124,
-     -0.014,
+     -0.015,
      0.103,
      0.089,
      -0.139,
@@ -1510,7 +1519,7 @@
      0.226,
      0.288,
      -0.209,
-     0.312,
+     0.311,
      0.07,
      0.689,
      0.0,
@@ -1519,7 +1528,7 @@
      -0.31
     ]
    ],
-   "sec_median": 1.327161192893982
+   "sec_median": 1.3699499368667603
   },
   "ts_position": {
    "description": "Timm & Schinner generator, released option sourceChooser=position",
@@ -2176,7 +2185,7 @@
      0.319
     ]
    ],
-   "sec_median": 1.39423406124115
+   "sec_median": 1.3470181226730347
   },
   "ts_align25": {
    "description": "stress: one aligned offer per line start (start above as source) with p 0.25, else page chooser",
@@ -2834,7 +2843,7 @@
      -0.93
     ]
    ],
-   "sec_median": 1.3462177515029907
+   "sec_median": 1.2952227592468262
   },
   "ts_align50": {
    "description": "stress: one aligned offer per line start (start above as source) with p 0.50, else page chooser",
@@ -3492,7 +3501,7 @@
      0.251
     ]
    ],
-   "sec_median": 1.4786992073059082
+   "sec_median": 1.2933201789855957
   },
   "ts_align100": {
    "description": "stress: one aligned offer at every line start (start above as source), else page chooser",
@@ -4033,7 +4042,7 @@
     ],
     [
      0.007,
-     0.02,
+     0.019,
      -0.569,
      -0.654,
      0.682,
@@ -4068,7 +4077,7 @@
      0.0,
      -0.415,
      -0.062,
-     0.011
+     0.01
     ],
     [
      -0.008,
@@ -4146,10 +4155,10 @@
      0.0,
      -0.185,
      -0.225,
-     0.008
+     0.007
     ]
    ],
-   "sec_median": 1.2549419403076172
+   "sec_median": 1.2592204809188843
   }
  }
 }

@@ -1,0 +1,3 @@
+generated 1000 members x 5 ensembles (536 s); generator errors {'ts_page': 0, 'ts_position': 0, 'ts_align25': 0, 'ts_align50': 0, 'ts_align100': 0}
+B (H skeleton): interiors 82, pairs 494, K FK 11, labels ['q', 's', 'd', 'y', 't', 'o', 'sh', 'l', 'ch', 'p', 'OTHER']; reference z G2 +5.76, ASYM +3.07, G2L2 +0.10, SAME_RATIO 0.555
+  250 of 5000 members (641 s)
