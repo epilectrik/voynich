@@ -1,0 +1,137 @@
+cal812.py sha256 80dc1f1daec5e6d9eb661ea55ae1b5fd770a000dcf9e43437b4f7f908e860625; lsq812.py sha256 a1e2bb7dcd92fb0653f9e4e1f0469ade6cef00aa4e075e6e9b07aceb23225101
+  1000 of 9000 (252 s)
+  2000 of 9000 (455 s)
+  3000 of 9000 (639 s)
+  4000 of 9000 (810 s)
+  5000 of 9000 (982 s)
+  6000 of 9000 (1166 s)
+  7000 of 9000 (1395 s)
+  8000 of 9000 (1589 s)
+  9000 of 9000 (1790 s)
+== NEG: NOT REPRODUCED B above   (expected: NOT REPRODUCED (B above))
+   FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 0, notes []; K R15 [11, 11]
+   G2_FK        members median  -0.02 [q05  -1.60, q95  +1.79] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_FK      members median  -0.02 [q05  -1.53, q95  +1.56] n>=B    1, n<=B  999, p2 0.0040
+   G2_R15       members median  -0.02 [q05  -1.60, q95  +1.79] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_R15     members median  -0.02 [q05  -1.53, q95  +1.56] n>=B    1, n<=B  999, p2 0.0040
+   X_S_W2_FK    members median  -0.03 [q05  -1.59, q95  +1.71] n>=B  146, n<=B  854, p2 0.2937
+   X_W2_S_FK    members median  -0.05 [q05  -1.57, q95  +1.69] n>=B  729, n<=B  271, p2 0.5435
+   X_L_S_FK     members median  -0.07 [q05  -1.69, q95  +1.76] n>=B  179, n<=B  821, p2 0.3596
+   G2L2_FK      members median  +0.01 [q05  -1.56, q95  +1.72] n>=B  485, n<=B  515, p2 0.9710
+   G2_B4        members median  +0.00 [q05  -1.61, q95  +1.72] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_B4      members median  -0.01 [q05  -1.53, q95  +1.60] n>=B    4, n<=B  996, p2 0.0100
+   ASYM_TRIM_FK members median  -0.02 [q05  -1.57, q95  +1.82] n>=B    2, n<=B  998, p2 0.0060
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.002)', 'ASYM_B4 (B above, p2 0.010)'], 'interior ends': ['ASYM_TRIM_FK (B above, p2 0.006)']}; medians {'G2_FK': -0.022129339167784173, 'G2_R15': -0.022129339167784173, 'ASYM_FK': -0.01741424192899992, 'ASYM_R15': -0.01741424192899992}
+== POS: REPRODUCED    (expected: REPRODUCED)
+   FK ['REPRODUCED', ''], R15 ['REPRODUCED', ''], n_bad 0, notes []; K R15 [11, 11]
+   G2_FK        members median  +6.00 [q05  +5.66, q95  +6.34] n>=B  598, n<=B  402, p2 0.8052
+   ASYM_FK      members median  +3.21 [q05  +3.00, q95  +3.42] n>=B  693, n<=B  307, p2 0.6154
+   G2_R15       members median  +6.00 [q05  +5.66, q95  +6.34] n>=B  598, n<=B  402, p2 0.8052
+   ASYM_R15     members median  +3.21 [q05  +3.00, q95  +3.42] n>=B  693, n<=B  307, p2 0.6154
+   X_S_W2_FK    members median  +0.14 [q05  -1.50, q95  +1.93] n>=B  203, n<=B  797, p2 0.4076
+   X_W2_S_FK    members median  +0.01 [q05  -1.66, q95  +1.72] n>=B  726, n<=B  274, p2 0.5495
+   X_L_S_FK     members median  -0.02 [q05  -1.51, q95  +1.81] n>=B  183, n<=B  817, p2 0.3676
+   G2L2_FK      members median  +0.02 [q05  -0.05, q95  +0.10] n>=B  164, n<=B  836, p2 0.3297
+   G2_B4        members median  +5.69 [q05  +5.39, q95  +6.03] n>=B  705, n<=B  295, p2 0.5914
+   ASYM_B4      members median  +3.09 [q05  +2.89, q95  +3.30] n>=B  922, n<=B   78, p2 0.1578
+   ASYM_TRIM_FK members median  +3.32 [q05  +3.11, q95  +3.53] n>=B  677, n<=B  323, p2 0.6474
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}; medians {'G2_FK': 6.002370032828089, 'G2_R15': 6.002370032828089, 'ASYM_FK': 3.209129765289916, 'ASYM_R15': 3.209129765289916}
+== DIL_0.25: NOT REPRODUCED B above   (expected: NOT REPRODUCED (B above))
+   FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 0, notes []; K R15 [11, 11]
+   G2_FK        members median  +0.68 [q05  -1.05, q95  +2.46] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_FK      members median  +0.15 [q05  -1.35, q95  +1.91] n>=B    5, n<=B  995, p2 0.0120
+   G2_R15       members median  +0.68 [q05  -1.05, q95  +2.46] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_R15     members median  +0.15 [q05  -1.35, q95  +1.91] n>=B    5, n<=B  995, p2 0.0120
+   X_S_W2_FK    members median  +0.27 [q05  -1.28, q95  +2.00] n>=B  221, n<=B  779, p2 0.4436
+   X_W2_S_FK    members median  -0.24 [q05  -1.69, q95  +1.50] n>=B  656, n<=B  344, p2 0.6893
+   X_L_S_FK     members median  +0.09 [q05  -1.42, q95  +1.92] n>=B  222, n<=B  778, p2 0.4456
+   G2L2_FK      members median  -0.06 [q05  -1.62, q95  +1.67] n>=B  448, n<=B  552, p2 0.8971
+   G2_B4        members median  +0.58 [q05  -0.99, q95  +2.36] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_B4      members median  +0.11 [q05  -1.37, q95  +1.88] n>=B    6, n<=B  994, p2 0.0140
+   ASYM_TRIM_FK members median  +0.15 [q05  -1.44, q95  +1.96] n>=B    2, n<=B  998, p2 0.0060
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.002)'], 'interior ends': ['ASYM_TRIM_FK (B above, p2 0.006)']}; medians {'G2_FK': 0.6823377222849664, 'G2_R15': 0.6823377222849664, 'ASYM_FK': 0.1523603583770819, 'ASYM_R15': 0.1523603583770819}
+== DIL_0.5: NOT REPRODUCED B above   (expected: NOT REPRODUCED (B above))
+   FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 0, notes []; K R15 [11, 11]
+   G2_FK        members median  +1.94 [q05  -0.04, q95  +4.03] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_FK      members median  +0.88 [q05  -0.84, q95  +2.63] n>=B   18, n<=B  982, p2 0.0380
+   G2_R15       members median  +1.94 [q05  -0.04, q95  +4.03] n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_R15     members median  +0.88 [q05  -0.84, q95  +2.63] n>=B   18, n<=B  982, p2 0.0380
+   X_S_W2_FK    members median  +0.52 [q05  -0.92, q95  +2.19] n>=B  296, n<=B  704, p2 0.5934
+   X_W2_S_FK    members median  -0.34 [q05  -1.72, q95  +1.19] n>=B  609, n<=B  391, p2 0.7832
+   X_L_S_FK     members median  +0.29 [q05  -1.25, q95  +1.87] n>=B  258, n<=B  742, p2 0.5175
+   G2L2_FK      members median  -0.08 [q05  -1.55, q95  +1.47] n>=B  432, n<=B  568, p2 0.8651
+   G2_B4        members median  +1.83 [q05  -0.03, q95  +3.84] n>=B    1, n<=B  999, p2 0.0040
+   ASYM_B4      members median  +0.83 [q05  -0.82, q95  +2.62] n>=B   24, n<=B  976, p2 0.0500
+   ASYM_TRIM_FK members median  +0.88 [q05  -0.74, q95  +2.68] n>=B   16, n<=B  984, p2 0.0340
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.004)'], 'interior ends': []}; medians {'G2_FK': 1.9366997743856351, 'G2_R15': 1.9366997743856351, 'ASYM_FK': 0.877622230699524, 'ASYM_R15': 0.877622230699524}
+== DIL_0.75: TAIL B high   (expected: NOT REPRODUCED (B above) or TAIL (B high))
+   FK ['TAIL', 'B high'], R15 ['TAIL', 'B high'], n_bad 0, notes []; K R15 [11, 11]
+   G2_FK        members median  +3.82 [q05  +1.94, q95  +5.76] n>=B   30, n<=B  970, p2 0.0619
+   ASYM_FK      members median  +2.00 [q05  +0.31, q95  +3.58] n>=B  126, n<=B  874, p2 0.2537
+   G2_R15       members median  +3.82 [q05  +1.94, q95  +5.76] n>=B   30, n<=B  970, p2 0.0619
+   ASYM_R15     members median  +2.00 [q05  +0.31, q95  +3.58] n>=B  126, n<=B  874, p2 0.2537
+   X_S_W2_FK    members median  +0.81 [q05  -0.34, q95  +2.04] n>=B  378, n<=B  622, p2 0.7572
+   X_W2_S_FK    members median  -0.45 [q05  -1.51, q95  +0.73] n>=B  592, n<=B  408, p2 0.8172
+   X_L_S_FK     members median  +0.56 [q05  -0.78, q95  +1.91] n>=B  345, n<=B  655, p2 0.6913
+   G2L2_FK      members median  -0.04 [q05  -1.24, q95  +1.37] n>=B  444, n<=B  556, p2 0.8891
+   G2_B4        members median  +3.61 [q05  +1.80, q95  +5.34] n>=B   31, n<=B  969, p2 0.0639
+   ASYM_B4      members median  +1.93 [q05  +0.25, q95  +3.54] n>=B  160, n<=B  840, p2 0.3217
+   ASYM_TRIM_FK members median  +2.01 [q05  +0.43, q95  +3.45] n>=B   71, n<=B  929, p2 0.1439
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}; medians {'G2_FK': 3.822064002090314, 'G2_R15': 3.822064002090314, 'ASYM_FK': 1.9977783450116213, 'ASYM_R15': 1.9977783450116213}
+== DIL_0.9: REPRODUCED    (expected: TAIL (B high) or REPRODUCED; the share of members at or above B rises monotonically with f)
+   FK ['REPRODUCED', ''], R15 ['REPRODUCED', ''], n_bad 0, notes []; K R15 [11, 11]
+   G2_FK        members median  +5.14 [q05  +3.59, q95  +6.36] n>=B  148, n<=B  852, p2 0.2977
+   ASYM_FK      members median  +2.74 [q05  +1.39, q95  +3.80] n>=B  276, n<=B  724, p2 0.5534
+   G2_R15       members median  +5.14 [q05  +3.59, q95  +6.36] n>=B  148, n<=B  852, p2 0.2977
+   ASYM_R15     members median  +2.74 [q05  +1.39, q95  +3.80] n>=B  276, n<=B  724, p2 0.5534
+   X_S_W2_FK    members median  +1.01 [q05  +0.10, q95  +1.88] n>=B  460, n<=B  540, p2 0.9211
+   X_W2_S_FK    members median  -0.54 [q05  -1.27, q95  +0.26] n>=B  557, n<=B  443, p2 0.8871
+   X_L_S_FK     members median  +0.80 [q05  -0.27, q95  +1.67] n>=B  420, n<=B  580, p2 0.8412
+   G2L2_FK      members median  -0.02 [q05  -0.90, q95  +0.93] n>=B  435, n<=B  565, p2 0.8711
+   G2_B4        members median  +4.89 [q05  +3.42, q95  +6.07] n>=B  178, n<=B  822, p2 0.3576
+   ASYM_B4      members median  +2.60 [q05  +1.29, q95  +3.71] n>=B  336, n<=B  664, p2 0.6733
+   ASYM_TRIM_FK members median  +2.83 [q05  +1.45, q95  +3.87] n>=B  243, n<=B  757, p2 0.4875
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}; medians {'G2_FK': 5.13985455451298, 'G2_R15': 5.13985455451298, 'ASYM_FK': 2.740812651512977, 'ASYM_R15': 2.740812651512977}
+== COPY: NOT REPRODUCED B above   (expected: primary label open; the confinement qualifier fires on X_W2_S_FK and/or X_L_S_FK with B below)
+   FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 1, notes []; K R15 [9, 12]
+   G2_FK        members median  +0.45 [q05  -1.17, q95  +2.22] n>=B    0, n<=B  999, p2 0.0020
+   ASYM_FK      members median  +0.42 [q05  -1.08, q95  +2.14] n>=B    8, n<=B  991, p2 0.0180
+   G2_R15       members median  +0.45 [q05  -1.22, q95  +2.21] n>=B    0, n<=B  999, p2 0.0020
+   ASYM_R15     members median  +0.33 [q05  -1.15, q95  +2.17] n>=B    7, n<=B  992, p2 0.0160
+   X_S_W2_FK    members median  +0.56 [q05  -0.98, q95  +2.22] n>=B  298, n<=B  701, p2 0.5980
+   X_W2_S_FK    members median  +1.19 [q05  -0.42, q95  +3.11] n>=B  961, n<=B   38, p2 0.0780
+   X_L_S_FK     members median  +1.70 [q05  -0.04, q95  +3.58] n>=B  779, n<=B  220, p2 0.4420
+   G2L2_FK      members median  +0.15 [q05  -1.43, q95  +1.85] n>=B  526, n<=B  473, p2 0.9480
+   G2_B4        members median  +0.51 [q05  -1.22, q95  +2.29] n>=B    0, n<=B  998, p2 0.0020
+   ASYM_B4      members median  +0.42 [q05  -1.07, q95  +2.17] n>=B   13, n<=B  985, p2 0.0280
+   ASYM_TRIM_FK members median  +0.15 [q05  -1.37, q95  +2.00] n>=B    5, n<=B  994, p2 0.0120
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.002)'], 'interior ends': []}; medians {'G2_FK': 0.4515899776869923, 'G2_R15': 0.4499387194889701, 'ASYM_FK': 0.42326950568780264, 'ASYM_R15': 0.3320230635000507}
+== OVER: TAIL B low   (expected: NOT REPRODUCED (overshoot))
+   FK ['TAIL', 'B low'], R15 ['TAIL', 'B low'], n_bad 0, notes []; K R15 [8, 11]
+   G2_FK        members median  +9.80 [q05  +7.27, q95 +12.52] n>=B  991, n<=B    9, p2 0.0200
+   ASYM_FK      members median  +5.31 [q05  +2.83, q95  +7.90] n>=B  926, n<=B   74, p2 0.1499
+   G2_R15       members median  +9.62 [q05  +6.79, q95 +12.52] n>=B  981, n<=B   19, p2 0.0400
+   ASYM_R15     members median  +5.18 [q05  +2.50, q95  +7.90] n>=B  902, n<=B   98, p2 0.1978
+   X_S_W2_FK    members median  -0.13 [q05  -1.69, q95  +1.48] n>=B  121, n<=B  879, p2 0.2438
+   X_W2_S_FK    members median  -0.12 [q05  -1.64, q95  +1.65] n>=B  680, n<=B  320, p2 0.6414
+   X_L_S_FK     members median  -0.18 [q05  -1.64, q95  +1.54] n>=B  158, n<=B  842, p2 0.3177
+   G2L2_FK      members median  +0.21 [q05  -1.24, q95  +2.00] n>=B  544, n<=B  456, p2 0.9131
+   G2_B4        members median  +8.40 [q05  +6.15, q95 +11.08] n>=B  979, n<=B   21, p2 0.0440
+   ASYM_B4      members median  +5.37 [q05  +2.89, q95  +8.02] n>=B  948, n<=B   52, p2 0.1059
+   ASYM_TRIM_FK members median  +3.38 [q05  +1.18, q95  +5.68] n>=B  525, n<=B  475, p2 0.9510
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}; medians {'G2_FK': 9.80139628707697, 'G2_R15': 9.621928677764037, 'ASYM_FK': 5.307021015167089, 'ASYM_R15': 5.179862970711903}
+== INFL: TAIL B high   (expected: FK: REPRODUCED or TAIL (B high); FK member median G2 z above the R15 member median (the D1 bias))
+   FK ['TAIL', 'B high'], R15 ['TAIL', 'B high'], n_bad 0, notes []; K R15 [9, 17]
+   G2_FK        members median  +2.96 [q05  +1.13, q95  +4.95] n>=B    5, n<=B  995, p2 0.0120
+   ASYM_FK      members median  +1.07 [q05  -0.53, q95  +2.79] n>=B   21, n<=B  979, p2 0.0440
+   G2_R15       members median  +3.22 [q05  +1.30, q95  +4.98] n>=B    9, n<=B  991, p2 0.0200
+   ASYM_R15     members median  +1.35 [q05  -0.22, q95  +3.06] n>=B   43, n<=B  957, p2 0.0879
+   X_S_W2_FK    members median  +0.94 [q05  -0.15, q95  +2.25] n>=B  427, n<=B  573, p2 0.8551
+   X_W2_S_FK    members median  -0.22 [q05  -1.32, q95  +1.15] n>=B  709, n<=B  291, p2 0.5834
+   X_L_S_FK     members median  +0.60 [q05  -0.49, q95  +1.96] n>=B  334, n<=B  666, p2 0.6693
+   G2L2_FK      members median  -0.20 [q05  -1.54, q95  +1.35] n>=B  378, n<=B  622, p2 0.7572
+   G2_B4        members median  +2.94 [q05  +1.19, q95  +4.70] n>=B    6, n<=B  994, p2 0.0140
+   ASYM_B4      members median  +1.04 [q05  -0.53, q95  +2.77] n>=B   31, n<=B  969, p2 0.0639
+   ASYM_TRIM_FK members median  +1.32 [q05  -0.12, q95  +3.10] n>=B   37, n<=B  963, p2 0.0759
+   qualifiers: {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}; medians {'G2_FK': 2.9615665049707722, 'G2_R15': 3.2217054047778975, 'ASYM_FK': 1.0655810335590186, 'ASYM_R15': 1.346178817360884}
+runtime 1791 s

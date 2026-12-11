@@ -1,0 +1,17 @@
+B (H skeleton): interiors 82, pairs 494, K FK 11, K R15 11
+determinism: 84 of 84 (ensemble, member) pairs give the same member twice; 78 pairs ran in two different workers
+== timm [Timm & Schinner self-citation port (C2077 locked fit, naibbe_harness.Timm)]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.52, ASYM -0.03; K R15 [14, 18]; pairs [493, 497]; unreadable [0, 1, 2]; 1.8 s per member
+== naibbe [Naibbe GV1, P-REC plaintext, stream layout, noise-free (C2080)]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.03, ASYM -0.25; K R15 [10, 12]; pairs [493, 496]; unreadable [1, 2]; 1.3 s per member
+== minimal_device [Minimal device R2L (C2097)]
+   SCRAMBLED members: status {'ok': 12}; median z G2 +0.40, ASYM +0.26; K R15 [10, 11]; pairs [493, 497]; unreadable [0, 1, 2]; 9.5 s per member
+== grille:EXTENDED/random/d2/continue/keep/noredraw/full/V0 [Grille EXTENDED, continue (not excluded, C2096)]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.40, ASYM -0.23; K R15 [11, 12]; pairs [493, 496]; unreadable [1, 2]; 1.3 s per member
+== grille:STEELMAN/chain/d2/continue/keep/noredraw/full/V0 [Grille STEELMAN chain, continue (not excluded, C2096)]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.51, ASYM -0.32; K R15 [10, 14]; pairs [493, 497]; unreadable [0, 1, 2]; 1.9 s per member
+== grille:PUBLISHED/random/d2/reset/keep/noredraw/restricted/V0 [Grille PUBLISHED, line reset (excluded, C2096)]
+   SCRAMBLED members: status {'ok': 12}; median z G2 +0.04, ASYM -0.19; K R15 [9, 12]; pairs [493, 497]; unreadable [0, 1, 2]; 1.4 s per member
+== grille:EXTENDED/random/d2/reset/keep/noredraw/full/V0 [Grille EXTENDED, line reset]
+   SCRAMBLED members: status {'ok': 12}; median z G2 -0.24, ASYM +0.03; K R15 [11, 12]; pairs [493, 497]; unreadable [0, 1, 2]; 1.5 s per member
+runtime 92 s
