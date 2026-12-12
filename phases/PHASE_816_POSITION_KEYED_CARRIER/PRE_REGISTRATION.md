@@ -1,8 +1,12 @@
 # PHASE_816 — Is Currier B a position-keyed carrier? (rank decoding with position keys)
 
-**Status:** PRE-REGISTRATION v1, revised after the lean-expert design audit of v1 (2026-12-12;
-`results/audit/lean_design_audit_v1.md`; code fixes in commit 160d2f02). It answers the design consult on v0
-(`results/audit/lean_design_consult.md`) and the audit. It is not yet locked.
+**Status:** PRE-REGISTRATION v1.3 (2026-12-12). It answers:
+- the design consult on v0 (`results/audit/lean_design_consult.md`);
+- the lean-expert design audit of v1 (`results/audit/lean_design_audit_v1.md`; code fixes in commit 160d2f02);
+- the confirmation pass after the certification (`results/audit/lean_confirmation_pass.md`; dispositions at the end).
+
+v1.1 entered the threshold values, v1.2 the certification result and v1.3 the post-certification wording. It is not
+yet locked.
 - **Audit outcome:** the core machinery is correct (the lookup decoding, the per-key K0 rescoring, EF-K2-P's exactness;
   the band switch is a legitimate use of the pre-written fallback). Two BLOCKING items were fixed before the design run
   was restarted from scratch: failed runs are now fatal, and line- and paragraph-latent controls were added. The ten
@@ -184,7 +188,7 @@ Expected outcomes are written in `cal816.py`'s docstring (commit edfac301; the a
 - **In-scope carriers of arm K:** POS, word units, h = 1, aligned tables, true key in TARGET[K]:
   - KZ ← KZ;
   - KB ← KI, KB;
-  - KBL ← KIL.
+  - KBL ← KIL, KBL.
 - **O_S_K** = the smallest o on the grid 0.000, 0.005, …, 0.200 such that every in-scope carrier with O ≥ o has
   G_K > NEG_K, with at least 3 remaining. If there is none, the arm has no threshold and stays descriptive (consult G1:
   this is how a weak KZ arm is demoted).
@@ -250,7 +254,6 @@ A run is **PRESENT** on arm K if G_K ≥ τ_K and p_G ≤ α. It is **ORDERED** 
 | R1 | at least 3 in-scope certification carriers, every one PRESENT on the arm | the arm stays, one-sided; its reading states the measured certification rate (or that sensitivity was not certified) |
 | R2 | no NEG, within-folio twin, K1/K2 cipher, plain code, Naibbe or junction-only PHASE_815 run is PRESENT | the arm becomes descriptive (no call); α is not recomputed |
 | R3 | δ_K defined; no within-line twin reads PRESENT-ORDERED; every PRESENT in-scope carrier reads ORDERED, and at least one does | PRESENT on the arm carries no ORDERED / CLUSTERED wording |
-
 | R4 | confusion matrix (carriers by true key × arm) and power map reported | — |
 
 No verdict is written if any certification run failed (audit B1).
@@ -264,15 +267,18 @@ No verdict is written if any certification run failed (audit B1).
 | KBL | FAIL 14/16 | pass 0/114 | fail (δ undefined) | call, one-sided; certification rate 14/16; no lag wording |
 
 - **R1 misses.**
-  - TUR_nt misses on every arm. It is in scope at O 0.036, but its G is near zero or below (rank recovery 0.24–0.47):
-    Turkish word units are too many and too evenly used for 20 ranks to carry them.
+  - TUR_nt misses on every arm. It is in scope at O 0.036, but its G is near zero or below. Its rank recovery is the
+    lowest of the nine texts (0.24–0.47); why is not tested. (It has fewer word units, 5,895, than LAT_rec, 7,186,
+    which KBL detected, so unit count alone does not explain it.)
   - On KZ, also LAT_sismel (G +0.00687, p 0.0005; τ 0.00739) and LAT_rec (+0.00451).
-  - On KB, also the KI-keyed NT_la (+0.00248) and LAT_rec (+0.00274), each just under τ.
+  - On KB, also the KI-keyed NT_la (+0.00248) and LAT_rec (+0.00274). Each is just under τ, and each also fails α
+    (p 0.022 and 0.004).
 - **R2.**
   - KB's false PRESENT is MIN-D: PHASE_779's no-message device, with B-fitted page stock, zone tables and two-unit
     routing.
   - On KBL the same run reaches G +0.00249 (τ 0.00271, p 0.019). It is the nearest R2 run on KBL.
-  - On KZ the nearest R2 run is a within-folio letter twin, at G +0.00275 (τ 0.00739).
+  - On KZ the nearest R2 run is a within-folio letter twin, at G +0.00275 (τ 0.00739). Its p (0.001) is below α, so
+    KZ's specificity rests on τ.
 - **R3.**
   - δ is defined only on KB (section 5), and KB is now descriptive, so no arm carries lag wording.
   - The verdict log lists every PRESENT KZ and KBL carrier under R3. Without δ none can read ORDERED, and the listing
@@ -292,14 +298,10 @@ No verdict is written if any certification run failed (audit B1).
   - KZ separates zone keying from the other keys.
 - **PHASE_815's zone-steered cipher in real order** reads G −0.005 to −0.008 on every arm (p 1.00). It fired no arm.
 - **Certification power, other forms.**
-  - Band- or slot-keyed letter carriers: h 1–2 PRESENT on the band arms in 3–4 of 4; h 8 at most 2 of 4; h 16 at
+  - Band- or slot-keyed letter carriers: h 1–4 PRESENT on the band arms in 3–4 of 4; h 8 at most 2 of 4; h 16 at
     most 1 of 4; h 32 and 42 0 of 4.
-  - Keyed habit streams: 1 of 4 (on KB).
-- **For the run (section 7, unchanged):**
-  - Calls are made on KZ and KBL. KB, KI and KIL are descriptive.
-  - Every KZ and KBL reading states its certification rate (5/8, 14/16): the sensitivity was measured, not certified.
-  - A PRESENT on KBL also reports, under R4, that the arm cannot tell band, slot and slot-with-last keying apart, and
-    gives the nearest R2 run on the arm (MIN-D, G +0.00249 against τ 0.00271).
+  - Keyed habit streams (O 0.047–0.053): 1 of 4 on KB, 0 of 4 on KZ and KBL.
+- **For the run:** section 7's wording, revised after the certification (v1.3, confirmation pass B1, B2).
 
 ## 7. Calls and readings (`scripts/run816.py`)
 **Per arm**, for the arms with a threshold that R2 did not withdraw:
@@ -311,28 +313,38 @@ No verdict is written if any certification run failed (audit B1).
 | **PRESENT** | G ≥ τ, p_G ≤ α (no lag wording available) |
 | **not PRESENT** | otherwise; descriptive only, no exclusion claim |
 
-**Wording rules (revised by audit S8, N5, N6, N9):**
-- **not PRESENT on every arm.** "Ranking within the place in the line (arms KZ, KB, KBL) does not realign order among
-  tokens that share their edges, zone, place context and folio × line type above the certified threshold." Its limits
-  are stated with it:
+**Wording rules (revised by audit S8, N5, N6, N9; and after the certification, v1.3, confirmation pass B1, B2, S6):**
+- **not PRESENT on KZ and KBL.** "Ranking within the place in the line (zone, KZ; slot band with the last slot as its
+  own context, KBL) does not realign order among tokens that share their edges, zone, place context and folio × line
+  type above the design threshold τ. Its sensitivity was measured, not certified. KZ detected 5 of 8 in-scope word
+  carriers: it detected those at O 0.099–0.298 and missed those at O 0.092, 0.045 and 0.036. KBL detected 14 of 16:
+  it missed both Turkish carriers (O 0.036)." Its limits are stated with it:
   - **Edges.** EF-P holds every token's first unit and last two units, so a place-keyed table that varies only token
     edges is invisible (the first unit is partly covered by C2095).
-  - **Certified class.** Word units, one spelling per place, aligned tables, O ≥ O_S, keys in TARGET; the power map
-    gives the rest.
+  - **Measured class.** Word units, one spelling per place, aligned tables, keys in TARGET; the power map gives the
+    rest.
+    - Carriers like the missed ones are not covered, although their O is above O_S.
+    - Keyed habit streams (O 0.047–0.053): 0 of 4 on KZ and KBL.
+  - **KB** is reported without a call. Its G, p and ordered index are not compared with τ_KB, α or δ_KB.
   - **Fragmentation cost.** A key finer than the true structure gives G < 0, so a not-PRESENT with negative G does not
     speak against keying at a coarser grain. Arms are one-sided and G < 0 is never read as evidence against keying.
   - **Already outside the test.** Letter carriers at B's type count and running-index keys.
   - It is never "B is not a carrier".
-- **PRESENT on any arm.**
-  - Report which arm, the lag call, the certification rate (R1) and the confusion matrix (R4).
-  - If PHASE_815's zone-steered cipher in real order fired that arm in the certification, say that the arm does not
-    distinguish zone-steered homophone choice from slot or band keying. If carriers keyed by another place key fired
-    it (R4), say which keys the arm cannot tell apart.
+- **PRESENT on KZ or KBL.**
+  - Report the arm, the measured rate (KZ 5/8, KBL 14/16) and the arm's R4 column. Say that no lag wording exists
+    (δ is undefined on both arms).
+  - KZ also fired on 2 of 9 KBL-keyed and 1 of 9 KIL-keyed carriers.
+  - KBL cannot tell band, slot and slot-with-last keying apart.
+  - Report that the no-message MIN-D R2L draw read PRESENT on KB (G +0.00389) and reached +0.00249 on KBL (τ 0.00271),
+    level with a folio-slot scramble (+0.00248). A KBL G below +0.00389 is within the range no-message controls
+    reached on the band arms.
+  - PHASE_815's zone-steered cipher fired neither arm.
   - Any statement that B carries content is echo-class and needs the user's sign-off. The registry entry would be a
     measurement ("order realigned by place ranking"), not a reading.
-- **Lag wording.** CLUSTERED means order at the line level (line-clustered ranks), not a sequence.
-- **Descriptive p-values** (arms KI and KIL, EF-K2-P, plain EF, transfer, profile shape) are never read as calls and are
-  never combined with the confirmatory arms (audit N9).
+- **Lag wording** (not available in this run). CLUSTERED means order at the line level (line-clustered ranks), not a
+  sequence.
+- **Descriptive p-values** (arm KB after the certification, arms KI and KIL, EF-K2-P, plain EF, transfer, profile shape)
+  are never read as calls and are never combined with the confirmatory arms (audit N9).
 
 ## 8. Locked descriptives on B (computed in the same run; no call)
 - **Exact-slot arms** KI and KIL under EF-P.
@@ -394,8 +406,10 @@ No verdict is written if any certification run failed (audit B1).
 1. The design calibration.
 2. `derive816.py`, with the values entered into §5 (v1.1).
 3. The certification and `certify816.py`.
-4. Lean-expert design audit of v1.1 plus the code; rule check; confirmation pass.
-5. Smoke (`PHASE816_SMOKE=1`: B's tokens shuffled within folio).
+4. Lean-expert design audit of v1.1 plus the code; rule check; confirmation pass (done after the certification; see
+   the dispositions at the end).
+5. Smoke (`PHASE816_SMOKE=1`: B's tokens shuffled within folio), and `q2_816.py --controls` (no B), so that a crash in
+   either is found before the files are locked (confirmation pass S5).
 6. The lock: `run816.py --write-checksums` (files, the transcript and B's skeleton sha256), commit, tag
    `phase816-lock`. The run refuses unless the checksum file equals the tagged one, the tracked inputs match the tag,
    the imported modules (key775, ef774, gen775, gen774, hr768, hr768v2, c957_joint_null_n5, naibbe_harness, tu767) are
@@ -441,3 +455,19 @@ No verdict is written if any certification run failed (audit B1).
 | S10 lock checks | transcript, skeleton sha, checksum file vs tag, tracked inputs vs tag, module coverage |
 | 2b KBL carriers | added |
 | N1–N9 | §2, §3, §8, §9; N6: calls carry the R1 rate |
+
+## Confirmation pass after the certification: disposition (`results/audit/lean_confirmation_pass.md`)
+The derivation, the certification and the run's calls and refusals were verified against the records. Nothing was
+computed on B. No script changed between 160d2f02 and the confirmation pass except the added q2_816.py.
+
+| Item | Disposition |
+|---|---|
+| B1 §7 not-PRESENT wording | rewritten for KZ and KBL: design threshold, measured (not certified) sensitivity with its misses, measured class, KB without a call |
+| B2 §7 PRESENT wording | rewritten: rates, R4 column, no lag wording, KZ's cross-key firing, MIN-D's band-arm values, PHASE_815's cipher |
+| S1 §4 TARGET | "KBL ← KIL, KBL" |
+| S2 Turkish explanation | replaced by the untested statement with the unit counts |
+| S3 run816 lag field | `lag_wording_certified` requires the arm's call; the arm's R4 column attached to each call |
+| S4 Q2 lock coverage | MIN-D (mind779, fidelity779.json, panel_stats, grille778), ctl786, ls786 and the gibberish files added to run816's checksum set; `q2_816.py --all` refuses unless its sha256 equals the locked run's checksum and the run was locked |
+| S5 Q2 controls before the lock | added to §10 step 5 |
+| S6 §7 lag and descriptive lines | "(not available in this run)"; KB listed among the descriptive p-values |
+| Notes | §6 table joined; status line; §6.1 α and τ remarks, h 1–4; run816 refuses a second non-smoke run before it opens its log, and its asserts are explicit checks. Not changed: Q2's novel-rate estimate on three training folds (biases flag bits upward equally for every corpus, stated in its docstring); cal816's provenance hashes modules, not plaintext files (the run's checksum set covers the transcript and Q2's gibberish files) |

@@ -31,7 +31,8 @@ Model (every count, vocabulary, weight and smoothing value comes from training l
   - spelling bits of novel tokens: a glyph-unit trigram Witten-Bell model trained on the training types (each type
     once), with a word-end symbol and a uniform floor over the training unit inventory plus one unseen-unit slot.
     Repeated novel types are each scored in full (no cache);
-  - flag bits: the cost of the novel / in-vocabulary flag, with the rate estimated on the inner split;
+  - flag bits: the cost of the novel / in-vocabulary flag, with the rate estimated on the inner split. Its training
+    vocabulary has three folds, not four, so the rate and the flag bits come out slightly high, alike for every corpus;
   - total bits per token (flag + in-vocabulary or spelling bits);
   - per factor:
     - marginal reduction: unigram bits minus single-factor bits, on in-vocabulary tokens;
@@ -294,8 +295,16 @@ def main():
     with_b = mode == '--all'
     if with_b:
         rp = OUT / 'run816.json'
-        if not rp.exists() or json.loads(rp.read_text(encoding='utf-8')).get('smoke') is not False:
+        run = json.loads(rp.read_text(encoding='utf-8')) if rp.exists() else {}
+        if run.get('smoke') is not False:
             raise SystemExit('Q2 reads B only after the confirmatory run (results/run816.json from a non-smoke run)')
+        # confirmation pass S4: this script must be the one checksummed at the lock, and the run must have been locked
+        import hashlib
+        pv = run.get('provenance', {})
+        me = Path(__file__).resolve()
+        key = str(me.relative_to(HERE.parents[2].resolve())).replace('\\', '/')
+        if not pv.get('lock_tag') or pv.get('checksums', {}).get(key) != hashlib.sha256(me.read_bytes()).hexdigest():
+            raise SystemExit('q2_816.py differs from the copy checksummed by the locked run, or the run was not locked')
     import psutil
     psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
     stem = 'q2_816' if with_b else 'q2_816_controls'

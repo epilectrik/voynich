@@ -56,6 +56,14 @@ def input_files():
     fs += [OUT / 'thresholds816.json', OUT / 'cert816_verdict.json', OUT / 'cal816_design.json',
            OUT / 'cal816_cert.json', ROOT / 'scripts' / 'voynich.py', PHD / 'PRE_REGISTRATION.md',
            ROOT / 'data' / 'transcriptions' / 'interlinear_full_words.txt']
+    # Q2's run-time inputs (confirmation pass S4): MIN-D and its dependencies, the gibberish loader and its data
+    fs += [PH / 'PHASE_779_MINIMAL_DEVICE' / 'scripts' / 'mind779.py',
+           PH / 'PHASE_779_MINIMAL_DEVICE' / 'results' / 'fidelity779.json',
+           PH / 'PHASE_757_NAIBBE_RIVAL_PANEL' / 'scripts' / 'panel_stats.py',
+           PH / 'PHASE_778_GRILLE_RIVAL_PANEL' / 'scripts' / 'grille778.py',
+           PH / 'PHASE_786_LINE_START_AVOIDANCE' / 'scripts' / 'ctl786.py',
+           PH / 'PHASE_786_LINE_START_AVOIDANCE' / 'scripts' / 'ls786.py']
+    fs += sorted((ROOT / 'external' / 'gaskell-bowern' / 'unz' / 'gib').glob('*.txt'))
     return sorted(set(Path(f).resolve() for f in fs))
 
 
@@ -138,6 +146,8 @@ def main():
     psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
     stem = STEM + ('_smoke' if SMOKE else '')
     OUT.mkdir(parents=True, exist_ok=True)
+    if not SMOKE and ((OUT / f'{stem}.json').exists() or (OUT / f'{stem}_log.txt').exists()):
+        raise SystemExit('a locked run already exists: the confirmatory run is run once (confirmation pass note)')
     fh = open(OUT / f'{stem}_log.txt', 'w', encoding='utf-8')
 
     def log(msg):
@@ -164,10 +174,12 @@ def main():
     import key816 as KP
     th = json.loads((OUT / 'thresholds816.json').read_text(encoding='utf-8'))
     cert = json.loads((OUT / 'cert816_verdict.json').read_text(encoding='utf-8'))
-    assert not th.get('errors') and not cert.get('errors'), 'design or certification runs failed'
+    if th.get('errors') or cert.get('errors'):
+        raise SystemExit('design or certification runs failed')
     sk = GN.b_skeleton()
     if not SMOKE:
-        assert skeleton_sha(sk) == pv['locked_skeleton_sha256'], 'B skeleton differs from the one at the lock'
+        if skeleton_sha(sk) != pv['locked_skeleton_sha256']:
+            raise SystemExit('B skeleton differs from the one at the lock')
     groups = GN.ef_groups(sk)
     lines = smoke_shuffle(sk, SEED + 1) if SMOKE else sk['lines']
     res['skeleton'] = {'lines': len(sk['lines']), 'certain': sum(w is not None for ln in sk['lines'] for w in ln),
@@ -191,7 +203,9 @@ def main():
         if a in cert['arms']:
             r1 = cert['arms'][a]['R1']
             c['certification_R1'] = f"{'pass' if r1['pass'] else 'FAIL'} ({r1['n_present']}/{r1['n_in_scope']})"
-            c['lag_wording_certified'] = cert['arms'][a]['lag_wording']
+            # confirmation pass S3: lag wording only on an arm that keeps its call; the arm's R4 column
+            c['lag_wording_certified'] = cert['arms'][a]['lag_wording'] and cert['arms'][a]['call_available']
+            c['R4_column'] = {k: v.get(a) for k, v in cert['R4_confusion'].items()}
         res['calls'][a] = c
     log('CALLS: ' + '; '.join(f'{a} {c}' for a, c in res['calls'].items()))
     res['EF_plain'] = KP.run_plain(lines, groups, ('K0', 'KZ', 'KI', 'KIL'), R=R_PLAIN, seed=SEED + 2)
