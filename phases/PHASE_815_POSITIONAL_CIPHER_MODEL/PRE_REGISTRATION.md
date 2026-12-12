@@ -138,8 +138,8 @@ and D3 in BASE and family A.
   null rate of 0.40–0.50 (nearly every other word a null) is far beyond historical practice; a fit that needs it is
   stated so.
 - B's targets with the fit instruments: D2 0.2278, D6 0.1718, G2 z +5.80, same-start ratio 0.555, D3 +0.0148.
-- **Fitted values and verification** (`results/fit815.json`, `fit815_log.txt`; commit 0fd56234; 50 fresh members, the
-  members' 10–90% band; "edge" marks a knob left at its grid edge):
+- **v2.1 fitted values and verification** (record `results/audit/fit815_v2_1*`; commit 0fd56234; 50 fresh members,
+  the members' 10–90% band; "edge" as flagged by the v2.1 procedure, see the note under the table):
 
 | Fit | λJ | λZ | λL | λD | ν | Edge | Verification | Members' 10–90% band where B (D2 0.2278, D6 0.1718, G2 +5.80, SAME 0.555, D3 +0.0148) lies outside |
 |---|---|---|---|---|---|---|---|---|
@@ -152,16 +152,35 @@ and D3 in BASE and family A.
 | B3/P-REC | 3.6562 | 4.4062 | 5.6562 | 2.8438 | 0.50 | ν | FAIL | D3 [−0.147, −0.083] |
 | B3/P-NH | 2.9844 | 3.9688 | 5.5312 | 2.5938 | 0.50 | ν | FAIL | D2 [0.170, 0.182]; D6 [0.154, 0.168]; D3 [−0.108, −0.060] |
 
-- **Consequence (section 4.4 rule):** B1/P-REC, B1/P-NH, B3/P-REC and B3/P-NH are **FIT NOT REACHED** (pre-lock) and are
-  not run; so are their SR3 variants, which use the P-REC fit of their family. The locked run holds BASE/P-REC, the four
-  family-A variants and A/P-REC/SR3.
-- **What the null fits show (descriptive, pre-lock):**
-  - One null at ν 0.50 brings the adjacent-repeat statistic close to B (D3 band top +0.008, B +0.015), but it dilutes
-    the line-zone structure to half of B's (D6 0.09 against 0.17) and lifts the same-start ratio to about 0.9 (B 0.555),
-    with every steering strength at its grid edge.
-  - Three nulls at ν 0.50 (nearly every other word a null) reach D2, D6, G2 and SAME on P-REC but leave D3 at −0.15 to
-    −0.08.
-  - Within these two null designs, no setting reaches B's repeats and B's zone structure together.
+- **Edge flags in v2.1 (confirmation pass X1).** Some flagged or unflagged stops were not at the grid edge: stage 2
+  bisected inside brackets taken from an earlier pass's coarse curve, so B1/P-NH λJ 4.97 and λL 5.97 and B3/P-NH λJ 2.98
+  and λZ 3.97 stopped at the top of a stale bracket (B3/P-NH's D2 and D6 misses are procedure misses). And the
+  not-bracketed rule moved B1's ν to the far edge (0.50) along a flat D3 curve, although the v2 fit had B1/P-REC inside
+  its D3 band at ν 0.30 (P-NH narrowly missed); D6 at ν 0.2–0.3 with λZ above 3 was never evaluated.
+- **What the v2.1 null fits show (descriptive, pre-lock; a result of that procedure, not a bound on what null designs
+  can do):**
+  - One null (B1): D3's median stays at or just below 0 for ν 0.30–0.50 (B +0.015). At ν 0.50 the null halves D6 (0.09
+    against 0.17), lifts the same-start ratio to about 0.9 (a single null cannot be steered) and narrows D3's band so
+    that B lies above it.
+  - Three nulls (B3): at the strengths that reach D2, D6, G2 and SAME on P-REC, D3 stays at −0.15 to −0.08 at ν 0.50
+    (the grid edge), and it fell as the steering strengths rose.
+  - The v2.1 procedure found no setting that passes verification in either null design; it does not show that none
+    exists.
+- **v2.2 refit of the null families (2026-12-12, before the lock; confirmation pass X1 / S1).** Because the null
+  families are the steelman for B's adjacent repeats (design audit D5) and v2.1's search was procedure-limited, B1 and
+  B3 are refitted once more, on the same grids and targets, with a corrected procedure fixed here before it runs
+  (`scripts/fit815.py` v2.2):
+  - after stage 1, a joint coarse grid over (ν, λZ) scored on D3 and D6 together (squared distances to B in units of
+    the members' SD), 10 members per point; the best point is taken;
+  - in stage 2, each knob's coarse curve is recomputed at the current point before its bisection (no stale bracket);
+  - a knob whose fresh curve does not bracket B goes to the grid point whose median is nearest B, or, among grid points
+    within one SE of that median, to the one nearest the current value (no jump to the far edge along a plateau);
+  - a knob is flagged as at the edge only if it ends on the grid's first or last point;
+  - fresh seeds; verification as before (50 fresh members, 10–90% band on D2, D6, G2 and D3).
+  - Only fitted statistics are computed, so every held-out statistic stays blind. **v2.2 is final whatever it shows:**
+    a null fit that passes is run (with its SR3 variant); one that fails is FIT NOT REACHED under v2.2 and is
+    described as a result of this procedure, not as an expressibility limit. Family A's fits are unchanged (resumed).
+- **v2.2 fitted values and verification:** (to be filled from `results/fit815.json`).
 
 ### 4.5 Variants (`scripts/run815.py`; 1,000 members each; every member noised)
 
