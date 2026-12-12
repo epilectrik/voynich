@@ -1,0 +1,185 @@
+generated 1000 members x 5 ensembles (517 s); generator errors {'ts_page': 0, 'ts_position': 0, 'ts_align25': 0, 'ts_align50': 0, 'ts_align100': 0}
+B (H skeleton): interiors 82, pairs 494, K FK 11, labels ['q', 's', 'd', 'y', 't', 'o', 'sh', 'l', 'ch', 'p', 'OTHER']; reference z G2 +5.76, ASYM +3.07, G2L2 +0.10, SAME_RATIO 0.555
+  250 of 5000 members (629 s)
+  500 of 5000 members (716 s)
+  750 of 5000 members (796 s)
+  1000 of 5000 members (887 s)
+  1250 of 5000 members (977 s)
+  1500 of 5000 members (1077 s)
+  1750 of 5000 members (1171 s)
+  2000 of 5000 members (1266 s)
+  2250 of 5000 members (1421 s)
+  2500 of 5000 members (1560 s)
+  2750 of 5000 members (1688 s)
+  3000 of 5000 members (1827 s)
+  3250 of 5000 members (2141 s)
+  3500 of 5000 members (2443 s)
+  3750 of 5000 members (2786 s)
+  4000 of 5000 members (3064 s)
+  4250 of 5000 members (3870 s)
+  4500 of 5000 members (4860 s)
+  4750 of 5000 members (5692 s)
+  5000 of 5000 members (6547 s)
+== ts_page [Timm & Schinner generator as released (sourceChooser=page, all defaults)]
+   LABEL NOT REPRODUCED B above  | FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above']; status {'ok': 1000}
+   G2_FK       B z  +5.76 | members median  -0.11 [q05  -1.57, q95  +1.72] range [ -3.50,  +4.50] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_FK     B z  +3.07 | members median  -0.17 [q05  -1.57, q95  +1.65] range [ -3.07,  +4.05] | n>=B    3, n<=B  997, p2 0.0080
+   ASYM_TRIM_FK B z  +3.10 | members median  -0.08 [q05  -1.53, q95  +1.72] range [ -2.38,  +4.24] | n>=B    5, n<=B  995, p2 0.0120
+   G2L2_FK     B z  +0.10 | members median  -0.08 [q05  -1.63, q95  +1.63] range [ -2.79,  +3.32] | n>=B  435, n<=B  565, p2 0.8711
+   X_S_S_FK    B z  +6.40 | members median  -0.13 [q05  -1.67, q95  +1.62] range [ -3.45,  +4.21] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_FK   B z  +1.01 | members median  +0.04 [q05  -1.38, q95  +1.85] range [ -2.66,  +3.65] | n>=B  180, n<=B  820, p2 0.3616
+   X_W2_S_FK   B z  -0.64 | members median  -0.07 [q05  -1.55, q95  +1.55] range [ -2.95,  +3.64] | n>=B  717, n<=B  283, p2 0.5674
+   X_L_S_FK    B z  +0.89 | members median  -0.06 [q05  -1.62, q95  +1.63] range [ -2.82,  +3.88] | n>=B  183, n<=B  817, p2 0.3676
+   X_ROW_S_FK  B z  +0.83 | members median  -0.04 [q05  -1.62, q95  +1.73] range [ -2.60,  +3.23] | n>=B  198, n<=B  802, p2 0.3976
+   G2_R15      B z  +5.76 | members median  -0.14 [q05  -1.59, q95  +1.72] range [ -2.82,  +3.79] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_R15    B z  +3.07 | members median  -0.17 [q05  -1.46, q95  +1.64] range [ -2.67,  +3.81] | n>=B    1, n<=B  999, p2 0.0040
+   ASYM_TRIM_R15 B z  +3.10 | members median  -0.07 [q05  -1.50, q95  +1.67] range [ -2.29,  +4.06] | n>=B    3, n<=B  997, p2 0.0080
+   G2L2_R15    B z  +0.10 | members median  -0.07 [q05  -1.48, q95  +1.66] range [ -2.95,  +3.65] | n>=B  431, n<=B  569, p2 0.8631
+   X_S_S_R15   B z  +6.40 | members median  -0.11 [q05  -1.59, q95  +1.62] range [ -2.50,  +3.73] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_R15  B z  +1.01 | members median  +0.01 [q05  -1.38, q95  +1.76] range [ -2.71,  +3.21] | n>=B  180, n<=B  820, p2 0.3616
+   X_W2_S_R15  B z  -0.64 | members median  -0.08 [q05  -1.53, q95  +1.69] range [ -2.88,  +3.15] | n>=B  721, n<=B  279, p2 0.5594
+   X_L_S_R15   B z  +0.89 | members median  -0.09 [q05  -1.60, q95  +1.71] range [ -2.62,  +3.76] | n>=B  180, n<=B  820, p2 0.3616
+   X_ROW_S_R15 B z  +0.83 | members median  -0.01 [q05  -1.63, q95  +1.69] range [ -3.67,  +3.71] | n>=B  192, n<=B  808, p2 0.3856
+   G2_B4       B z  +5.84 | members median  -0.11 [q05  -1.65, q95  +1.67] range [ -3.19,  +4.36] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_B4     B z  +3.13 | members median  -0.17 [q05  -1.59, q95  +1.66] range [ -2.68,  +3.67] | n>=B    1, n<=B  999, p2 0.0040
+   qualifiers (read only for REPRODUCED or TAIL): {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.002)', 'ASYM_B4 (B above, p2 0.004)'], 'interior ends': []}
+   realised sources {'all': {'A': 0.0, 'I': 0.9998337859858772, 'F': 0.00016621401412275936, 'calls_mean': 1.5960863661053775, 'A_keeps_first_glyph': None}, 'interior': {'A': 0.0, 'I': 0.9999326424870467, 'F': 6.735751295336786e-05, 'calls_mean': 1.6011796200345425, 'A_keeps_first_glyph': None}, 'shares_errors': 0}; off-diagonal FK pairs [305, 416] (B 448)
+   PER-PAIR G2_FK excess: B 0.174 | members median -0.003 [q05 -0.048, q95 0.051], side B above, p2 0.0020, in band False
+   PER-PAIR ASYM_FK excess: B 0.052 | members median -0.003 [q05 -0.026, q95 0.027], side B above, p2 0.0080, in band False
+   PER-PAIR READING (section 7): separation stands: B outside (B above) on z and per pair on G2_FK, ASYM_FK; per pair: G2_FK outside, B above; ASYM_FK outside, B above
+   PROFILE P2 (descriptive, foreseen) SAME_RATIO B 0.555 | members median 1.017 [q05 0.907, q95 1.123] range [0.807, 1.234], n<=B 0, p2 0.0020
+   PROFILE P1 G2L2_FK: B +0.10, members median -0.08 [q05 -1.63, q95 +1.63], side B above, p2 0.8711, in band True
+   PROFILE P3 X_ROW_S_FK: B +0.83, members median -0.04 [q05 -1.62, q95 +1.73], side B above, p2 0.3976, in band True
+   cell excess, ensemble mean, top 6 off-diagonal: OTHER->ch +0.22; ch->o +0.17; d->o +0.14; o->y +0.13; t->OTHER +0.10; OTHER->d +0.10
+   excess medians {'G2_FK': -1.2506635157104, 'ASYM_FK': -1.1335143811185695, 'G2_R15': -1.3347464188786944, 'ASYM_R15': -0.9560053640583224}; exact-count paragraphs median 0.0
+== ts_position [Timm & Schinner generator, released option sourceChooser=position]
+   LABEL NOT REPRODUCED B above  | FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above']; status {'ok': 1000}
+   G2_FK       B z  +5.76 | members median  +0.06 [q05  -1.45, q95  +1.77] range [ -3.46,  +3.44] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_FK     B z  +3.07 | members median  -0.08 [q05  -1.48, q95  +1.65] range [ -2.55,  +3.51] | n>=B    4, n<=B  996, p2 0.0100
+   ASYM_TRIM_FK B z  +3.10 | members median  -0.13 [q05  -1.54, q95  +1.68] range [ -2.75,  +3.17] | n>=B    2, n<=B  998, p2 0.0060
+   G2L2_FK     B z  +0.10 | members median  -0.03 [q05  -1.60, q95  +1.70] range [ -2.65,  +3.96] | n>=B  446, n<=B  554, p2 0.8931
+   X_S_S_FK    B z  +6.40 | members median  +0.11 [q05  -1.39, q95  +1.94] range [ -2.87,  +3.59] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_FK   B z  +1.01 | members median  +0.21 [q05  -1.35, q95  +1.97] range [ -2.74,  +3.68] | n>=B  216, n<=B  784, p2 0.4336
+   X_W2_S_FK   B z  -0.64 | members median  -0.10 [q05  -1.47, q95  +1.74] range [ -2.63,  +3.36] | n>=B  721, n<=B  279, p2 0.5594
+   X_L_S_FK    B z  +0.89 | members median  +0.01 [q05  -1.58, q95  +1.72] range [ -2.80,  +3.83] | n>=B  204, n<=B  796, p2 0.4096
+   X_ROW_S_FK  B z  +0.83 | members median  +0.42 [q05  -1.13, q95  +2.27] range [ -2.35,  +4.07] | n>=B  350, n<=B  650, p2 0.7013
+   G2_R15      B z  +5.76 | members median  +0.01 [q05  -1.42, q95  +1.82] range [ -3.49,  +3.32] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_R15    B z  +3.07 | members median  -0.08 [q05  -1.53, q95  +1.73] range [ -2.58,  +3.66] | n>=B    5, n<=B  995, p2 0.0120
+   ASYM_TRIM_R15 B z  +3.10 | members median  -0.09 [q05  -1.57, q95  +1.75] range [ -2.34,  +3.09] | n>=B    0, n<=B 1000, p2 0.0020
+   G2L2_R15    B z  +0.10 | members median  -0.02 [q05  -1.55, q95  +1.74] range [ -2.71,  +3.92] | n>=B  442, n<=B  558, p2 0.8851
+   X_S_S_R15   B z  +6.40 | members median  +0.10 [q05  -1.37, q95  +1.96] range [ -2.69,  +3.63] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_R15  B z  +1.01 | members median  +0.18 [q05  -1.36, q95  +1.96] range [ -2.72,  +3.68] | n>=B  218, n<=B  782, p2 0.4376
+   X_W2_S_R15  B z  -0.64 | members median  -0.09 [q05  -1.50, q95  +1.72] range [ -2.81,  +3.36] | n>=B  710, n<=B  290, p2 0.5814
+   X_L_S_R15   B z  +0.89 | members median  +0.02 [q05  -1.60, q95  +1.80] range [ -2.56,  +4.11] | n>=B  200, n<=B  800, p2 0.4016
+   X_ROW_S_R15 B z  +0.83 | members median  +0.38 [q05  -1.13, q95  +2.27] range [ -2.34,  +5.12] | n>=B  352, n<=B  648, p2 0.7053
+   G2_B4       B z  +5.84 | members median  +0.07 [q05  -1.49, q95  +1.86] range [ -3.67,  +3.69] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_B4     B z  +3.13 | members median  -0.03 [q05  -1.48, q95  +1.71] range [ -2.46,  +3.52] | n>=B    4, n<=B  996, p2 0.0100
+   qualifiers (read only for REPRODUCED or TAIL): {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.002)', 'ASYM_B4 (B above, p2 0.010)'], 'interior ends': ['ASYM_TRIM_FK (B above, p2 0.006)']}
+   realised sources {'all': {'A': 0.0, 'I': 0.9999994568169472, 'F': 5.43183052688756e-07, 'calls_mean': 1.398342205323194, 'A_keeps_first_glyph': None}, 'interior': {'A': 0.0, 'I': 1.0, 'F': 0.0, 'calls_mean': 1.389621761658031, 'A_keeps_first_glyph': None}, 'shares_errors': 0}; off-diagonal FK pairs [352, 429] (B 448)
+   PER-PAIR G2_FK excess: B 0.174 | members median 0.002 [q05 -0.044, q95 0.056], side B above, p2 0.0020, in band False
+   PER-PAIR ASYM_FK excess: B 0.052 | members median -0.001 [q05 -0.028, q95 0.030], side B above, p2 0.0160, in band False
+   PER-PAIR READING (section 7): separation stands: B outside (B above) on z and per pair on G2_FK; per pair: G2_FK outside, B above; ASYM_FK tail, B high
+   PROFILE P2 (descriptive, foreseen) SAME_RATIO B 0.555 | members median 1.096 [q05 0.965, q95 1.242] range [0.861, 1.404], n<=B 0, p2 0.0020
+   PROFILE P1 G2L2_FK: B +0.10, members median -0.03 [q05 -1.60, q95 +1.70], side B above, p2 0.8931, in band True
+   PROFILE P3 X_ROW_S_FK: B +0.83, members median +0.42 [q05 -1.13, q95 +2.27], side B above, p2 0.7013, in band True
+   cell excess, ensemble mean, top 6 off-diagonal: o->y +0.72; ch->o +0.36; y->o +0.28; y->q +0.28; o->q +0.25; OTHER->ch +0.22
+   excess medians {'G2_FK': 0.7463720646104548, 'ASYM_FK': -0.5829773041984474, 'G2_R15': 0.11256130767211658, 'ASYM_R15': -0.5670923657222815}; exact-count paragraphs median 0.0
+== ts_align25 [stress: one aligned offer per line start (start above as source) with p 0.25, else page chooser]
+   LABEL NOT REPRODUCED B above  | FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above']; status {'ok': 1000}
+   G2_FK       B z  +5.76 | members median  +0.50 [q05  -1.27, q95  +2.29] range [ -2.38,  +4.30] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_FK     B z  +3.07 | members median  +0.07 [q05  -1.43, q95  +1.86] range [ -2.55,  +4.00] | n>=B    7, n<=B  993, p2 0.0160
+   ASYM_TRIM_FK B z  +3.10 | members median  +0.05 [q05  -1.44, q95  +1.77] range [ -2.24,  +3.27] | n>=B    3, n<=B  997, p2 0.0080
+   G2L2_FK     B z  +0.10 | members median  -0.02 [q05  -1.53, q95  +1.72] range [ -3.00,  +3.07] | n>=B  458, n<=B  542, p2 0.9171
+   X_S_S_FK    B z  +6.40 | members median  +0.83 [q05  -0.97, q95  +2.58] range [ -2.60,  +4.61] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_FK   B z  +1.01 | members median  +0.13 [q05  -1.52, q95  +1.84] range [ -2.73,  +3.95] | n>=B  196, n<=B  804, p2 0.3936
+   X_W2_S_FK   B z  -0.64 | members median  -0.10 [q05  -1.60, q95  +1.59] range [ -3.26,  +4.24] | n>=B  724, n<=B  276, p2 0.5534
+   X_L_S_FK    B z  +0.89 | members median  -0.11 [q05  -1.72, q95  +1.68] range [ -2.68,  +3.94] | n>=B  176, n<=B  824, p2 0.3536
+   X_ROW_S_FK  B z  +0.83 | members median  -0.04 [q05  -1.54, q95  +1.67] range [ -3.27,  +3.42] | n>=B  181, n<=B  819, p2 0.3636
+   G2_R15      B z  +5.76 | members median  +0.43 [q05  -1.23, q95  +2.27] range [ -2.41,  +4.28] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_R15    B z  +3.07 | members median  +0.01 [q05  -1.39, q95  +1.92] range [ -2.25,  +3.93] | n>=B    4, n<=B  996, p2 0.0100
+   ASYM_TRIM_R15 B z  +3.10 | members median  +0.01 [q05  -1.41, q95  +1.96] range [ -2.36,  +4.48] | n>=B    5, n<=B  995, p2 0.0120
+   G2L2_R15    B z  +0.10 | members median  -0.02 [q05  -1.55, q95  +1.68] range [ -2.56,  +3.46] | n>=B  446, n<=B  554, p2 0.8931
+   X_S_S_R15   B z  +6.40 | members median  +0.70 [q05  -1.06, q95  +2.59] range [ -2.11,  +4.40] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_R15  B z  +1.01 | members median  +0.16 [q05  -1.43, q95  +1.88] range [ -2.37,  +3.62] | n>=B  200, n<=B  800, p2 0.4016
+   X_W2_S_R15  B z  -0.64 | members median  -0.17 [q05  -1.53, q95  +1.62] range [ -3.75,  +4.87] | n>=B  703, n<=B  297, p2 0.5954
+   X_L_S_R15   B z  +0.89 | members median  -0.13 [q05  -1.63, q95  +1.69] range [ -3.27,  +4.48] | n>=B  174, n<=B  826, p2 0.3497
+   X_ROW_S_R15 B z  +0.83 | members median  -0.06 [q05  -1.65, q95  +1.54] range [ -2.83,  +3.36] | n>=B  196, n<=B  804, p2 0.3936
+   G2_B4       B z  +5.84 | members median  +0.38 [q05  -1.33, q95  +2.02] range [ -2.50,  +3.99] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_B4     B z  +3.13 | members median  +0.12 [q05  -1.43, q95  +1.95] range [ -2.51,  +3.88] | n>=B    6, n<=B  994, p2 0.0140
+   qualifiers (read only for REPRODUCED or TAIL): {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.002)'], 'interior ends': ['ASYM_TRIM_FK (B above, p2 0.008)']}
+   realised sources {'all': {'A': 0.17359369907658878, 'I': 0.8262656165127649, 'F': 0.00014068441064638785, 'calls_mean': 1.5872210755024443, 'A_keeps_first_glyph': 0.5290870614662031}, 'interior': {'A': 0.17665112262521593, 'I': 0.8232815198618307, 'F': 6.735751295336786e-05, 'calls_mean': 1.588309153713299, 'A_keeps_first_glyph': 0.6792045039867628}, 'shares_errors': 0}; off-diagonal FK pairs [286, 392] (B 448)
+   PER-PAIR G2_FK excess: B 0.174 | members median 0.017 [q05 -0.041, q95 0.076], side B above, p2 0.0020, in band False
+   PER-PAIR ASYM_FK excess: B 0.052 | members median 0.001 [q05 -0.027, q95 0.035], side B above, p2 0.0180, in band False
+   PER-PAIR READING (section 7): separation stands: B outside (B above) on z and per pair on G2_FK; per pair: G2_FK outside, B above; ASYM_FK tail, B high
+   PROFILE P2 (descriptive, foreseen) SAME_RATIO B 0.555 | members median 1.253 [q05 1.133, q95 1.371] range [1.028, 1.531], n<=B 0, p2 0.0020
+   PROFILE P1 G2L2_FK: B +0.10, members median -0.02 [q05 -1.53, q95 +1.72], side B above, p2 0.9171, in band True
+   PROFILE P3 X_ROW_S_FK: B +0.83, members median -0.04 [q05 -1.54, q95 +1.67], side B above, p2 0.3636, in band True
+   cell excess, ensemble mean, top 6 off-diagonal: o->y +2.23; o->q +1.01; OTHER->d +0.90; ch->o +0.83; y->o +0.78; OTHER->ch +0.61
+   excess medians {'G2_FK': 5.7110473988869614, 'ASYM_FK': 0.46237673978639116, 'G2_R15': 4.351459271231448, 'ASYM_R15': 0.07653043703809104}; exact-count paragraphs median 0.0
+== ts_align50 [stress: one aligned offer per line start (start above as source) with p 0.50, else page chooser]
+   LABEL NOT REPRODUCED B above  | FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above']; status {'ok': 1000}
+   G2_FK       B z  +5.76 | members median  +1.27 [q05  -0.50, q95  +3.24] range [ -1.82,  +5.09] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_FK     B z  +3.07 | members median  +0.33 [q05  -1.24, q95  +2.19] range [ -2.44,  +4.45] | n>=B   10, n<=B  990, p2 0.0220
+   ASYM_TRIM_FK B z  +3.10 | members median  +0.24 [q05  -1.32, q95  +1.97] range [ -2.71,  +4.18] | n>=B    9, n<=B  991, p2 0.0200
+   G2L2_FK     B z  +0.10 | members median  +0.04 [q05  -1.49, q95  +1.75] range [ -3.01,  +3.70] | n>=B  477, n<=B  523, p2 0.9550
+   X_S_S_FK    B z  +6.40 | members median  +1.91 [q05  +0.02, q95  +4.02] range [ -1.42,  +5.54] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_FK   B z  +1.01 | members median  +0.26 [q05  -1.30, q95  +1.98] range [ -2.33,  +5.67] | n>=B  231, n<=B  769, p2 0.4635
+   X_W2_S_FK   B z  -0.64 | members median  -0.15 [q05  -1.58, q95  +1.64] range [ -3.23,  +3.26] | n>=B  711, n<=B  289, p2 0.5794
+   X_L_S_FK    B z  +0.89 | members median  -0.11 [q05  -1.68, q95  +1.56] range [ -3.09,  +3.54] | n>=B  173, n<=B  827, p2 0.3477
+   X_ROW_S_FK  B z  +0.83 | members median  -0.10 [q05  -1.68, q95  +1.47] range [ -2.85,  +3.86] | n>=B  173, n<=B  827, p2 0.3477
+   G2_R15      B z  +5.76 | members median  +1.27 [q05  -0.49, q95  +3.34] range [ -1.85,  +5.33] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_R15    B z  +3.07 | members median  +0.36 [q05  -1.16, q95  +2.27] range [ -2.43,  +4.50] | n>=B   16, n<=B  984, p2 0.0340
+   ASYM_TRIM_R15 B z  +3.10 | members median  +0.20 [q05  -1.28, q95  +2.00] range [ -2.22,  +4.18] | n>=B   10, n<=B  990, p2 0.0220
+   G2L2_R15    B z  +0.10 | members median  +0.03 [q05  -1.46, q95  +1.80] range [ -2.59,  +4.24] | n>=B  465, n<=B  535, p2 0.9311
+   X_S_S_R15   B z  +6.40 | members median  +1.81 [q05  +0.01, q95  +3.91] range [ -1.37,  +6.40] | n>=B    0, n<=B 1000, p2 0.0020
+   X_S_W2_R15  B z  +1.01 | members median  +0.26 [q05  -1.30, q95  +2.19] range [ -2.37,  +5.72] | n>=B  234, n<=B  766, p2 0.4695
+   X_W2_S_R15  B z  -0.64 | members median  -0.19 [q05  -1.55, q95  +1.58] range [ -3.04,  +3.14] | n>=B  688, n<=B  312, p2 0.6254
+   X_L_S_R15   B z  +0.89 | members median  -0.09 [q05  -1.69, q95  +1.58] range [ -3.54,  +3.85] | n>=B  158, n<=B  842, p2 0.3177
+   X_ROW_S_R15 B z  +0.83 | members median  -0.18 [q05  -1.67, q95  +1.45] range [ -3.22,  +3.06] | n>=B  154, n<=B  846, p2 0.3097
+   G2_B4       B z  +5.84 | members median  +1.01 [q05  -0.77, q95  +2.82] range [ -1.93,  +5.02] | n>=B    0, n<=B 1000, p2 0.0020
+   ASYM_B4     B z  +3.13 | members median  +0.40 [q05  -1.24, q95  +2.25] range [ -2.50,  +5.00] | n>=B   10, n<=B  990, p2 0.0220
+   qualifiers (read only for REPRODUCED or TAIL): {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4 (B above, p2 0.002)'], 'interior ends': []}
+   realised sources {'all': {'A': 0.34742205323193914, 'I': 0.6524084736556219, 'F': 0.0001694731124388919, 'calls_mean': 1.585113525258012, 'A_keeps_first_glyph': 0.5262190795851164}, 'interior': {'A': 0.3552970639032815, 'I': 0.6445958549222799, 'F': 0.0001070811744386874, 'calls_mean': 1.577, 'A_keeps_first_glyph': 0.67221234033013}, 'shares_errors': 0}; off-diagonal FK pairs [253, 346] (B 448)
+   PER-PAIR G2_FK excess: B 0.174 | members median 0.048 [q05 -0.018, q95 0.122], side B above, p2 0.0100, in band False
+   PER-PAIR ASYM_FK excess: B 0.052 | members median 0.007 [q05 -0.026, q95 0.046], side B above, p2 0.0599, in band False
+   PER-PAIR READING (section 7): separation stands: B outside (B above) on z and per pair on G2_FK; per pair: G2_FK outside, B above; ASYM_FK tail, B high
+   PROFILE P2 (descriptive, foreseen) SAME_RATIO B 0.555 | members median 1.421 [q05 1.292, q95 1.563] range [1.173, 1.697], n<=B 0, p2 0.0020
+   PROFILE P1 G2L2_FK: B +0.10, members median +0.04 [q05 -1.49, q95 +1.75], side B above, p2 0.9550, in band True
+   PROFILE P3 X_ROW_S_FK: B +0.83, members median -0.10 [q05 -1.68, q95 +1.47], side B above, p2 0.3477, in band True
+   cell excess, ensemble mean, top 6 off-diagonal: o->y +4.43; ch->o +1.75; o->q +1.67; y->o +1.61; OTHER->d +1.48; y->q +1.23
+   excess medians {'G2_FK': 14.343787103517649, 'ASYM_FK': 2.164647143537504, 'G2_R15': 13.04044192234203, 'ASYM_R15': 2.08984342227072}; exact-count paragraphs median 1.0
+== ts_align100 [stress: one aligned offer at every line start (start above as source), else page chooser]
+   LABEL REPRODUCED   | FK ['REPRODUCED', ''], R15 ['REPRODUCED', '']; status {'ok': 1000}
+   G2_FK       B z  +5.76 | members median  +4.10 [q05  +1.84, q95  +6.59] range [ -0.11,  +9.32] | n>=B  132, n<=B  868, p2 0.2657
+   ASYM_FK     B z  +3.07 | members median  +1.69 [q05  -0.23, q95  +3.84] range [ -2.04,  +5.83] | n>=B  154, n<=B  846, p2 0.3097
+   ASYM_TRIM_FK B z  +3.10 | members median  +1.15 [q05  -0.73, q95  +3.15] range [ -2.17,  +5.21] | n>=B   58, n<=B  942, p2 0.1179
+   G2L2_FK     B z  +0.10 | members median  +1.05 [q05  -0.62, q95  +3.19] range [ -2.10,  +6.19] | n>=B  816, n<=B  184, p2 0.3696
+   X_S_S_FK    B z  +6.40 | members median  +5.63 [q05  +3.27, q95  +8.12] range [ +0.35, +10.73] | n>=B  279, n<=B  721, p2 0.5594
+   X_S_W2_FK   B z  +1.01 | members median  +0.31 [q05  -1.27, q95  +2.13] range [ -3.96,  +4.11] | n>=B  263, n<=B  737, p2 0.5275
+   X_W2_S_FK   B z  -0.64 | members median  -0.07 [q05  -1.61, q95  +1.59] range [ -2.68,  +3.12] | n>=B  695, n<=B  305, p2 0.6114
+   X_L_S_FK    B z  +0.89 | members median  -0.07 [q05  -1.51, q95  +1.67] range [ -3.31,  +3.85] | n>=B  166, n<=B  834, p2 0.3337
+   X_ROW_S_FK  B z  +0.83 | members median  -0.24 [q05  -1.76, q95  +1.50] range [ -3.03,  +3.43] | n>=B  158, n<=B  842, p2 0.3177
+   G2_R15      B z  +5.76 | members median  +4.15 [q05  +1.81, q95  +6.81] range [ -0.18,  +9.79] | n>=B  156, n<=B  844, p2 0.3137
+   ASYM_R15    B z  +3.07 | members median  +1.88 [q05  -0.13, q95  +4.31] range [ -1.53,  +6.37] | n>=B  204, n<=B  796, p2 0.4096
+   ASYM_TRIM_R15 B z  +3.10 | members median  +1.25 [q05  -0.68, q95  +3.35] range [ -1.83,  +5.95] | n>=B   65, n<=B  935, p2 0.1319
+   G2L2_R15    B z  +0.10 | members median  +1.11 [q05  -0.65, q95  +3.27] range [ -2.32,  +5.97] | n>=B  814, n<=B  186, p2 0.3736
+   X_S_S_R15   B z  +6.40 | members median  +5.43 [q05  +3.17, q95  +8.11] range [ +0.55, +11.12] | n>=B  267, n<=B  733, p2 0.5355
+   X_S_W2_R15  B z  +1.01 | members median  +0.32 [q05  -1.25, q95  +2.08] range [ -2.74,  +4.09] | n>=B  263, n<=B  737, p2 0.5275
+   X_W2_S_R15  B z  -0.64 | members median  -0.18 [q05  -1.64, q95  +1.57] range [ -2.86,  +3.38] | n>=B  697, n<=B  303, p2 0.6074
+   X_L_S_R15   B z  +0.89 | members median  -0.09 [q05  -1.57, q95  +1.76] range [ -2.76,  +3.59] | n>=B  171, n<=B  829, p2 0.3437
+   X_ROW_S_R15 B z  +0.83 | members median  -0.28 [q05  -1.82, q95  +1.50] range [ -3.45,  +3.37] | n>=B  146, n<=B  854, p2 0.2937
+   G2_B4       B z  +5.84 | members median  +3.06 [q05  +1.10, q95  +5.19] range [ -0.60,  +7.24] | n>=B   19, n<=B  981, p2 0.0400
+   ASYM_B4     B z  +3.13 | members median  +1.87 [q05  -0.18, q95  +3.98] range [ -2.23,  +5.67] | n>=B  165, n<=B  835, p2 0.3317
+   qualifiers (read only for REPRODUCED or TAIL): {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}
+   realised sources {'all': {'A': 0.7002140141227594, 'I': 0.29964747419880494, 'F': 0.00013851167843563278, 'calls_mean': 1.5615442694187942, 'A_keeps_first_glyph': 0.5202985466853471}, 'interior': {'A': 0.7209395509499136, 'I': 0.2789965457685665, 'F': 6.390328151986183e-05, 'calls_mean': 1.5316649395509498, 'A_keeps_first_glyph': 0.6565842024527833}, 'shares_errors': 0}; off-diagonal FK pairs [176, 276] (B 448)
+   PER-PAIR G2_FK excess: B 0.174 | members median 0.212 [q05 0.091, q95 0.340], side B below, p2 0.6474, in band True
+   PER-PAIR ASYM_FK excess: B 0.052 | members median 0.046 [q05 -0.006, q95 0.107], side B above, p2 0.8731, in band True
+   PER-PAIR READING (section 7): per pair: G2_FK in band; ASYM_FK in band
+   PROFILE P2 (descriptive, foreseen) SAME_RATIO B 0.555 | members median 1.551 [q05 1.420, q95 1.682] range [1.306, 1.798], n<=B 0, p2 0.0020
+   PROFILE P1 G2L2_FK: B +0.10, members median +1.05 [q05 -0.62, q95 +3.19], side B below, p2 0.3696, in band True
+   PROFILE P3 X_ROW_S_FK: B +0.83, members median -0.24 [q05 -1.76, q95 +1.50], side B above, p2 0.3177, in band True
+   cell excess, ensemble mean, top 6 off-diagonal: o->y +8.62; y->o +3.18; o->q +2.83; OTHER->d +2.63; ch->o +2.53; y->q +2.29
+   excess medians {'G2_FK': 48.09944084603027, 'ASYM_FK': 10.384238573436988, 'G2_R15': 45.08899637657495, 'ASYM_R15': 10.90334001205984}; exact-count paragraphs median 5.0
+SECTION 7 IMPLICATION: fires True (ensembles counting as TAIL: ['ts_align100']); UNRESOLVED []; "all B above" sentence allowed False; per-pair clause statistics []
+B cell excess, top 6 off-diagonal: d->q +8.66; q->sh +7.93; y->d +6.70; q->ch +5.97; q->o +2.83; t->p +2.81
+runtime 6548 s

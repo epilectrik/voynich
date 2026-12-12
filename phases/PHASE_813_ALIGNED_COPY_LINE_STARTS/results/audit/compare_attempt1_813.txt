@@ -1,0 +1,10 @@
+skeleton_sha256: identical
+layout_sha256: identical
+generated ts_page: file sha256 identical (82e3501d5231)
+generated ts_position: file sha256 identical (4d87f45984d3)
+generated ts_align25: file sha256 identical (b7b6d4749c38)
+generated ts_align50: file sha256 identical (303454fd959f)
+generated ts_align100: file sha256 identical (677a6aa25955)
+B reference block, keys attempt 1 wrote ['placement_reference_nnull', 'record_nref'] (timing excluded): identical; keys added at the end of the run: ['cell_excess']
+attempt-1 member rows: 250 (ensembles [0]); identical 250, different 0, missing from rerun 0
+RESULT: rerun reproduces attempt 1 exactly
