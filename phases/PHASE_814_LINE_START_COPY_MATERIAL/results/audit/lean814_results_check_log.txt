@@ -1,0 +1,110 @@
+rows 10000 {'COPY_C': 1000, 'COPY_CELLRATE': 1000, 'COPY_C_START': 1000, 'GLYPH': 1000, 'NOCOPY': 1000, 'ts_align100': 1000, 'ts_align25': 1000, 'ts_align50': 1000, 'ts_page': 1000, 'ts_position': 1000}
+NOCOPY         KOFF ('REPRODUCED', '') K1OFF ('REPRODUCED', '') bad 0 | KOFF n>=B 477 n<=B 523 p2 0.9550 band [-0.0239, +0.0228]
+COPY_C         KOFF ('NOT REPRODUCED', 'B below') K1OFF ('NOT REPRODUCED', 'B below') bad 0 | KOFF n>=B 1000 n<=B 0 p2 0.0020 band [+0.0569, +0.1030]
+GLYPH          KOFF ('REPRODUCED', '') K1OFF ('REPRODUCED', '') bad 0 | KOFF n>=B 505 n<=B 495 p2 0.9910 band [-0.0251, +0.0239]
+COPY_CELLRATE  KOFF ('NOT REPRODUCED', 'B below') K1OFF ('NOT REPRODUCED', 'B below') bad 0 | KOFF n>=B 1000 n<=B 0 p2 0.0020 band [+0.0309, +0.0795]
+COPY_C_START   KOFF ('NOT REPRODUCED', 'B below') K1OFF ('NOT REPRODUCED', 'B below') bad 0 | KOFF n>=B 1000 n<=B 0 p2 0.0020 band [+0.0478, +0.0988]
+ts_page        KOFF ('REPRODUCED', '') K1OFF ('REPRODUCED', '') bad 0 | KOFF n>=B 513 n<=B 487 p2 0.9750 band [-0.0231, +0.0231]
+ts_position    KOFF ('REPRODUCED', '') K1OFF ('REPRODUCED', '') bad 0 | KOFF n>=B 646 n<=B 354 p2 0.7093 band [-0.0180, +0.0252]
+ts_align25     KOFF ('REPRODUCED', '') K1OFF ('REPRODUCED', '') bad 0 | KOFF n>=B 948 n<=B 52 p2 0.1059 band [-0.0008, +0.0467]
+ts_align50     KOFF ('NOT REPRODUCED', 'B below') K1OFF ('NOT REPRODUCED', 'B below') bad 0 | KOFF n>=B 999 n<=B 1 p2 0.0040 band [+0.0205, +0.0718]
+ts_align100    KOFF ('NOT REPRODUCED', 'B below') K1OFF ('NOT REPRODUCED', 'B below') bad 0 | KOFF n>=B 1000 n<=B 0 p2 0.0020 band [+0.0744, +0.1276]
+MAIN GLYPH-LEVEL | lexicon GLYPH-LEVEL | K1OFF GLYPH-LEVEL | drift clause False
+B test NOT DETECTED (excess -0.00024, z -0.015, p2 0.9974); guard z -0.766 p2 0.4419 same direction True fires False
+arithmetic: B block issues [] | member stat rows inconsistent 0
+plant meta sets (lag1 off, lag2 off, lag1 diag, lag2 diag, scoreable, exchangeable): {'NOCOPY': [(435, 314, 45, 87, 809, 591)], 'COPY_C': [(435, 314, 45, 87, 809, 591)], 'GLYPH': [(435, 314, 45, 87, 809, 591)], 'COPY_CELLRATE': [(435, 314, 45, 87, 809, 591)], 'COPY_C_START': [(435, 314, 45, 87, 809, 591)]}
+NOCOPY {'copies_median': 0.0, 'copies_q05': 0.0, 'copies_q95': 0.0, 'copies_mean': 0.0, 'copy_kin_mean_of_members': None, 'copy_kin_q05': None, 'copy_kin_q95': None, 'stored_copies_median': 0.0, 'stored_copy_kin_mean': None}
+COPY_C {'copies_median': 117.0, 'copies_q05': 103.0, 'copies_q95': 133.0, 'copies_mean': 117.208, 'copy_kin_mean_of_members': 0.7765180011307989, 'copy_kin_q05': 0.7482033218458649, 'copy_kin_q95': 0.8018033025175881, 'stored_copies_median': 117.0, 'stored_copy_kin_mean': 0.7765180011307989}
+GLYPH {'copies_median': 0.0, 'copies_q05': 0.0, 'copies_q95': 0.0, 'copies_mean': 0.0, 'copy_kin_mean_of_members': None, 'copy_kin_q05': None, 'copy_kin_q95': None, 'stored_copies_median': 0.0, 'stored_copy_kin_mean': None}
+COPY_CELLRATE {'copies_median': 80.0, 'copies_q05': 69.0, 'copies_q95': 91.0, 'copies_mean': 80.067, 'copy_kin_mean_of_members': 0.7803711269645927, 'copy_kin_q05': 0.7459528442447962, 'copy_kin_q95': 0.814424001924002, 'stored_copies_median': 80.0, 'stored_copy_kin_mean': 0.7803711269645927}
+COPY_C_START {'copies_median': 117.0, 'copies_q05': 102.0, 'copies_q95': 132.0, 'copies_mean': 117.136, 'copy_kin_mean_of_members': 0.7266633491072926, 'copy_kin_q05': 0.6988684530855847, 'copy_kin_q95': 0.7546043083900227, 'stored_copies_median': 117.0, 'stored_copy_kin_mean': 0.7266633491072926}
+ts_page {'aligned_copy_kin_mean': None, 'aligned_copies_median': 0.0, 'pairs_lag1_off_median': 376.0, 'pairs_lag1_off_range': [298.0, 413.0], 'stored_kin': None, 'stored_copies_median': 0.0}
+ts_position {'aligned_copy_kin_mean': None, 'aligned_copies_median': 0.0, 'pairs_lag1_off_median': 397.0, 'pairs_lag1_off_range': [333.0, 428.0], 'stored_kin': None, 'stored_copies_median': 0.0}
+ts_align25 {'aligned_copy_kin_mean': 0.8368098047952834, 'aligned_copies_median': 31.0, 'pairs_lag1_off_median': 336.0, 'pairs_lag1_off_range': [258.0, 383.0], 'stored_kin': 0.8368098047952834, 'stored_copies_median': 31.0}
+ts_align50 {'aligned_copy_kin_mean': 0.8373292311525138, 'aligned_copies_median': 64.0, 'pairs_lag1_off_median': 298.0, 'pairs_lag1_off_range': [222.0, 340.0], 'stored_kin': 0.8373292311525138, 'stored_copies_median': 64.0}
+ts_align100 {'aligned_copy_kin_mean': 0.8344007743264212, 'aligned_copies_median': 136.0, 'pairs_lag1_off_median': 221.0, 'pairs_lag1_off_range': [165.0, 265.0], 'stored_kin': 0.8344007743264212, 'stored_copies_median': 136.0}
+thresholds KOFF {'NOCOPY_5th_largest': 0.031228696646899482, 'NOCOPY_6th_largest': 0.031142161517436595, 'COPY_C_5th_smallest': 0.041905375872876405, 'COPY_C_6th_smallest': 0.042252697381341506, 'COPY_C_START_5th_smallest': 0.03353675397174019, 'B_placement_excess': -0.00044011685126500895, 'B_record_excess': -0.0002392322958175274, 'margin_to_COPY_C_threshold': 0.04234549272414141, 'margin_to_NOCOPY_threshold': 0.03166881349816449, 'B_in_NOCOPY_null_SD_units_from_COPY_C_threshold': 2.8633239441015665}
+thresholds K1OFF {'NOCOPY_5th_largest': 0.020943930934965493, 'NOCOPY_6th_largest': 0.02067614245907351, 'COPY_C_5th_smallest': 0.0571573039093729, 'COPY_C_6th_smallest': 0.05779463725929235, 'COPY_C_START_5th_smallest': 0.04606926705478437, 'B_placement_excess': 0.007127983281086714, 'B_record_excess': 0.006908580385131979, 'margin_to_COPY_C_threshold': 0.05002932062828619, 'margin_to_NOCOPY_threshold': 0.01381594765387878, 'B_in_NOCOPY_null_SD_units_from_COPY_C_threshold': 5.833548424932734}
+labels with B record excess (sensitivity): {'NOCOPY': ('REPRODUCED', ''), 'COPY_C': ('NOT REPRODUCED', 'B below'), 'GLYPH': ('REPRODUCED', ''), 'COPY_CELLRATE': ('NOT REPRODUCED', 'B below'), 'COPY_C_START': ('NOT REPRODUCED', 'B below')} -> GLYPH-LEVEL
+B KOFF null mean: placement ref 0.007119999410238236 record 0.006919114854790754 | B null SD / sqrt(1000) 0.0005007208647046233
+  KOFF null mean across members NOCOPY {'null_mean_mean': 0.007021989937607248, 'null_mean_sd': 0.0005036790861281567, 'null_sd_median': 0.015884030708385496}
+  KOFF null mean across members COPY_C {'null_mean_mean': 0.03769660953062728, 'null_mean_sd': 0.007765120276468124, 'null_sd_median': 0.01634589569975157}
+  KOFF null mean across members GLYPH {'null_mean_mean': 0.002908548482544102, 'null_mean_sd': 0.009929846918386838, 'null_sd_median': 0.014521809953227376}
+  KOFF null mean across members COPY_CELLRATE {'null_mean_mean': 0.034425626707045395, 'null_mean_sd': 0.006313800889212236, 'null_sd_median': 0.016447635967184234}
+  KOFF null mean across members COPY_C_START {'null_mean_mean': 0.03358439919511464, 'null_mean_sd': 0.007212916905707782, 'null_sd_median': 0.01614064850724272}
+  KOFF null mean across members ts_page {'null_mean_mean': -0.0003686916732586146, 'null_mean_sd': 0.012201344498815424, 'null_sd_median': 0.013997878482964937}
+  KOFF null mean across members ts_position {'null_mean_mean': 0.00258657569771734, 'null_mean_sd': 0.010481388797964473, 'null_sd_median': 0.01291582643342995}
+  KOFF null mean across members ts_align25 {'null_mean_mean': 0.014347802566963028, 'null_mean_sd': 0.012457672734686162, 'null_sd_median': 0.014503760647645282}
+  KOFF null mean across members ts_align50 {'null_mean_mean': 0.026637941677084952, 'null_mean_sd': 0.012369767838636256, 'null_sd_median': 0.01522616646171876}
+  KOFF null mean across members ts_align100 {'null_mean_mean': 0.047497854293379396, 'null_mean_sd': 0.013358383552897365, 'null_sd_median': 0.01779005644727516}
+post hoc descriptive: lag-2 off-pair excess (K1OFF - KOFF) {'B': 0.007568100132351723, 'NOCOPY_median': -5.4578714809596935e-05, 'NOCOPY_q05': -0.016743532584718862, 'NOCOPY_q95': 0.017790144483966094, 'NOCOPY_n_ge_B': 236}
+provenance {
+ "run_git_head": "d209581188e2b813189e90d1ff1d2ec927f3a3bd",
+ "run_lock_tag": "d209581188e2b813189e90d1ff1d2ec927f3a3bd",
+ "tag_now": "d209581188e2b813189e90d1ff1d2ec927f3a3bd",
+ "head_now": "d9c8e325e5c064c4cecf196630212869e7a80cb9",
+ "run_head_equals_tag": true,
+ "changed_since_lock_checksums": [],
+ "allow_unlocked": false,
+ "smoke": false,
+ "R": 1000,
+ "seed": 814,
+ "nperm": 1000,
+ "nref": 5000,
+ "checksum_file_equals_tag_version": true,
+ "run_checksums_equal_file": true,
+ "files_rehash_equal_now": [],
+ "results_commit_touched": [
+  "phases/PHASE_814_LINE_START_COPY_MATERIAL/results/audit/run814_stdout.txt",
+  "phases/PHASE_814_LINE_START_COPY_MATERIAL/results/run814.json",
+  "phases/PHASE_814_LINE_START_COPY_MATERIAL/results/run814_log.txt",
+  "phases/PHASE_814_LINE_START_COPY_MATERIAL/results/run814_members.json"
+ ],
+ "generator_files_sha_equal": {
+  "ts_page": true,
+  "ts_position": true,
+  "ts_align25": true,
+  "ts_align50": true,
+  "ts_align100": true
+ },
+ "skeleton_sha_equals_813": true,
+ "generated_sha_equals_813": true,
+ "generator_member_seed_examples": {
+  "ts_page": [
+   813000000,
+   813000001,
+   813000002
+  ],
+  "ts_position": [
+   813010000,
+   813010001,
+   813010002
+  ],
+  "ts_align25": [
+   813020000,
+   813020001,
+   813020002
+  ],
+  "ts_align50": [
+   813030000,
+   813030001,
+   813030002
+  ],
+  "ts_align100": [
+   813040000,
+   813040001,
+   813040002
+  ]
+ }
+}
+rule check v3 vs v2: lists compared 1 differing [] | only in v3 [] | only in v2 []
+design inputs vs pre-registered: {'copier_copies_per_member': True, 'B_pairs': True, 'COPY_RATE': True, 'COPY_RATE_arith': True, 'targets_n': True, 'targets_mean': True, 'targets_median': True, 'copier_off_pairs': True, 'timing_file_sha_in_lock_checksums': True}
+recomputed design inputs / composition: {'targets_n': 5392, 'targets_mean': 0.8402138971315529, 'copier_count': 117.15, 'copier_off': 223.0, 'copier_members': 40, 'B_lag1_off': 435, 'B_lag2_off': 314, 'guard_lag1_off': 389, 'guard_lag2_off': 343, 'skeleton_sha_equals_run': True, 'B_KOFF_obs_recomputed': 0.006679882558973227, 'B_K1OFF_obs_recomputed': 0.28917533296843634} | stored B KOFF obs 0.006679882558973227 K1OFF obs 0.28917533296843634
+Q2 ts_page {'B_r': -0.0788158675370792, 'median': 0.021028469540421237, 'q05': -0.2971722124546134, 'q95': 0.31564265203753644, 'n_le_B': 314, 'R': 1000, 'matches_run': True}
+Q2 ts_position {'B_r': -0.04613176507903941, 'median': 0.06651506753249234, 'q05': -0.23003205584894396, 'q95': 0.35778780819759626, 'n_le_B': 261, 'R': 1000, 'matches_run': True}
+Q2 ts_align25 {'B_r': 0.04389271052297412, 'median': 0.2515942538716126, 'q05': -0.044303921702756294, 'q95': 0.5185379129932588, 'n_le_B': 122, 'R': 1000, 'matches_run': True}
+Q2 ts_align50 {'B_r': 0.021492683710736874, 'median': 0.45117117356628655, 'q05': 0.15729955919088606, 'q95': 0.68120819310935, 'n_le_B': 9, 'R': 1000, 'matches_run': True}
+Q2 ts_align100 {'B_r': 0.015424344336203807, 'median': 0.7419262549860683, 'q05': 0.5696460312192972, 'q95': 0.8510496294291678, 'n_le_B': 0, 'R': 1000, 'matches_run': True}
+secondary placements: 38 | p2 <= 0.05 among no-copy-type references (NOCOPY, GLYPH, ts_page, ts_position): [('ts_page', 'K1DIAG', 0.03596403596403597, 'B above', False, False)]
+K1DIAG placements: [('NOCOPY', 0.2238, 'B above', True), ('COPY_C', 0.2258, 'B above', True), ('GLYPH', 0.1638, 'B above', True), ('COPY_CELLRATE', 0.2777, 'B above', True), ('COPY_C_START', 0.2478, 'B above', True), ('ts_page', 0.036, 'B above', False), ('ts_position', 0.3856, 'B above', True), ('ts_align25', 0.9311, 'B below', True), ('ts_align50', 0.2138, 'B below', True), ('ts_align100', 0.0839, 'B below', False)]
+MISMATCHES: 0 []
