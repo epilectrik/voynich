@@ -35,7 +35,12 @@ Model (every count, vocabulary, weight and smoothing value comes from training l
     vocabulary has three folds, not four, so the rate and the flag bits come out slightly high, alike for every corpus;
   - total bits per token (flag + in-vocabulary or spelling bits);
   - per factor:
-    - marginal reduction: unigram bits minus single-factor bits, on in-vocabulary tokens;
+    - marginal reduction: unigram bits minus the bits of a two-expert mixture (unigram and that factor's expert, weights
+      by EM on the inner split), on in-vocabulary tokens. The mixture can fall back on the unigram, so the value is
+      the factor's information net of the cost of estimating it, near 0 for a factor that carries nothing;
+    - single-expert reduction: unigram bits minus the factor's single expert alone. It includes the cost of splitting
+      the counts by the factor, so it is negative for an uninformative factor (the --controls check before the lock
+      gave -0.06 to -0.31 bits on band in every comparator); kept as a record;
     - unique reduction: bits of the mixture without that factor minus bits of the full mixture. The factor is dropped
       from its single expert and from the chain, and the weights are refitted.
 - Comparators (each through the identical pipeline):
@@ -172,6 +177,8 @@ def mixtures():
     m = {'full': full}
     for f in FACTORS:
         m[f'without_{f}'] = ['uni', *(x for x in FACTORS if x != f), f'chain-{f}']
+    for f in FACTORS:
+        m[f'uni+{f}'] = ['uni', f]
     return m
 
 
@@ -238,7 +245,8 @@ def measure(lines, folios, types):
            'unigram_inv_bits': acc['bits_uni'] / n_inv,
            'single_factor_inv_bits': {f: acc[f'bits_{f}'] / n_inv for f in FACTORS},
            'chain_inv_bits': acc['bits_chain'] / n_inv,
-           'marginal_reduction': {f: (acc['bits_uni'] - acc[f'bits_{f}']) / n_inv for f in FACTORS},
+           'marginal_reduction': {f: (acc['bits_uni'] - acc[f'mix_uni+{f}']) / n_inv for f in FACTORS},
+           'single_expert_reduction': {f: (acc['bits_uni'] - acc[f'bits_{f}']) / n_inv for f in FACTORS},
            'unique_reduction': {f: (acc[f'mix_without_{f}'] - acc['mix_full']) / n_inv for f in FACTORS},
            'mixture_weights_per_fold': weights}
     return out
@@ -325,6 +333,7 @@ def main():
                 f"spell {r['spell_bits_per_novel']:.2f} flag {r['flag_bits']:.3f} total {r['total_bits']:.3f} | "
                 'marginal ' + ' '.join(f'{f} {v:.3f}' for f, v in r['marginal_reduction'].items())
                 + ' | unique ' + ' '.join(f'{f} {v:.3f}' for f, v in r['unique_reduction'].items())
+                + ' | single-expert ' + ' '.join(f'{f} {v:.3f}' for f, v in r['single_expert_reduction'].items())
                 + f' | {time.time() - t0:.0f} s')
             (OUT / f'{stem}.json').write_text(json.dumps(res, indent=1, default=float), encoding='utf-8')
         log(f'runtime {time.time() - t0:.0f} s')

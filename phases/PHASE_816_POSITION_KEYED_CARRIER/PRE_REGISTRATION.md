@@ -1,12 +1,13 @@
 # PHASE_816 — Is Currier B a position-keyed carrier? (rank decoding with position keys)
 
-**Status:** PRE-REGISTRATION v1.3 (2026-12-12). It answers:
+**Status:** PRE-REGISTRATION v1.4 (2026-12-12), after the pre-lock checks of §10 step 5 (smoke and Q2 controls; see
+the end). It answers:
 - the design consult on v0 (`results/audit/lean_design_consult.md`);
 - the lean-expert design audit of v1 (`results/audit/lean_design_audit_v1.md`; code fixes in commit 160d2f02);
 - the confirmation pass after the certification (`results/audit/lean_confirmation_pass.md`; dispositions at the end).
 
-v1.1 entered the threshold values, v1.2 the certification result and v1.3 the post-certification wording. It is not
-yet locked.
+v1.1 entered the threshold values, v1.2 the certification result and v1.3 the post-certification wording. v1.4 records
+the pre-lock checks and Q2's mixture marginal. It is not yet locked.
 - **Audit outcome:** the core machinery is correct (the lookup decoding, the per-key K0 rescoring, EF-K2-P's exactness;
   the band switch is a legitimate use of the pre-written fallback). Two BLOCKING items were fixed before the design run
   was restarted from scratch: failed runs are now fatal, and line- and paragraph-latent controls were added. The ten
@@ -367,7 +368,13 @@ No verdict is written if any certification run failed (audit B1).
   - Folds: lines held out within folio. All counts, vocabulary and smoothing are taken from training folds only.
   - Reported in three parts: in-vocabulary bits, novel-type rate, and spelling bits of novel types under a glyph-unit
     model.
-  - Also reported: the reduction per conditioning factor.
+  - Also reported: the reduction per conditioning factor. Each factor's marginal reduction is measured against a
+    unigram-and-factor mixture, and its unique reduction as the full mixture without that factor.
+    - The controls check before the lock (§10 step 5; comparators only, B not loaded) showed why the mixture is
+      needed. The single-factor expert alone carries the cost of splitting the counts. It is 0.06–0.31 bits worse
+      than the unigram on band in every comparator, and on zone and type in every comparator except MIN-D, the
+      cipher included.
+    - The single-expert value is kept as a record.
   - The identical pipeline is run on NL texts poured into B's skeleton, Naibbe, Timm, gibberish and MIN-D.
   - It is a description, not a bound to compare with a payload size: as the consult notes (E1), any plausible payload
     fits.
@@ -471,3 +478,30 @@ computed on B. No script changed between 160d2f02 and the confirmation pass exce
 | S5 Q2 controls before the lock | added to §10 step 5 |
 | S6 §7 lag and descriptive lines | "(not available in this run)"; KB listed among the descriptive p-values |
 | Notes | §6 table joined; status line; §6.1 α and τ remarks, h 1–4; run816 refuses a second non-smoke run before it opens its log, and its asserts are explicit checks. Not changed: Q2's novel-rate estimate on three training folds (biases flag bits upward equally for every corpus, stated in its docstring); cal816's provenance hashes modules, not plaintext files (the run's checksum set covers the transcript and Q2's gibberish files) |
+
+## Pre-lock checks (§10 step 5; v1.4)
+Nothing in these checks touched Currier B's order: the smoke shuffles B within folio, and the Q2 controls do not load B.
+
+- **Smoke** (`PHASE816_SMOKE=1`; `results/audit/run816_smoke*`; 445 s). Every key and null ran and every output field
+  was written.
+  - EF-P G p-values on the within-folio shuffle are 0.14–0.68; EF-K2-P's are 0.09–0.48.
+  - Calls: KZ not PRESENT; KBL not PRESENT; KB DESCRIPTIVE (R2 failed). Each call carries its R1 rate and R4 column, and
+    `lag_wording_certified` is False throughout.
+- **Q2 controls, first pass** (`results/audit/q2_816_controls_v1*`; 217 s). Every comparator ran. It showed that the
+  single-factor expert carries the cost of splitting the counts:
+  - against the unigram it is −0.06 to −0.31 bits on band in every comparator;
+  - on zone and type it is negative in every comparator except MIN-D, whose rules are positional, the cipher
+    included;
+  - on folio it is −0.53 in the cipher, where the factor carries nothing.
+- **Change (before the lock, made on comparators only).** The marginal reduction is now the unigram against a
+  unigram-and-factor mixture, with weights by EM on the inner split as for the full model. The single-expert value is
+  kept as `single_expert_reduction`. Nothing else changed (`scripts/q2_816.py`).
+- **Q2 controls, second pass** (`results/q2_816_controls*`; 219 s). On zone, band and type the marginals lie within
+  ±0.012 in every comparator except MIN-D (zone +0.14 / +0.15, band +0.04 / +0.05, type +0.04), whose rules are
+  positional. Elsewhere they are positive where a comparator has the structure:
+  - NL texts: previous ending +0.08 to +0.57, folio +0.02 to +0.27;
+  - Timm: folio +4.3 (page-local vocabulary), previous ending +0.12 / +0.13;
+  - gibberish: folio +3.3, previous ending +0.45;
+  - the cipher: +0.009 on the ending and 0.000 on folio.
+  The unique reductions are unchanged from the first pass. After the second pass only the docstring changed, to correct
+  its record of the first pass.
