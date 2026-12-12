@@ -1,0 +1,80 @@
+KZ: R1 False (5/8); R2 True (0 of 114); R3 False
+   R1 miss: POS|words|KZ|LAT_sismel|2|h1|816520000
+   R1 miss: POS|words|KZ|LAT_rec|0|h1|816530000
+   R1 miss: POS|words|KZ|TUR_nt|0|h1|816560000
+   R3: POS|words|KZ|NT_la|2|h1|816500000
+   R3: POS|words|KZ|NT_de|0|h1|816540000
+   R3: POS|words|KZ|NT_en|1|h1|816550000
+   R3: POS|words|KZ|NT_es|1|h1|816570000
+   R3: POS|words|KZ|NT_it|1|h1|816580000
+   815 real order (reported): CROSS|cipher815|None|A/P-REC|0|h1|816710000 G -0.00533 p 1.0000
+   815 real order (reported): CROSS|cipher815|None|A/P-REC|1|h1|816712000 G -0.00477 p 1.0000
+KB: R1 False (12/16); R2 False (1 of 114); R3 True
+   R1 miss: POS|words|KI|NT_la|2|h1|816502000
+   R1 miss: POS|words|KI|LAT_rec|0|h1|816532000
+   R1 miss: POS|words|KI|TUR_nt|0|h1|816562000
+   R1 miss: POS|words|KB|TUR_nt|0|h1|816566000
+   R2 false PRESENT: NEG|mind|R2L|None|0|h1|816768000
+   815 real order (reported): CROSS|cipher815|None|A/P-REC|0|h1|816710000 G -0.00758 p 1.0000
+   815 real order (reported): CROSS|cipher815|None|A/P-REC|1|h1|816712000 G -0.00810 p 1.0000
+KBL: R1 False (14/16); R2 True (0 of 114); R3 False
+   R1 miss: POS|words|KIL|TUR_nt|0|h1|816564000
+   R1 miss: POS|words|KBL|TUR_nt|0|h1|816568000
+   R3: POS|words|KIL|NT_la|2|h1|816504000
+   R3: POS|words|KBL|NT_la|2|h1|816508000
+   R3: POS|words|KIL|LAT_sismel|2|h1|816524000
+   R3: POS|words|KBL|LAT_sismel|2|h1|816528000
+   R3: POS|words|KIL|LAT_rec|0|h1|816534000
+   R3: POS|words|KBL|LAT_rec|0|h1|816538000
+   R3: POS|words|KIL|NT_de|0|h1|816544000
+   R3: POS|words|KBL|NT_de|0|h1|816548000
+   R3: POS|words|KIL|NT_en|1|h1|816554000
+   R3: POS|words|KBL|NT_en|1|h1|816558000
+   R3: POS|words|KIL|NT_es|1|h1|816574000
+   R3: POS|words|KBL|NT_es|1|h1|816578000
+   R3: POS|words|KIL|NT_it|1|h1|816584000
+   R3: POS|words|KBL|NT_it|1|h1|816588000
+   815 real order (reported): CROSS|cipher815|None|A/P-REC|0|h1|816710000 G -0.00557 p 1.0000
+   815 real order (reported): CROSS|cipher815|None|A/P-REC|1|h1|816712000 G -0.00809 p 1.0000
+R4 confusion: {"KB": {"KZ": "0/9", "KB": "7/9", "KBL": "6/9"}, "KBL": {"KZ": "2/9", "KB": "6/9", "KBL": "7/9"}, "KI": {"KZ": "0/9", "KB": "5/9", "KBL": "3/9"}, "KIL": {"KZ": "1/9", "KB": "7/9", "KBL": "7/9"}, "KZ": {"KZ": "5/9", "KB": "0/9", "KBL": "0/9"}}
+power habit3|key KB|h 1|aligned: {'KZ': '0/2', 'KB': '1/2', 'KBL': '0/2'}
+power habit3|key KI|h 1|aligned: {'KZ': '0/2', 'KB': '0/2', 'KBL': '0/2'}
+power letters|key KB|h 16|aligned: {'KZ': '0/4', 'KB': '1/4', 'KBL': '1/4'}
+power letters|key KB|h 1|aligned: {'KZ': '0/4', 'KB': '4/4', 'KBL': '4/4'}
+power letters|key KB|h 2|aligned: {'KZ': '0/4', 'KB': '3/4', 'KBL': '3/4'}
+power letters|key KB|h 32|aligned: {'KZ': '0/4', 'KB': '0/4', 'KBL': '0/4'}
+power letters|key KB|h 42|aligned: {'KZ': '0/4', 'KB': '0/4', 'KBL': '0/4'}
+power letters|key KB|h 4|aligned: {'KZ': '0/4', 'KB': '3/4', 'KBL': '3/4'}
+power letters|key KB|h 8|aligned: {'KZ': '0/4', 'KB': '1/4', 'KBL': '0/4'}
+power letters|key KIL|h 1|aligned: {'KZ': '1/2', 'KB': '2/2', 'KBL': '1/2'}
+power letters|key KIL|h 32|aligned: {'KZ': '0/2', 'KB': '0/2', 'KBL': '0/2'}
+power letters|key KIL|h 8|aligned: {'KZ': '0/2', 'KB': '0/2', 'KBL': '0/2'}
+power letters|key KI|h 16|aligned: {'KZ': '0/4', 'KB': '0/4', 'KBL': '0/4'}
+power letters|key KI|h 1|aligned: {'KZ': '1/4', 'KB': '4/4', 'KBL': '4/4'}
+power letters|key KI|h 2|aligned: {'KZ': '0/4', 'KB': '4/4', 'KBL': '4/4'}
+power letters|key KI|h 32|aligned: {'KZ': '0/4', 'KB': '0/4', 'KBL': '0/4'}
+power letters|key KI|h 42|aligned: {'KZ': '0/4', 'KB': '0/4', 'KBL': '0/4'}
+power letters|key KI|h 4|aligned: {'KZ': '0/4', 'KB': '3/4', 'KBL': '4/4'}
+power letters|key KI|h 8|aligned: {'KZ': '0/4', 'KB': '2/4', 'KBL': '1/4'}
+power letters|key KZ|h 1|aligned: {'KZ': '1/2', 'KB': '0/2', 'KBL': '0/2'}
+power letters|key KZ|h 32|aligned: {'KZ': '0/2', 'KB': '0/2', 'KBL': '0/2'}
+power letters|key KZ|h 8|aligned: {'KZ': '0/2', 'KB': '0/2', 'KBL': '0/2'}
+power line_letters|key KB|h 1|aligned: {'KZ': '0/1', 'KB': '1/1', 'KBL': '1/1'}
+power line_letters|key KIL|h 1|aligned: {'KZ': '0/1', 'KB': '0/1', 'KBL': '0/1'}
+power line_letters|key KI|h 1|aligned: {'KZ': '0/1', 'KB': '0/1', 'KBL': '0/1'}
+power line_letters|key KI|h 8|aligned: {'KZ': '0/1', 'KB': '0/1', 'KBL': '0/1'}
+power words|key KBL|h 1|aligned: {'KZ': '2/9', 'KB': '6/9', 'KBL': '7/9'}
+power words|key KBL|h 2|aligned: {'KZ': '1/9', 'KB': '5/9', 'KBL': '6/9'}
+power words|key KB|h 1|aligned: {'KZ': '0/9', 'KB': '7/9', 'KBL': '6/9'}
+power words|key KB|h 1|random: {'KZ': '0/3', 'KB': '2/3', 'KBL': '2/3'}
+power words|key KB|h 2|aligned: {'KZ': '0/9', 'KB': '6/9', 'KBL': '4/9'}
+power words|key KB|h 2|junction: {'KZ': '0/3', 'KB': '1/3', 'KBL': '1/3'}
+power words|key KIL|h 1|aligned: {'KZ': '1/9', 'KB': '7/9', 'KBL': '7/9'}
+power words|key KIL|h 2|aligned: {'KZ': '0/9', 'KB': '4/9', 'KBL': '6/9'}
+power words|key KI|h 1|aligned: {'KZ': '0/9', 'KB': '5/9', 'KBL': '3/9'}
+power words|key KI|h 1|random: {'KZ': '0/3', 'KB': '2/3', 'KBL': '2/3'}
+power words|key KI|h 2|aligned: {'KZ': '0/9', 'KB': '3/9', 'KBL': '3/9'}
+power words|key KI|h 2|junction: {'KZ': '0/3', 'KB': '1/3', 'KBL': '1/3'}
+power words|key KZ|h 1|aligned: {'KZ': '5/9', 'KB': '0/9', 'KBL': '0/9'}
+power words|key KZ|h 2|aligned: {'KZ': '4/9', 'KB': '0/9', 'KBL': '0/9'}
+PASS per arm: {'KZ': False, 'KB': False, 'KBL': False}; errors []

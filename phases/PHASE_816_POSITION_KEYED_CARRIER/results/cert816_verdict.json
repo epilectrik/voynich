@@ -1,0 +1,358 @@
+{
+ "alpha": 0.0033333333333333335,
+ "armed": [
+  "KZ",
+  "KB",
+  "KBL"
+ ],
+ "errors": [],
+ "arms": {
+  "KZ": {
+   "R1": {
+    "pass": false,
+    "n_in_scope": 8,
+    "n_present": 5,
+    "misses": [
+     "POS|words|KZ|LAT_sismel|2|h1|816520000",
+     "POS|words|KZ|LAT_rec|0|h1|816530000",
+     "POS|words|KZ|TUR_nt|0|h1|816560000"
+    ]
+   },
+   "R2": {
+    "pass": true,
+    "n_runs": 114,
+    "false_present": []
+   },
+   "R3": {
+    "pass": false,
+    "twins_ordered": [],
+    "carriers_clustered": [
+     "POS|words|KZ|NT_la|2|h1|816500000",
+     "POS|words|KZ|NT_de|0|h1|816540000",
+     "POS|words|KZ|NT_en|1|h1|816550000",
+     "POS|words|KZ|NT_es|1|h1|816570000",
+     "POS|words|KZ|NT_it|1|h1|816580000"
+    ],
+    "carriers_ordered": 0,
+    "delta": null
+   },
+   "call_available": true,
+   "lag_wording": false,
+   "cross815_real_order": [
+    "CROSS|cipher815|None|A/P-REC|0|h1|816710000 G -0.00533 p 1.0000",
+    "CROSS|cipher815|None|A/P-REC|1|h1|816712000 G -0.00477 p 1.0000"
+   ]
+  },
+  "KB": {
+   "R1": {
+    "pass": false,
+    "n_in_scope": 16,
+    "n_present": 12,
+    "misses": [
+     "POS|words|KI|NT_la|2|h1|816502000",
+     "POS|words|KI|LAT_rec|0|h1|816532000",
+     "POS|words|KI|TUR_nt|0|h1|816562000",
+     "POS|words|KB|TUR_nt|0|h1|816566000"
+    ]
+   },
+   "R2": {
+    "pass": false,
+    "n_runs": 114,
+    "false_present": [
+     "NEG|mind|R2L|None|0|h1|816768000"
+    ]
+   },
+   "R3": {
+    "pass": true,
+    "twins_ordered": [],
+    "carriers_clustered": [],
+    "carriers_ordered": 12,
+    "delta": 0.0036404532316658056
+   },
+   "call_available": false,
+   "lag_wording": true,
+   "cross815_real_order": [
+    "CROSS|cipher815|None|A/P-REC|0|h1|816710000 G -0.00758 p 1.0000",
+    "CROSS|cipher815|None|A/P-REC|1|h1|816712000 G -0.00810 p 1.0000"
+   ]
+  },
+  "KBL": {
+   "R1": {
+    "pass": false,
+    "n_in_scope": 16,
+    "n_present": 14,
+    "misses": [
+     "POS|words|KIL|TUR_nt|0|h1|816564000",
+     "POS|words|KBL|TUR_nt|0|h1|816568000"
+    ]
+   },
+   "R2": {
+    "pass": true,
+    "n_runs": 114,
+    "false_present": []
+   },
+   "R3": {
+    "pass": false,
+    "twins_ordered": [],
+    "carriers_clustered": [
+     "POS|words|KIL|NT_la|2|h1|816504000",
+     "POS|words|KBL|NT_la|2|h1|816508000",
+     "POS|words|KIL|LAT_sismel|2|h1|816524000",
+     "POS|words|KBL|LAT_sismel|2|h1|816528000",
+     "POS|words|KIL|LAT_rec|0|h1|816534000",
+     "POS|words|KBL|LAT_rec|0|h1|816538000",
+     "POS|words|KIL|NT_de|0|h1|816544000",
+     "POS|words|KBL|NT_de|0|h1|816548000",
+     "POS|words|KIL|NT_en|1|h1|816554000",
+     "POS|words|KBL|NT_en|1|h1|816558000",
+     "POS|words|KIL|NT_es|1|h1|816574000",
+     "POS|words|KBL|NT_es|1|h1|816578000",
+     "POS|words|KIL|NT_it|1|h1|816584000",
+     "POS|words|KBL|NT_it|1|h1|816588000"
+    ],
+    "carriers_ordered": 0,
+    "delta": null
+   },
+   "call_available": true,
+   "lag_wording": false,
+   "cross815_real_order": [
+    "CROSS|cipher815|None|A/P-REC|0|h1|816710000 G -0.00557 p 1.0000",
+    "CROSS|cipher815|None|A/P-REC|1|h1|816712000 G -0.00809 p 1.0000"
+   ]
+  }
+ },
+ "R4_confusion": {
+  "KB": {
+   "KZ": "0/9",
+   "KB": "7/9",
+   "KBL": "6/9"
+  },
+  "KBL": {
+   "KZ": "2/9",
+   "KB": "6/9",
+   "KBL": "7/9"
+  },
+  "KI": {
+   "KZ": "0/9",
+   "KB": "5/9",
+   "KBL": "3/9"
+  },
+  "KIL": {
+   "KZ": "1/9",
+   "KB": "7/9",
+   "KBL": "7/9"
+  },
+  "KZ": {
+   "KZ": "5/9",
+   "KB": "0/9",
+   "KBL": "0/9"
+  }
+ },
+ "power_map_cert": {
+  "habit3|key KB|h 1|aligned": {
+   "KZ": "0/2",
+   "KB": "1/2",
+   "KBL": "0/2"
+  },
+  "habit3|key KI|h 1|aligned": {
+   "KZ": "0/2",
+   "KB": "0/2",
+   "KBL": "0/2"
+  },
+  "letters|key KB|h 16|aligned": {
+   "KZ": "0/4",
+   "KB": "1/4",
+   "KBL": "1/4"
+  },
+  "letters|key KB|h 1|aligned": {
+   "KZ": "0/4",
+   "KB": "4/4",
+   "KBL": "4/4"
+  },
+  "letters|key KB|h 2|aligned": {
+   "KZ": "0/4",
+   "KB": "3/4",
+   "KBL": "3/4"
+  },
+  "letters|key KB|h 32|aligned": {
+   "KZ": "0/4",
+   "KB": "0/4",
+   "KBL": "0/4"
+  },
+  "letters|key KB|h 42|aligned": {
+   "KZ": "0/4",
+   "KB": "0/4",
+   "KBL": "0/4"
+  },
+  "letters|key KB|h 4|aligned": {
+   "KZ": "0/4",
+   "KB": "3/4",
+   "KBL": "3/4"
+  },
+  "letters|key KB|h 8|aligned": {
+   "KZ": "0/4",
+   "KB": "1/4",
+   "KBL": "0/4"
+  },
+  "letters|key KIL|h 1|aligned": {
+   "KZ": "1/2",
+   "KB": "2/2",
+   "KBL": "1/2"
+  },
+  "letters|key KIL|h 32|aligned": {
+   "KZ": "0/2",
+   "KB": "0/2",
+   "KBL": "0/2"
+  },
+  "letters|key KIL|h 8|aligned": {
+   "KZ": "0/2",
+   "KB": "0/2",
+   "KBL": "0/2"
+  },
+  "letters|key KI|h 16|aligned": {
+   "KZ": "0/4",
+   "KB": "0/4",
+   "KBL": "0/4"
+  },
+  "letters|key KI|h 1|aligned": {
+   "KZ": "1/4",
+   "KB": "4/4",
+   "KBL": "4/4"
+  },
+  "letters|key KI|h 2|aligned": {
+   "KZ": "0/4",
+   "KB": "4/4",
+   "KBL": "4/4"
+  },
+  "letters|key KI|h 32|aligned": {
+   "KZ": "0/4",
+   "KB": "0/4",
+   "KBL": "0/4"
+  },
+  "letters|key KI|h 42|aligned": {
+   "KZ": "0/4",
+   "KB": "0/4",
+   "KBL": "0/4"
+  },
+  "letters|key KI|h 4|aligned": {
+   "KZ": "0/4",
+   "KB": "3/4",
+   "KBL": "4/4"
+  },
+  "letters|key KI|h 8|aligned": {
+   "KZ": "0/4",
+   "KB": "2/4",
+   "KBL": "1/4"
+  },
+  "letters|key KZ|h 1|aligned": {
+   "KZ": "1/2",
+   "KB": "0/2",
+   "KBL": "0/2"
+  },
+  "letters|key KZ|h 32|aligned": {
+   "KZ": "0/2",
+   "KB": "0/2",
+   "KBL": "0/2"
+  },
+  "letters|key KZ|h 8|aligned": {
+   "KZ": "0/2",
+   "KB": "0/2",
+   "KBL": "0/2"
+  },
+  "line_letters|key KB|h 1|aligned": {
+   "KZ": "0/1",
+   "KB": "1/1",
+   "KBL": "1/1"
+  },
+  "line_letters|key KIL|h 1|aligned": {
+   "KZ": "0/1",
+   "KB": "0/1",
+   "KBL": "0/1"
+  },
+  "line_letters|key KI|h 1|aligned": {
+   "KZ": "0/1",
+   "KB": "0/1",
+   "KBL": "0/1"
+  },
+  "line_letters|key KI|h 8|aligned": {
+   "KZ": "0/1",
+   "KB": "0/1",
+   "KBL": "0/1"
+  },
+  "words|key KBL|h 1|aligned": {
+   "KZ": "2/9",
+   "KB": "6/9",
+   "KBL": "7/9"
+  },
+  "words|key KBL|h 2|aligned": {
+   "KZ": "1/9",
+   "KB": "5/9",
+   "KBL": "6/9"
+  },
+  "words|key KB|h 1|aligned": {
+   "KZ": "0/9",
+   "KB": "7/9",
+   "KBL": "6/9"
+  },
+  "words|key KB|h 1|random": {
+   "KZ": "0/3",
+   "KB": "2/3",
+   "KBL": "2/3"
+  },
+  "words|key KB|h 2|aligned": {
+   "KZ": "0/9",
+   "KB": "6/9",
+   "KBL": "4/9"
+  },
+  "words|key KB|h 2|junction": {
+   "KZ": "0/3",
+   "KB": "1/3",
+   "KBL": "1/3"
+  },
+  "words|key KIL|h 1|aligned": {
+   "KZ": "1/9",
+   "KB": "7/9",
+   "KBL": "7/9"
+  },
+  "words|key KIL|h 2|aligned": {
+   "KZ": "0/9",
+   "KB": "4/9",
+   "KBL": "6/9"
+  },
+  "words|key KI|h 1|aligned": {
+   "KZ": "0/9",
+   "KB": "5/9",
+   "KBL": "3/9"
+  },
+  "words|key KI|h 1|random": {
+   "KZ": "0/3",
+   "KB": "2/3",
+   "KBL": "2/3"
+  },
+  "words|key KI|h 2|aligned": {
+   "KZ": "0/9",
+   "KB": "3/9",
+   "KBL": "3/9"
+  },
+  "words|key KI|h 2|junction": {
+   "KZ": "0/3",
+   "KB": "1/3",
+   "KBL": "1/3"
+  },
+  "words|key KZ|h 1|aligned": {
+   "KZ": "5/9",
+   "KB": "0/9",
+   "KBL": "0/9"
+  },
+  "words|key KZ|h 2|aligned": {
+   "KZ": "4/9",
+   "KB": "0/9",
+   "KBL": "0/9"
+  }
+ },
+ "PASS": {
+  "KZ": false,
+  "KB": false,
+  "KBL": false
+ }
+}
