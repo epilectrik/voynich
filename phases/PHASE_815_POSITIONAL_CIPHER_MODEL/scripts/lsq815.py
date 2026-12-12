@@ -14,9 +14,12 @@ Conventions (each a factor on an option's weight, raised to its strength lambda;
                 zones as PHASE_757's D6: first position of the line, last position, other
   L  line state for a line's first token: P_B(first glyph | first glyph of the line above, same paragraph) /
                 P_B(first glyph of a line)
-Nulls (family B only): at each slot, with probability nu, the encoder writes a null instead of the next chunk. Nulls are
-the published prefix entries that are never a whole token (69 strings), so a reader drops them; their choice follows
-the same conventions, weighted by their tables' card weights.
+  D  avoidance  for a line's first token, an option whose first glyph repeats the first glyph of the line above is
+                weighted exp(-lambda_D)
+Nulls (families B1 and B3 only): at each slot, with probability nu, the encoder writes a null instead of the next chunk.
+Null candidates are the published prefix entries that are never a whole token and that the decryptor parses as no
+letters (66 strings), so a reader drops them; B1 uses the first by card weight, then alphabetically (TOP1, 'ch'), B3
+the first three (TOP3). Their choice follows the same conventions, weighted by their tables' card weights.
 
 Layout: stream (PHASE_757's L-STREAM): tokens are written into B's certain word slots in order; blockers stay.
 Glyph units: PHASE_757's panel units (c[tkpf]h|[cs]h|i+[nrlm]|.) for J and Z (the D2/D6 units); PHASE_786's units

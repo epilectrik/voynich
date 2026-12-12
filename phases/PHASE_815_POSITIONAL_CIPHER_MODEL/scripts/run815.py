@@ -113,9 +113,13 @@ def provenance():
     cur = {str(p.relative_to(ROOT)).replace('\\', '/'): sha(p) for p in input_files()}
     locked = json.loads(CHECKSUMS.read_text(encoding='utf-8')) if CHECKSUMS.exists() else None
     changed = sorted(k for k in set(cur) | set(locked) if cur.get(k) != locked.get(k)) if locked is not None else None
+    rel = CHECKSUMS.relative_to(ROOT).as_posix()
+    tagged = git('show', f'{LOCK_TAG}:{rel}')   # confirmation pass N5: the checksum file must be the tagged one
     return {'git_head': git('rev-parse', 'HEAD'), 'lock_tag': git('rev-parse', f'{LOCK_TAG}^{{commit}}'),
             'lock_tag_name': LOCK_TAG, 'checksums': cur, 'checksum_file_present': locked is not None,
-            'changed_since_lock_checksums': changed, 'allow_unlocked': bool(os.environ.get('ALLOW_UNLOCKED'))}
+            'checksum_file_matches_tag': tagged is not None and locked is not None and json.loads(tagged) == locked,
+            'changed_since_lock_checksums': changed, 'allow_unlocked': bool(os.environ.get('ALLOW_UNLOCKED')),
+            'python': sys.version.split()[0], 'numpy': np.__version__}
 
 
 def scramble(sk, lines, rng):
@@ -262,6 +266,8 @@ def main():
             raise SystemExit('the lock checksum file is missing: the locked run needs it (design audit D12)')
         if pv['changed_since_lock_checksums']:
             raise SystemExit(f'input files differ from the lock checksums: {pv["changed_since_lock_checksums"]}')
+        if not pv['checksum_file_matches_tag']:
+            raise SystemExit('the checksum file differs from the one at the lock tag (confirmation pass N5)')
     init()
     sk = _G['sk']
     r13 = json.loads((L.PH / 'PHASE_813_ALIGNED_COPY_LINE_STARTS' / 'results' / 'run813.json').read_text(encoding='utf-8'))
