@@ -30,4 +30,4 @@ design inputs: targets n 5392 mean 0.840; copier copies per member 117.15 (40 me
 GATE G1: REF_COPY_C q05 +0.0564 vs REF_NOCOPY q95 +0.0221 -> passes
 GATE G2: W_NOCOPY copy-type readings 0.015; W_COPY_C glyph-type readings 0.000 -> passes
 GATE G3: PC_ts_align100 KOFF z median +5.87 -> passes
-ALL GATES PASS; runtime 202 s
+ALL GATES PASS; runtime 192 s

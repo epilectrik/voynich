@@ -107,12 +107,14 @@ def one(task):
     name = L.PLANTS[i] if kind == 'plant' else L.ENSEMBLES[i]
     try:
         if kind == 'plant':
+            st = {}
             paras, nc = L.make_plant(_G['pB'], L.PLANT_SPECS[name], np.random.default_rng([SEED, 10 + i, m]),
-                                     _G['lex'], _G['rates'], _G['targets'], _G['copy_rate'])
+                                     _G['lex'], _G['rates'], _G['targets'], _G['copy_rate'], stats=st)
             if SMOKE:
                 paras = L.exchange_once(paras, np.random.default_rng([SEED, 70 + i, m]), SCORED_POSITIONS)
             r = L.measure(paras, np.random.default_rng([SEED, 20 + i, m]), NPERM)
-            row = {'ref': name, 'm': m, 'copies': nc}
+            row = {'ref': name, 'm': m, 'copies': nc,
+                   'copy_kin_mean': float(np.mean(st['copy_kin'])) if st.get('copy_kin') else float('nan')}
         else:
             gen = L.read_member_at(*ref)
             paras = L.member_paragraphs(_G['sk'], _G['merged'], gen)
@@ -286,6 +288,8 @@ def main():
                                          max(r['meta']['pairs_lag1_off'] for r in ok)] if ok else None}
         if name in L.PLANTS:
             info['copies_median'] = float(np.median([r['copies'] for r in ok])) if ok else None
+            ckp = [r['copy_kin_mean'] for r in ok if np.isfinite(r.get('copy_kin_mean', float('nan')))]
+            info['copy_kin_mean'] = float(np.mean(ckp)) if ckp else None
         else:
             ck = [r['aligned_copy_kin'] for r in ok if np.isfinite(r['aligned_copy_kin'])]
             info['aligned_copy_kin_mean'] = float(np.mean(ck)) if ck else None
@@ -293,7 +297,8 @@ def main():
         res['references'][name] = info
         log(f'== {name} ({info["role"]}): LABEL (KOFF) {lab[name][0]} {lab[name][1]} | K1OFF {lab_k1[name][0]} '
             f'{lab_k1[name][1]} | n {len(mine)}, bad {len(mine) - len(ok)}'
-            + (f', copies median {info["copies_median"]:.0f}' if name in L.PLANTS and ok else ''))
+            + (f', copies median {info["copies_median"]:.0f}' if name in L.PLANTS and ok else '')
+            + (f', realised copy kin {info["copy_kin_mean"]:.3f}' if name in L.PLANTS and info.get('copy_kin_mean') else ''))
         for s in L.STATS:
             y = pl[s]
             if y.get('R'):

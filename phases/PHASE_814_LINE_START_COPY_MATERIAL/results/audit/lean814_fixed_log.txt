@@ -1,0 +1,6 @@
+(1, 'at least one movable under B_POS', 'X can move') 366
+(1, 'both fixed under B_POS', 'X can move') 42
+(1, 'both fixed under B_POS', 'X cannot move') 27
+(2, 'at least one movable under B_POS', 'X can move') 263
+(2, 'both fixed under B_POS', 'X can move') 21
+(2, 'both fixed under B_POS', 'X cannot move') 30

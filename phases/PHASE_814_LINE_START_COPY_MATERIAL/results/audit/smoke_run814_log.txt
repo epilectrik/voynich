@@ -1,4 +1,4 @@
-skeleton and PHASE_813 generated files verified against run813.json (20 s)
+skeleton and PHASE_813 generated files verified against run813.json (19 s)
 design inputs: targets n 5392 (mean 0.840); copier copies per member 117.15 over 40 members; B pairs 435; COPY_RATE 0.26931
 B (SCRAMBLED at every scored position): pairs lag-1 off 435, lag-2 off 314; scoreable lines 809, exchangeable 591
    B KOFF    obs -0.0002 null 0.0069 +- 0.0160 excess -0.0071 z -0.45 p2 0.6655
@@ -11,7 +11,7 @@ B (SCRAMBLED at every scored position): pairs lag-1 off 435, lag-2 off 314; scor
    K1OFF  excess: B +0.0017 | members median +0.0033 [q05 -0.0108, q95 +0.0182] range [-0.0127, +0.0195] | n>=B 7, n<=B 5, p2 0.9231
    KALL   excess: B -0.0187 | members median -0.0062 [q05 -0.0225, q95 +0.0291] range [-0.0234, +0.0421] | n>=B 9, n<=B 3, p2 0.6154
    K1DIAG excess: B -0.0665 | members median -0.0112 [q05 -0.0534, q95 +0.0349] range [-0.0698, +0.0492] | n>=B 11, n<=B 1, p2 0.3077
-== COPY_C (primary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 113
+== COPY_C (primary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 113, realised copy kin 0.777
    KOFF   excess: B -0.0070 | members median -0.0028 [q05 -0.0123, q95 +0.0253] range [-0.0151, +0.0263] | n>=B 8, n<=B 4, p2 0.7692
    K1OFF  excess: B +0.0017 | members median +0.0022 [q05 -0.0125, q95 +0.0137] range [-0.0157, +0.0173] | n>=B 9, n<=B 3, p2 0.6154
    KALL   excess: B -0.0187 | members median -0.0001 [q05 -0.0091, q95 +0.0147] range [-0.0115, +0.0152] | n>=B 12, n<=B 0, p2 0.1538
@@ -21,12 +21,12 @@ B (SCRAMBLED at every scored position): pairs lag-1 off 435, lag-2 off 314; scor
    K1OFF  excess: B +0.0017 | members median -0.0037 [q05 -0.0138, q95 +0.0084] range [-0.0182, +0.0085] | n>=B 3, n<=B 9, p2 0.6154
    KALL   excess: B -0.0187 | members median -0.0049 [q05 -0.0212, q95 +0.0163] range [-0.0214, +0.0192] | n>=B 10, n<=B 2, p2 0.4615
    K1DIAG excess: B -0.0665 | members median +0.0057 [q05 -0.0645, q95 +0.0556] range [-0.0748, +0.0642] | n>=B 11, n<=B 1, p2 0.3077
-== COPY_CELLRATE (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 84
+== COPY_CELLRATE (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 84, realised copy kin 0.774
    KOFF   excess: B -0.0070 | members median +0.0066 [q05 -0.0276, q95 +0.0310] range [-0.0299, +0.0350] | n>=B 8, n<=B 4, p2 0.7692
    K1OFF  excess: B +0.0017 | members median +0.0014 [q05 -0.0179, q95 +0.0243] range [-0.0221, +0.0283] | n>=B 4, n<=B 8, p2 0.7692
    KALL   excess: B -0.0187 | members median +0.0072 [q05 -0.0239, q95 +0.0278] range [-0.0307, +0.0300] | n>=B 11, n<=B 1, p2 0.3077
    K1DIAG excess: B -0.0665 | members median +0.0032 [q05 -0.0522, q95 +0.0327] range [-0.0563, +0.0349] | n>=B 12, n<=B 0, p2 0.1538
-== COPY_C_START (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 118
+== COPY_C_START (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 118, realised copy kin 0.730
    KOFF   excess: B -0.0070 | members median +0.0018 [q05 -0.0220, q95 +0.0140] range [-0.0221, +0.0179] | n>=B 8, n<=B 4, p2 0.7692
    K1OFF  excess: B +0.0017 | members median -0.0030 [q05 -0.0109, q95 +0.0089] range [-0.0128, +0.0101] | n>=B 4, n<=B 8, p2 0.7692
    KALL   excess: B -0.0187 | members median -0.0056 [q05 -0.0152, q95 +0.0086] range [-0.0198, +0.0094] | n>=B 11, n<=B 1, p2 0.3077
@@ -64,4 +64,4 @@ MAIN READING (section 7): NOT SEPARATED
    Q2 (descriptive, post hoc, seen before the lock) ts_align25: B r +0.044 | members LOO r median +0.252 [q05 -0.044, q95 +0.519], members at or below B 122 of 1000
    Q2 (descriptive, post hoc, seen before the lock) ts_align50: B r +0.021 | members LOO r median +0.451 [q05 +0.157, q95 +0.681], members at or below B 9 of 1000
    Q2 (descriptive, post hoc, seen before the lock) ts_align100: B r +0.015 | members LOO r median +0.742 [q05 +0.570, q95 +0.851], members at or below B 0 of 1000
-runtime 38 s
+runtime 37 s

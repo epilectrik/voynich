@@ -1,9 +1,12 @@
 # PHASE_814 — Do the start pairs that carry Currier B's line-start link share word material with the line above, as copies would?
 
-**Status:** PRE-REGISTRATION v2 (2026-12-11). Revised after the lean-expert design audit
-(`results/audit/lean_design_audit.md`, D1–D14; both blocking items addressed, section 10). Not locked. Nothing in
-section 5 has been run on Currier B's real start-word order or on PHASE_813's run members (0–999). One value of B's
-real order was exposed by the v1 smoke: the retired third-word guard (section 2).
+**Status:** PRE-REGISTRATION v3, LOCKED at the tag `phase814-lock` (2026-12-11). Revised after the lean-expert design
+audit (`results/audit/lean_design_audit.md`, D1–D14) and confirmation pass (`results/audit/lean_confirmation_pass.md`,
+E1–E10); every blocking item is addressed (section 10). The rule check v2 was re-run on the final code and reproduces
+exactly (rows, summaries, operating characteristics; all gates pass). Nothing in section 5 has been run on Currier B's
+real start-word order or on PHASE_813's run members (0–999). Exposed so far (section 2): the retired third-word guard
+on B, and B's real kin on 63 scored pairs that the no-copy reference cannot move, as a constant shared by B and every
+no-copy member. **The anticipated reading is GLYPH-LEVEL** (section 2).
 
 ---
 
@@ -36,8 +39,15 @@ words of neighbouring lines **alike underneath the first glyph**: K (mean kin on
 the same exchange null) +0.012 against a null of −0.008 ± 0.007, excess about +0.020, z +2.61, p 0.0088 (fragile; H
 z +2.15, p 0.03; its third-word guard flat, z −0.15). This phase's primary statistic is K's form on a different
 population (H skeleton, interior lines, pairs whose first glyphs differ). Its value on B has never been computed; its
-direction is anticipated: a small positive likeness. In the v1 rule check an excess of about +0.020 lay at the copy
-reference's lower boundary (design audit D6).
+direction is anticipated: a small positive likeness.
+
+**The anticipated reading is GLYPH-LEVEL** (confirmation pass E1). Under v2's rule-check references (R = 1,000), B is
+outside NOCOPY above only for an excess above about +0.034 (its 5th-largest member), and outside COPY_C below for any
+excess under about +0.038 (its 5th-smallest member). NOT SEPARATED is therefore all but empty, and the main reading is
+in effect a single threshold near +0.035, between the medians of the 40-copy world (+0.029) and the 80-copy world
+(+0.058). An excess of about +0.020, C2102's size, lies inside NOCOPY's band and reads GLYPH-LEVEL. The informative
+content of a GLYPH-LEVEL reading is that threshold: B's likeness lies below what roughly 40 to 80 copies of the start
+above, with the authors' kin distribution, would leave.
 
 **Exposed by the v1 smoke** (`results/audit/smoke_run814*`, committed in ee3c06f0; design audit D2, D10):
 - **The v1 guard on B's real third words.** The v1 smoke scrambled only first words, so the third-word guard KOFF_W3
@@ -75,8 +85,13 @@ reference's lower boundary (design audit D6).
 - The authors' copier (PHASE_813 timing members 5000–5039, ts_align100, composition only): 117.15 changed-glyph
   aligned copies per member on scored interior lag-1 pairs; its copy-kin targets: 5,392 copies, kin mean 0.840,
   median 1.000.
-- Position leakage of X (design audit D3): on B_POS-type draws (interior first words exchanged among interior lines
-  only), KOFF excess −0.0044 ± 0.0016.
+- **The no-copy coset** (design audit D3; confirmation pass E2). Of B's scored pairs, 42 of 435 at lag 1 and 21 of 314
+  at lag 2 have both lines immovable under the interior-only exchange (B_POS) but movable under X (through lines 2, 3
+  and n); another 27 and 30 are immovable under both. **Every NOCOPY-type draw keeps B's real kin on those pairs**:
+  REF_NOCOPY, W_NOCOPY, the base of every copy plant, and the design audit's checks C2 and `lean814_bpos`. The
+  NOCOPY coset mean minus X's null mean is −0.0015 ± 0.0005 (REF_NOCOPY, R 1,000; the audit's R 100 figure −0.0044 ±
+  0.0016 mixed the same two components). It combines edge donation with B's real adjacency on those pairs, so a small
+  part of B's KOFF, at most about 0.1 of its null SD, has been exposed this way.
 - The plants and worlds of the rule check (section 6).
 - The v2 smoke (`results/audit/smoke_run814*`; seed base 8140; first and last words of B, plants and members
   scrambled): B's X-orbit nulls, KOFF +0.0069 ± 0.0160 and KOFF_WL +0.0106 ± 0.0132. No observed value of B's real
@@ -86,10 +101,13 @@ reference's lower boundary (design audit D6).
 positive cell-excess rate (about 80 copies). The audit showed that about 60 of these correspond to sampling noise
 (D1). v2 sets the copy count by a rule that does not use B's start words: the authors' copier's own count. The
 redefinition was made after the v1 rule check and with C2102's direction known, and before any statistic of B's real
-start-word order was computed.
+start-word order was computed. **Its effect:** under v1's references an excess of C2102's size lay at the copy
+reference's boundary; under v2's it reads GLYPH-LEVEL (confirmation pass E1). The change was made for the calibration
+reason above, not for its effect, and its effect is recorded here and will be stated to the user at the write-up.
 
-**Never computed:** any statistic of section 5 on B's real start-word or last-word order, or on PHASE_813's run
-members (their G2/ASYM, cells and source shares are known).
+**Never computed:** any statistic of section 5 on B's real start-word or last-word order as a whole, or on PHASE_813's
+run members (their G2/ASYM, cells and source shares are known). The one qualification is the no-copy coset above: B's
+real kin on 63 scored pairs enters every NOCOPY-type draw as a constant shared with B.
 
 ## 3. Data
 
@@ -127,15 +145,20 @@ members (their G2/ASYM, cells and source shares are known).
   likeness; it makes lag-2 likeness only through chains of copies. K1OFF has no drift subtraction: drift can only
   raise it, so for "B below the copies" it is the conservative check.
 - **Why last words for the guard.** Third words were scored on B in the v1 smoke. Second words are tied to the first by
-  junction coupling (C2106, C1212), so a firing there would not separate drift from copying.
+  junction coupling (C2106, C1212), so a firing there would not separate drift from copying. No interior line of the
+  guard population has only two words (0 of 568), so the last word is never next to the first. C2112's drift in line
+  endings gives the guard an expected direction (positive): a firing guard says that line endings drift, which
+  qualifies a copy-type reading but says little about first words in particular (confirmation pass E6).
 
 ### 4.2 Null X (PHASE_787's exchange null)
 Every line keeps its first glyph. The scoreable first words of lines 2..n of a paragraph are permuted among the lines
 that share their first glyph. The start-glyph sequence, and so G2, ASYM and the avoidance, are held fixed. X is exact
 for exchangeability of first words given their glyph among lines 2..n of the paragraph. It is not exact for "unrelated
-to its neighbours" among interior lines: lines 2, 3 and n donate words into interior slots, which biases KOFF by about
-−0.004 on B-like orders without copies (section 2). The primary references carry the same bias (section 4.3). The
-observed order is row 0 of a stacked set, scored with the same code as the draws. NPERM = 1,000 draws for every
+to its neighbours" among interior lines: lines 2, 3 and n donate words into interior slots. On B's no-copy coset (the
+NOCOPY draws) the KOFF excess under X averages −0.0015 ± 0.0005, which combines that edge donation with B's real kin
+on the 63 scored pairs NOCOPY cannot move (section 2). B and its primary references share both components, so the
+decision does not depend on them (section 5.2). The observed order is row 0 of a stacked set, scored with the same
+code as the draws. NPERM = 1,000 draws for every
 corpus; B's own test and record use NREF = 5,000.
 
 ### 4.3 References
@@ -151,12 +174,16 @@ Every plant keeps B's start-glyph sequence exactly (test T3), so its G2 and ASYM
 | ts_page … ts_align100 | PHASE_813's generator members, scored on their own words | secondary (external; their vocabulary is not B's) |
 
 - **Why COPY_C's count.** It is fixed by the copier whose fired implication this phase follows, without reference to
-  B's start words: the same skeleton, the same number of interior lines turned into changed-glyph copies. The design
-  cannot identify the smallest number of copies that would make B's link: a copier with ideally targeted rewrites might
-  need only about 22, and there KOFF has no power (section 6).
+  B's start words: the same skeleton, the same number of interior lines turned into changed-glyph copies. This is the
+  conservative of two mappings (confirmation pass E7): on its own glyph sequence the copier made those 117 copies on
+  about 223 pairs with different first glyphs (a share of 0.52); carried over as a share, it would place about 228
+  copies in B and separate the references further. The design cannot identify the smallest number of copies that would
+  make B's link: a copier with ideally targeted rewrites might need only about 22, and there KOFF has no power
+  (section 6).
 - **Why all word types for the copies.** They sit closer to the authors' kin targets than B's line-start types do
-  (realised kin 0.77 against 0.72 in the audit). COPY_C_START reports the other choice; section 5.3 states what
-  happens if it changes the reading.
+  (realised kin about 0.77 against 0.72 in the v1 audit). The run measures and reports the realised kin of every copy
+  reference (`make_plant`'s `stats`; confirmation pass E5). COPY_C_START reports the other lexicon; section 5.3 states
+  what happens if it changes the reading.
 - 1,000 members per reference; seeds: plant `[814, 10 + k, m]`, measurement `[814, 20 + k, m]` (plants) and
   `[814, 30 + e, m]` (generator members); B `[814, 99, 0]` (placement) and `[814, 99, 1]` (record). The smoke uses base
   8140 and scrambles every scored position (first and last words).
@@ -172,6 +199,13 @@ DETECTED**. The last-word guard KOFF_WL (two-sided) **fires** if it is significa
 B's KOFF excess (placement reference, 1,000 draws) is placed against each reference's members' KOFF excess with
 PHASE_812's `place` (ranks, p2, side, 5–95% band). A member is **bad** if it fails or has no scored pairs; more than 5%
 bad makes the label UNRESOLVED.
+
+**The NOCOPY placement is an exact randomization test** (confirmation pass E2). NOCOPY's members are B with its
+interior first words permuted within glyph among the interior lines of each paragraph. B and every member share every
+other word, including the 63 scored pairs the permutation cannot move, and the same X orbit (the same words per glyph
+class in lines 2..n), so their null means differ only by Monte Carlo error. B's rank among them therefore tests
+"interior first words are exchangeable given their glyph among the interior lines", exactly up to that Monte Carlo
+error, with no model of edge donation.
 
 | Label | Condition |
 |---|---|
@@ -242,7 +276,13 @@ main-reading rates (operating characteristics). Positive control: KOFF on the au
   no-copy world 0.015; glyph-type readings in the COPY_C world 0.000. G3: the authors' own copies, median KOFF z
   +5.87.
 - **Expectations:** met for every world but one. **Missed:** W_GLYPH was expected 0.005–0.01 above REF_NOCOPY (the
-  audit's edge-structure estimate); it is about 0.001 above (−0.0008 against −0.0014). Recorded, not refitted.
+  audit's edge-structure estimate); it is about 0.001 above (−0.0008 against −0.0014). Recorded, not refitted. The
+  expectation came from an R 100 estimate (−0.0044) about 1.8 standard errors from the R 1,000 value (−0.0015), which
+  also mixed edge donation with B's real kin on the immovable pairs (confirmation pass E2, E3); the design is not
+  implicated.
+- **G3's scope** (confirmation pass E8): the positive control uses the same timing members that supply COPY_RATE and the
+  kin targets. It shows that KOFF detects the authors' copies in their own vocabulary; it does not check the
+  calibration.
 - **What a GLYPH-LEVEL reading cannot exclude** (stated with it in section 7): copies on 22 pairs read GLYPH-LEVEL
   (either form) in 0.915 of worlds, on 40 pairs in 0.620, on 80 pairs in 0.045; copies at the copier's count with kin
   0.60 in 0.090.
@@ -258,16 +298,19 @@ Every reading states B's KOFF excess and z; the members' medians and bands for C
 guard; the drift clause where it applies; the lexicon sensitivity; the K1OFF concordance. It names the population as
 "B's interior start pairs with different first glyphs (the pairs the link is measured on)", and the copies as "copies
 of the start above at the authors' copier's count (117 of 435 pairs), with the authors' kin distribution as far as
-B's vocabulary allows (realised mean kin about 0.77)".
+B's vocabulary allows (realised mean kin [the run's value])".
 
-- **GLYPH-LEVEL.** "B's interior start pairs with different first glyphs are no more alike beneath their first glyph
-  than in a no-copy version of B with B's own link, words and paragraphs, and less alike than with copies of the start
-  above at the authors' copier's count (B below all but at most 4 of 1,000 COPY_C members)."
+- **GLYPH-LEVEL** (the anticipated reading; section 2). "B's interior start pairs with different first glyphs are no
+  more alike beneath their first glyph than in a no-copy version of B with B's own link, words and paragraphs, and less
+  alike than with copies of the start above at the authors' copier's count (B below all but at most 4 of 1,000 COPY_C
+  members). In the rule check, the decision falls near an excess of +0.035: copies on 80 pairs read GLYPH-LEVEL in
+  0.045 of worlds, on 40 pairs in 0.620, on 22 pairs in 0.915. So B's likeness lies below what roughly 40 to 80 copies
+  with the authors' kin distribution would leave, and fewer copies are not excluded."
+  - It is stated as the reading that was anticipated before the run (C2102's direction and size).
   - **Implication.** B's line-start link is not accompanied by the likeness that copies of the line above's first
     word leave at the copier's count and kin. This bears on aligned copying as the source of PHASE_811's link.
-  - **Not covered** (stated with it): fewer copies (in the rule check, copies on 40 pairs read GLYPH-LEVEL in 0.620
-    of worlds, on 80 pairs in 0.045, on 22 pairs in 0.915); heavier rewriting (copies at kin 0.60: 0.090); copies from
-    other words of the line above; copies that coin words B does not use.
+  - **Also not covered:** heavier rewriting (copies at the copier's count with kin 0.60 read GLYPH-LEVEL in 0.090 of
+    worlds); copies from other words of the line above; copies that coin words B does not use.
   - **With PHASE_813:** "On first glyphs (G2/ASYM) B's link does not separate B from aligned copying (PHASE_813). On the
     words beneath the first glyph, B's interior start pairs lack the likeness that copies of the start above leave at
     the authors' copier's count and kin (PHASE_814)." PHASE_813's fired implication stands as written for G2 and ASYM.
@@ -298,9 +341,10 @@ B's vocabulary allows (realised mean kin about 0.77)".
 - One Tier-2 row (measurement), whatever the reading, with the scope of section 8.
 - GLYPH-LEVEL adds cross-references on PHASE_811's and PHASE_813's rows (the paired sentence) and on C2102 and C2077.
 - No Tier-0 change is made by this phase. Whether any reading should bear on the Tier-0 negative clause is the user's
-  decision. The design audit's recommendation (D14) is that no reading of this phase alone should join that clause's
-  basis: the references are plants in B's vocabulary, not a generator; the copy count is a design parameter; the call
-  is not blind in direction.
+  decision. The design audit's recommendation (D14), repeated by the confirmation pass (E10), is that no reading of
+  this phase alone should join that clause's basis: the references are plants in B's vocabulary, not a generator; the
+  copy count is a design parameter; the call is not blind in direction; and the anticipated GLYPH-LEVEL bounds only
+  copy counts above about 40 to 80.
 
 ## 8. Not excluded, and limits (whatever the result)
 
@@ -355,4 +399,18 @@ inputs, this file); commit; tag `phase814-lock`.
 | D13 | note | code checks pass; tests T6 (pair enumeration, both positions) and T7 (B_POS base) added |
 | D14 | note | Tier-0 handling: put to the user, with the audit's recommendation (section 7) |
 
-**Confirmation pass:** (to be filled.)
+**Confirmation pass (lean-expert, `results/audit/lean_confirmation_pass.md`).** v2 addresses D1–D14. One blocking
+item remained, a text fix:
+
+| Item | Severity | Fix in v3 |
+|---|---|---|
+| E1 | blocking (text) | section 2: v2's boundaries (+0.034 / +0.038), the anticipated GLYPH-LEVEL, the effect of the D1 redefinition in the forking-path record; section 7: GLYPH-LEVEL stated as anticipated, with the threshold and the copy-count rates in the same sentence |
+| E2 | should-fix | sections 2 and 4.2: the no-copy coset (42 + 21 scored pairs carry B's real kin in every NOCOPY draw; −0.0015 ± 0.0005 at R 1,000); "never computed" qualified; section 5.2: the exact-test property |
+| E3 | note | the missed W_GLYPH expectation attributed to the audit's R 100 estimate (section 6) |
+| E4 | should-fix | the dead v1 `_choose_copy` deleted; `lean814_pool.py`, `lean814_checks.py`, `lean814_bpos.py` pinned in their headers to `lsq814.py` at ee3c06f0 |
+| E5 | should-fix | `make_plant` records each copy's kin to its source; `run814.py` logs the realised mean per copy reference; section 7 quotes the run's value |
+| E6 | note | section 4.1: no two-word interior lines; the guard's expected direction from C2112 |
+| E7 | note | section 4.3: the copier's raw count is the conservative mapping (a share mapping would give about 228 copies) |
+| E8 | note | section 6: G3's scope |
+| E9 | note | confirmed: every D item addressed |
+| E10 | note | section 7: Tier-0 recommendation repeated with the anticipated reading's bound |

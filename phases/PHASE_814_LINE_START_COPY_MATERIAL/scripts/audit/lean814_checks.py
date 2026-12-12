@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Lean design audit (PHASE_814). No statistic of B's real start-word order is computed.
+"""PINNED (confirmation pass E4): its logged numbers came from lsq814.py as committed at ee3c06f0 (the v1 API:
+plant(), _choose_copy(upper, g, lex, rng, target)). With the v2 library it does not reproduce them (it fails or
+places no copies). To re-run it: git show ee3c06f0:phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/lsq814.py.
+
+Lean design audit (PHASE_814). No statistic of B's real start-word order is computed.
 C1 composition: exchange-class sizes, pool lines 2..n against interior only.
 C2 position leakage of X: B_POS = B with interior first words exchanged only among interior lines of the same
    paragraph and glyph (edge lines 2, 3, n keep their words); one scrambled draw per member; KOFF/K1OFF under X.

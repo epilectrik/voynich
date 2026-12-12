@@ -5,7 +5,7 @@
  "seed": 8140,
  "smoke": true,
  "provenance": {
-  "git_head": "ee3c06f067b32bdd9de6ee0df11ba128c74cf3ad",
+  "git_head": "3232b37d70ae588fe6dc2bc1d488bd968f63581c",
   "lock_tag": null,
   "lock_tag_name": "phase814-lock",
   "checksums": {
@@ -23,16 +23,17 @@
    "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/run813_members.json": "9a0d92c74209bffd965716b285082633a5d518ff9c209079a2265d999ee935e3",
    "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/exact813.py": "0fee133d382d19c8e1758cbf38bf15b48a6cb7367cd2a83dbc304ab617c42170",
    "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/lsq813.py": "71bae9c6245feb42d9c401e9ee3a92780dc4b56e5e865236c0a1dc6a3489bf60",
-   "phases/PHASE_814_LINE_START_COPY_MATERIAL/PRE_REGISTRATION.md": "87ea72ad9dca945dc8806a16320b99ada1ad5b1a809ffa8e23b8bd26820f8437",
-   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_bpos.py": "9f54f500b9b6440318d32f5bd8da4734086b207f3d3a63141b4c37d4c9eb1014",
-   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_checks.py": "c859fe12059786038acfff7e1fd063e8ebaa209d966776a85247ff9cd0efdd85",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/PRE_REGISTRATION.md": "9e1f3731ec93047e0b99d97d1e1934b0246bb339574c2dccd747b1afe315d414",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_bpos.py": "7550ccac0455f095874d6775f36d28ca560dcad009b64af58ac112c22a2d490c",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_checks.py": "8d49245fa13afca5940670c10fec953e052766ffbf516c2a0ba95b6df0563181",
    "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_comp.py": "739901cccbd49982e1873effd373e69c88b82090f954b001b8f17dabf6fe2fdc",
-   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_pool.py": "b784bc6c5e86daf01b850c2048c639360704f9c5fb392983262e491fed8960d2",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_fixed.py": "80bb4c995fe6d489b7cdaa3798b6d938390016097ea51a4d1bbcc7600d4f3468",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_pool.py": "489528dd591f3e7063aabe2e6a7042b922e885cf9f9072a2cfa846e17e6c7e7f",
    "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/lean814_posrate.py": "3649a10a0082dda12503053634a315d99d4044b52740e5df54395653f0cb01c4",
    "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/audit/test814.py": "e9902bcd1368262c0e61daab90b1cae371ff66eb9ae8dc32b3bbfdca91862380",
    "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/cal814.py": "43c4754a4b5635dbaee3b979b1a7be600ac0864d89e3dc7aec2ea8ca862c83aa",
-   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/lsq814.py": "dbcfb627c4d36baba18a4cdc573f7507c2fdd6e01e16665f491de97e8d2ac1db",
-   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/run814.py": "fcd225aad926fbbb4d4e8f2d88f78a79cee0926c9e53b2392af792c109980d2f",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/lsq814.py": "ef693dd0ff0a3dcfbb7401c3919d03eb50dfce4235ef7717d90e9d77d2a015fc",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/run814.py": "3f5b010b3027f73a88206bbc2c87f1c043b0581bbfee457ba6e356f45bc87aeb",
    "scripts/voynich.py": "9d807cb42cab5ffa7c918e0beff0f4e3c7ae98e060d6d755605515dba328a84e"
   },
   "changed_since_lock_checksums": null,
@@ -312,7 +313,8 @@
     435,
     435
    ],
-   "copies_median": 0.0
+   "copies_median": 0.0,
+   "copy_kin_mean": null
   },
   "COPY_C": {
    "role": "primary",
@@ -406,7 +408,8 @@
     435,
     435
    ],
-   "copies_median": 113.0
+   "copies_median": 113.0,
+   "copy_kin_mean": 0.7766274637160766
   },
   "GLYPH": {
    "role": "secondary",
@@ -500,7 +503,8 @@
     435,
     435
    ],
-   "copies_median": 0.0
+   "copies_median": 0.0,
+   "copy_kin_mean": null
   },
   "COPY_CELLRATE": {
    "role": "secondary",
@@ -594,7 +598,8 @@
     435,
     435
    ],
-   "copies_median": 84.0
+   "copies_median": 84.0,
+   "copy_kin_mean": 0.7739594850171275
   },
   "COPY_C_START": {
    "role": "secondary",
@@ -688,7 +693,8 @@
     435,
     435
    ],
-   "copies_median": 118.5
+   "copies_median": 118.5,
+   "copy_kin_mean": 0.7301803575837188
   },
   "ts_page": {
    "role": "secondary",

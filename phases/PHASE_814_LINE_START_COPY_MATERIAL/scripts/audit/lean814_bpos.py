@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Lean design audit (PHASE_814): references built on B_POS (B's own words, interior first words exchanged among
+"""PINNED (confirmation pass E4): its logged numbers came from lsq814.py as committed at ee3c06f0 (the v1 API:
+plant(), _choose_copy(upper, g, lex, rng, target)). With the v2 library it does not reproduce them (it fails or
+places no copies). To re-run it: git show ee3c06f0:phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/lsq814.py.
+
+Lean design audit (PHASE_814): references built on B_POS (B's own words, interior first words exchanged among
 interior lines of the same paragraph and glyph; edge lines 2, 3, n keep theirs). Scrambled draws only; B's real
 interior order is never scored. Copies added top-down as in lsq814.plant: at COPY_LT's cell rates, and at a flat
 per-pair rate matching the authors' copier's realised changed-glyph copies (about 117 per member, PHASE_813 timing

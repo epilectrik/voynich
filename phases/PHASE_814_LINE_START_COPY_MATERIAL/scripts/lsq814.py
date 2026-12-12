@@ -288,16 +288,6 @@ def author_kin_targets(sk, merged, ensemble='ts_align100', members=TARGET_MEMBER
     return np.array(out)
 
 
-def _choose_copy(upper, g, lex, rng, target=None):
-    cand = [w for w in lex['types'].get(g, []) if w != upper]
-    if not cand:
-        return None
-    k = np.array([kin(upper, w) for w in cand])
-    score = -k if target is None else np.abs(k - target)
-    best = np.flatnonzero(score == score.min())
-    return cand[int(best[rng.integers(len(best))])]
-
-
 # Plant specifications (design audit D1, D3, D4, D8). Every plant keeps B's start-glyph sequence exactly.
 #   base   BPOS  : B's own words; the scoreable first words of the interior lines exchanged once among the interior
 #                  lines of the paragraph that share their first glyph (lines 2, 3 and n keep their words): B's
@@ -329,8 +319,9 @@ def _choose_copy(upper, g, cand, rng, target):
     return cand[int(best[rng.integers(len(best))])]
 
 
-def make_plant(paras_b, spec, rng, lex, rates, targets, copy_rate):
-    """A plant from B's paragraphs (copied). Returns (paras, n_copies)."""
+def make_plant(paras_b, spec, rng, lex, rates, targets, copy_rate, stats=None):
+    """A plant from B's paragraphs (copied). Returns (paras, n_copies). If `stats` (a dict) is given, the kin of every
+    placed copy to its source is appended to stats['copy_kin'] (confirmation pass E5); this draws no random number."""
     paras = [{**p, 'lines': [list(ws) for ws in p['lines']]} for p in paras_b]
     if spec['base'] == 'BPOS':
         paras = exchange_once(paras, rng, positions=(0,), interior_only=True)
@@ -367,6 +358,8 @@ def make_plant(paras_b, spec, rng, lex, rates, targets, copy_rate):
                 t = float(targets[int(rng.integers(len(targets)))])
             w = _choose_copy(up[0], gb, cand, rng, t)
             if w is not None:
+                if stats is not None:
+                    stats.setdefault('copy_kin', []).append(kin(up[0], w))
                 lo[0] = w
                 n_copies += 1
     return paras, n_copies
