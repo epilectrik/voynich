@@ -1,0 +1,38 @@
+authors' copy-kin targets: n 5392, mean 0.840, median 1.000
+== B_EXCH: copies median 0; sec median 0.05
+   KOFF   excess median -0.0021 [q05 -0.0288, q95 +0.0262] | z median -0.13 | share p2<=0.01 0.010 (n 200)
+   K1OFF  excess median +0.0000 [q05 -0.0174, q95 +0.0160] | z median +0.00 | share p2<=0.01 0.010 (n 200)
+   KALL   excess median -0.0008 [q05 -0.0249, q95 +0.0241] | z median -0.06 | share p2<=0.01 0.000 (n 200)
+   K1DIAG excess median -0.0007 [q05 -0.0511, q95 +0.0612] | z median -0.02 | share p2<=0.01 0.010 (n 200)
+== GLYPH: copies median 0; sec median 0.11
+   KOFF   excess median +0.0010 [q05 -0.0282, q95 +0.0214] | z median +0.07 | share p2<=0.01 0.020 (n 200)
+   K1OFF  excess median +0.0002 [q05 -0.0159, q95 +0.0162] | z median +0.02 | share p2<=0.01 0.020 (n 200)
+   KALL   excess median -0.0006 [q05 -0.0258, q95 +0.0236] | z median -0.05 | share p2<=0.01 0.030 (n 200)
+   K1DIAG excess median -0.0033 [q05 -0.0521, q95 +0.0600] | z median -0.09 | share p2<=0.01 0.025 (n 200)
+== COPY_L: copies median 79; sec median 0.50
+   KOFF   excess median +0.0688 [q05 +0.0439, q95 +0.0913] | z median +4.37 | share p2<=0.01 0.970 (n 200)
+   K1OFF  excess median +0.0689 [q05 +0.0501, q95 +0.0892] | z median +6.66 | share p2<=0.01 1.000 (n 200)
+   KALL   excess median +0.0639 [q05 +0.0410, q95 +0.0824] | z median +4.33 | share p2<=0.01 0.975 (n 200)
+   K1DIAG excess median +0.0017 [q05 -0.0523, q95 +0.0518] | z median +0.05 | share p2<=0.01 0.010 (n 200)
+== COPY_LT: copies median 80; sec median 0.34
+   KOFF   excess median +0.0563 [q05 +0.0365, q95 +0.0819] | z median +3.69 | share p2<=0.01 0.920 (n 200)
+   K1OFF  excess median +0.0565 [q05 +0.0423, q95 +0.0724] | z median +5.72 | share p2<=0.01 1.000 (n 200)
+   KALL   excess median +0.0502 [q05 +0.0301, q95 +0.0699] | z median +3.58 | share p2<=0.01 0.880 (n 200)
+   K1DIAG excess median -0.0017 [q05 -0.0551, q95 +0.0589] | z median -0.05 | share p2<=0.01 0.010 (n 200)
+== COPY_LT_HALF: copies median 40; sec median 0.15
+   KOFF   excess median +0.0285 [q05 +0.0048, q95 +0.0543] | z median +1.95 | share p2<=0.01 0.310 (n 200)
+   K1OFF  excess median +0.0283 [q05 +0.0132, q95 +0.0455] | z median +2.99 | share p2<=0.01 0.645 (n 200)
+   KALL   excess median +0.0267 [q05 +0.0058, q95 +0.0513] | z median +1.97 | share p2<=0.01 0.295 (n 200)
+   K1DIAG excess median +0.0044 [q05 -0.0510, q95 +0.0558] | z median +0.13 | share p2<=0.01 0.015 (n 200)
+== COPY_T80: copies median 80; sec median 0.24
+   KOFF   excess median +0.0551 [q05 +0.0270, q95 +0.0744] | z median +3.62 | share p2<=0.01 0.880 (n 200)
+   K1OFF  excess median +0.0563 [q05 +0.0384, q95 +0.0718] | z median +5.73 | share p2<=0.01 1.000 (n 200)
+   KALL   excess median +0.0503 [q05 +0.0233, q95 +0.0717] | z median +3.58 | share p2<=0.01 0.860 (n 200)
+   K1DIAG excess median +0.0033 [q05 -0.0550, q95 +0.0538] | z median +0.10 | share p2<=0.01 0.010 (n 200)
+== COPY_T60: copies median 79; sec median 0.25
+   KOFF   excess median +0.0380 [q05 +0.0195, q95 +0.0625] | z median +2.64 | share p2<=0.01 0.550 (n 200)
+   K1OFF  excess median +0.0397 [q05 +0.0255, q95 +0.0558] | z median +4.34 | share p2<=0.01 0.970 (n 200)
+   KALL   excess median +0.0361 [q05 +0.0156, q95 +0.0564] | z median +2.71 | share p2<=0.01 0.555 (n 200)
+   K1DIAG excess median +0.0010 [q05 -0.0492, q95 +0.0508] | z median +0.03 | share p2<=0.01 0.005 (n 200)
+POWER GATE: COPY_LT q05 +0.0365 vs GLYPH q95 +0.0214 -> PASSES
+runtime 94 s

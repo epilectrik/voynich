@@ -1,0 +1,12 @@
+C1 scoreable interior lines 569; with a same-glyph partner in lines 2..n 433; in interior only 378
+C2 B_POS KOFF   excess mean -0.0044 (se 0.0016) median -0.0042 [q05 -0.0292, q95 +0.0192]
+C2 B_POS K1OFF  excess mean -0.0029 (se 0.0009) median -0.0018 [q05 -0.0197, q95 +0.0126]
+C2 B_POS KALL   excess mean -0.0033 (se 0.0014) median -0.0047 [q05 -0.0265, q95 +0.0216]
+C2 B_POS K1DIAG excess mean +0.0148 (se 0.0031) median +0.0149 [q05 -0.0311, q95 +0.0623]
+   (5 s)
+C4a ts_align100 timing members 40: changed-glyph aligned copies per member 134.8 (interior-interior 117.2); lag-1 interior off pairs per member 223.0; share 0.525
+COPY_LT                    copies median 79; realised copy kin mean 0.769 (target mean 0.840); KOFF excess median +0.0584 [q05 +0.0373, q95 +0.0814] (45 s)
+COPY_LT_starttypes         copies median 80; realised copy kin mean 0.719 (target mean 0.840); KOFF excess median +0.0483 [q05 +0.0291, q95 +0.0748] (8 s)
+COPY_LT_x0.27              copies median 21; realised copy kin mean 0.778 (target mean 0.840); KOFF excess median +0.0157 [q05 -0.0095, q95 +0.0349] (12 s)
+COPY_GENSHARE              copies median 227; realised copy kin mean 0.768 (target mean 0.840); KOFF excess median +0.1438 [q05 +0.1163, q95 +0.1608] (75 s)
+COPY_GENSHARE_starttypes   copies median 228; realised copy kin mean 0.726 (target mean 0.840); KOFF excess median +0.1290 [q05 +0.1100, q95 +0.1583] (9 s)

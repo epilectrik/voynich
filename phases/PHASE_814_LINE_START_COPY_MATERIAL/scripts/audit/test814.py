@@ -59,15 +59,34 @@ def main():
     targets = L.author_kin_targets(sk, merged)
     g0 = L.glyph_sequence(pB)
     seq0 = [s.tolist() for s in d['seqs']]
-    ok3 = True
+    ok3 = ok7 = True
     copies = {}
+    count, _, _ = L.copier_copy_count(sk, merged)
+    b_off = int(sum(len(b['pairs'][(1, 'off')][0]) for b in L.blocks(pB)))
     for kind in L.PLANTS:
         for m in range(5):
-            pp, nc = L.plant(pB, kind, np.random.default_rng([814, 901, L.PLANTS.index(kind), m]), lex, rates, targets)
+            pp, nc = L.make_plant(pB, L.PLANT_SPECS[kind], np.random.default_rng([814, 901, L.PLANTS.index(kind), m]),
+                                  lex, rates, targets, count / b_off)
             ok3 &= L.glyph_sequence(pp) == g0
             ok3 &= [s.tolist() for s in L.S.build(pp)[0]['seqs']] == seq0
             copies.setdefault(kind, []).append(nc)
+            # T7: the BPOS base keeps every word except interior first words, which are permuted within glyph among the
+            # interior lines of their paragraph (checked on NOCOPY, where no copy is added)
+            if kind == 'NOCOPY':
+                for sp0, sp1 in zip(L.scored_paragraphs(pB), L.scored_paragraphs(pp)):
+                    inter = set(sp0['interior'])
+                    for i, (w0, w1) in enumerate(zip(sp0['body'], sp1['body'])):
+                        ok7 &= w0[1:] == w1[1:]
+                        if i not in inter or not (w0 and L.scoreable(w0[0])):
+                            ok7 &= w0[:1] == w1[:1]
+                    for g in {L.u1(sp0['body'][i][0]) for i in inter if sp0['body'][i] and L.scoreable(sp0['body'][i][0])}:
+                        a = sorted(sp0['body'][i][0] for i in inter if sp0['body'][i] and L.scoreable(sp0['body'][i][0])
+                                   and L.u1(sp0['body'][i][0]) == g)
+                        b = sorted(sp1['body'][i][0] for i in inter if sp1['body'][i] and L.scoreable(sp1['body'][i][0])
+                                   and L.u1(sp1['body'][i][0]) == g)
+                        ok7 &= a == b
     p('T3 plants keep B glyph sequence and start codes:', ok3, '; copies per plant (5 each):', copies)
+    p('T7 BPOS base: only interior first words move, within glyph, among interior lines:', ok7)
 
     # T4
     rng = np.random.default_rng([814, 902])
@@ -107,18 +126,18 @@ def main():
 
     # T6 (added after a shadowed variable in blocks() broke pos=2 on the second paragraph)
     ok6 = True
-    for pos in (0, 2):
+    for pos in (0, -1):
         blp = L.blocks(pB, pos=pos)
         got = {k: int(sum(len(b['pairs'][k][0]) for b in blp)) for k in ((1, 'off'), (1, 'diag'), (2, 'off'), (2, 'diag'))}
         want = {k: 0 for k in got}
         for sp in L.scored_paragraphs(pB):
             body, inter = sp['body'], set(sp['interior'])
-            ok_ = {i: (len(ws) > pos and L.scoreable(ws[pos])) for i, ws in enumerate(body)}
+            ok_ = {i: L.scoreable(L.word_at(ws, pos)) for i, ws in enumerate(body)}
             for i in sp['interior']:
                 for lag in (1, 2):
                     j = i + lag
                     if j in inter and ok_[i] and ok_[j]:
-                        kd = 'diag' if L.u1(body[i][pos]) == L.u1(body[j][pos]) else 'off'
+                        kd = 'diag' if L.u1(L.word_at(body[i], pos)) == L.u1(L.word_at(body[j], pos)) else 'off'
                         want[(lag, kd)] += 1
         ok6 &= got == want
         p(f'T6 blocks(pos={pos}) pair counts equal a direct enumeration:', got == want, got)
@@ -134,7 +153,7 @@ def main():
     p('   scored population (counts only; no statistic of the real order is computed):', 'paragraphs', len(bl),
       'scoreable lines', sum(len(b['words']) for b in bl), 'exchangeable', sum(sum(len(c) for c in b['classes'])
                                                                              for b in bl), 'pairs', cnt)
-    p("ALL PASS" if (ok1 and ok2 and ok3 and ok4 and ok6) else "FAIL")
+    p("ALL PASS" if (ok1 and ok2 and ok3 and ok4 and ok6 and ok7) else "FAIL")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text('\n'.join(log) + '\n', encoding='utf-8')
 

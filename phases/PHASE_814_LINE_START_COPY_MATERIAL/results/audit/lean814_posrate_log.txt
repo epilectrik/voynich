@@ -1,0 +1,4 @@
+check: obs table equals committed: True max |E - committed E| 0.39200000000000124
+B sum of positive off-diagonal excess: 81.4
+null (1000 draws): mean 59.6 sd 5.3 q05 51.1 q95 68.5 max 81.2; share >= B 0.000
+copies COPY_LT would place if B had no link (null draws, mean): 59.721571571571566

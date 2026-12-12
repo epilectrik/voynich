@@ -1,0 +1,5 @@
+B_POS                copies median 0; KOFF excess median -0.0061 [q05 -0.0316, q95 +0.0192]
+B_POS+COPY_LT        copies median 80; KOFF excess median +0.0559 [q05 +0.0323, q95 +0.0790]
+B_POS+COPY_LT_HALF   copies median 40; KOFF excess median +0.0274 [q05 +0.0033, q95 +0.0487]
+B_POS+COPY_GEN117    copies median 118; KOFF excess median +0.0771 [q05 +0.0525, q95 +0.1024]
+gate on B_POS base (COPY_LT q05 > B_POS q95): True

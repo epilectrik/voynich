@@ -1,38 +1,33 @@
-authors' copy-kin targets: n 5392, mean 0.840, median 1.000
-== B_EXCH: copies median 0; sec median 0.05
-   KOFF   excess median -0.0021 [q05 -0.0288, q95 +0.0262] | z median -0.13 | share p2<=0.01 0.010 (n 200)
-   K1OFF  excess median +0.0000 [q05 -0.0174, q95 +0.0160] | z median +0.00 | share p2<=0.01 0.010 (n 200)
-   KALL   excess median -0.0008 [q05 -0.0249, q95 +0.0241] | z median -0.06 | share p2<=0.01 0.000 (n 200)
-   K1DIAG excess median -0.0007 [q05 -0.0511, q95 +0.0612] | z median -0.02 | share p2<=0.01 0.010 (n 200)
-== GLYPH: copies median 0; sec median 0.11
-   KOFF   excess median +0.0010 [q05 -0.0282, q95 +0.0214] | z median +0.07 | share p2<=0.01 0.020 (n 200)
-   K1OFF  excess median +0.0002 [q05 -0.0159, q95 +0.0162] | z median +0.02 | share p2<=0.01 0.020 (n 200)
-   KALL   excess median -0.0006 [q05 -0.0258, q95 +0.0236] | z median -0.05 | share p2<=0.01 0.030 (n 200)
-   K1DIAG excess median -0.0033 [q05 -0.0521, q95 +0.0600] | z median -0.09 | share p2<=0.01 0.025 (n 200)
-== COPY_L: copies median 79; sec median 0.50
-   KOFF   excess median +0.0688 [q05 +0.0439, q95 +0.0913] | z median +4.37 | share p2<=0.01 0.970 (n 200)
-   K1OFF  excess median +0.0689 [q05 +0.0501, q95 +0.0892] | z median +6.66 | share p2<=0.01 1.000 (n 200)
-   KALL   excess median +0.0639 [q05 +0.0410, q95 +0.0824] | z median +4.33 | share p2<=0.01 0.975 (n 200)
-   K1DIAG excess median +0.0017 [q05 -0.0523, q95 +0.0518] | z median +0.05 | share p2<=0.01 0.010 (n 200)
-== COPY_LT: copies median 80; sec median 0.34
-   KOFF   excess median +0.0563 [q05 +0.0365, q95 +0.0819] | z median +3.69 | share p2<=0.01 0.920 (n 200)
-   K1OFF  excess median +0.0565 [q05 +0.0423, q95 +0.0724] | z median +5.72 | share p2<=0.01 1.000 (n 200)
-   KALL   excess median +0.0502 [q05 +0.0301, q95 +0.0699] | z median +3.58 | share p2<=0.01 0.880 (n 200)
-   K1DIAG excess median -0.0017 [q05 -0.0551, q95 +0.0589] | z median -0.05 | share p2<=0.01 0.010 (n 200)
-== COPY_LT_HALF: copies median 40; sec median 0.15
-   KOFF   excess median +0.0285 [q05 +0.0048, q95 +0.0543] | z median +1.95 | share p2<=0.01 0.310 (n 200)
-   K1OFF  excess median +0.0283 [q05 +0.0132, q95 +0.0455] | z median +2.99 | share p2<=0.01 0.645 (n 200)
-   KALL   excess median +0.0267 [q05 +0.0058, q95 +0.0513] | z median +1.97 | share p2<=0.01 0.295 (n 200)
-   K1DIAG excess median +0.0044 [q05 -0.0510, q95 +0.0558] | z median +0.13 | share p2<=0.01 0.015 (n 200)
-== COPY_T80: copies median 80; sec median 0.24
-   KOFF   excess median +0.0551 [q05 +0.0270, q95 +0.0744] | z median +3.62 | share p2<=0.01 0.880 (n 200)
-   K1OFF  excess median +0.0563 [q05 +0.0384, q95 +0.0718] | z median +5.73 | share p2<=0.01 1.000 (n 200)
-   KALL   excess median +0.0503 [q05 +0.0233, q95 +0.0717] | z median +3.58 | share p2<=0.01 0.860 (n 200)
-   K1DIAG excess median +0.0033 [q05 -0.0550, q95 +0.0538] | z median +0.10 | share p2<=0.01 0.010 (n 200)
-== COPY_T60: copies median 79; sec median 0.25
-   KOFF   excess median +0.0380 [q05 +0.0195, q95 +0.0625] | z median +2.64 | share p2<=0.01 0.550 (n 200)
-   K1OFF  excess median +0.0397 [q05 +0.0255, q95 +0.0558] | z median +4.34 | share p2<=0.01 0.970 (n 200)
-   KALL   excess median +0.0361 [q05 +0.0156, q95 +0.0564] | z median +2.71 | share p2<=0.01 0.555 (n 200)
-   K1DIAG excess median +0.0010 [q05 -0.0492, q95 +0.0508] | z median +0.03 | share p2<=0.01 0.005 (n 200)
-POWER GATE: COPY_LT q05 +0.0365 vs GLYPH q95 +0.0214 -> PASSES
-runtime 94 s
+design inputs: targets n 5392 mean 0.840; copier copies per member 117.15 (40 members); B pairs 435; COPY_RATE 0.26931
+== REF_NOCOPY: n 1000, copies median 0 | KOFF excess median -0.0014 [q05 -0.0251, q95 +0.0221] z median -0.08 | K1OFF z median -0.09
+== REF_COPY_C: n 1000, copies median 118 | KOFF excess median +0.0814 [q05 +0.0564, q95 +0.1059] z median +4.98 | K1OFF z median +7.60
+== W_NOCOPY: n 200, copies median 0 | KOFF excess median -0.0033 [q05 -0.0292, q95 +0.0180] z median -0.21 | K1OFF z median -0.22
+   readings: BETWEEN 0.005; COPY-LEVEL (B in the copy lower tail) 0.010; GLYPH-LEVEL 0.955; GLYPH-LEVEL (B in the no-copy upper tail) 0.020; UNLIKE 0.010
+== W_B_EXCH: n 200, copies median 0 | KOFF excess median -0.0025 [q05 -0.0308, q95 +0.0264] z median -0.15 | K1OFF z median -0.15
+   readings: COPY-LEVEL (B in the copy lower tail) 0.005; GLYPH-LEVEL 0.925; GLYPH-LEVEL (B in the no-copy upper tail) 0.055; UNLIKE 0.015
+== W_COPY_C: n 200, copies median 117 | KOFF excess median +0.0797 [q05 +0.0564, q95 +0.1065] z median +4.90 | K1OFF z median +7.60
+   readings: BETWEEN 0.005; COPY-LEVEL 0.950; COPY-LEVEL (B in the copy lower tail) 0.045
+== W_COPY_22: n 200, copies median 22 | KOFF excess median +0.0158 [q05 -0.0097, q95 +0.0369] z median +1.00 | K1OFF z median +1.52
+   readings: BETWEEN 0.035; COPY-LEVEL (B in the copy lower tail) 0.050; GLYPH-LEVEL 0.655; GLYPH-LEVEL (B in the no-copy upper tail) 0.260
+== W_COPY_40: n 200, copies median 40 | KOFF excess median +0.0294 [q05 +0.0021, q95 +0.0544] z median +1.81 | K1OFF z median +2.80
+   readings: BETWEEN 0.075; COPY-LEVEL 0.030; COPY-LEVEL (B in the copy lower tail) 0.275; GLYPH-LEVEL 0.325; GLYPH-LEVEL (B in the no-copy upper tail) 0.295
+== W_COPY_80: n 200, copies median 79 | KOFF excess median +0.0580 [q05 +0.0348, q95 +0.0826] z median +3.57 | K1OFF z median +5.25
+   readings: BETWEEN 0.035; COPY-LEVEL 0.535; COPY-LEVEL (B in the copy lower tail) 0.385; GLYPH-LEVEL 0.005; GLYPH-LEVEL (B in the no-copy upper tail) 0.040
+== W_COPY_C_START: n 200, copies median 117 | KOFF excess median +0.0727 [q05 +0.0476, q95 +0.0955] z median +4.51 | K1OFF z median +6.91
+   readings: COPY-LEVEL 0.865; COPY-LEVEL (B in the copy lower tail) 0.125; GLYPH-LEVEL (B in the no-copy upper tail) 0.010
+== W_COPY_C_T60: n 200, copies median 119 | KOFF excess median +0.0561 [q05 +0.0318, q95 +0.0757] z median +3.75 | K1OFF z median +5.77
+   readings: BETWEEN 0.030; COPY-LEVEL 0.495; COPY-LEVEL (B in the copy lower tail) 0.385; GLYPH-LEVEL (B in the no-copy upper tail) 0.090
+== W_COPY_C_NEAR: n 200, copies median 117 | KOFF excess median +0.0955 [q05 +0.0718, q95 +0.1229] z median +5.56 | K1OFF z median +8.79
+   readings: ABOVE COPY 0.075; COPY-LEVEL 0.925
+== W_GLYPH: n 200, copies median 0 | KOFF excess median -0.0008 [q05 -0.0254, q95 +0.0210] z median -0.05 | K1OFF z median -0.08
+   readings: GLYPH-LEVEL 0.965; GLYPH-LEVEL (B in the no-copy upper tail) 0.035
+== W_COPY_CELLRATE: n 200, copies median 79 | KOFF excess median +0.0531 [q05 +0.0268, q95 +0.0779] z median +3.18 | K1OFF z median +4.82
+   readings: BETWEEN 0.040; COPY-LEVEL 0.415; COPY-LEVEL (B in the copy lower tail) 0.400; GLYPH-LEVEL 0.025; GLYPH-LEVEL (B in the no-copy upper tail) 0.120
+== PC_ts_align100: n 40, copies median 0, aligned copy kin 0.841 | KOFF excess median +0.1091 [q05 +0.0706, q95 +0.1278] z median +5.87 | K1OFF z median +9.22
+   readings: ABOVE COPY 0.200; COPY-LEVEL 0.800
+== PC_ts_page: n 40, copies median 0 | KOFF excess median -0.0032 [q05 -0.0260, q95 +0.0250] z median -0.24 | K1OFF z median +0.19
+   readings: GLYPH-LEVEL 0.925; GLYPH-LEVEL (B in the no-copy upper tail) 0.075
+GATE G1: REF_COPY_C q05 +0.0564 vs REF_NOCOPY q95 +0.0221 -> passes
+GATE G2: W_NOCOPY copy-type readings 0.015; W_COPY_C glyph-type readings 0.000 -> passes
+GATE G3: PC_ts_align100 KOFF z median +5.87 -> passes
+ALL GATES PASS; runtime 202 s

@@ -63,7 +63,7 @@ u1 = KN.u1
 GEN813 = ROOT / 'external' / 'phase813_gen'              # PHASE_813's generated members (gitignored; hashes in run813.json)
 RUN813 = PH / 'PHASE_813_ALIGNED_COPY_LINE_STARTS' / 'results' / 'run813.json'
 ENSEMBLES = T.ENSEMBLES                                 # ts_page, ts_position, ts_align25, ts_align50, ts_align100
-PLANTS = ('GLYPH', 'COPY_L', 'COPY_LT')
+PLANTS = ('NOCOPY', 'COPY_C', 'GLYPH', 'COPY_CELLRATE', 'COPY_C_START')   # run references (v2)
 STATS = ('KOFF', 'K1OFF', 'KALL', 'K1DIAG')
 NPERM = 1000
 NREF = 5000
@@ -89,15 +89,24 @@ def scored_paragraphs(paras):
     return out
 
 
+def word_at(ws, pos):
+    """Word `pos` of a line: pos >= 0 counts from the start; pos -1 is the last word of a line of two or more words
+    (so it is never the first word)."""
+    if pos >= 0:
+        return ws[pos] if len(ws) > pos else None
+    return ws[-1] if len(ws) >= 2 else None
+
+
 def blocks(paras, pos=0):
     """Per scored paragraph: the scoreable body lines (their body index, word `pos`, its first glyph), the kin matrix
     of those words, the exchange classes, and the interior lag-1 / lag-2 pairs (indices into the scoreable list)
-    split by same / different first glyph. pos 0: first words (the test); pos 2: third words (the guard, C2102's
-    form: exchanged among lines whose third words share their first glyph)."""
+    split by same / different first glyph. pos 0: first words (the test); pos -1: last words (the v2 guard,
+    exchanged among lines whose last words share their first glyph); pos 2: third words (v1's guard, retired: its
+    value on B was exposed by the v1 smoke, design audit D2)."""
     out = []
     for sp in scored_paragraphs(paras):
         body = sp['body']
-        sel = [(i, ws[pos]) for i, ws in enumerate(body) if len(ws) > pos and scoreable(ws[pos])]
+        sel = [(i, word_at(ws, pos)) for i, ws in enumerate(body) if scoreable(word_at(ws, pos))]
         if not sel:
             continue
         where = {i: k for k, (i, _) in enumerate(sel)}
@@ -177,16 +186,38 @@ def summ(v):
 
 
 def measure(paras, rng, nperm=NPERM, guard=False):
-    """The four statistics under X; with guard=True also KOFF on third words (KOFF_W3, its own exchange)."""
+    """The four statistics under X; with guard=True also KOFF on last words (KOFF_WL, its own exchange; v2 guard)."""
     bl = blocks(paras)
     st, meta = kin_stats(bl, nperm, rng)
     out = {k: summ(st[k]) for k in STATS}
     out['meta'] = meta
     if guard:
-        g, gm = kin_stats(blocks(paras, pos=2), nperm, rng)
-        out['KOFF_W3'] = summ(g['KOFF'])
-        out['meta_W3'] = gm
+        g, gm = kin_stats(blocks(paras, pos=-1), nperm, rng)
+        out['KOFF_WL'] = summ(g['KOFF'])
+        out['meta_WL'] = gm
     return out
+
+
+def exchange_once(paras, rng, positions=(0,), interior_only=False):
+    """One X-type draw: at each word position, the scoreable words of lines 2..n (or of the interior lines only) are
+    exchanged among the lines whose word at that position shares its first glyph. positions (0,): B_POS-type
+    scrambles of first words; (0, -1): the smoke's scramble of every scored position."""
+    paras = [{**p, 'lines': [list(ws) for ws in p['lines']]} for p in paras]
+    for sp in scored_paragraphs(paras):
+        body = sp['body']
+        allowed = set(sp['interior']) if interior_only else set(range(len(body)))
+        for pos in positions:
+            cls = {}
+            for i, ws in enumerate(body):
+                w = word_at(ws, pos)
+                if i in allowed and scoreable(w):
+                    cls.setdefault(u1(w), []).append(i)
+            for idx in cls.values():
+                ws_ = [word_at(body[i], pos) for i in idx]
+                for i, j in zip(idx, rng.permutation(len(idx))):
+                    k = pos if pos >= 0 else len(body[i]) - 1
+                    body[i][k] = ws_[j]
+    return paras
 
 
 def glyph_sequence(paras):
@@ -209,7 +240,8 @@ def lexicon(paras_b):
             for w in ws:
                 if scoreable(w):
                     types.setdefault(u1(w), set()).add(w)
-    return {'starts': starts, 'types': {g: sorted(v) for g, v in types.items()}}
+    return {'starts': starts, 'types': {g: sorted(v) for g, v in types.items()},
+            'start_types': {g: sorted(set(v)) for g, v in starts.items()}}
 
 
 def link_rates(cells):
@@ -266,42 +298,106 @@ def _choose_copy(upper, g, lex, rng, target=None):
     return cand[int(best[rng.integers(len(best))])]
 
 
-def plant(paras_b, kind, rng, lex, rates, targets=None, rate_scale=1.0):
-    """A plant built from B's paragraphs (deep-copied). kind in GLYPH, COPY_L, COPY_LT. Returns (paras, n_copies)."""
+# Plant specifications (design audit D1, D3, D4, D8). Every plant keeps B's start-glyph sequence exactly.
+#   base   BPOS  : B's own words; the scoreable first words of the interior lines exchanged once among the interior
+#                  lines of the paragraph that share their first glyph (lines 2, 3 and n keep their words): B's
+#                  link and vocabulary, with no adjacency structure among interior first words (primary base)
+#          GLYPH : every scoreable first word of lines 2..n replaced by a random B line-start token with the same
+#                  glyph (v1's base; secondary)
+#   copies flat     : each scored interior lag-1 pair with different first glyphs becomes a copy with probability
+#                     `rate` (COPY_RATE = the authors' copier's count / B's pairs)
+#          cellrate : per FK cell at B's raw positive cell excess rate (v1's COPY_LT; about 60 of its 80 copies are
+#                     what sampling noise alone produces, design audit D1; secondary)
+#   target auth : kin closest to a draw from the authors' copy-kin targets; near : largest kin; a float : that kin
+#   lexicon types : B's scoreable word types from every position (primary); starts : B's line-start types
+PLANT_SPECS = {
+    'NOCOPY': {'base': 'BPOS'},
+    'COPY_C': {'base': 'BPOS', 'copies': 'flat', 'rate': 'COPY_RATE', 'target': 'auth', 'lexicon': 'types'},
+    'GLYPH': {'base': 'GLYPH'},
+    'COPY_CELLRATE': {'base': 'BPOS', 'copies': 'cellrate', 'target': 'auth', 'lexicon': 'types'},
+    'COPY_C_START': {'base': 'BPOS', 'copies': 'flat', 'rate': 'COPY_RATE', 'target': 'auth', 'lexicon': 'starts'},
+}
+
+
+def _choose_copy(upper, g, cand, rng, target):
+    cand = [w for w in cand.get(g, []) if w != upper]
+    if not cand:
+        return None
+    k = np.array([kin(upper, w) for w in cand])
+    score = -k if target == 'near' else np.abs(k - target)
+    best = np.flatnonzero(score == score.min())
+    return cand[int(best[rng.integers(len(best))])]
+
+
+def make_plant(paras_b, spec, rng, lex, rates, targets, copy_rate):
+    """A plant from B's paragraphs (copied). Returns (paras, n_copies)."""
     paras = [{**p, 'lines': [list(ws) for ws in p['lines']]} for p in paras_b]
-    sps = scored_paragraphs(paras)
-    for sp in sps:                                   # GLYPH base: every scoreable body first word re-drawn by glyph
-        for ws in sp['body']:
-            if ws and scoreable(ws[0]):
-                pool = lex['starts'][u1(ws[0])]
-                ws[0] = pool[int(rng.integers(len(pool)))]
-    n_copies = 0
-    if kind == 'GLYPH':
+    if spec['base'] == 'BPOS':
+        paras = exchange_once(paras, rng, positions=(0,), interior_only=True)
+    else:
+        for sp in scored_paragraphs(paras):
+            for ws in sp['body']:
+                if ws and scoreable(ws[0]):
+                    pool = lex['starts'][u1(ws[0])]
+                    ws[0] = pool[int(rng.integers(len(pool)))]
+    if not spec.get('copies'):
         return paras, 0
+    cand = lex['types'] if spec['lexicon'] == 'types' else lex['start_types']
     lab = rates['labels']
-    for sp in sps:                                   # copies on link pairs, top-down within the interior
+    rate = copy_rate if spec.get('rate') == 'COPY_RATE' else spec.get('rate')
+    n_copies = 0
+    for sp in scored_paragraphs(paras):              # copies on interior lag-1 pairs, top-down (chains kept)
         body, inter = sp['body'], sp['interior']
         for i in inter[1:]:
             up, lo = body[i - 1], body[i]
             if not (up and lo and scoreable(up[0]) and scoreable(lo[0])):
                 continue
             ga, gb = u1(up[0]), u1(lo[0])
-            ca, cb = fk_index(ga, lab), fk_index(gb, lab)
-            if ca == cb:
+            if ga == gb:
                 continue
-            if rng.random() >= rates['rate'][ca, cb] * rate_scale:
-                continue
-            if kind == 'COPY_L':
-                t = None
-            elif kind.startswith('COPY_T'):              # rule check only: copies at a fixed kin target (COPY_T60 -> 0.60)
-                t = int(kind[6:]) / 100
+            if spec['copies'] == 'flat':
+                p = rate
             else:
+                ca, cb = fk_index(ga, lab), fk_index(gb, lab)
+                p = 0.0 if ca == cb else rates['rate'][ca, cb]
+            if rng.random() >= p:
+                continue
+            t = spec['target']
+            if t == 'auth':
                 t = float(targets[int(rng.integers(len(targets)))])
-            w = _choose_copy(up[0], gb, lex, rng, t)
+            w = _choose_copy(up[0], gb, cand, rng, t)
             if w is not None:
                 lo[0] = w
                 n_copies += 1
     return paras, n_copies
+
+
+def copier_copy_count(sk, merged, ensemble='ts_align100', members=TARGET_MEMBERS):
+    """The authors' copier's changed-glyph aligned copies per member on scored interior lag-1 pairs (both lines
+    interior, both first words scoreable, first glyphs different, the lower line sourced from the start above, src A);
+    PHASE_813 timing members, composition only. Design audit D1: the primary copy count."""
+    path = GEN813 / f'timing_run813_{ensemble}.jsonl'
+    want = {T.gen_seed(ENSEMBLES.index(ensemble), m) for m in members}
+    inter = set(T.interior_line_indices(sk, merged))
+    counts, offs = [], []
+    with open(path, encoding='utf-8') as f:
+        for raw in f:
+            x = json.loads(raw)
+            if x['seed'] not in want or 'error' in x:
+                continue
+            lines = T.place_member(sk, x['lines'])
+            c = o = 0
+            for i in sorted(inter):
+                if i - 1 not in inter:
+                    continue
+                a = lines[i - 1][0] if lines[i - 1] else None
+                b = lines[i][0] if lines[i] else None
+                if a and b and scoreable(a) and scoreable(b) and u1(a) != u1(b):
+                    o += 1
+                    c += x['src'][i] == 'A'
+            counts.append(c)
+            offs.append(o)
+    return float(np.mean(counts)), float(np.mean(offs)), len(counts)
 
 
 # ------------------------------------------------------------------ generator members (PHASE_813, on disk)

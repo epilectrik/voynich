@@ -1,0 +1,13 @@
+(b) main-reading rates, rule-check members as "B" against R=199/200 references (p2<=0.01 = beyond all members)
+   B_EXCH        {'GLYPH-LEVEL': 0.74, 'GLYPH-LEVEL (GLYPH tail high)': 0.055, 'NOT SEPARATED': 0.205}
+   GLYPH         {'COPY-LEVEL': 0.005, 'GLYPH-LEVEL': 0.76, 'GLYPH-LEVEL (GLYPH tail high)': 0.05, 'NOT SEPARATED': 0.18, 'UNLIKE': 0.005}
+   COPY_L        {'ABOVE COPY': 0.11, 'COPY-LEVEL': 0.7, 'COPY-LEVEL (COPY tail low)': 0.09, 'NOT SEPARATED': 0.1}
+   COPY_LT       {'ABOVE COPY': 0.005, 'COPY-LEVEL': 0.69, 'COPY-LEVEL (COPY tail low)': 0.05, 'GLYPH-LEVEL': 0.005, 'NOT SEPARATED': 0.25}
+   COPY_LT_HALF  {'COPY-LEVEL': 0.15, 'GLYPH-LEVEL': 0.13, 'NOT SEPARATED': 0.72}
+   COPY_T80      {'ABOVE COPY': 0.005, 'COPY-LEVEL': 0.68, 'COPY-LEVEL (COPY tail low)': 0.025, 'GLYPH-LEVEL': 0.005, 'NOT SEPARATED': 0.285}
+   COPY_T60      {'COPY-LEVEL': 0.26, 'GLYPH-LEVEL': 0.02, 'NOT SEPARATED': 0.72}
+   COPY_LT: B "below" needs B < min of 200 = 0.0131 ; 0.5% quantile 0.0185
+   GLYPH: q95 0.0214 ; above all 200 = 0.0472
+(a) interior-only pool GLYPH    KOFF excess median -0.0023 [q05 -0.0196, q95 +0.0217] z median -0.17; exchangeable lines 378
+(a) interior-only pool COPY_LT  KOFF excess median +0.0468 [q05 +0.0211, q95 +0.0674] z median +3.15; exchangeable lines 378
+    gate (COPY_LT q05 > GLYPH q95): False

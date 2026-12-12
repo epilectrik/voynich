@@ -1,56 +1,67 @@
-PHASE_813 generated files verified against run813.json (16 s)
-authors' copy-kin targets: n 5392, mean 0.840, median 1.000
-B (SCRAMBLED: one X draw): pairs lag-1 off 435, lag-2 off 314; scoreable lines 809, exchangeable 591
-   B KOFF    obs 0.0129 null 0.0067 +- 0.0157 excess +0.0061 z +0.39 p2 0.6903
-   B K1OFF   obs 0.2827 null 0.2822 +- 0.0100 excess +0.0005 z +0.05 p2 0.9334
-   B KALL    obs -0.0073 null -0.0179 +- 0.0142 excess +0.0106 z +0.75 p2 0.4639
-   B K1DIAG  obs 0.3873 null 0.3213 +- 0.0348 excess +0.0660 z +1.90 p2 0.0684
-   B KOFF_W3 obs -0.0002 null -0.0044 +- 0.0134 excess +0.0041 z +0.31 p2 0.7510
-== GLYPH: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median +0.0038 [q05 -0.0187, q95 +0.0203] range [-0.0307, +0.0227] | n>=B 6, n<=B 6, p2 1.0000
-   K1OFF  excess: B -0.0001 | members median +0.0004 [q05 -0.0112, q95 +0.0126] range [-0.0158, +0.0129] | n>=B 6, n<=B 6, p2 1.0000
-   KALL   excess: B +0.0095 | members median +0.0060 [q05 -0.0174, q95 +0.0171] range [-0.0200, +0.0207] | n>=B 5, n<=B 7, p2 0.9231
-   K1DIAG excess: B +0.0649 | members median +0.0088 [q05 -0.0438, q95 +0.0483] range [-0.0567, +0.0633] | n>=B 0, n<=B 12, p2 0.1538
-== COPY_L: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median +0.0072 [q05 -0.0197, q95 +0.0299] range [-0.0303, +0.0331] | n>=B 8, n<=B 4, p2 0.7692
-   K1OFF  excess: B -0.0001 | members median +0.0138 [q05 -0.0146, q95 +0.0243] range [-0.0269, +0.0268] | n>=B 9, n<=B 3, p2 0.6154
-   KALL   excess: B +0.0095 | members median +0.0134 [q05 -0.0151, q95 +0.0299] range [-0.0241, +0.0324] | n>=B 7, n<=B 5, p2 0.9231
-   K1DIAG excess: B +0.0649 | members median -0.0016 [q05 -0.0403, q95 +0.0561] range [-0.0503, +0.0604] | n>=B 0, n<=B 12, p2 0.1538
-== COPY_LT: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median -0.0043 [q05 -0.0239, q95 +0.0145] range [-0.0246, +0.0195] | n>=B 2, n<=B 10, p2 0.4615
-   K1OFF  excess: B -0.0001 | members median -0.0056 [q05 -0.0151, q95 +0.0122] range [-0.0161, +0.0135] | n>=B 3, n<=B 9, p2 0.6154
-   KALL   excess: B +0.0095 | members median -0.0097 [q05 -0.0255, q95 +0.0070] range [-0.0266, +0.0087] | n>=B 0, n<=B 12, p2 0.1538
-   K1DIAG excess: B +0.0649 | members median -0.0189 [q05 -0.0405, q95 +0.0273] range [-0.0444, +0.0346] | n>=B 0, n<=B 12, p2 0.1538
-== ts_page: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median -0.0046 [q05 -0.0319, q95 +0.0178] range [-0.0331, +0.0255] | n>=B 3, n<=B 9, p2 0.6154
-   K1OFF  excess: B -0.0001 | members median -0.0040 [q05 -0.0151, q95 +0.0045] range [-0.0165, +0.0050] | n>=B 5, n<=B 7, p2 0.9231
-   KALL   excess: B +0.0095 | members median +0.0005 [q05 -0.0226, q95 +0.0216] range [-0.0242, +0.0249] | n>=B 4, n<=B 8, p2 0.7692
-   K1DIAG excess: B +0.0649 | members median +0.0111 [q05 -0.0215, q95 +0.0252] range [-0.0311, +0.0273] | n>=B 0, n<=B 12, p2 0.1538
-== ts_position: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median -0.0044 [q05 -0.0273, q95 +0.0083] range [-0.0321, +0.0088] | n>=B 2, n<=B 10, p2 0.4615
-   K1OFF  excess: B -0.0001 | members median -0.0019 [q05 -0.0140, q95 +0.0040] range [-0.0173, +0.0067] | n>=B 2, n<=B 10, p2 0.4615
-   KALL   excess: B +0.0095 | members median -0.0056 [q05 -0.0236, q95 +0.0062] range [-0.0292, +0.0076] | n>=B 0, n<=B 12, p2 0.1538
-   K1DIAG excess: B +0.0649 | members median -0.0049 [q05 -0.0129, q95 +0.0129] range [-0.0142, +0.0154] | n>=B 0, n<=B 12, p2 0.1538
-== ts_align25: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median +0.0073 [q05 -0.0227, q95 +0.0245] range [-0.0308, +0.0320] | n>=B 6, n<=B 6, p2 1.0000
-   K1OFF  excess: B -0.0001 | members median -0.0011 [q05 -0.0163, q95 +0.0264] range [-0.0251, +0.0334] | n>=B 5, n<=B 7, p2 0.9231
-   KALL   excess: B +0.0095 | members median +0.0040 [q05 -0.0155, q95 +0.0205] range [-0.0243, +0.0269] | n>=B 4, n<=B 8, p2 0.7692
-   K1DIAG excess: B +0.0649 | members median +0.0129 [q05 -0.0178, q95 +0.0287] range [-0.0199, +0.0330] | n>=B 0, n<=B 12, p2 0.1538
-== ts_align50: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median +0.0053 [q05 -0.0118, q95 +0.0179] range [-0.0123, +0.0234] | n>=B 6, n<=B 6, p2 1.0000
-   K1OFF  excess: B -0.0001 | members median +0.0033 [q05 -0.0055, q95 +0.0173] range [-0.0075, +0.0202] | n>=B 7, n<=B 5, p2 0.9231
-   KALL   excess: B +0.0095 | members median +0.0030 [q05 -0.0072, q95 +0.0232] range [-0.0107, +0.0295] | n>=B 4, n<=B 8, p2 0.7692
-   K1DIAG excess: B +0.0649 | members median +0.0010 [q05 -0.0152, q95 +0.0298] range [-0.0207, +0.0308] | n>=B 0, n<=B 12, p2 0.1538
-== ts_align100: LABEL (KOFF) REPRODUCED  | n 12, bad 0
-   KOFF   excess: B +0.0049 | members median +0.0016 [q05 -0.0278, q95 +0.0291] range [-0.0380, +0.0300] | n>=B 6, n<=B 6, p2 1.0000
-   K1OFF  excess: B -0.0001 | members median -0.0034 [q05 -0.0173, q95 +0.0283] range [-0.0223, +0.0363] | n>=B 4, n<=B 8, p2 0.7692
-   KALL   excess: B +0.0095 | members median +0.0015 [q05 -0.0218, q95 +0.0236] range [-0.0277, +0.0322] | n>=B 4, n<=B 8, p2 0.7692
-   K1DIAG excess: B +0.0649 | members median -0.0065 [q05 -0.0150, q95 +0.0190] range [-0.0156, +0.0339] | n>=B 0, n<=B 12, p2 0.1538
-B own test (KOFF, X, 5000 draws): NOT DETECTED (z +0.39, p2 0.6903); guard KOFF_W3 z +0.31, p2 0.7510, fires False
+skeleton and PHASE_813 generated files verified against run813.json (20 s)
+design inputs: targets n 5392 (mean 0.840); copier copies per member 117.15 over 40 members; B pairs 435; COPY_RATE 0.26931
+B (SCRAMBLED at every scored position): pairs lag-1 off 435, lag-2 off 314; scoreable lines 809, exchangeable 591
+   B KOFF    obs -0.0002 null 0.0069 +- 0.0160 excess -0.0071 z -0.45 p2 0.6655
+   B K1OFF   obs 0.2839 null 0.2825 +- 0.0099 excess +0.0014 z +0.14 p2 0.9018
+   B KALL    obs -0.0368 null -0.0177 +- 0.0145 excess -0.0192 z -1.33 p2 0.1864
+   B K1DIAG  obs 0.2538 null 0.3213 +- 0.0345 excess -0.0676 z -1.96 p2 0.0432
+   B KOFF_WL obs -0.0022 null 0.0106 +- 0.0132 excess -0.0129 z -0.97 p2 0.3283
+== NOCOPY (primary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 0
+   KOFF   excess: B -0.0070 | members median -0.0002 [q05 -0.0235, q95 +0.0324] range [-0.0237, +0.0396] | n>=B 8, n<=B 4, p2 0.7692
+   K1OFF  excess: B +0.0017 | members median +0.0033 [q05 -0.0108, q95 +0.0182] range [-0.0127, +0.0195] | n>=B 7, n<=B 5, p2 0.9231
+   KALL   excess: B -0.0187 | members median -0.0062 [q05 -0.0225, q95 +0.0291] range [-0.0234, +0.0421] | n>=B 9, n<=B 3, p2 0.6154
+   K1DIAG excess: B -0.0665 | members median -0.0112 [q05 -0.0534, q95 +0.0349] range [-0.0698, +0.0492] | n>=B 11, n<=B 1, p2 0.3077
+== COPY_C (primary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 113
+   KOFF   excess: B -0.0070 | members median -0.0028 [q05 -0.0123, q95 +0.0253] range [-0.0151, +0.0263] | n>=B 8, n<=B 4, p2 0.7692
+   K1OFF  excess: B +0.0017 | members median +0.0022 [q05 -0.0125, q95 +0.0137] range [-0.0157, +0.0173] | n>=B 9, n<=B 3, p2 0.6154
+   KALL   excess: B -0.0187 | members median -0.0001 [q05 -0.0091, q95 +0.0147] range [-0.0115, +0.0152] | n>=B 12, n<=B 0, p2 0.1538
+   K1DIAG excess: B -0.0665 | members median -0.0040 [q05 -0.0433, q95 +0.0534] range [-0.0475, +0.0583] | n>=B 12, n<=B 0, p2 0.1538
+== GLYPH (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 0
+   KOFF   excess: B -0.0070 | members median -0.0010 [q05 -0.0273, q95 +0.0151] range [-0.0287, +0.0202] | n>=B 7, n<=B 5, p2 0.9231
+   K1OFF  excess: B +0.0017 | members median -0.0037 [q05 -0.0138, q95 +0.0084] range [-0.0182, +0.0085] | n>=B 3, n<=B 9, p2 0.6154
+   KALL   excess: B -0.0187 | members median -0.0049 [q05 -0.0212, q95 +0.0163] range [-0.0214, +0.0192] | n>=B 10, n<=B 2, p2 0.4615
+   K1DIAG excess: B -0.0665 | members median +0.0057 [q05 -0.0645, q95 +0.0556] range [-0.0748, +0.0642] | n>=B 11, n<=B 1, p2 0.3077
+== COPY_CELLRATE (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 84
+   KOFF   excess: B -0.0070 | members median +0.0066 [q05 -0.0276, q95 +0.0310] range [-0.0299, +0.0350] | n>=B 8, n<=B 4, p2 0.7692
+   K1OFF  excess: B +0.0017 | members median +0.0014 [q05 -0.0179, q95 +0.0243] range [-0.0221, +0.0283] | n>=B 4, n<=B 8, p2 0.7692
+   KALL   excess: B -0.0187 | members median +0.0072 [q05 -0.0239, q95 +0.0278] range [-0.0307, +0.0300] | n>=B 11, n<=B 1, p2 0.3077
+   K1DIAG excess: B -0.0665 | members median +0.0032 [q05 -0.0522, q95 +0.0327] range [-0.0563, +0.0349] | n>=B 12, n<=B 0, p2 0.1538
+== COPY_C_START (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0, copies median 118
+   KOFF   excess: B -0.0070 | members median +0.0018 [q05 -0.0220, q95 +0.0140] range [-0.0221, +0.0179] | n>=B 8, n<=B 4, p2 0.7692
+   K1OFF  excess: B +0.0017 | members median -0.0030 [q05 -0.0109, q95 +0.0089] range [-0.0128, +0.0101] | n>=B 4, n<=B 8, p2 0.7692
+   KALL   excess: B -0.0187 | members median -0.0056 [q05 -0.0152, q95 +0.0086] range [-0.0198, +0.0094] | n>=B 11, n<=B 1, p2 0.3077
+   K1DIAG excess: B -0.0665 | members median +0.0000 [q05 -0.0363, q95 +0.0542] range [-0.0420, +0.0566] | n>=B 12, n<=B 0, p2 0.1538
+== ts_page (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0
+   KOFF   excess: B -0.0070 | members median +0.0047 [q05 -0.0187, q95 +0.0278] range [-0.0304, +0.0315] | n>=B 10, n<=B 2, p2 0.4615
+   K1OFF  excess: B +0.0017 | members median +0.0027 [q05 -0.0096, q95 +0.0202] range [-0.0124, +0.0274] | n>=B 6, n<=B 6, p2 1.0000
+   KALL   excess: B -0.0187 | members median +0.0062 [q05 -0.0164, q95 +0.0342] range [-0.0177, +0.0424] | n>=B 12, n<=B 0, p2 0.1538
+   K1DIAG excess: B -0.0665 | members median +0.0035 [q05 -0.0301, q95 +0.0366] range [-0.0324, +0.0395] | n>=B 12, n<=B 0, p2 0.1538
+== ts_position (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0
+   KOFF   excess: B -0.0070 | members median +0.0024 [q05 -0.0148, q95 +0.0152] range [-0.0179, +0.0157] | n>=B 8, n<=B 4, p2 0.7692
+   K1OFF  excess: B +0.0017 | members median +0.0012 [q05 -0.0110, q95 +0.0083] range [-0.0155, +0.0084] | n>=B 6, n<=B 6, p2 1.0000
+   KALL   excess: B -0.0187 | members median +0.0030 [q05 -0.0124, q95 +0.0190] range [-0.0187, +0.0216] | n>=B 12, n<=B 0, p2 0.1538
+   K1DIAG excess: B -0.0665 | members median +0.0051 [q05 -0.0185, q95 +0.0307] range [-0.0214, +0.0308] | n>=B 12, n<=B 0, p2 0.1538
+== ts_align25 (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0
+   KOFF   excess: B -0.0070 | members median -0.0016 [q05 -0.0200, q95 +0.0173] range [-0.0229, +0.0199] | n>=B 9, n<=B 3, p2 0.6154
+   K1OFF  excess: B +0.0017 | members median -0.0066 [q05 -0.0182, q95 +0.0074] range [-0.0186, +0.0105] | n>=B 3, n<=B 9, p2 0.6154
+   KALL   excess: B -0.0187 | members median -0.0046 [q05 -0.0218, q95 +0.0131] range [-0.0302, +0.0140] | n>=B 11, n<=B 1, p2 0.3077
+   K1DIAG excess: B -0.0665 | members median -0.0126 [q05 -0.0355, q95 +0.0136] range [-0.0386, +0.0193] | n>=B 12, n<=B 0, p2 0.1538
+== ts_align50 (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0
+   KOFF   excess: B -0.0070 | members median -0.0005 [q05 -0.0168, q95 +0.0323] range [-0.0171, +0.0351] | n>=B 7, n<=B 5, p2 0.9231
+   K1OFF  excess: B +0.0017 | members median -0.0004 [q05 -0.0149, q95 +0.0268] range [-0.0168, +0.0346] | n>=B 4, n<=B 8, p2 0.7692
+   KALL   excess: B -0.0187 | members median -0.0029 [q05 -0.0180, q95 +0.0213] range [-0.0264, +0.0214] | n>=B 11, n<=B 1, p2 0.3077
+   K1DIAG excess: B -0.0665 | members median +0.0023 [q05 -0.0241, q95 +0.0177] range [-0.0320, +0.0233] | n>=B 12, n<=B 0, p2 0.1538
+== ts_align100 (secondary): LABEL (KOFF) REPRODUCED  | K1OFF REPRODUCED  | n 12, bad 0
+   KOFF   excess: B -0.0070 | members median -0.0136 [q05 -0.0329, q95 +0.0204] range [-0.0341, +0.0276] | n>=B 5, n<=B 7, p2 0.9231
+   K1OFF  excess: B +0.0017 | members median -0.0055 [q05 -0.0303, q95 +0.0202] range [-0.0320, +0.0248] | n>=B 4, n<=B 8, p2 0.7692
+   KALL   excess: B -0.0187 | members median -0.0104 [q05 -0.0244, q95 +0.0133] range [-0.0249, +0.0135] | n>=B 9, n<=B 3, p2 0.6154
+   K1DIAG excess: B -0.0665 | members median -0.0088 [q05 -0.0258, q95 +0.0130] range [-0.0309, +0.0150] | n>=B 12, n<=B 0, p2 0.1538
+B own test (KOFF, X, 5000 draws): NOT DETECTED (excess -0.0071, z -0.45, p2 0.6655); guard KOFF_WL z -0.97, p2 0.3283, fires False
 MAIN READING (section 7): NOT SEPARATED
-   Q2 (descriptive, post hoc) ts_page: B r -0.079 | members LOO r median +0.021 [q05 -0.297, q95 +0.316], n<=B 314 of 1000
-   Q2 (descriptive, post hoc) ts_position: B r -0.046 | members LOO r median +0.067 [q05 -0.230, q95 +0.358], n<=B 261 of 1000
-   Q2 (descriptive, post hoc) ts_align25: B r +0.044 | members LOO r median +0.252 [q05 -0.044, q95 +0.519], n<=B 122 of 1000
-   Q2 (descriptive, post hoc) ts_align50: B r +0.021 | members LOO r median +0.451 [q05 +0.157, q95 +0.681], n<=B 9 of 1000
-   Q2 (descriptive, post hoc) ts_align100: B r +0.015 | members LOO r median +0.742 [q05 +0.570, q95 +0.851], n<=B 0 of 1000
-runtime 32 s
+   lexicon sensitivity (COPY_C_START): NOT SEPARATED; K1OFF: NOT SEPARATED (concordant)
+   Q2 (descriptive, post hoc, seen before the lock) ts_page: B r -0.079 | members LOO r median +0.021 [q05 -0.297, q95 +0.316], members at or below B 314 of 1000
+   Q2 (descriptive, post hoc, seen before the lock) ts_position: B r -0.046 | members LOO r median +0.067 [q05 -0.230, q95 +0.358], members at or below B 261 of 1000
+   Q2 (descriptive, post hoc, seen before the lock) ts_align25: B r +0.044 | members LOO r median +0.252 [q05 -0.044, q95 +0.519], members at or below B 122 of 1000
+   Q2 (descriptive, post hoc, seen before the lock) ts_align50: B r +0.021 | members LOO r median +0.451 [q05 +0.157, q95 +0.681], members at or below B 9 of 1000
+   Q2 (descriptive, post hoc, seen before the lock) ts_align100: B r +0.015 | members LOO r median +0.742 [q05 +0.570, q95 +0.851], members at or below B 0 of 1000
+runtime 38 s
