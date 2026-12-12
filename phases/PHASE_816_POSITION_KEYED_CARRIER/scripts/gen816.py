@@ -352,10 +352,12 @@ def poschain(sk, seed, key='KI', min_ctx=5, order=1):
     return out
 
 
-def line_register(sk, seed, key='KI', bins=4):
+def line_register(sk, seed, key='KI', bins=4, stats=None):
     """A3 (c): line-latent plant: each line carries a register (quantile bin of its share of q-initial tokens in B's
     other folio half); its tokens are drawn by place from that register's pool in the other half. Line clustering and
-    place dependence, no order."""
+    place dependence, no order. An empty (register, place) pool falls back to the register's slot-1 pool, then to the
+    other half's global pool (design audit S4: never B's own token); fallbacks to the global pool are counted in
+    stats['fallbacks']."""
     rng = np.random.default_rng(seed)
     half = _halves(sk)
     share = []
@@ -369,18 +371,21 @@ def line_register(sk, seed, key='KI', bins=4):
         qs = np.quantile(share[idx], np.linspace(0, 1, bins + 1)[1:-1])
         reg[idx] = np.searchsorted(qs, share[idx], side='right')
     pools = [defaultdict(Counter), defaultdict(Counter)]
+    glob = [Counter(), Counter()]
     regs = [Counter(), Counter()]
     for ln, h, r in zip(sk['lines'], half, reg):
         regs[h][r] += 1
         for p, w in enumerate(ln):
             if w is not None:
                 pools[h][(r, place_of(ln, p, key))][w] += 1
+                glob[h][w] += 1
 
     def draw(cnt):
         ws, n = zip(*cnt.items())
         n = np.array(n, dtype=float)
         return ws[int(np.searchsorted(np.cumsum(n), rng.random() * n.sum(), side='right'))]
     out = []
+    nfb = 0
     for ln, h in zip(sk['lines'], half):
         src = 1 - h
         r = draw(regs[src])
@@ -390,8 +395,13 @@ def line_register(sk, seed, key='KI', bins=4):
                 cur.append(None)
                 continue
             cnt = pools[src].get((r, place_of(ln, p, key))) or pools[src].get((r, place_of(ln, min(p, 1), key)))
-            cur.append(draw(cnt) if cnt else w)
+            if not cnt:
+                cnt = glob[src]
+                nfb += 1
+            cur.append(draw(cnt))
         out.append(cur)
+    if stats is not None:
+        stats['fallbacks'] = nfb
     return out
 
 
@@ -459,33 +469,30 @@ def mind(variant, seed, plant=None, lam=0.0):
 
 
 _C8 = {}
-FIT815 = {'A/P-REC': ((1.5469, 2.2344, 1.9844, 1.6562), 0.0, 'P-REC'),
-          'A/P-NH': (None, 0.0, 'P-NH')}
+# PHASE_815's verified family-A fits (results/fit815.json; deterministic, resumed unchanged by the v2.1 refit): lambda
+# (lJ, lZ, lL, lD), nu, null kind ('TOP1' as run815's family-A variants; unused at nu 0). Pinned here (design audit S5); derive816.py checks them against fit815.json.
+FIT815 = {'A/P-REC': ((1.5469, 2.2344, 1.9844, 1.6562), 0.0, 'TOP1', 'P-REC'),
+          'A/P-NH': ((1.6094, 2.3594, 2.1094, 1.6562), 0.0, 'TOP1', 'P-NH')}
 
 
-def cipher815(fit, seed, shuffled):
-    """A3 (f) / A4: PHASE_815's steered verbose cipher at a verified family-A fit (lambda read from fit815.json and
-    checked), H-F noise as PHASE_815's members, on PHASE_815's skeleton (lines keyed by (folio, line)). shuffled=True:
-    the plaintext's letters permuted across the whole text, line lengths kept (position-dependent vocabulary,
-    junction and line-start steering, no message order); False: the real order (a message-present control that is
-    zone-steered, reported in the confusion matrix). Returns (lines, groups)."""
-    import json
+def cipher815(fit, seed, shuffled, steer='full'):
+    """A3 (f) / A4: PHASE_815's steered verbose cipher at a verified family-A fit (pinned), H-F noise as PHASE_815's
+    members, on PHASE_815's skeleton (lines keyed by (folio, line)). shuffled=True: the plaintext's letters permuted
+    across the whole text, line lengths kept (position-dependent vocabulary, junction and line-start steering, no
+    message order); False: the real order. steer='junction' keeps only the junction strength (lZ = lL = lD = 0; design
+    audit S7: a verbose message control steered by a non-place key, counted in R2). Returns (lines, groups)."""
     if not _C8:
         L = KP._imp('lsq815', 'phases/PHASE_815_POSITIONAL_CIPHER_MODEL/scripts/lsq815.py')
         cip = L.Cipher()
         sk = L.S.skeleton()
         _C8.update(L=L, cip=cip, sk=sk, sl=L.slots(sk), conv=L.Conventions(L.b_tables(sk)), noise=L.H.noise_model(),
-                   groups=groups_of(sk['folio'], sk['par_initial']), pt={},
-                   fits=json.loads((ROOT / 'phases/PHASE_815_POSITIONAL_CIPHER_MODEL/results/fit815.json')
-                                   .read_text(encoding='utf-8'))['fits'])
+                   groups=groups_of(sk['folio'], sk['par_initial']), pt={})
     L = _C8['L']
-    f = _C8['fits'][fit]
-    assert f['verification']['pass'] if 'pass' in f['verification'] else all(
-        v['inside_10_90'] for v in f['verification'].values() if isinstance(v, dict)), f'{fit} not verified'
-    lam = tuple(f['final'][k] for k in ('lJ', 'lZ', 'lL', 'lD'))
-    if FIT815[fit][0] is not None:
-        assert lam == FIT815[fit][0], (fit, lam)
-    pid = FIT815[fit][2]
+    lam, nu, null_kind, pid = FIT815[fit]
+    if steer == 'junction':
+        lam = (lam[0], 0.0, 0.0, 0.0)
+    else:
+        assert steer == 'full'
     if pid not in _C8['pt']:
         _C8['pt'][pid] = L.H.plaintext(pid, _C8['cip'].m)[0]
     pt = _C8['pt'][pid]
@@ -498,7 +505,7 @@ def cipher815(fit, seed, shuffled):
             out.append(''.join(letters[k:k + len(ln)]))
             k += len(ln)
         pt = out
-    enc = L.Encoder(_C8['cip'], _C8['conv'], lam, f['final']['nu'], f.get('null_kind'))
+    enc = L.Encoder(_C8['cip'], _C8['conv'], lam, nu, null_kind)
     lines, _, _, _ = L.encode(enc, _C8['sk'], _C8['sl'], pt, rng, sr=0.0)
     lines = L.H.apply_noise(lines, _C8['noise'], np.random.default_rng(seed + 1))
     return lines, _C8['groups']

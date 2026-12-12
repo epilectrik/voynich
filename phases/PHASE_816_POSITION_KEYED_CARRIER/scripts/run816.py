@@ -54,17 +54,42 @@ def input_files():
     fs += [Path(m.__file__).resolve() for m in list(sys.modules.values())
            if getattr(m, '__file__', None) and str(Path(m.__file__).resolve()).startswith(str(PH.resolve()))]
     fs += [OUT / 'thresholds816.json', OUT / 'cert816_verdict.json', OUT / 'cal816_design.json',
-           OUT / 'cal816_cert.json', ROOT / 'scripts' / 'voynich.py', PHD / 'PRE_REGISTRATION.md']
+           OUT / 'cal816_cert.json', ROOT / 'scripts' / 'voynich.py', PHD / 'PRE_REGISTRATION.md',
+           ROOT / 'data' / 'transcriptions' / 'interlinear_full_words.txt']
     return sorted(set(Path(f).resolve() for f in fs))
 
 
+JUNCTION_MODULES = ('key775', 'ef774', 'gen775', 'gen774', 'hr768', 'hr768v2', 'c957_joint_null_n5', 'naibbe_harness',
+                    'tu767')
+
+
+def skeleton_sha(sk):
+    return hashlib.sha256(json.dumps([sk['lines'], sk['folios'], sk['types']]).encode()).hexdigest()
+
+
+def rel(p):
+    return str(Path(p).resolve().relative_to(ROOT.resolve())).replace('\\', '/')
+
+
 def provenance():
-    cur = {str(p.relative_to(ROOT)).replace('\\', '/'): sha(p) for p in input_files()}
+    files = input_files()
+    cur = {rel(p): sha(p) for p in files}
     locked = json.loads(CHECKSUMS.read_text(encoding='utf-8')) if CHECKSUMS.exists() else None
-    changed = sorted(k for k in set(cur) | set(locked) if cur.get(k) != locked.get(k)) if locked is not None else None
+    lf = locked['files'] if locked is not None else None
+    changed = sorted(k for k in set(cur) | set(lf) if cur.get(k) != lf.get(k)) if lf is not None else None
+    stems = {Path(k).stem for k in cur}
+    tagged = git('show', f'{LOCK_TAG}:{rel(CHECKSUMS)}')
+    in_repo = [k for k in cur if git('ls-files', '--error-unmatch', k) is not None]
+    diff = subprocess.run(['git', 'diff', '--quiet', LOCK_TAG, '--'] + in_repo, cwd=ROOT).returncode \
+        if git('rev-parse', f'{LOCK_TAG}^{{commit}}') else None
     return {'git_head': git('rev-parse', 'HEAD'), 'lock_tag': git('rev-parse', f'{LOCK_TAG}^{{commit}}'),
             'lock_tag_name': LOCK_TAG, 'checksums': cur, 'checksum_file_present': locked is not None,
-            'changed_since_lock_checksums': changed}
+            'locked_skeleton_sha256': locked.get('skeleton_sha256') if locked else None,
+            'changed_since_lock_checksums': changed,
+            'checksum_file_matches_tag': (tagged is not None and locked is not None
+                                          and json.loads(tagged) == locked),
+            'tracked_inputs_match_tag': diff == 0 if diff is not None else None,
+            'junction_modules_missing': [m for m in JUNCTION_MODULES if m not in stems]}
 
 
 def smoke_shuffle(sk, seed):
@@ -99,8 +124,12 @@ def call(e, arm, th, cert):
 
 def main():
     if '--write-checksums' in sys.argv:
-        cs = {str(p.relative_to(ROOT)).replace('\\', '/'): sha(p) for p in input_files()}
-        CHECKSUMS.write_text(json.dumps(cs, indent=1), encoding='utf-8')
+        import gen816 as GN
+        cs = {rel(p): sha(p) for p in input_files()}
+        missing = [m for m in JUNCTION_MODULES if m not in {Path(k).stem for k in cs}]
+        assert not missing, f'imported modules missing from the checksum set: {missing}'
+        CHECKSUMS.write_text(json.dumps({'files': cs, 'skeleton_sha256': skeleton_sha(GN.b_skeleton())}, indent=1),
+                             encoding='utf-8')
         print(f'wrote {CHECKSUMS} ({len(cs)} files)')
         return
     if len(sys.argv) > 1:
@@ -125,15 +154,24 @@ def main():
             raise SystemExit('the lock checksum file is missing: the locked run needs it')
         if pv['changed_since_lock_checksums']:
             raise SystemExit(f'input files differ from the lock checksums: {pv["changed_since_lock_checksums"]}')
+        if not pv['checksum_file_matches_tag']:
+            raise SystemExit('the checksum file differs from the one at the lock tag')
+        if not pv['tracked_inputs_match_tag']:
+            raise SystemExit('tracked input files differ from the lock tag')
+        if pv['junction_modules_missing']:
+            raise SystemExit(f'imported modules not covered by the checksums: {pv["junction_modules_missing"]}')
     import gen816 as GN
     import key816 as KP
     th = json.loads((OUT / 'thresholds816.json').read_text(encoding='utf-8'))
     cert = json.loads((OUT / 'cert816_verdict.json').read_text(encoding='utf-8'))
+    assert not th.get('errors') and not cert.get('errors'), 'design or certification runs failed'
     sk = GN.b_skeleton()
+    if not SMOKE:
+        assert skeleton_sha(sk) == pv['locked_skeleton_sha256'], 'B skeleton differs from the one at the lock'
     groups = GN.ef_groups(sk)
     lines = smoke_shuffle(sk, SEED + 1) if SMOKE else sk['lines']
     res['skeleton'] = {'lines': len(sk['lines']), 'certain': sum(w is not None for ln in sk['lines'] for w in ln),
-                       'sha256': hashlib.sha256(json.dumps(sk['lines']).encode()).hexdigest()}
+                       'sha256': skeleton_sha(sk)}
     log(f"{'SMOKE (within-folio shuffle of B)' if SMOKE else 'Currier B'}: {res['skeleton']}")
     log(f"thresholds: armed {th['armed']} alpha {th['alpha']}; " + '; '.join(
         f"{a} tau {th['arms'][a].get('tau')} delta {th['arms'][a].get('delta')} O_S {th['arms'][a].get('O_S')}"
@@ -147,7 +185,14 @@ def main():
                 f"{e['dS_K0']:+.5f}; lags " + ' '.join(f"{d}:{g:+.5f}" for d, g in e['G_lags'].items())
                 + f"; ordered {e['ordered_index']:+.5f}; movable {e['cells']['frac_movable']:.3f} effective "
                   f"{e['cells']['frac_effective']:.3f}")
-    res['calls'] = {a: call(r['EFP'][a], a, th, cert) for a in ARMS}
+    res['calls'] = {}
+    for a in ARMS:
+        c = {'call': call(r['EFP'][a], a, th, cert)}
+        if a in cert['arms']:
+            r1 = cert['arms'][a]['R1']
+            c['certification_R1'] = f"{'pass' if r1['pass'] else 'FAIL'} ({r1['n_present']}/{r1['n_in_scope']})"
+            c['lag_wording_certified'] = cert['arms'][a]['lag_wording']
+        res['calls'][a] = c
     log('CALLS: ' + '; '.join(f'{a} {c}' for a, c in res['calls'].items()))
     res['EF_plain'] = KP.run_plain(lines, groups, ('K0', 'KZ', 'KI', 'KIL'), R=R_PLAIN, seed=SEED + 2)
     log('plain EF (descriptive, PHASE_775 comparability): ' + '; '.join(
@@ -158,8 +203,19 @@ def main():
         res['transfer'][k] = KP.transfer(lines, groups, k, R=R_DESC, seed=SEED + 3)
         res['profile_shape'][k] = KP.profile_shape(lines, groups, k, R=R_DESC, seed=SEED + 4)
         t, s = res['transfer'][k], res['profile_shape'][k]
-        log(f"descriptive {k}: transfer excess {t['excess']:+.5f} (z {t['z']:+.2f}, p {t['p']:.4f}); profile shape "
-            f"excess {s['excess']:+.3f} (z {s['z']:+.2f}, p {s['p']:.4f}, places {s['places']})")
+        log(f"descriptive {k}: transfer excess {t['excess']:+.5f} (z {t['z']:+.2f}), K0 {t['K0']['excess']:+.5f}, "
+            f"gain {t['gain']['excess']:+.5f} (z {t['gain']['z']:+.2f}); profile shape excess {s['excess']:+.3f} "
+            f"(z {s['z']:+.2f}, places {s['places']})")
+    # B's descriptives placed among the controls' (design audit S9): share of each reference set at or below B
+    res['descriptives_vs_controls'] = {}
+    for k in ARMS:
+        ref = th['reference_descriptives'][k]
+        bv = {'transfer_excess': res['transfer'][k]['excess'], 'transfer_gain_excess': res['transfer'][k]['gain']['excess'],
+              'profile_shape_excess': res['profile_shape'][k]['excess']}
+        res['descriptives_vs_controls'][k] = {
+            g: {m: {'B': bv[m], 'share_at_or_below_B': float(np.mean(np.array(v) <= bv[m])) if v else None,
+                    'n': len(v)} for m, v in d.items()} for g, d in ref.items()}
+        log(f"descriptives {k} vs controls: {json.dumps(res['descriptives_vs_controls'][k], default=float)}")
     res['runtime_s'] = time.time() - t0
     (OUT / f'{stem}.json').write_text(json.dumps(res, indent=1, default=float), encoding='utf-8')
     log(f"runtime {res['runtime_s']:.0f} s")

@@ -5,13 +5,15 @@ results/thresholds816.json and results/cal816_cert.json; writes results/cert816_
 A run is PRESENT on arm K when G_K >= tau_K and p_G <= alpha (one-sided); ORDERED when also its ordered index
 (G_lag1 - mean G_lag3..5) >= delta_K, CLUSTERED otherwise. Scope of arm K: in-scope carriers (POS, word units, h = 1,
 aligned tables, true key in TARGET[K], O >= O_S_K).
-  R1 (sensitivity, per arm): every in-scope certification carrier is PRESENT on arm K.
-  R2 (specificity, per arm): no no-message run, within-folio twin, K1/K2-keyed cipher, plain word code or Naibbe run
-     is PRESENT on arm K. (PHASE_815's cipher in real order is zone-steered: reported, not counted. Within-line twins
-     are keyed carriers without order: R3.)
-  R3 (lag wording, per arm): no within-line twin reads PRESENT-ORDERED, and every PRESENT in-scope carrier reads
-     ORDERED.
+  R1 (sensitivity, per arm): at least 3 in-scope certification carriers, and every one is PRESENT on arm K (fewer than
+     3: R1 fails, sensitivity not certified; design audit S2).
+  R2 (specificity, per arm): no no-message run, within-folio twin, K1/K2-keyed cipher, plain word code, Naibbe run or
+     junction-only PHASE_815 cipher (audit S7) is PRESENT on arm K. (PHASE_815's fully steered cipher in real order is
+     zone-steered: reported, not counted. Within-line twins are keyed carriers without order: R3.)
+  R3 (lag wording, per arm): delta_K defined, no within-line twin reads PRESENT-ORDERED, every PRESENT in-scope carrier
+     reads ORDERED, and at least one does (audit S2).
   R4: the confusion matrix (carriers by true key x arm, share PRESENT) and the power map are reported.
+Refuses to write a verdict if any certification run failed (audit B1).
 Consequences (no threshold is re-tuned on these segments):
   R1 fails on arm K: the arm stays, one-sided; its reading states the measured certification rate.
   R2 fails on arm K: the arm becomes descriptive (no call); alpha is not recomputed.
@@ -25,14 +27,19 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 OUT = HERE.parent / 'results'
-TARGET = {'KZ': ('KZ',), 'KB': ('KI', 'KB'), 'KBL': ('KIL',)}
-R2_UNITS = ('K1', 'K2', 'codebook', 'naibbe')
+TARGET = {'KZ': ('KZ',), 'KB': ('KI', 'KB'), 'KBL': ('KIL', 'KBL')}
+R2_UNITS = ('K1', 'K2', 'codebook', 'naibbe', 'cipher815J')
 
 
 def main():
     th = json.loads((OUT / 'thresholds816.json').read_text(encoding='utf-8'))
     rows = json.loads((OUT / 'cal816_cert.json').read_text(encoding='utf-8'))
-    ok = [r for r in rows.values() if r['status'] == 'ok']
+    bad = [k for k, r in rows.items() if r['status'] != 'ok']
+    if bad:
+        raise SystemExit(f'{len(bad)} certification runs failed; no verdict is written (audit B1): {bad}')
+    if th.get('errors'):
+        raise SystemExit('the design thresholds record errors')
+    ok = list(rows.values())
     alpha = th['alpha']
     armed = th['armed']
     out = {'alpha': alpha, 'armed': armed, 'errors': [k for k, r in rows.items() if r['status'] != 'ok'], 'arms': {}}
@@ -56,11 +63,14 @@ def main():
         fp = [tag(r) for r in spec if present(r, arm)]
         ltw = [tag(r) for r in ok if r['kind'] == 'LTWIN' and present(r, arm) and ordered(r, arm)]
         clus = [tag(r) for r in scope if present(r, arm) and not ordered(r, arm)]
-        r3 = a.get('delta') is not None and not ltw and not clus
+        n_ord = sum(1 for r in scope if present(r, arm) and ordered(r, arm))
+        r3 = a.get('delta') is not None and not ltw and not clus and n_ord >= 1
         out['arms'][arm] = {
-            'R1': {'pass': not miss, 'n_in_scope': len(scope), 'n_present': len(scope) - len(miss), 'misses': miss},
+            'R1': {'pass': len(scope) >= 3 and not miss, 'n_in_scope': len(scope),
+                   'n_present': len(scope) - len(miss), 'misses': miss},
             'R2': {'pass': not fp, 'n_runs': len(spec), 'false_present': fp},
-            'R3': {'pass': r3, 'twins_ordered': ltw, 'carriers_clustered': clus, 'delta': a.get('delta')},
+            'R3': {'pass': r3, 'twins_ordered': ltw, 'carriers_clustered': clus, 'carriers_ordered': n_ord,
+                   'delta': a.get('delta')},
             'call_available': not fp, 'lag_wording': r3,
             'cross815_real_order': [f"{tag(r)} G {r['res']['EFP'][arm]['G']:+.5f} p {r['res']['EFP'][arm]['G_p']:.4f}"
                                     for r in ok if r['kind'] == 'CROSS' and r['unit'] == 'cipher815']}

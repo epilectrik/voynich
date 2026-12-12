@@ -243,6 +243,7 @@ def run(lines, groups, keys=KEYS, R=2000, seed=0, nulls=('EFP',), plain=True, n_
                           'G_lags': {int(d): float(g) for d, g in zip(LAGS, G)},
                           'G_lag3plus_mean': float(G[2:].mean()),
                           'ordered_index': float(G[0] - G[2:].mean()),
+                          'ordered_sd': float((gv[:, 0] - gv[:, 2:].mean(1)).std(ddof=1)),
                           'cells': {'n_cells': Ck.n_cells, 'frac_movable': Ck.frac_movable,
                                     'frac_effective': Ck.frac_effective}}
     out['EF_plain'] = run_plain(lines, groups, keys, R=min(R, 500), seed=seed + 1) if plain else None
@@ -294,12 +295,14 @@ def _pmi_table(a, b, alpha=0.5):
 
 def transfer(lines, groups, key, R=500, seed=0):
     """B3 (1): decoded-rank bigram dependence learnt on pairs starting at even slots and scored on pairs starting at
-    odd slots, and the reverse (mean PMI, bits per pair), against EF-P_K. A carrier's hidden bigram structure is the
-    same at every place and transfers; place-specific habits need not. Lag 1 within the line, blockers dropped."""
+    odd slots, and the reverse (mean PMI, bits per pair), against EF-P_K; for the key's symbols and for K0's on the
+    same samples, with the transfer gain (key minus K0; design audit S9). It separates parity- or edge-confined
+    dependence from dependence shared across slots; a smooth position-invariant habit transfers like a carrier. Lag 1
+    within the line, blockers dropped."""
     rng = np.random.default_rng(seed)
     C = PCorpus(lines, groups, key)
-    Dk = PosDecoder(C, key)
-    Tk = SymTable(Dk, C.tok)
+    Dk, D0 = PosDecoder(C, key), PosDecoder(C, 'K0')
+    Tk, T0 = SymTable(Dk, C.tok), SymTable(D0, C.tok)
     i, j = Dk.lag_pairs(1)
     par = slot_index(C)[i] % 2
 
@@ -312,11 +315,20 @@ def transfer(lines, groups, key, R=500, seed=0):
             P = _pmi_table(a[tr], b[tr])
             tot += float(P[a[te], b[te]].mean())
         return tot / 2
-    obs = score(Tk.r_obs)
-    null = np.array([score(Tk(C.sample(rng))) for _ in range(R)])
-    sd = float(null.std(ddof=1))
-    return {'obs': obs, 'null_mean': float(null.mean()), 'excess': obs - float(null.mean()),
-            'z': (obs - float(null.mean())) / max(sd, 1e-12), 'p': float((1 + (null >= obs).sum()) / (1 + R))}
+    ok_, o0 = score(Tk.r_obs), score(T0.r_obs)
+    nk, n0 = np.zeros(R), np.zeros(R)
+    for q in range(R):
+        t = C.sample(rng)
+        nk[q], n0[q] = score(Tk(t)), score(T0(t))
+
+    def summ(obs, null):
+        sd = float(null.std(ddof=1))
+        return {'obs': obs, 'null_mean': float(null.mean()), 'excess': obs - float(null.mean()),
+                'z': (obs - float(null.mean())) / max(sd, 1e-12), 'p': float((1 + (null >= obs).sum()) / (1 + R))}
+    out = summ(ok_, nk)
+    out['K0'] = summ(o0, n0)
+    out['gain'] = summ(ok_ - o0, nk - n0)
+    return out
 
 
 def _jsd(p, q):

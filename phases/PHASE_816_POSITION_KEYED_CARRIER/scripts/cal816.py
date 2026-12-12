@@ -18,8 +18,18 @@ Expected outcomes (written before the first design run of this version):
         plants), PHASE_815's cipher with shuffled letters, place scrambles, real texts and gibberish with their own line
         breaks: G at or below about +0.003 on every arm (the R = 20 smoke run put MIN-D+P7 and the shuffled PHASE_815
         cipher near +0.002 to +0.003); their maximum per arm is NEG_K.
-  SIZE  B-free null draws (an EF-P_K sample of a habit3 stream) scored on arm K: p_G roughly uniform.
-Writes results/cal816_<role>.json and results/cal816_<role>_log.txt. R = 500 (design) / 2000 (cert).
+  SIZE  B-free null draws (an EF-P_K sample of a habit3 stream) scored on arm K: p_G roughly uniform. A code check
+        (the draw is exchangeable with its own null by construction), not a check of the null against B-like processes.
+Added after the lean-expert design audit (v1; before any design result was read by the analyst):
+  POS   KBL-keyed word carriers: like KIL carriers, detected on the KBL arm and the KB arm.
+  TWIN  KZ- and KBL-keyed within-folio and within-line twins: as the other twins.
+  CROSS PHASE_815's cipher in real order with junction steering only (counted in R2): G near 0 or negative.
+  NEG   MIN-D with P1 line memory, P2 paragraph palette and P10 per-line hapax propensity (B-matched and stronger): the
+        line / paragraph-latent route to a positive G without a message; they may set NEG_K, raising tau.
+Reference descriptives (transfer, profile shape) on NEG runs and h = 1 aligned word carriers and within-line twins.
+The run refuses to start unless design and certification plaintext ranges are disjoint, and records provenance.
+Writes results/cal816_<role>.json, results/cal816_<role>_log.txt and results/cal816_<role>_provenance.json.
+R = 500 (design) / 2000 (cert).
 """
 import json
 import multiprocessing as mp
@@ -37,10 +47,11 @@ WORKERS = 4
 ARMS = ('KZ', 'KB', 'KBL')
 DESC_ARMS = ('KI', 'KIL')
 KEYS = ('K0',) + ARMS + DESC_ARMS
-TARGET = {'KZ': ('KZ',), 'KB': ('KI', 'KB'), 'KBL': ('KIL',)}      # carriers each arm is built to detect
+TARGET = {'KZ': ('KZ',), 'KB': ('KI', 'KB'), 'KBL': ('KIL', 'KBL')}   # carriers each arm is built to detect
 H_WORDS = (1, 2, 4)
 H_LETTERS = (1, 2, 4, 8, 16, 32, 42)          # 32 / 42: B's per-place type count / 26 letters (KI / KZ, KB medians)
 R_ROLE = {'design': 500, 'cert': 2000}
+R_DESC = 200                                   # samples for the reference descriptives on controls
 
 # word ranges (design consult C3): word carriers take segment k = words [k n, (k + 1) n), n = 21,610 certain slots;
 # letter carriers take letters from a word offset (the range used is logged). Ranges are disjoint between roles.
@@ -50,7 +61,7 @@ W_DESIGN = [('NT_la', 0), ('LAT_mesue', 0), ('LAT_sismel', 0), ('ITA_dante', 0),
 W_CERT = [('NT_la', 2), ('LAT_mesue', 2), ('LAT_sismel', 2), ('LAT_rec', 0), ('NT_de', 0), ('NT_en', 1),
           ('TUR_nt', 0), ('NT_es', 1), ('NT_it', 1)]
 L_DESIGN = [('NT_la', 150_000), ('LAT_mesue', 200_000), ('ITA_dante', 21_610), ('LAT_sismel', 65_000)]
-L_CERT = [('NT_la', 160_000), ('LAT_mesue', 230_000), ('LAT_rupescissa', 25_000), ('LAT_sismel', 70_000)]
+L_CERT = [('NT_la', 160_000), ('LAT_mesue', 230_000), ('LAT_rupescissa', 25_000), ('LAT_sismel', 75_000)]
 LINE_PT = {'design': ('P-ITA', 0), 'cert': ('P-REC', 0)}     # line-aligned pours: Dante verses / recipe lines
 
 
@@ -67,7 +78,7 @@ def specs(role):
         S.append(kw)
     # POS: word carriers
     for pt, seg in W:
-        for key in ('KZ', 'KI', 'KIL', 'KB'):
+        for key in ('KZ', 'KI', 'KIL', 'KB', 'KBL'):
             for h in (H_WORDS if role == 'design' else (1, 2)):
                 add(kind='POS', unit='words', key=key, pt=pt, seg=seg, h=h)
     for pt, seg in W[:3]:
@@ -96,7 +107,7 @@ def specs(role):
             add(kind='POS', unit='habit3', key=key, pt=None, seg=j)
     # TWIN: within-folio and within-line twins
     for pt, seg in W[:2]:
-        for key in ('KI', 'KB', 'KIL'):
+        for key in ('KZ', 'KI', 'KB', 'KIL', 'KBL'):
             add(kind='TWIN', unit='words', key=key, pt=pt, seg=seg)
             add(kind='LTWIN', unit='words', key=key, pt=pt, seg=seg)
     for key in ('KI', 'KB'):
@@ -110,6 +121,7 @@ def specs(role):
         add(kind='CROSS', unit='naibbe', key=None, pt=pid, seg=None)
     for j in range(2):
         add(kind='CROSS', unit='cipher815', key=None, pt='A/P-REC', seg=j)
+        add(kind='CROSS', unit='cipher815J', key=None, pt='A/P-REC', seg=j)     # junction-only (audit S7), in R2
     # NEG: no message
     n = 1 if role == 'design' else 2
     for fam, k in (('habit3', 4), ('habit3b', 4), ('habit3_sec', 2), ('habit2', 2), ('habit', 2), ('M1', 2),
@@ -125,7 +137,12 @@ def specs(role):
     for var in ('R2L', 'R2L+H', 'R2Lmemo', 'R2Lw'):
         for j in range(2):
             add(kind='NEG', unit='mind', key=var, pt=None, seg=j)
-    for plant, lams in (('P7', (0.15, 0.5)), ('P11', (0.2, 0.5))):
+    # plants at B-matched strength and one stronger (PHASE_779's registered ladders): P7 e-run persistence, P11
+    # medial e-run tilt; line / paragraph latents (design audit B2): P1 line memory (B's P1u 0.962 lies beyond the
+    # ladder's top, lambda 2.0 -> 0.695: lambda 2.0 and 4.0), P2 paragraph palette (B 0.2282: lambda 70; stronger 20;
+    # P2's lambda is inverse), P10 per-line hapax propensity (B 0.9689: lambda 0.35 -> 0.9717; stronger 0.5)
+    for plant, lams in (('P7', (0.15, 0.5)), ('P11', (0.2, 0.5)), ('P1', (2.0, 4.0)), ('P2', (70.0, 20.0)),
+                        ('P10', (0.35, 0.5))):
         for lam in lams:
             for j in range(2):
                 add(kind='NEG', unit='mind', key='R2L', pt=None, seg=j, plant=plant, lam=lam)
@@ -147,6 +164,9 @@ def specs(role):
 def text_corpus(name):
     """A real text or gibberish with its own line breaks: lines and EF groups (page x first line of block)."""
     import gen816 as GN
+    d786 = str(GN.ROOT / 'phases' / 'PHASE_786_LINE_START_AVOIDANCE' / 'scripts')
+    if d786 not in sys.path:
+        sys.path.insert(0, d786)                       # ctl786 imports ls786 (design audit B1)
     ctl = GN.KP._imp('ctl786', 'phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ctl786.py')
     paras, _ = getattr(ctl, name)()
     lines, groups = [], []
@@ -229,6 +249,8 @@ def run_one(sp):
                 lines, _ = G.naibbe(sp['pt'], sk, seed)
             elif u == 'cipher815':
                 lines, groups = GN.cipher815(sp['pt'], seed, shuffled=False)
+            elif u == 'cipher815J':
+                lines, groups = GN.cipher815(sp['pt'], seed, shuffled=False, steer='junction')
         elif kind == 'NEG':
             if u == 'text':
                 lines, groups = text_corpus(sp['pt'])
@@ -242,7 +264,9 @@ def run_one(sp):
             elif u.startswith('poschain'):
                 lines = GN.poschain(sk, seed, key=sp['key'], order=int(u[-1]))
             elif u == 'register':
-                lines = GN.line_register(sk, seed, key=sp['key'])
+                st = {}
+                lines = GN.line_register(sk, seed, key=sp['key'], stats=st)
+                info['register_fallbacks'] = st['fallbacks']
             elif u == 'scramble':
                 lines = GN.place_scramble(sk, seed, level=sp['key'])
             else:
@@ -260,12 +284,86 @@ def run_one(sp):
         assert lines != sk['lines'], 'refusing to score B'
         keys = KEYS if kind != 'SIZE' else ('K0', sp['key'])
         res = KP.run(lines, groups, keys=keys, R=R_ROLE[sp['role']], seed=seed + 5, plain=False)
+        if (kind == 'NEG' or (kind in ('POS', 'LTWIN') and sp['unit'] == 'words' and sp['h'] == 1
+                              and sp['table'] == 'aligned')):
+            # reference distributions for B's locked descriptives (design audit S9)
+            info['transfer'] = {a: KP.transfer(lines, groups, a, R=R_DESC, seed=seed + 6) for a in ARMS}
+            info['profile_shape'] = {a: KP.profile_shape(lines, groups, a, R=R_DESC, seed=seed + 7) for a in ARMS}
         info['types'] = len({w for ln in lines for w in ln if w is not None})
         status = 'ok'
     except Exception as ex:                                       # noqa: BLE001
         res, status = None, f'error: {ex!r}'
     name = '|'.join(str(sp.get(k)) for k in ('kind', 'unit', 'key', 'pt', 'seg', 'h', 'table', 'plant', 'lam'))
     return name, {**sp, **info, 'status': status, 'res': res, 'runtime_s': time.time() - t0}
+
+
+SAME_TEXT = {'LAT_rec': 'P-REC', 'ITA_dante': 'P-ITA', 'LAT_pha': 'P-PHA'}
+N_SLOTS = 21_610
+
+
+def word_ranges(role):
+    """(text, first word, end word, spec) for every carrier, twin and word-cipher control of a role (design audit
+    S6)."""
+    import gen816 as GN
+    G = GN.G
+    sk = GN.b_skeleton()
+    out, cache = [], {}
+    for sp in specs(role):
+        u, pt, seg = sp['unit'], sp['pt'], sp['seg']
+        if sp['kind'] not in ('POS', 'TWIN', 'LTWIN', 'CROSS') or u in ('habit3', 'naibbe', 'cipher815', 'cipher815J'):
+            continue
+        tid = SAME_TEXT.get(pt, pt)
+        if u in ('words', 'K1', 'K2', 'codebook'):
+            a, b = seg * N_SLOTS, (seg + 1) * N_SLOTS
+        elif u == 'letters':
+            if (pt, seg) not in cache:
+                cache[(pt, seg)] = GN.letter_stream(G.plaintext_words(pt), sk, offset=seg, return_end=True)[1]
+            a, b = seg, cache[(pt, seg)]
+        else:
+            lines_txt, words, starts = G.NH.plaintext(pt, G.NH.load_version('GV1'))
+            if u == 'line_words':
+                _, used = GN.line_aligned_words(words, starts, sk, first=seg)
+            else:
+                _, used = GN.line_aligned_letters(lines_txt, sk, first=seg)
+            a = starts[seg]
+            b = starts[seg + used] if seg + used < len(starts) else len(words)
+        out.append((tid, a, b, sp['kind'] + '|' + u + '|' + str(pt) + '|' + str(seg)))
+    return out
+
+
+def assert_disjoint():
+    d, c = word_ranges('design'), word_ranges('cert')
+    bad = [(x, y) for x in d for y in c if x[0] == y[0] and not (x[2] <= y[1] or y[2] <= x[1])]
+    assert not bad, f'design and certification plaintext ranges overlap: {bad[:5]}'
+    return {'design': sorted(set(d)), 'cert': sorted(set(c))}
+
+
+def provenance():
+    """git HEAD, the dirty state of the inputs, and sha256 of every module and data file the controls use (design
+    audit S5)."""
+    import hashlib
+    import subprocess
+    import gen816 as GN
+    root = GN.ROOT
+    d786 = str(root / 'phases' / 'PHASE_786_LINE_START_AVOIDANCE' / 'scripts')
+    if d786 not in sys.path:
+        sys.path.insert(0, d786)
+    for name, rel in (('mind779', 'phases/PHASE_779_MINIMAL_DEVICE/scripts/mind779.py'),
+                      ('lsq815', 'phases/PHASE_815_POSITIONAL_CIPHER_MODEL/scripts/lsq815.py'),
+                      ('ctl786', 'phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ctl786.py')):
+        GN.KP._imp(name, rel)
+    ph = (root / 'phases').resolve()
+    fs = {Path(m.__file__).resolve() for m in list(sys.modules.values())
+          if getattr(m, '__file__', None) and str(Path(m.__file__).resolve()).startswith(str(ph))}
+    fs |= {(root / x).resolve() for x in ('scripts/voynich.py', 'data/transcriptions/interlinear_full_words.txt',
+                                          'phases/PHASE_779_MINIMAL_DEVICE/results/fidelity779.json',
+                                          'phases/PHASE_815_POSITIONAL_CIPHER_MODEL/results/fit815.json')}
+    rel = {str(f.relative_to(root.resolve())).replace('\\', '/'): f for f in fs}
+    st = subprocess.run(['git', 'status', '--porcelain', '--'] + sorted(rel), cwd=root, capture_output=True,
+                        text=True).stdout
+    head = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=root, capture_output=True, text=True).stdout.strip()
+    return {'git_head': head, 'dirty_inputs': st.split('\n') if st.strip() else [],
+            'sha256': {k: hashlib.sha256(f.read_bytes()).hexdigest() for k, f in sorted(rel.items())}}
 
 
 def main():
@@ -284,7 +382,13 @@ def main():
     psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
     t0 = time.time()
     S = specs(role)
-    log(f'{role}: {len(S)} runs, R {R_ROLE[role]}, arms {ARMS}, descriptive {DESC_ARMS}')
+    ranges = assert_disjoint()
+    prov = provenance()
+    (OUT / f'cal816_{role}_provenance.json').write_text(json.dumps({'provenance': prov, 'ranges': ranges}, indent=1),
+                                                        encoding='utf-8')
+    log(f'{role}: {len(S)} runs, R {R_ROLE[role]}, arms {ARMS}, descriptive {DESC_ARMS}; HEAD {prov["git_head"]}; '
+        f'dirty inputs {prov["dirty_inputs"]}; design/cert ranges disjoint ({len(ranges["design"])} / '
+        f'{len(ranges["cert"])} ranges)')
     rows = {}
     with mp.Pool(WORKERS, maxtasksperchild=10) as pool:
         for name, r in pool.imap_unordered(run_one, S):
