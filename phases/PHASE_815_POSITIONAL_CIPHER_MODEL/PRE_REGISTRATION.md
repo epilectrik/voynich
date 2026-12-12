@@ -73,8 +73,9 @@ PHASE_757 give it).
 - v2 tests and checks (this revision): same-start ratio 0.882 / 0.513 / 0.228 at λD 0 / 2 / 4 (one P-REC member); any-parse
   recovery 1.0000.
 - The v2 fit's pilot and verification values of D2, D6, G2, same-start ratio and (null families) D3: the partial v2
-  record (`results/audit/fit815_v2_partial*`), v2.1 (`results/audit/fit815_v2_1*`) and v2.2 (`results/fit815_log.txt`).
-  These are fitted statistics only.
+  record (`results/audit/fit815_v2_partial*`), v2.1 (`results/audit/fit815_v2_1*`) and v2.2 (`results/fit815.json`,
+  `fit815_log.txt`). These are fitted statistics only. The null families' curves and joint grids include D3 at ν
+  0.025–0.05, near family A's no-null setting; family A's D3 is already marked not blind.
 - The scrambled smoke (`results/audit/smoke_run815*`): every statistic of scrambled members and of scrambled B, with
   the vocabulary statistics masked. It carries no reading.
 
@@ -181,7 +182,7 @@ and D3 in BASE and family A.
   B3 are refitted once more, on the same grids and targets, with a corrected procedure fixed here before it runs
   (`scripts/fit815.py` v2.2):
   - after stage 1, a joint coarse grid over (ν, λZ) scored on D3 and D6 together (squared distances to B in units of
-    the members' SD), 10 members per point; the best point is taken;
+    the members' SD, taken as the grid median of the per-point SDs), 10 members per point; the best point is taken;
   - in stage 2, each knob's coarse curve is recomputed at the current point before its bisection (no stale bracket);
   - a knob whose fresh curve does not bracket B goes to the grid point whose median is nearest B, or, among grid points
     within one SE of that median, to the one nearest the current value (no jump to the far edge along a plateau);
@@ -205,16 +206,21 @@ and D3 in BASE and family A.
   B3/P-NH ν 0.40, λZ 4 (D3 −0.106, D6 0.172). Highest D3 median anywhere on the joint grid: +0.005, +0.007, −0.115,
   −0.062 (B +0.015).
 - **What the v2.2 null fits show (descriptive, pre-lock; a result of this procedure on bounded grids, not a bound on
-  what null designs can do):**
-  - **One null (B1): the null rate trades D3 against D6 and the same-start ratio.** D3 and D6 come near B together only
-    at ν 0.15–0.20 with λZ 5–6, where D3 is still about −0.02. D3's median reaches zero only at ν 0.40–0.50. Stage 2's
-    D3 curve, flat there, moved ν to 0.40 / 0.50. At those rates the single null lowers D6 (0.13 / 0.09) and raises
-    the same-start ratio (0.86 / 0.95), and B lies just above D3's band. No setting the procedure visited reached all
-    targets.
-  - **Three nulls (B3): D3 was not reached anywhere.** No point of the joint grid reached D3: its median was at most
-    −0.11 (P-REC) and −0.06 (P-NH). B3/P-NH reached every other target, including the same-start ratio, and missed
+  what null designs can do; stage 2 stopped at its three-pass cap in all four fits, unconverged):**
+  - **One null (B1): on these grids (λZ ≤ 6, λD ≤ 8), the null rate traded D3 against D6 and the same-start ratio.**
+    - On the joint grid, D3 and D6 came near B together only at its two best points (ν 0.15 / λZ 5 and ν 0.20 /
+      λZ 6). There D3 was −0.017 to −0.039.
+    - D3's median reached zero only at ν 0.40–0.50, and once at ν 0.30 on a stage-2 curve. Its highest stage-curve
+      median was +0.006 (B +0.015).
+    - Stage 2 moved ν to 0.40 / 0.50. There, with λZ at its maximum, D6 was 0.13 / 0.09 and the same-start ratio
+      0.86 / 0.95, and B lies just above D3's band.
+    - Search points were scored only on their own knob's target (D3 and D6 jointly on the joint grid). So no claim is
+      made about settings that were not scored on all targets.
+  - **Three nulls (B3): D3's median stayed below B at every point evaluated.** It was at most −0.025 (P-REC) and
+    −0.052 (P-NH) on the stage curves, and at most −0.11 and −0.06 on the joint grid. In P-REC's stage-1 curves D3 fell
+    as the steering strengths rose. B3/P-NH reached every other target, including the same-start ratio, and missed
     only D3. B3/P-REC's D2 and D6 misses are procedure misses: ν moved from 0.30 to 0.50 as the last step of the last
-    pass, after λJ and λZ had been fitted at 0.30.
+    pass, after all four strengths had been fitted at 0.30. D3's median at ν 0.30 was also below B (−0.06 to −0.09).
   - **Consequence (pre-registered above; v2.2 is final): all four null fits are FIT NOT REACHED and are not run.**
     - The locked run is BASE/P-REC, the four family-A variants and A/P-REC/SR3.
     - The null designs stay untested on every held-out statistic. Adjacent repetition (D3) is read only in family A,
@@ -236,7 +242,7 @@ Seeds `[815, variant, member]` (encoding), `[…, 1]` (noise), `[…, 3]` (stati
 
 | Role | Statistics | Use |
 |---|---|---|
-| **fitted targets** | D2, D6, G2_FK; the same-start ratio where its fit verified; D3 in B1, B3 | must be reached (5.3) |
+| **fitted targets** | D2, D6, G2_FK; the same-start ratio where its fit verified; D3 in B1, B3 (not run) | must be reached (5.3) |
 | **built in, not fitted** | ASYM_FK; the same-start ratio where its fit did not verify | reported; "B outside on [statistic], built in, not reached" |
 | **discriminating held-out** | D3 (BASE and family A only; anticipated), D4, D5, types, single-occurrence share | decide the reading |
 | **guards** | KOFF, G2L2_FK, X_ROW_S_FK | floors for this model class: B and the model are both near null, so they detect overshoot only (design audit D9) |
@@ -360,7 +366,8 @@ ciphers" entry. No Tier-0 change.
 | `scripts/audit/test815.py` | structural tests |
 | `scripts/audit/lean815_*.py` | the design audit's checks |
 
-Lock step: `python scripts/run815.py --write-checksums`; commit; tag `phase815-lock`.
+Lock step: `python scripts/run815.py --write-checksums`; commit; tag `phase815-lock`. A run with `ALLOW_UNLOCKED`
+set bypasses the lock checks (it is recorded in the provenance) and carries no reading.
 
 ## 10. Audit record
 
@@ -401,3 +408,14 @@ Verdict: READY AFTER X1, with S2–S4 applied and S1 decided.
 | N6 | note | status line, the D1 rule (top), exposures (section 2) |
 | N7 | note | `lsq815.py` docstring corrected (66 nulls; B1/B3; convention D) |
 | N8 | note | family-A resume verified; no change |
+
+**Re-confirmation after v2.2 (lean-expert, `results/audit/lean_reconfirmation_v2_2.md`; read-only).** Nothing
+blocking. Every number in section 4.4 matches the record; the procedure-miss account holds; the N5 check is correct;
+S2 is applied.
+- Applied: FIX 1–3 (the B1 and B3 wording in section 4.4 scoped to the points evaluated; the three-pass cap stated),
+  NOTE 1–4 (B3/P-REC wording, the joint-grid SD, the v2.2 exposure citation, "(not run)" in section 4.6), and the
+  ALLOW_UNLOCKED sentence (section 9).
+- Not done: the optional re-smoke.
+  - The D4 gate reads a statistic every member already carries (run815's ALL_STATS; computed in the smoke).
+  - The N5 check runs before any member is generated, and the run stops if it fails. Its no-tag branch was exercised
+    at the commit before the lock (provenance call: tag absent, check False).
