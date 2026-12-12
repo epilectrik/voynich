@@ -216,8 +216,11 @@ Seeds `[815, variant, member]` (encoding), `[…, 1]` (noise), `[…, 3]` (stati
   excluded), the share recovered under some parse of the published decryptor is at least 0.999. First-parse letter
   recovery (PHASE_757's measure) is reported as descriptive.
 - **BASE pipeline check** (design audit D13): BASE's members' medians must lie within D2 [0.002, 0.015], D3 [−1.3,
-  −0.4], D5 [0.03, 0.15], D6 [−0.01, 0.02] (PHASE_757's published-cipher ranges, widened for noise and independent
-  draws). If not, every reading is UNRESOLVED (pipeline). BASE itself gets no reading.
+  −0.4], D4 [0.3, 2.5], D5 [0.03, 0.15], D6 [−0.01, 0.02] (PHASE_757's published-cipher ranges, widened for noise and
+  independent draws). If not, every reading is UNRESOLVED (pipeline). BASE itself gets no reading.
+  - D4 was added at the confirmation pass (S4). Its source is PHASE_757's GV1/P-REC member medians, 0.92–1.79 across
+    the 8 layouts; the stream layout with noise gives 1.00.
+  - Under the scrambled smoke the gate fires by design, since scrambling removes D2, D3 and D5.
 - **Bad members:** more than 5% failed members makes a variant UNRESOLVED.
 
 ### 5.2 Placement

@@ -49,7 +49,9 @@ SIZE_N = 50
 PLAINTEXTS = ('P-REC', 'P-PHA', 'P-ITA', 'P-NH')
 VOCAB = ('types', 'hapax_type_fraction')
 GUARDS = ('KOFF', 'G2L2_FK', 'X_ROW_S_FK')
-BASE_TOL = {'D2': (0.002, 0.015), 'D3': (-1.3, -0.4), 'D5': (0.03, 0.15), 'D6': (-0.01, 0.02)}
+BASE_TOL = {'D2': (0.002, 0.015), 'D3': (-1.3, -0.4), 'D4': (0.3, 2.5), 'D5': (0.03, 0.15), 'D6': (-0.01, 0.02)}
+# D4 (confirmation pass S4): PHASE_757's GV1/P-REC member medians 0.92-1.79 over its 8 layouts (stream, noised: 1.00),
+# widened as the others for noise and independent draws.
 ALL_STATS = ('D2', 'D3', 'D4', 'D5', 'D6', 'types', 'hapax_type_fraction', 'zipf_slope', 'mean_token_length',
              'max_identical_run', 'top_token_share', 'G2_FK', 'ASYM_FK', 'G2L2_FK', 'X_ROW_S_FK', 'ASYM_TRIM_FK',
              'SAME_RATIO', 'G2_FK_pp', 'KOFF', 'K1OFF')
@@ -102,7 +104,8 @@ def input_files():
            ROOT / 'sources' / 'antidotarium_nicolai' / 'antidotarium_nicolai_latin_plain.txt',
            ph / 'PHASE_757_NAIBBE_RIVAL_PANEL' / 'results' / 'noise_model.json',
            FIT, ph / 'PHASE_813_ALIGNED_COPY_LINE_STARTS' / 'results' / 'run813.json',
-           ROOT / 'scripts' / 'voynich.py', PHD / 'PRE_REGISTRATION.md']
+           ROOT / 'scripts' / 'voynich.py', PHD / 'PRE_REGISTRATION.md',
+           ROOT / 'data' / 'transcriptions' / 'interlinear_full_words.txt']   # confirmation pass S3
     return sorted(set(Path(f).resolve() for f in fs))
 
 
