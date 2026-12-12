@@ -1,0 +1,339 @@
+{
+ "provenance": {
+  "git_head": "160d2f02935467a43071a088569350c60b00c836",
+  "dirty_inputs": [],
+  "sha256": {
+   "data/transcriptions/interlinear_full_words.txt": "13c9441d8cd1f6883b3b8f47aa88df84d8c5a6ef30606734e5665e98a2671915",
+   "phases/PHASE_756_C957_JOINT_NULL/scripts/c957_joint_null_n5.py": "af54843ca7e66349a751c5cfd31c65f2e76837b7b828464cdcf13ea2fc8cb0fc",
+   "phases/PHASE_757_NAIBBE_RIVAL_PANEL/scripts/naibbe_harness.py": "440baf0a0e433682848236250f82c014adb664cafb36c18247245868407321c3",
+   "phases/PHASE_757_NAIBBE_RIVAL_PANEL/scripts/panel_stats.py": "76f376e6bd3866dd4043e378a8b070a3f7d307929b40522481e0b8c68cd202dd",
+   "phases/PHASE_764_HUMAN_GIBBERISH_CONTROL/scripts/g764.py": "4d6d3579c38596d1c5618fbbc2e6d3201b3459f68c9cf65cbffc3fd8da59bab9",
+   "phases/PHASE_767_TOKEN_UNIT_TEST/scripts/syllabify.py": "6bbbbe03171ef0e2d6a80e25ca7784368bc8cc5090c21277012e1f437df516a0",
+   "phases/PHASE_767_TOKEN_UNIT_TEST/scripts/tu767.py": "dc4a3cd6fc92fcbd0eb21d46a2be0bc989607c0c449ceb7591028664b46a36b9",
+   "phases/PHASE_768_HIDDEN_REPEATS/scripts/hr768.py": "3a970ab26dde1e140dd8820dcc7828539d9ce8b87451590d2cc8da1491f9897b",
+   "phases/PHASE_768_HIDDEN_REPEATS/scripts/hr768v2.py": "612314ac50be0dccf9a1674ed8a53d507a024177fc693aeacb1693b8ba0051e8",
+   "phases/PHASE_774_VARIANT_MERGE/scripts/ef774.py": "381547bcce38d3d9abec44dc1038c4fc803128ca76df86eda90f7a3e956c1f14",
+   "phases/PHASE_774_VARIANT_MERGE/scripts/gen774.py": "0ff638588e02aa5769a7bf2fcacda4d0d29871f72d2cbfd6b70ad91ef53274dd",
+   "phases/PHASE_775_BOUNDARY_KEY/scripts/gen775.py": "fdbcfc905339be481e13e8d1f5267645863e2945373aa33aefba45addd5b49ab",
+   "phases/PHASE_775_BOUNDARY_KEY/scripts/key775.py": "65188debe30b79320790f81b75935bf00d6d6c184a014430164a554a541df6e9",
+   "phases/PHASE_778_GRILLE_RIVAL_PANEL/scripts/grille778.py": "26f1c154d2ab492f438fae20e308b1afe4d81fe283646b9a33c27af8fa10abea",
+   "phases/PHASE_779_MINIMAL_DEVICE/results/fidelity779.json": "eb4397bdc3b4eb826eb830df3cf66b2f00beda941878f130b86c9a1d7b64c5fb",
+   "phases/PHASE_779_MINIMAL_DEVICE/scripts/mind779.py": "0039a468a8456390d77d785ee12509673b4ab4717d2f03d4b88f1848a3abe744",
+   "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ctl786.py": "ccc26849d81f3a4f41c7a0b6d7d69d5c5c9eec6adffe58360821cbfee685e169",
+   "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py": "90c279178989c36ae24ad0b34ab8e1dee6df4382cd31234b7b9c6b54e38bdd41",
+   "phases/PHASE_787_LINE_START_MECHANISM/scripts/ls787.py": "8bcf760598b6a70442493d740ed618a1d4511ad578ee9fc70fe6103710a7e366",
+   "phases/PHASE_788_LINE_START_POSITION/scripts/ls788.py": "64f7932c1d2a8595443e53736bae8c1f26b7c1c1473a74e75a7c53201c731106",
+   "phases/PHASE_811_LINE_START_SEQUENCE/scripts/lsq811.py": "52302431413859fd510f8ca5912814fda42f5c10f01a31295f6708afe03e3140",
+   "phases/PHASE_812_LINE_START_GENERATORS/scripts/lsq812.py": "9e3bb4b6c9e3a22062692482e7d071b3cfc1cca012a5717cfef92bb697f93a30",
+   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/exact813.py": "0fee133d382d19c8e1758cbf38bf15b48a6cb7367cd2a83dbc304ab617c42170",
+   "phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/lsq813.py": "71bae9c6245feb42d9c401e9ee3a92780dc4b56e5e865236c0a1dc6a3489bf60",
+   "phases/PHASE_814_LINE_START_COPY_MATERIAL/scripts/lsq814.py": "ef693dd0ff0a3dcfbb7401c3919d03eb50dfce4235ef7717d90e9d77d2a015fc",
+   "phases/PHASE_815_POSITIONAL_CIPHER_MODEL/results/fit815.json": "24b0d5f713a827b6fbb1ac97b3c7082af17370e547ac20d6e0d94c52866f4ebb",
+   "phases/PHASE_815_POSITIONAL_CIPHER_MODEL/scripts/lsq815.py": "a3c2b3a6fbb2360d6ade0cb0a838302a19562765c73df5fdd16692060a1a6045",
+   "phases/PHASE_816_POSITION_KEYED_CARRIER/scripts/cal816.py": "ccdb25fbf28ec71a71f41a0f3e7858d2df23322323b762e28fddcb30fd8be608",
+   "phases/PHASE_816_POSITION_KEYED_CARRIER/scripts/gen816.py": "609fbb9d88d283de2103471b53d9b810ec67cd220eab5d2d5f2e4afac81fd114",
+   "phases/PHASE_816_POSITION_KEYED_CARRIER/scripts/key816.py": "cbb1ac1f85fc40a071c54640632c7e8db5a65dd3cfe03a233d6901a32cddb778",
+   "scripts/voynich.py": "9d807cb42cab5ffa7c918e0beff0f4e3c7ae98e060d6d755605515dba328a84e"
+  }
+ },
+ "ranges": {
+  "design": [
+   [
+    "LAT_mesue",
+    0,
+    21610,
+    "CROSS|K1|LAT_mesue|0"
+   ],
+   [
+    "LAT_mesue",
+    0,
+    21610,
+    "CROSS|K2|LAT_mesue|0"
+   ],
+   [
+    "LAT_mesue",
+    0,
+    21610,
+    "CROSS|codebook|LAT_mesue|0"
+   ],
+   [
+    "LAT_mesue",
+    0,
+    21610,
+    "LTWIN|words|LAT_mesue|0"
+   ],
+   [
+    "LAT_mesue",
+    0,
+    21610,
+    "POS|words|LAT_mesue|0"
+   ],
+   [
+    "LAT_mesue",
+    0,
+    21610,
+    "TWIN|words|LAT_mesue|0"
+   ],
+   [
+    "LAT_mesue",
+    200000,
+    203474,
+    "POS|letters|LAT_mesue|200000"
+   ],
+   [
+    "LAT_rupescissa",
+    0,
+    21610,
+    "POS|words|LAT_rupescissa|0"
+   ],
+   [
+    "LAT_sismel",
+    0,
+    21610,
+    "POS|words|LAT_sismel|0"
+   ],
+   [
+    "LAT_sismel",
+    65000,
+    68792,
+    "POS|letters|LAT_sismel|65000"
+   ],
+   [
+    "NT_la",
+    0,
+    21610,
+    "CROSS|K1|NT_la|0"
+   ],
+   [
+    "NT_la",
+    0,
+    21610,
+    "CROSS|K2|NT_la|0"
+   ],
+   [
+    "NT_la",
+    0,
+    21610,
+    "CROSS|codebook|NT_la|0"
+   ],
+   [
+    "NT_la",
+    0,
+    21610,
+    "LTWIN|words|NT_la|0"
+   ],
+   [
+    "NT_la",
+    0,
+    21610,
+    "POS|words|NT_la|0"
+   ],
+   [
+    "NT_la",
+    0,
+    21610,
+    "TWIN|words|NT_la|0"
+   ],
+   [
+    "NT_la",
+    150000,
+    153692,
+    "LTWIN|letters|NT_la|150000"
+   ],
+   [
+    "NT_la",
+    150000,
+    153692,
+    "POS|letters|NT_la|150000"
+   ],
+   [
+    "NT_la",
+    150000,
+    153692,
+    "TWIN|letters|NT_la|150000"
+   ],
+   [
+    "P-ITA",
+    0,
+    15848,
+    "POS|line_letters|P-ITA|0"
+   ],
+   [
+    "P-ITA",
+    0,
+    21610,
+    "POS|words|ITA_dante|0"
+   ],
+   [
+    "P-ITA",
+    0,
+    28894,
+    "POS|line_words|P-ITA|0"
+   ],
+   [
+    "P-ITA",
+    21610,
+    26892,
+    "POS|letters|ITA_dante|21610"
+   ]
+  ],
+  "cert": [
+   [
+    "LAT_mesue",
+    43220,
+    64830,
+    "CROSS|K1|LAT_mesue|2"
+   ],
+   [
+    "LAT_mesue",
+    43220,
+    64830,
+    "CROSS|K2|LAT_mesue|2"
+   ],
+   [
+    "LAT_mesue",
+    43220,
+    64830,
+    "CROSS|codebook|LAT_mesue|2"
+   ],
+   [
+    "LAT_mesue",
+    43220,
+    64830,
+    "LTWIN|words|LAT_mesue|2"
+   ],
+   [
+    "LAT_mesue",
+    43220,
+    64830,
+    "POS|words|LAT_mesue|2"
+   ],
+   [
+    "LAT_mesue",
+    43220,
+    64830,
+    "TWIN|words|LAT_mesue|2"
+   ],
+   [
+    "LAT_mesue",
+    230000,
+    233185,
+    "POS|letters|LAT_mesue|230000"
+   ],
+   [
+    "LAT_rupescissa",
+    25000,
+    28318,
+    "POS|letters|LAT_rupescissa|25000"
+   ],
+   [
+    "LAT_sismel",
+    43220,
+    64830,
+    "POS|words|LAT_sismel|2"
+   ],
+   [
+    "LAT_sismel",
+    75000,
+    78782,
+    "POS|letters|LAT_sismel|75000"
+   ],
+   [
+    "NT_de",
+    0,
+    21610,
+    "POS|words|NT_de|0"
+   ],
+   [
+    "NT_en",
+    21610,
+    43220,
+    "POS|words|NT_en|1"
+   ],
+   [
+    "NT_es",
+    21610,
+    43220,
+    "POS|words|NT_es|1"
+   ],
+   [
+    "NT_it",
+    21610,
+    43220,
+    "POS|words|NT_it|1"
+   ],
+   [
+    "NT_la",
+    43220,
+    64830,
+    "CROSS|K1|NT_la|2"
+   ],
+   [
+    "NT_la",
+    43220,
+    64830,
+    "CROSS|K2|NT_la|2"
+   ],
+   [
+    "NT_la",
+    43220,
+    64830,
+    "CROSS|codebook|NT_la|2"
+   ],
+   [
+    "NT_la",
+    43220,
+    64830,
+    "LTWIN|words|NT_la|2"
+   ],
+   [
+    "NT_la",
+    43220,
+    64830,
+    "POS|words|NT_la|2"
+   ],
+   [
+    "NT_la",
+    43220,
+    64830,
+    "TWIN|words|NT_la|2"
+   ],
+   [
+    "NT_la",
+    160000,
+    163923,
+    "LTWIN|letters|NT_la|160000"
+   ],
+   [
+    "NT_la",
+    160000,
+    163923,
+    "POS|letters|NT_la|160000"
+   ],
+   [
+    "NT_la",
+    160000,
+    163923,
+    "TWIN|letters|NT_la|160000"
+   ],
+   [
+    "P-REC",
+    0,
+    18457,
+    "POS|line_letters|P-REC|0"
+   ],
+   [
+    "P-REC",
+    0,
+    21610,
+    "POS|words|LAT_rec|0"
+   ],
+   [
+    "TUR_nt",
+    0,
+    21610,
+    "POS|words|TUR_nt|0"
+   ]
+  ]
+ }
+}

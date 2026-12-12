@@ -201,8 +201,44 @@ Expected outcomes are written in `cal816.py`'s docstring (commit edfac301; the a
   verified family-A fits (commit 0fd56234).
 - **Also reported:** the size check, the design power map and any non-carrier PRESENT in design.
 
-## 5. Threshold values (v1.1, to be filled from the design run before the certification)
-NEG_K, O_S_K, POS_K, τ_K, α, δ_K, the size check and the design power map.
+## 5. Threshold values (v1.1; `results/thresholds816.json`, from the design run `results/cal816_design.json`; 310 runs, 0 errors)
+
+| Arm | NEG_K (run) | NEG_K, B skeleton only | O_S | In-scope | POS_K | τ_K | Lag rule |
+|---|---|---|---|---|---|---|---|
+| KZ | +0.00210 (MIN-D R2L+H) | +0.00180 | 0.025 | 3 | +0.01267 | **+0.00739** | no lag wording (no calibrating run reaches τ/2) |
+| KB | +0.00210 (MIN-D R2Lw) | +0.00172 | 0.025 | 6 | +0.00341 | **+0.00276** | ORD +0.00525, LTW +0.00203 → **δ +0.00364** |
+| KBL | +0.00223 (MIN-D R2Lw) | +0.00204 | 0.025 | 6 | +0.00319 | **+0.00271** | no lag wording (a KI line register's ordered index +0.00264 ≥ ORD +0.00243) |
+
+- **α = 0.0033** (three arms with a threshold), one-sided.
+- **O_S excluded** the low-order texts on every arm: Mesue (O 0.010–0.011) and Rupescissa (O 0.020).
+- **Descriptive arms (NEG only).** KI +0.00235 (B skeleton +0.00165); KIL +0.00255 (+0.00150).
+- **Size check.**
+  - SIZE p_G below 0.10: KZ 0/10, KB 0/10, KBL 3/10. The KBL value has about a 7% chance under uniformity with 10
+    draws; noted.
+  - Within-folio twins: no PRESENT. The lowest twin p_G on KZ is 0.002, with G below τ.
+- **Design specificity.** No NEG, twin, CROSS or SIZE run is PRESENT on any arm. Line-register fallbacks: 0 in all 6
+  runs.
+- **Design power map** (PRESENT = G ≥ τ and p ≤ α, with R = 500, so p ≥ 0.002):
+  - **Word carriers, h = 1, aligned.**
+    - KB-keyed: 3/5 on KB.
+    - KBL-keyed: 3/5 on KBL.
+    - KZ-keyed: 3/5 on KZ.
+    - KIL-keyed: 3/5 on KBL.
+    - KI-keyed: 1/5 on KB. In-scope KI carriers reach z +2.7 to +5.1 on the band arm, so p fails α for two of them.
+    - Every miss of a KB, KBL or KZ carrier is a low-O text (Mesue, Rupescissa).
+  - **Word carriers, other forms.**
+    - h = 2: weaker.
+    - h = 4: 0–1/5.
+    - Random tables: 2/3 on KB and KBL.
+    - Junction-steered h = 2: 1/3 on KB.
+  - **Letter carriers.**
+    - Band-keyed: h = 1–2 4/4 on KB; h = 4 3/4; h = 8 and 16 1/4; h = 32 and 42 (B's type count) 0/4.
+    - Exact-slot (KI): similar or weaker.
+    - KZ- and KIL-keyed letter carriers: 0/2 on their arms at every h, except KZ h = 8 (1/2 on KZ).
+  - **Line-aligned pours.** Words: KB- and KIL-keyed 1/1 on KB and KBL; KI-keyed 0/1. Letters: 0 at every key.
+  - **Keyed habit streams (low O): 0/4.**
+- **Derived** mechanically by `derive816.py` (rules committed in 2e23f76c and revised in 160d2f02 before any design
+  result was read).
 
 ## 6. Certification (`cal816.py cert`, `scripts/certify816.py`; criteria fixed here, before the certification runs)
 A run is **PRESENT** on arm K if G_K ≥ τ_K and p_G ≤ α. It is **ORDERED** if, in addition, its ordered index ≥ δ_K.
