@@ -138,7 +138,30 @@ and D3 in BASE and family A.
   null rate of 0.40–0.50 (nearly every other word a null) is far beyond historical practice; a fit that needs it is
   stated so.
 - B's targets with the fit instruments: D2 0.2278, D6 0.1718, G2 z +5.80, same-start ratio 0.555, D3 +0.0148.
-- **Fitted values and verification:** (to be filled from `results/fit815.json`).
+- **Fitted values and verification** (`results/fit815.json`, `fit815_log.txt`; commit 0fd56234; 50 fresh members, the
+  members' 10–90% band; "edge" marks a knob left at its grid edge):
+
+| Fit | λJ | λZ | λL | λD | ν | Edge | Verification | Members' 10–90% band where B (D2 0.2278, D6 0.1718, G2 +5.80, SAME 0.555, D3 +0.0148) lies outside |
+|---|---|---|---|---|---|---|---|---|
+| A/P-REC | 1.5469 | 2.2344 | 1.9844 | 1.6562 | 0 | — | **PASS** (SAME reached) | — |
+| A/P-PHA | 1.5781 | 2.2344 | 2.0156 | 1.7812 | 0 | — | **PASS** (SAME reached) | — |
+| A/P-ITA | 1.6719 | 1.9531 | 2.2656 | 2.0312 | 0 | — | **PASS** (SAME reached) | — |
+| A/P-NH | 1.6094 | 2.3594 | 2.1094 | 1.6562 | 0 | — | **PASS** (SAME reached) | — |
+| B1/P-REC | 5.9688 | 6 | 6 | 8 | 0.50 | λZ, λL, λD, ν | FAIL | D2 [0.206, 0.223]; D6 [0.084, 0.094]; SAME [0.855, 0.971]; D3 [−0.010, +0.008] |
+| B1/P-NH | 4.9688 | 6 | 5.9688 | 8 | 0.50 | λZ, λD, ν | FAIL | D2 [0.174, 0.189]; D6 [0.086, 0.095]; G2 [+2.76, +5.75]; SAME [0.847, 0.973]; D3 [−0.011, +0.007] |
+| B3/P-REC | 3.6562 | 4.4062 | 5.6562 | 2.8438 | 0.50 | ν | FAIL | D3 [−0.147, −0.083] |
+| B3/P-NH | 2.9844 | 3.9688 | 5.5312 | 2.5938 | 0.50 | ν | FAIL | D2 [0.170, 0.182]; D6 [0.154, 0.168]; D3 [−0.108, −0.060] |
+
+- **Consequence (section 4.4 rule):** B1/P-REC, B1/P-NH, B3/P-REC and B3/P-NH are **FIT NOT REACHED** (pre-lock) and are
+  not run; so are their SR3 variants, which use the P-REC fit of their family. The locked run holds BASE/P-REC, the four
+  family-A variants and A/P-REC/SR3.
+- **What the null fits show (descriptive, pre-lock):**
+  - One null at ν 0.50 brings the adjacent-repeat statistic close to B (D3 band top +0.008, B +0.015), but it dilutes
+    the line-zone structure to half of B's (D6 0.09 against 0.17) and lifts the same-start ratio to about 0.9 (B 0.555),
+    with every steering strength at its grid edge.
+  - Three nulls at ν 0.50 (nearly every other word a null) reach D2, D6, G2 and SAME on P-REC but leave D3 at −0.15 to
+    −0.08.
+  - Within these two null designs, no setting reaches B's repeats and B's zone structure together.
 
 ### 4.5 Variants (`scripts/run815.py`; 1,000 members each; every member noised)
 
