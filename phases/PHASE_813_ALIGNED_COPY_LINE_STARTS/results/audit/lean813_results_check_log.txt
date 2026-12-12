@@ -1,0 +1,188 @@
+PHASE_813 lean-expert results check (own rule implementation; no lsq812/lsq813 import; no generator, no sampler)
+R 1000, nnull 500, nref 5000, smoke False; member rows 5000
+B reference (500 draws): G2_FK z +5.7554, ASYM_FK z +3.0739, G2L2_FK z +0.0969, X_ROW_S_FK z +0.8293, SAME_RATIO 0.5550; offdiag FK 448; per pair G2 0.17357, ASYM 0.05178
+B record (5,000 draws): G2_FK z +5.8833, ASYM_FK z +3.1915; per pair G2 0.17365, ASYM 0.05158
+B per-pair arithmetic: G2 excess 77.7600 / 448 = 0.173571 (stored 0.173571); pairs 494 - same 46 = 448 (offdiag 448, FK 448)
+
+== ts_page: rows 1000, m 0..999 unique 1000; status {'ok': 1000}; bad 0
+   z G2_FK     B +5.755 | med -0.114 [q05 -1.572, q95 +1.723] range [-3.502, +4.505] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_FK   B +3.074 | med -0.172 [q05 -1.566, q95 +1.646] range [-3.068, +4.047] | n>=B 3, n<=B 997, p2 0.00799 -> outside, B above
+   z G2_R15    B +5.755 | med -0.139 [q05 -1.594, q95 +1.718] range [-2.815, +3.793] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_R15  B +3.074 | med -0.167 [q05 -1.463, q95 +1.637] range [-2.667, +3.812] | n>=B 1, n<=B 999, p2 0.00400 -> outside, B above
+   label FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above'); final NOT REPRODUCED B above; notes []
+   excess guard FK G2: B +77.760 | med -1.251 [q05 -18.194, q95 +19.275] range [-41.377, +54.709] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   excess guard FK ASYM: B +23.198 | med -1.134 [q05 -10.086, q95 +10.383] range [-20.326, +26.141] | n>=B 1, n<=B 999, p2 0.00400 -> outside, B above
+   excess guard R15 G2: B +77.760 | med -1.335 [q05 -15.488, q95 +17.067] range [-32.617, +43.003] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   excess guard R15 ASYM: B +23.198 | med -0.956 [q05 -8.514, q95 +9.566] range [-15.610, +21.815] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   stored label NOT REPRODUCED B above (FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 0): AGREE
+   placements of 20 statistics vs stored: all identical
+   qualifiers (outside flags) {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4', 'ASYM_B4'], 'interior ends': []}; stored {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4', 'ASYM_B4'], 'interior ends': []}: AGREE; read False (stored qualifiers_read False)
+   qualifier statistics in the tail (not flags): {'ASYM_TRIM_FK': 'tail, B high'}
+   per pair G2_FK: B +0.174 | med -0.003 [q05 -0.048, q95 +0.051] range [-0.107, +0.134] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above; stored AGREE
+   per pair ASYM_FK: B +0.052 | med -0.003 [q05 -0.026, q95 +0.027] range [-0.051, +0.068] | n>=B 3, n<=B 997, p2 0.00799 -> outside, B above; stored AGREE
+   section 7 rule: separated True on ['G2_FK', 'ASYM_FK']; counts_as_tail False; status {'G2_FK': 'outside, B above', 'ASYM_FK': 'outside, B above'}; stored AGREE
+   P1 G2L2_FK B +0.097 | med -0.078 [q05 -1.626, q95 +1.632] range [-2.788, +3.316] | n>=B 435, n<=B 565, p2 0.87113 -> in band
+   P3 X_ROW_S_FK B +0.829 | med -0.041 [q05 -1.618, q95 +1.728] range [-2.605, +3.230] | n>=B 198, n<=B 802, p2 0.39760 -> in band
+   P2 SAME_RATIO B +0.555 | med +1.017 [q05 +0.907, q95 +1.123] range [+0.807, +1.234] | n>=B 1000, n<=B 0, p2 0.00200 -> outside, B below
+   Q2 categories: P1 not distinguished, P3 not distinguished, P2 differs (B below); profile placements stored AGREE
+   per-member arithmetic: per pair = excess/offdiag_FK mismatches 0; excess vs _EX mismatches 0; offdiag identity failures 0; members with offdiag_FK < offdiag (OTHER->OTHER pairs) 49
+   off-diagonal FK pairs: median 383.0, q05 357.0, q95 404.0, range [305, 416]; r = median/448 = 0.855
+
+== ts_position: rows 1000, m 0..999 unique 1000; status {'ok': 1000}; bad 0
+   z G2_FK     B +5.755 | med +0.060 [q05 -1.448, q95 +1.768] range [-3.464, +3.436] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_FK   B +3.074 | med -0.081 [q05 -1.483, q95 +1.650] range [-2.546, +3.510] | n>=B 4, n<=B 996, p2 0.00999 -> outside, B above
+   z G2_R15    B +5.755 | med +0.010 [q05 -1.421, q95 +1.820] range [-3.485, +3.316] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_R15  B +3.074 | med -0.078 [q05 -1.525, q95 +1.731] range [-2.580, +3.663] | n>=B 5, n<=B 995, p2 0.01199 -> tail, B high
+   label FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above'); final NOT REPRODUCED B above; notes []
+   excess guard FK G2: B +77.760 | med +0.746 [q05 -17.931, q95 +21.870] range [-40.277, +43.077] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   excess guard FK ASYM: B +23.198 | med -0.583 [q05 -11.256, q95 +12.198] range [-19.291, +26.893] | n>=B 3, n<=B 997, p2 0.00799 -> outside, B above
+   excess guard R15 G2: B +77.760 | med +0.113 [q05 -16.842, q95 +21.480] range [-38.127, +41.725] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   excess guard R15 ASYM: B +23.198 | med -0.567 [q05 -10.957, q95 +12.208] range [-19.658, +29.510] | n>=B 3, n<=B 997, p2 0.00799 -> outside, B above
+   stored label NOT REPRODUCED B above (FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 0): AGREE
+   placements of 20 statistics vs stored: all identical
+   qualifiers (outside flags) {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4', 'ASYM_B4'], 'interior ends': ['ASYM_TRIM_FK']}; stored {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4', 'ASYM_B4'], 'interior ends': ['ASYM_TRIM_FK']}: AGREE; read False (stored qualifiers_read False)
+   qualifier statistics in the tail (not flags): {}
+   per pair G2_FK: B +0.174 | med +0.002 [q05 -0.044, q95 +0.056] range [-0.098, +0.108] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above; stored AGREE
+   per pair ASYM_FK: B +0.052 | med -0.001 [q05 -0.028, q95 +0.030] range [-0.048, +0.066] | n>=B 7, n<=B 993, p2 0.01598 -> tail, B high; stored AGREE
+   section 7 rule: separated True on ['G2_FK']; counts_as_tail False; status {'G2_FK': 'outside, B above', 'ASYM_FK': 'tail, B high'}; stored AGREE
+   P1 G2L2_FK B +0.097 | med -0.030 [q05 -1.597, q95 +1.699] range [-2.646, +3.957] | n>=B 446, n<=B 554, p2 0.89311 -> in band
+   P3 X_ROW_S_FK B +0.829 | med +0.424 [q05 -1.127, q95 +2.273] range [-2.352, +4.073] | n>=B 350, n<=B 650, p2 0.70130 -> in band
+   P2 SAME_RATIO B +0.555 | med +1.096 [q05 +0.965, q95 +1.242] range [+0.861, +1.404] | n>=B 1000, n<=B 0, p2 0.00200 -> outside, B below
+   Q2 categories: P1 not distinguished, P3 not distinguished, P2 differs (B below); profile placements stored AGREE
+   per-member arithmetic: per pair = excess/offdiag_FK mismatches 0; excess vs _EX mismatches 0; offdiag identity failures 0; members with offdiag_FK < offdiag (OTHER->OTHER pairs) 156
+   off-diagonal FK pairs: median 401.0, q05 383.0, q95 418.0, range [352, 429]; r = median/448 = 0.895
+
+== ts_align25: rows 1000, m 0..999 unique 1000; status {'ok': 1000}; bad 0
+   z G2_FK     B +5.755 | med +0.501 [q05 -1.271, q95 +2.286] range [-2.375, +4.304] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_FK   B +3.074 | med +0.071 [q05 -1.428, q95 +1.862] range [-2.549, +4.002] | n>=B 7, n<=B 993, p2 0.01598 -> tail, B high
+   z G2_R15    B +5.755 | med +0.431 [q05 -1.233, q95 +2.267] range [-2.410, +4.275] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_R15  B +3.074 | med +0.013 [q05 -1.392, q95 +1.924] range [-2.250, +3.933] | n>=B 4, n<=B 996, p2 0.00999 -> outside, B above
+   label FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above'); final NOT REPRODUCED B above; notes []
+   excess guard FK G2: B +77.760 | med +5.711 [q05 -14.174, q95 +26.593] range [-28.672, +51.082] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   excess guard R15 G2: B +77.760 | med +4.351 [q05 -12.486, q95 +24.048] range [-24.743, +44.676] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   stored label NOT REPRODUCED B above (FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 0): AGREE
+   placements of 20 statistics vs stored: all identical
+   qualifiers (outside flags) {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4'], 'interior ends': ['ASYM_TRIM_FK']}; stored {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4'], 'interior ends': ['ASYM_TRIM_FK']}: AGREE; read False (stored qualifiers_read False)
+   qualifier statistics in the tail (not flags): {'ASYM_B4': 'tail, B high'}
+   per pair G2_FK: B +0.174 | med +0.017 [q05 -0.041, q95 +0.076] range [-0.080, +0.149] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above; stored AGREE
+   per pair ASYM_FK: B +0.052 | med +0.001 [q05 -0.027, q95 +0.035] range [-0.048, +0.076] | n>=B 8, n<=B 992, p2 0.01798 -> tail, B high; stored AGREE
+   section 7 rule: separated True on ['G2_FK']; counts_as_tail False; status {'G2_FK': 'outside, B above', 'ASYM_FK': 'tail, B high'}; stored AGREE
+   P1 G2L2_FK B +0.097 | med -0.016 [q05 -1.533, q95 +1.720] range [-2.997, +3.072] | n>=B 458, n<=B 542, p2 0.91708 -> in band
+   P3 X_ROW_S_FK B +0.829 | med -0.045 [q05 -1.539, q95 +1.666] range [-3.273, +3.421] | n>=B 181, n<=B 819, p2 0.36364 -> in band
+   P2 SAME_RATIO B +0.555 | med +1.253 [q05 +1.133, q95 +1.371] range [+1.028, +1.531] | n>=B 1000, n<=B 0, p2 0.00200 -> outside, B below
+   Q2 categories: P1 not distinguished, P3 not distinguished, P2 differs (B below); profile placements stored AGREE
+   per-member arithmetic: per pair = excess/offdiag_FK mismatches 0; excess vs _EX mismatches 0; offdiag identity failures 0; members with offdiag_FK < offdiag (OTHER->OTHER pairs) 57
+   off-diagonal FK pairs: median 343.0, q05 319.0, q95 365.0, range [286, 392]; r = median/448 = 0.766
+
+== ts_align50: rows 1000, m 0..999 unique 1000; status {'ok': 1000}; bad 0
+   z G2_FK     B +5.755 | med +1.274 [q05 -0.500, q95 +3.244] range [-1.821, +5.091] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_FK   B +3.074 | med +0.335 [q05 -1.239, q95 +2.185] range [-2.438, +4.450] | n>=B 10, n<=B 990, p2 0.02198 -> tail, B high
+   z G2_R15    B +5.755 | med +1.266 [q05 -0.490, q95 +3.342] range [-1.855, +5.328] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   z ASYM_R15  B +3.074 | med +0.360 [q05 -1.163, q95 +2.265] range [-2.434, +4.503] | n>=B 16, n<=B 984, p2 0.03397 -> tail, B high
+   label FK ('NOT REPRODUCED', 'B above'), R15 ('NOT REPRODUCED', 'B above'); final NOT REPRODUCED B above; notes []
+   excess guard FK G2: B +77.760 | med +14.344 [q05 -5.452, q95 +36.907] range [-21.372, +56.532] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   excess guard R15 G2: B +77.760 | med +13.040 [q05 -5.094, q95 +33.929] range [-17.393, +54.702] | n>=B 0, n<=B 1000, p2 0.00200 -> outside, B above
+   stored label NOT REPRODUCED B above (FK ['NOT REPRODUCED', 'B above'], R15 ['NOT REPRODUCED', 'B above'], n_bad 0): AGREE
+   placements of 20 statistics vs stored: all identical
+   qualifiers (outside flags) {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4'], 'interior ends': []}; stored {'confinement': [], 'lag 2': [], 'N_B4': ['G2_B4'], 'interior ends': []}: AGREE; read False (stored qualifiers_read False)
+   qualifier statistics in the tail (not flags): {'ASYM_B4': 'tail, B high', 'ASYM_TRIM_FK': 'tail, B high'}
+   per pair G2_FK: B +0.174 | med +0.048 [q05 -0.018, q95 +0.122] range [-0.074, +0.185] | n>=B 4, n<=B 996, p2 0.00999 -> outside, B above; stored AGREE
+   per pair ASYM_FK: B +0.052 | med +0.007 [q05 -0.026, q95 +0.046] range [-0.052, +0.093] | n>=B 29, n<=B 971, p2 0.05994 -> tail, B high; stored AGREE
+   section 7 rule: separated True on ['G2_FK']; counts_as_tail False; status {'G2_FK': 'outside, B above', 'ASYM_FK': 'tail, B high'}; stored AGREE
+   P1 G2L2_FK B +0.097 | med +0.037 [q05 -1.489, q95 +1.753] range [-3.012, +3.701] | n>=B 477, n<=B 523, p2 0.95504 -> in band
+   P3 X_ROW_S_FK B +0.829 | med -0.105 [q05 -1.677, q95 +1.472] range [-2.848, +3.863] | n>=B 173, n<=B 827, p2 0.34765 -> in band
+   P2 SAME_RATIO B +0.555 | med +1.421 [q05 +1.292, q95 +1.563] range [+1.173, +1.697] | n>=B 1000, n<=B 0, p2 0.00200 -> outside, B below
+   Q2 categories: P1 not distinguished, P3 not distinguished, P2 differs (B below); profile placements stored AGREE
+   per-member arithmetic: per pair = excess/offdiag_FK mismatches 0; excess vs _EX mismatches 0; offdiag identity failures 0; members with offdiag_FK < offdiag (OTHER->OTHER pairs) 67
+   off-diagonal FK pairs: median 306.0, q05 279.9, q95 328.0, range [253, 346]; r = median/448 = 0.683
+
+== ts_align100: rows 1000, m 0..999 unique 1000; status {'ok': 1000}; bad 0
+   z G2_FK     B +5.755 | med +4.100 [q05 +1.838, q95 +6.586] range [-0.109, +9.316] | n>=B 132, n<=B 868, p2 0.26573 -> in band
+   z ASYM_FK   B +3.074 | med +1.687 [q05 -0.227, q95 +3.845] range [-2.043, +5.826] | n>=B 154, n<=B 846, p2 0.30969 -> in band
+   z G2_R15    B +5.755 | med +4.151 [q05 +1.806, q95 +6.813] range [-0.182, +9.790] | n>=B 156, n<=B 844, p2 0.31369 -> in band
+   z ASYM_R15  B +3.074 | med +1.884 [q05 -0.129, q95 +4.306] range [-1.529, +6.367] | n>=B 204, n<=B 796, p2 0.40959 -> in band
+   label FK ('REPRODUCED', ''), R15 ('REPRODUCED', ''); final REPRODUCED ; notes []
+   stored label REPRODUCED  (FK ['REPRODUCED', ''], R15 ['REPRODUCED', ''], n_bad 0): AGREE
+   placements of 20 statistics vs stored: all identical
+   qualifiers (outside flags) {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}; stored {'confinement': [], 'lag 2': [], 'N_B4': [], 'interior ends': []}: AGREE; read True (stored qualifiers_read True)
+   qualifier statistics in the tail (not flags): {'G2_B4': 'tail, B high'}
+   per pair G2_FK: B +0.174 | med +0.212 [q05 +0.091, q95 +0.340] range [-0.005, +0.489] | n>=B 677, n<=B 323, p2 0.64735 -> in band; stored AGREE
+   per pair ASYM_FK: B +0.052 | med +0.046 [q05 -0.006, q95 +0.107] range [-0.061, +0.155] | n>=B 436, n<=B 564, p2 0.87313 -> in band; stored AGREE
+   section 7 rule: separated False on []; counts_as_tail True; status {'G2_FK': 'in band', 'ASYM_FK': 'in band'}; stored AGREE
+   P1 G2L2_FK B +0.097 | med +1.052 [q05 -0.620, q95 +3.193] range [-2.096, +6.187] | n>=B 816, n<=B 184, p2 0.36963 -> in band
+   P3 X_ROW_S_FK B +0.829 | med -0.245 [q05 -1.760, q95 +1.501] range [-3.025, +3.430] | n>=B 158, n<=B 842, p2 0.31768 -> in band
+   P2 SAME_RATIO B +0.555 | med +1.551 [q05 +1.420, q95 +1.682] range [+1.306, +1.798] | n>=B 1000, n<=B 0, p2 0.00200 -> outside, B below
+   Q2 categories: P1 not distinguished, P3 not distinguished, P2 differs (B below); profile placements stored AGREE
+   per-member arithmetic: per pair = excess/offdiag_FK mismatches 0; excess vs _EX mismatches 0; offdiag identity failures 0; members with offdiag_FK < offdiag (OTHER->OTHER pairs) 37
+   off-diagonal FK pairs: median 231.0, q05 206.0, q95 254.0, range [176, 276]; r = median/448 = 0.516
+
+IMPLICATION (own): {'fires': True, 'ensembles_counting_as_tail': ['ts_align100'], 'unresolved': [], 'all_b_above_sentence_allowed': False, 'per_pair_clause_statistics': []}
+IMPLICATION stored: {'fires': True, 'ensembles_counting_as_tail': ['ts_align100'], 'unresolved': [], 'all_b_above_sentence_allowed': False, 'per_pair_clause_statistics': []}: AGREE
+ALL STORED DECISIONS REPRODUCED: True
+
+DESCRIPTIVES (not decision-bearing)
+B top six off-diagonal cells: d->q +8.66; q->sh +7.93; y->d +6.70; q->ch +5.97; q->o +2.83; t->p +2.81
+  ts_page: members at B's top six: d->q -0.02; q->sh -0.03; y->d +0.01; q->ch -0.05; q->o -0.08; t->p -0.00 | members' top six: OTHER->ch +0.22; ch->o +0.17; d->o +0.14; o->y +0.13; t->OTHER +0.10; OTHER->d +0.10
+     off-diagonal cell correlation with B: ensemble mean table r -0.079; member tables median r -0.004 [q05 -0.177, q95 +0.153]
+  ts_position: members at B's top six: d->q -0.08; q->sh -0.06; y->d -0.16; q->ch +0.04; q->o -0.02; t->p +0.00 | members' top six: o->y +0.72; ch->o +0.36; y->o +0.28; y->q +0.28; o->q +0.25; OTHER->ch +0.22
+     off-diagonal cell correlation with B: ensemble mean table r -0.046; member tables median r -0.007 [q05 -0.167, q95 +0.169]
+  ts_align25: members at B's top six: d->q -0.18; q->sh +0.11; y->d -0.23; q->ch +0.09; q->o +0.05; t->p +0.00 | members' top six: o->y +2.23; o->q +1.01; OTHER->d +0.90; ch->o +0.83; y->o +0.78; OTHER->ch +0.61
+     off-diagonal cell correlation with B: ensemble mean table r +0.044; member tables median r +0.011 [q05 -0.147, q95 +0.180]
+  ts_align50: members at B's top six: d->q -0.40; q->sh +0.20; y->d -0.41; q->ch +0.01; q->o +0.07; t->p +0.00 | members' top six: o->y +4.43; ch->o +1.75; o->q +1.67; y->o +1.61; OTHER->d +1.48; y->q +1.23
+     off-diagonal cell correlation with B: ensemble mean table r +0.021; member tables median r +0.012 [q05 -0.134, q95 +0.155]
+  ts_align100: members at B's top six: d->q -0.57; q->sh +0.46; y->d -0.86; q->ch -0.02; q->o +0.15; t->p +0.00 | members' top six: o->y +8.62; y->o +3.18; o->q +2.83; OTHER->d +2.63; ch->o +2.53; y->q +2.29
+     off-diagonal cell correlation with B: ensemble mean table r +0.015; member tables median r +0.010 [q05 -0.105, q95 +0.126]
+Dose series (members' medians; per pair = FK excess / off-diagonal FK pairs):
+  ts_page: A(int) 0.000, F(int) 0.00007; G2 -0.11, ASYM -0.17, G2L2 -0.08, X_ROW_S -0.04, SAME_RATIO 1.017, per pair G2 -0.0032, ASYM -0.0030; share G2>0 0.447; G2L2 share >= B 0.435
+  ts_position: A(int) 0.000, F(int) 0.00000; G2 +0.06, ASYM -0.08, G2L2 -0.03, X_ROW_S +0.42, SAME_RATIO 1.096, per pair G2 0.0019, ASYM -0.0015; share G2>0 0.524; G2L2 share >= B 0.446
+  ts_align25: A(int) 0.177, F(int) 0.00007; G2 +0.50, ASYM +0.07, G2L2 -0.02, X_ROW_S -0.04, SAME_RATIO 1.253, per pair G2 0.0166, ASYM 0.0014; share G2>0 0.664; G2L2 share >= B 0.458
+  ts_align50: A(int) 0.355, F(int) 0.00011; G2 +1.27, ASYM +0.33, G2L2 +0.04, X_ROW_S -0.10, SAME_RATIO 1.421, per pair G2 0.0479, ASYM 0.0070; share G2>0 0.864; G2L2 share >= B 0.477
+  ts_align100: A(int) 0.721, F(int) 0.00006; G2 +4.10, ASYM +1.69, G2L2 +1.05, X_ROW_S -0.24, SAME_RATIO 1.551, per pair G2 0.2116, ASYM 0.0455; share G2>0 0.998; G2L2 share >= B 0.816
+Margins at the bar (members at or beyond B; outside needs <= 4 of 1,000):
+  ts_page: z G2_FK 0, z ASYM_FK 3, pp G2_FK 0, pp ASYM_FK 3
+  ts_position: z G2_FK 0, z ASYM_FK 4, pp G2_FK 0, pp ASYM_FK 7
+  ts_align25: z G2_FK 0, z ASYM_FK 7, pp G2_FK 0, pp ASYM_FK 8
+  ts_align50: z G2_FK 0, z ASYM_FK 10, pp G2_FK 4, pp ASYM_FK 29
+  ts_align100: z G2_FK 132, z ASYM_FK 154, pp G2_FK 323, pp ASYM_FK 436
+Alternative B reference: the 5,000-draw record (descriptive only; the rule uses the 500-draw reference):
+  ts_page: z G2 outside, B above (0 >= B), ASYM outside, B above (2 >= B); per pair G2 outside, B above (0 >= B), ASYM outside, B above (3 >= B)
+  ts_position: z G2 outside, B above (0 >= B), ASYM outside, B above (3 >= B); per pair G2 outside, B above (0 >= B), ASYM tail, B high (7 >= B)
+  ts_align25: z G2 outside, B above (0 >= B), ASYM tail, B high (7 >= B); per pair G2 outside, B above (0 >= B), ASYM tail, B high (8 >= B)
+  ts_align50: z G2 outside, B above (0 >= B), ASYM tail, B high (8 >= B); per pair G2 outside, B above (4 >= B), ASYM tail, B high (30 >= B)
+  ts_align100: z G2 in band (114 >= B), ASYM in band (133 >= B); per pair G2 in band (676 >= B), ASYM in band (438 >= B)
+
+PROVENANCE
+run git_head 25dc3297c790e00d378ec48f398e1ff3419be018; lock_tag phase813-lock2 = 9fc91af1587e384d6e131326f4781d7d028054a1; rev-parse phase813-lock2 = 9fc91af1587e384d6e131326f4781d7d028054a1; phase813-lock = afe9730a5739d137887023de17786df9f2b2e5b9; HEAD now 02a714575a82560c407038005c2ec6ae5a62c629
+commits between lock2 and the run HEAD: 25dc3297 PHASE_813 lock amendment 1, correction: attempt 1 measured 250 ts_page members before it was terminated
+files changed lock2..run HEAD: ['phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/PRE_REGISTRATION.md', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/audit/attempt1/run813_attempt1_members.json', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/run813.json', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/run813_log.txt', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/run813_stdout.txt']
+files changed run HEAD..HEAD: ['phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/audit/compare_attempt1_813.txt', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/audit/run813_stdout.txt', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/run813.json', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/run813_log.txt', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/results/run813_members.json', 'phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/audit/compare_attempt1_813.py']
+changed_since_lock_checksums: []; allow_unlocked ''; timm commit a6ede2202dd7ad6285ce2c007bf22c2a0e7709b7
+input checksums: run 63 files; equal to the file at phase813-lock2: True; equal to the working-tree file: True; lock -> lock2 differences: ['phases/PHASE_813_ALIGNED_COPY_LINE_STARTS/scripts/run813.py']
+input files re-hashed now: 63; different from the run: []
+
+INDEPENDENT OBSERVED-SIDE RECOUNT
+  ts_page: generated file sha256 matches the run (82e3501d5231)
+  ts_position: generated file sha256 matches the run (4d87f45984d3)
+  ts_align25: generated file sha256 matches the run (b7b6d4749c38)
+  ts_align50: generated file sha256 matches the run (303454fd959f)
+  ts_align100: generated file sha256 matches the run (677a6aa25955)
+  skeleton sha256 matches; layout sha256 matches; lines 2299; kept paragraphs 455; merged lines 11
+  B observed (own): {'interiors': 82, 'lines': 579, 'pairs': 494, 'same_start': 46, 'offdiag_pairs': 448, 'offdiag_pairs_FK': 448, 'SAME_RATIO': 0.5549921732641084, 'unreadable_starts': 2, 'labels_FK': ['q', 's', 'd', 'y', 't', 'o', 'sh', 'l', 'ch', 'p', 'OTHER'], 'tie_at_10': False}
+  B stored: interiors 82, lines 579, pairs 494, same 46, offdiag 448, offdiag_FK 448, SAME_RATIO 0.554992, unreadable 2, labels ['q', 's', 'd', 'y', 't', 'o', 'sh', 'l', 'ch', 'p', 'OTHER']
+  interior lines 579; non-initial lines 1841
+  ts_page: 1000 members; member sha256 list matches run: True; mismatches none; FK ties at rank 10: 157; mean interior A 0.0000 (stored 0.0000)
+  ts_position: 1000 members; member sha256 list matches run: True; mismatches none; FK ties at rank 10: 109; mean interior A 0.0000 (stored 0.0000)
+  ts_align25: 1000 members; member sha256 list matches run: True; mismatches none; FK ties at rank 10: 121; mean interior A 0.1767 (stored 0.1767)
+  ts_align50: 1000 members; member sha256 list matches run: True; mismatches none; FK ties at rank 10: 140; mean interior A 0.3553 (stored 0.3553)
+  ts_align100: 1000 members; member sha256 list matches run: True; mismatches none; FK ties at rank 10: 127; mean interior A 0.7209 (stored 0.7209)
+
+ATTEMPT 1 vs ATTEMPT 2
+attempt 1 provenance: git_head afe9730a5739d137887023de17786df9f2b2e5b9, lock_tag afe9730a5739d137887023de17786df9f2b2e5b9, changed []
+  ts_page: generated sha256 attempt 1 == attempt 2: True; errors 0
+  ts_position: generated sha256 attempt 1 == attempt 2: True; errors 0
+  ts_align25: generated sha256 attempt 1 == attempt 2: True; errors 0
+  ts_align50: generated sha256 attempt 1 == attempt 2: True; errors 0
+  ts_align100: generated sha256 attempt 1 == attempt 2: True; errors 0
+  skeleton/layout hashes equal: True, True
+  B blocks written by attempt 1 ['placement_reference_nnull', 'record_nref']: identical (timing removed) True
+  attempt-1 rows 250; ensembles [0]; status ['ok']; m 0..251 (250 unique); identical to attempt 2 (timing removed): 250

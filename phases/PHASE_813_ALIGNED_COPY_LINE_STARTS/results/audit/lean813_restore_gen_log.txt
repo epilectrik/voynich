@@ -1,0 +1,7 @@
+ts_page: sha256 82e3501d5231bef4 MATCHES the locked run
+ts_position: sha256 4d87f45984d3b005 MATCHES the locked run
+ts_align25: sha256 b7b6d4749c38df16 MATCHES the locked run
+ts_align50: sha256 303454fd959fa838 MATCHES the locked run
+ts_align100: sha256 677a6aa259558cfa MATCHES the locked run
+RESTORE OK: all five files identical to the locked run
+restore pid 16252
