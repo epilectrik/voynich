@@ -32,6 +32,43 @@ G = GK.G                                  # gen774
 _PLACE = {}
 
 
+_SK = {}
+
+
+def b_skeleton():
+    """Currier B, H track, P placement, uncertain words as blockers, lines keyed by the transcript line (line_key, in
+    transcript order), so that lines reusing a number in another block are not merged (design consult C2: the
+    (folio, line) skeleton merges 11 keys holding 33 transcript lines on 2 folios). Line type 'H' if the line holds a
+    paragraph-initial token, else 'B'."""
+    if 'sk' in _SK:
+        return _SK['sk']
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from scripts.voynich import Transcript
+    lines, fol, sec, head = {}, {}, {}, set()
+    for t in Transcript().currier_b(exclude_uncertain=False):
+        if not (t.placement and t.placement.startswith('P')):
+            continue
+        w = t.word.strip()
+        if not w:
+            continue
+        k = t.line_key
+        lines.setdefault(k, []).append(None if t.is_uncertain else w)
+        fol[k], sec[k] = t.folio, t.section
+        if t.par_initial:
+            head.add(k)
+    keys = list(lines)
+    sk = {'lines': [lines[k] for k in keys], 'folios': [fol[k] for k in keys], 'sections': [sec[k] for k in keys],
+          'types': ['H' if k in head else 'B' for k in keys], 'keys': keys}
+    _SK['sk'] = sk
+    return sk
+
+
+def ef_groups(sk):
+    """EF permutation groups: folio x line type (as PHASE_775)."""
+    return [f'{f}|{t}' for f, t in zip(sk['folios'], sk['types'])]
+
+
 def place_of(ln, p, key):
     L = len(ln)
     if key == 'KZ':
@@ -138,4 +175,125 @@ def shuffled_twin(stream, sk, seed):
         perm = rng.permutation(len(idx))
         for a, b in zip(idx, perm):
             out[a] = s[idx[b]]
+    return out
+
+
+# ------------------------------------------------------------------ no-message controls (design consult A3)
+def _halves(sk):
+    """Folio halves by order of first appearance: 0 (even) and 1 (odd)."""
+    order = list(dict.fromkeys(sk['folios']))
+    h = {f: i % 2 for i, f in enumerate(order)}
+    return [h[f] for f in sk['folios']]
+
+
+def _end2(w):
+    g = KP.K5.GLYPH_RE.findall(w)
+    return ''.join(g[-2:])
+
+
+def poschain(sk, seed, key='KI', min_ctx=5):
+    """A3 (b): position-aware chain at the ending level, cross-fitted: tokens of one folio half are drawn from counts
+    of the other half, context (place, last two glyph units of the previous token), backing off to place, then to the
+    global list. No message; B's place-specific adjacency habits at the ending level, without replaying B's own token
+    bigrams in the same folios."""
+    rng = np.random.default_rng(seed)
+    half = _halves(sk)
+    ctx, plc, glob = [defaultdict(Counter), defaultdict(Counter)], [defaultdict(Counter), defaultdict(Counter)], \
+        [Counter(), Counter()]
+    for ln, h in zip(sk['lines'], half):
+        prev = None
+        for p, w in enumerate(ln):
+            if w is None:
+                prev = None
+                continue
+            c = place_of(ln, p, key)
+            ctx[h][(c, '^' if prev is None else _end2(prev))][w] += 1
+            plc[h][c][w] += 1
+            glob[h][w] += 1
+            prev = w
+
+    def draw(cnt):
+        ws, n = zip(*cnt.items())
+        n = np.array(n, dtype=float)
+        return ws[int(np.searchsorted(np.cumsum(n), rng.random() * n.sum(), side='right'))]
+    out = []
+    for ln, h in zip(sk['lines'], half):
+        src = 1 - h
+        cur, prev = [], None
+        for p, w in enumerate(ln):
+            if w is None:
+                cur.append(None)
+                prev = None
+                continue
+            c = place_of(ln, p, key)
+            k = (c, '^' if prev is None else _end2(prev))
+            cnt = ctx[src].get(k)
+            if not cnt or sum(cnt.values()) < min_ctx:
+                cnt = plc[src].get(c) or glob[src]
+            t = draw(cnt)
+            cur.append(t)
+            prev = t
+        out.append(cur)
+    return out
+
+
+def line_register(sk, seed, key='KI', bins=4):
+    """A3 (c): line-latent plant: each line carries a register (quantile bin of its share of q-initial tokens in B's
+    other folio half); its tokens are drawn by place from that register's pool in the other half. Line clustering and
+    place dependence, no order."""
+    rng = np.random.default_rng(seed)
+    half = _halves(sk)
+    share = []
+    for ln in sk['lines']:
+        ws = [w for w in ln if w]
+        share.append(np.mean([w.startswith('q') for w in ws]) if ws else 0.0)
+    share = np.array(share)
+    reg = np.zeros(len(share), dtype=int)
+    for h in (0, 1):
+        idx = np.flatnonzero(np.array(half) == h)
+        qs = np.quantile(share[idx], np.linspace(0, 1, bins + 1)[1:-1])
+        reg[idx] = np.searchsorted(qs, share[idx], side='right')
+    pools = [defaultdict(Counter), defaultdict(Counter)]
+    regs = [Counter(), Counter()]
+    for ln, h, r in zip(sk['lines'], half, reg):
+        regs[h][r] += 1
+        for p, w in enumerate(ln):
+            if w is not None:
+                pools[h][(r, place_of(ln, p, key))][w] += 1
+
+    def draw(cnt):
+        ws, n = zip(*cnt.items())
+        n = np.array(n, dtype=float)
+        return ws[int(np.searchsorted(np.cumsum(n), rng.random() * n.sum(), side='right'))]
+    out = []
+    for ln, h in zip(sk['lines'], half):
+        src = 1 - h
+        r = draw(regs[src])
+        cur = []
+        for p, w in enumerate(ln):
+            if w is None:
+                cur.append(None)
+                continue
+            cnt = pools[src].get((r, place_of(ln, p, key))) or pools[src].get((r, place_of(ln, min(p, 1), key)))
+            cur.append(draw(cnt) if cnt else w)
+        out.append(cur)
+    return out
+
+
+def place_scramble(sk, seed, level='section_type', key='KI'):
+    """A3 (g): B's tokens permuted among positions sharing (section x line type, place) or (folio, place), ignoring the
+    glyph signature: coarser than the null cell (breaks boundary coupling); no order."""
+    rng = np.random.default_rng(seed)
+    groups = defaultdict(list)
+    for li, ln in enumerate(sk['lines']):
+        g = (sk['sections'][li], sk['types'][li]) if level == 'section_type' else sk['folios'][li]
+        for p, w in enumerate(ln):
+            if w is not None:
+                groups[(g, place_of(ln, p, key))].append((li, p))
+    out = [list(ln) for ln in sk['lines']]
+    for pos in groups.values():
+        toks = [sk['lines'][li][p] for li, p in pos]
+        perm = rng.permutation(len(toks))
+        for (li, p), j in zip(pos, perm):
+            out[li][p] = toks[j]
     return out

@@ -129,7 +129,15 @@ and D3 in BASE and family A.
   where reachable (section 4.6).
 - **A variant whose fit fails verification is not run**; it is recorded as FIT NOT REACHED (pre-lock). The SR3 variants
   use the P-REC fit of their family.
-- B's targets with the fit instruments: (to be filled).
+- **v2.1 grid extension (2026-12-12, before the lock).** The first v2 fit (stopped at oracle-c2's HOLD; record
+  `results/audit/fit815_v2_partial*`) verified all four family-A fits on every target, including the same-start ratio.
+  The null families stopped at the grid edges without reaching their targets: B1 (one null) reached D3 at ν 0.30 but
+  not D6 (0.10–0.11 at λZ 3, the edge) nor, for P-REC, D2; B3 (three nulls) did not reach D3 (−0.10 at ν 0.30). So
+  that an unreached target is not an artefact of the grid, the null families' grids are extended (λ up to 6, λD up to
+  8, ν up to 0.50); family A's grid and its four fits are unchanged (the fit is deterministic and resumes them). A
+  null rate of 0.40–0.50 (nearly every other word a null) is far beyond historical practice; a fit that needs it is
+  stated so.
+- B's targets with the fit instruments: D2 0.2278, D6 0.1718, G2 z +5.80, same-start ratio 0.555, D3 +0.0148.
 - **Fitted values and verification:** (to be filled from `results/fit815.json`).
 
 ### 4.5 Variants (`scripts/run815.py`; 1,000 members each; every member noised)

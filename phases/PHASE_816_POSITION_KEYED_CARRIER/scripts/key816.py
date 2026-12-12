@@ -84,6 +84,36 @@ class PosDecoder(K5.Decoder):
     def contexts(self, tok):
         return self._ctx
 
+    def lag_pairs(self, d):
+        """Index pairs (i, i + d) inside one line (cached)."""
+        if not hasattr(self, '_lp'):
+            self._lp = {}
+        if d not in self._lp:
+            C = self.C
+            n = len(C.tok)
+            i = np.arange(n - d)
+            ok = C.line_of[i] == C.line_of[i + d]
+            self._lp[d] = (i[ok], i[ok] + d)
+        return self._lp[d]
+
+
+def mi_ranks(r, pairs):
+    """Plug-in mutual information (bits) of decoded symbols at the given pairs (blockers dropped), as key775."""
+    a, b = r[pairs[0]], r[pairs[1]]
+    ok = (a > 0) & (b > 0)
+    a, b = a[ok], b[ok]
+    Kk = K5.R_MAX + 1
+    joint = np.bincount(a * Kk + b, minlength=Kk * Kk).reshape(Kk, Kk).astype(float)
+    n = joint.sum()
+    if n == 0:
+        return 0.0
+    pa, pb, pj = joint.sum(1) / n, joint.sum(0) / n, joint / n
+    nz = pj > 0
+    return float((pj[nz] * np.log2(pj[nz] / np.outer(pa, pb)[nz])).sum())
+
+
+LAGS = (1, 2, 3, 4, 5)
+
 
 def key_context(C, key):
     idx = slot_index(C)
@@ -127,8 +157,9 @@ class PCorpus(E.Corpus):
 
 
 def run(lines, groups, keys=KEYS, R=2000, seed=0):
-    """Primary: for each key K, EF-P_K samples; dS_K and dS_K0 on the same samples; G_K = dS_K - dS_K0.
-    Descriptive: PHASE_775's plain EF with shared samples (comparable with C2093)."""
+    """Primary: for each key K, EF-P_K samples; dS_K and dS_K0 on the same samples; G_K = dS_K - dS_K0 at lags 1..5
+    within the line (G at lag 1 is the decision statistic; the lag profile separates ordered from line-clustered,
+    design consult B2). Each sample is decoded once per decoder. Descriptive: PHASE_775's plain EF arm."""
     rng = np.random.default_rng(seed)
     out = {'EFP': {}, 'EF_plain': None}
     for k in keys:
@@ -136,22 +167,26 @@ def run(lines, groups, keys=KEYS, R=2000, seed=0):
             continue
         Ck = PCorpus(lines, groups, k)
         D0, Dk = PosDecoder(Ck, 'K0'), PosDecoder(Ck, k)
-        o0, ok_, o0_2, ok_2 = D0.stat(Ck.tok), Dk.stat(Ck.tok), D0.stat(Ck.tok, lag=2), Dk.stat(Ck.tok, lag=2)
-        n0, nk, n0_2, nk_2 = [], [], [], []
-        for _ in range(R):
-            t = Ck.sample(rng)
-            n0.append(D0.stat(t))
-            nk.append(Dk.stat(t))
-            n0_2.append(D0.stat(t, lag=2))
-            nk_2.append(Dk.stat(t, lag=2))
-        n0, nk = np.array(n0), np.array(nk)
-        gv = nk - n0
+        pairs = {d: D0.lag_pairs(d) for d in LAGS}
+
+        def stats(t):
+            r0, rk = D0.decode(t), Dk.decode(t)
+            return np.array([mi_ranks(r0, pairs[d]) for d in LAGS]), np.array([mi_ranks(rk, pairs[d]) for d in LAGS])
+        o0, ok_ = stats(Ck.tok)
+        n0, nk = np.zeros((R, len(LAGS))), np.zeros((R, len(LAGS)))
+        for j in range(R):
+            n0[j], nk[j] = stats(Ck.sample(rng))
+        gv = nk - n0                                     # (R, lags): raw key gain per null sample
         g_obs = ok_ - o0
-        out['EFP'][k] = {'S_K': ok_, 'S_K0': o0, 'dS_K': ok_ - float(nk.mean()), 'dS_K0': o0 - float(n0.mean()),
-                         'z_K': (ok_ - float(nk.mean())) / max(float(nk.std(ddof=1)), 1e-12),
-                         'G': g_obs - float(gv.mean()), 'G_sd': float(gv.std(ddof=1)),
-                         'G_p': float((1 + (gv >= g_obs).sum()) / (1 + R)),
-                         'G_lag2': (ok_2 - o0_2) - float((np.array(nk_2) - np.array(n0_2)).mean()),
+        G = g_obs - gv.mean(0)
+        out['EFP'][k] = {'S_K': float(ok_[0]), 'S_K0': float(o0[0]),
+                         'dS_K': float(ok_[0] - nk[:, 0].mean()), 'dS_K0': float(o0[0] - n0[:, 0].mean()),
+                         'z_K': float((ok_[0] - nk[:, 0].mean()) / max(nk[:, 0].std(ddof=1), 1e-12)),
+                         'G': float(G[0]), 'G_sd': float(gv[:, 0].std(ddof=1)),
+                         'G_p': float((1 + (gv[:, 0] >= g_obs[0]).sum()) / (1 + R)),
+                         'G_lags': {int(d): float(g) for d, g in zip(LAGS, G)},
+                         'G_lag3plus_mean': float(G[2:].mean()),
+                         'ordered_index': float(G[0] - G[2:].mean()),
                          'cells': {'n_cells': Ck.n_cells, 'frac_movable': Ck.frac_movable,
                                    'frac_effective': Ck.frac_effective}}
     out['EF_plain'] = run_plain(lines, groups, keys, R=min(R, 500), seed=seed + 1)

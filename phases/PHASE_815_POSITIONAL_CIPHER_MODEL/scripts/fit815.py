@@ -37,6 +37,15 @@ NULL_KIND = {'A': 'TOP1', 'B1': 'TOP1', 'B3': 'TOP3'}
 GRID = {'lJ': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0), 'lZ': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0),
         'lL': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0), 'lD': (0.0, 1.0, 2.0, 3.0, 4.0, 6.0),
         'nu': (0.025, 0.05, 0.10, 0.15, 0.20, 0.30)}
+# v2.1 (2026-12-12, before the lock): the null families hit the grid edges (lambda_Z 3, lambda_L 3, nu 0.30) without
+# reaching D6 (B1) or D3 (B3); their grids are extended so that an unreached target is not an artefact of the grid.
+GRID_NULL = {'lJ': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0), 'lZ': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0),
+             'lL': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 6.0), 'lD': (0.0, 1.0, 2.0, 3.0, 4.0, 6.0, 8.0),
+             'nu': (0.025, 0.05, 0.10, 0.15, 0.20, 0.30, 0.40, 0.50)}
+
+
+def grid_of(fam):
+    return GRID if fam == 'A' else GRID_NULL
 STAT = {'lJ': 'D2', 'lZ': 'D6', 'lL': 'G2', 'lD': 'SAME', 'nu': 'D3'}
 INCREASING = {'lJ': True, 'lZ': True, 'lL': True, 'lD': False, 'nu': True}
 TOL = {'lJ': 0.05, 'lZ': 0.05, 'lL': 0.05, 'lD': 0.05, 'nu': 0.01}
@@ -108,28 +117,39 @@ def main():
               'D6': float(L.PS.d6(C, np.random.default_rng([815, 99, 8]))),
               'G2': gB['G2_FK_z'], 'SAME': gB['SAME_RATIO'], 'D3': float(L.PS.d3(C)[0])}
     log(f'B targets (fit instruments; known): {target}')
-    res = {'targets': target, 'grid': GRID, 'stages': {'coarse': P_COARSE, 'fine': P_FINE, 'verify': P_VERIFY,
-                                                       'halvings': HALVINGS}, 'fits': {}}
+    res = {'targets': target, 'grid': GRID, 'grid_null': GRID_NULL,
+           'stages': {'coarse': P_COARSE, 'fine': P_FINE, 'verify': P_VERIFY, 'halvings': HALVINGS}, 'fits': {}}
+    prev = json.loads((OUT / 'fit815.json').read_text(encoding='utf-8')) if (OUT / 'fit815.json').exists() else {}
+    keep = {}
+    if prev.get('targets') == target and prev.get('stages') == res['stages']:
+        for name, f in prev.get('fits', {}).items():          # deterministic fits on an unchanged grid are kept
+            if name.startswith('A/') and prev.get('grid') == json.loads(json.dumps(GRID)):
+                keep[name] = dict(f, resumed=True)
+    if keep:
+        log(f'resumed (deterministic, unchanged grid): {sorted(keep)}')
     with mp.Pool(WORKERS, initializer=init) as pool:
         for fi, (fam, pt) in enumerate(FITS):
+            if f'{fam}/{pt}' in keep:
+                res['fits'][f'{fam}/{pt}'] = keep[f'{fam}/{pt}']
+                continue
             keys = ['lJ', 'lZ', 'lL', 'lD'] + (['nu'] if fam != 'A' else [])
             cur = {'lJ': 1.0, 'lZ': 1.0, 'lL': 1.0, 'lD': 1.0, 'nu': 0.10 if fam != 'A' else 0.0}
             trace, coarse_curves, edge = [], {}, {}
             # stage 1: coarse
             for ps in range(2):
                 for ci, key in enumerate(keys):
-                    med = medians(pool, fam, pt, cur, key, GRID[key], P_COARSE, [815, 900 + fi, 1, ps, ci])
+                    med = medians(pool, fam, pt, cur, key, grid_of(fam)[key], P_COARSE, [815, 900 + fi, 1, ps, ci])
                     best = int(np.argmin([abs(x - target[STAT[key]]) for x in med]))
-                    cur[key] = GRID[key][best]
+                    cur[key] = grid_of(fam)[key][best]
                     coarse_curves[key] = med
                     trace.append({'stage': 'coarse', 'pass': ps, 'knob': key, 'medians': med, 'chosen': cur[key]})
                     log(f'{fam}/{pt} coarse {ps} {key} on {STAT[key]}: ' + ', '.join(
-                        f'{v}:{x:+.3f}' for v, x in zip(GRID[key], med)) + f' -> {cur[key]}  ({time.time() - t0:.0f} s)')
+                        f'{v}:{x:+.3f}' for v, x in zip(grid_of(fam)[key], med)) + f' -> {cur[key]}  ({time.time() - t0:.0f} s)')
             # stage 2: fine
             for ps in range(MAX_PASSES):
                 moved = False
                 for ci, key in enumerate(keys):
-                    g, tgt, inc = GRID[key], target[STAT[key]], INCREASING[key]
+                    g, tgt, inc = grid_of(fam)[key], target[STAT[key]], INCREASING[key]
                     med = coarse_curves[key]
                     sgn = [(x - tgt) * (1 if inc else -1) for x in med]
                     lo = hi = None
