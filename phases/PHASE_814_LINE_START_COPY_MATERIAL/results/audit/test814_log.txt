@@ -1,0 +1,11 @@
+T1 population: interiors 82 lines 579 match build: True
+T2 exchange draws keep labels and are permutations: True
+T3 plants keep B glyph sequence and start codes: True ; copies per plant (5 each): {'GLYPH': [0, 0, 0, 0, 0], 'COPY_L': [75, 66, 77, 70, 84], 'COPY_LT': [74, 76, 67, 90, 81]}
+T4 vectorised statistics equal the direct loop: True
+T6 blocks(pos=0) pair counts equal a direct enumeration: True {(1, 'off'): 435, (1, 'diag'): 45, (2, 'off'): 314, (2, 'diag'): 87}
+T6 blocks(pos=2) pair counts equal a direct enumeration: True {(1, 'off'): 382, (1, 'diag'): 105, (2, 'off'): 323, (2, 'diag'): 84}
+T5 link rates: expected copies per plant (sum of positive off-diagonal FK excess): 81.82
+   FK labels ['q', 's', 'd', 'y', 't', 'o', 'sh', 'l', 'ch', 'p', 'OTHER']
+   authors' copy-kin targets (ts_align100 timing members 5000-5039): n 5392 mean 0.840 median 1.000 q10 0.600 q90 1.000
+   scored population (counts only; no statistic of the real order is computed): paragraphs 82 scoreable lines 809 exchangeable 591 pairs {'1_off': 435, '1_diag': 45, '2_off': 314, '2_diag': 87}
+ALL PASS
