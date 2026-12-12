@@ -2,6 +2,8 @@ T1 options decoding to their chunk: 18947 of 19050 (0.9946); examples of the res
 T2 nulls that decode to letters: 0 of 66 []
 T3 unsteered unigram "e": max |frequency - card weight| over its options = 0.0057 (20,000 draws)
 T4 slot zones and adjacency equal the panel Corpus: True
-T5 blockers kept and every certain slot filled: True; nulls written 2108 of 21610
+T5 blockers kept and every certain slot filled: True; nulls written 2198, joined slots 613 of 21610
+T7 null sets: ALL 66, TOP3 ['ch', 'cph', 'cth'], TOP1 ['ch']: True
+T8 any-parse recovery with three nulls at 0.10 and 3% space removal: 1.00000 (True)
 T6 ratio matrices finite and positive, unseen units ratio 1: True
 ALL PASS

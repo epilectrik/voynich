@@ -1,0 +1,100 @@
+C0 run815.input_files(): 24 files; relative_to(ROOT) ok: True
+A1 plaintext letters (cleaned) vs letters needed per member (stream, expected 1.528 letters per chunk; 21610 certain slots)
+   P-REC: 129446 letters in 3769 lines; needed ~33015 (nu 0), ~23111 (nu 0.30); cycles: no; letters without table entries: []
+   P-PHA: 98996 letters in 231 lines; needed ~33015 (nu 0), ~23111 (nu 0.30); cycles: no; letters without table entries: []
+   P-ITA: 134560 letters in 4757 lines; needed ~33015 (nu 0), ~23111 (nu 0.30); cycles: no; letters without table entries: []
+   P-NH: 52641 letters in 1063 lines; needed ~33015 (nu 0), ~23111 (nu 0.30); cycles: no; letters without table entries: []
+A2 option units: first ['a', 'ch', 'ckh', 'cph', 'cth', 'd', 'e', 'f', 'k', 'l', 'o', 'p', 'q', 'r', 's', 'sh', 't', 'x', 'y']
+   last ['OTHER', 'a', 'ch', 'd', 'e', 'f', 'g', 'iiin', 'iin', 'iir', 'il', 'im', 'in', 'ir', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 'sh', 't', 'x', 'y']; line-start (786 units) ['OTHER', 'a', 'ch', 'cph', 'cth', 'd', 'e', 'f', 'k', 'l', 'o', 'p', 'q', 'r', 's', 'sh', 't', 'x', 'y']
+   J on option units: ratio range [0.078, 29.375]; ^1.5 [0.022, 159.21]
+   J rows (last unit of the previous token) reachable by options with < 50 B pairs: [('OTHER', 0), ('a', 15), ('ch', 6), ('e', 40), ('f', 4), ('g', 2), ('il', 17), ('im', 9), ('k', 40), ('n', 29), ('p', 9), ('sh', 5), ('t', 17), ('x', 5)]
+     J row 'OTHER' (B pairs     0): max   1.00 -> 'a', min 1.000
+     J row 'a'    (B pairs    15): max  16.21 -> 'x', min 0.193
+     J row 'ch'   (B pairs     6): max  23.50 -> 'x', min 0.134
+     J row 'd'    (B pairs   303): max   2.36 -> 'f', min 0.260
+     J row 'e'    (B pairs    40): max   8.70 -> 'x', min 0.294
+     J row 'f'    (B pairs     4): max  26.11 -> 'x', min 0.116
+     J row 'g'    (B pairs     2): max  29.38 -> 'x', min 0.130
+     J row 'iiin' (B pairs    96): max   4.27 -> 'x', min 0.078
+     J row 'iin'  (B pairs  2164): max   2.00 -> 'y', min 0.091
+     J row 'iir'  (B pairs    53): max   7.01 -> 'x', min 0.128
+     J row 'il'   (B pairs    17): max  15.16 -> 'x', min 0.240
+     J row 'im'   (B pairs     9): max  20.43 -> 'x', min 0.117
+     J row 'in'   (B pairs  1216): max   1.74 -> 'ch', min 0.090
+     J row 'ir'   (B pairs   288): max   4.67 -> 'x', min 0.103
+     J row 'k'    (B pairs    40): max  26.11 -> 'x', min 0.292
+     J row 'l'    (B pairs  2772): max   2.89 -> 'k', min 0.169
+     J row 'm'    (B pairs   105): max   3.95 -> 'x', min 0.238
+     J row 'n'    (B pairs    29): max  10.93 -> 'x', min 0.187
+     J row 'o'    (B pairs   387): max   7.53 -> 'ckh', min 0.209
+     J row 'p'    (B pairs     9): max  20.43 -> 'x', min 0.117
+     J row 'r'    (B pairs  2476): max   3.67 -> 'a', min 0.239
+     J row 's'    (B pairs   431): max   5.50 -> 'a', min 0.191
+     J row 'sh'   (B pairs     5): max  24.74 -> 'x', min 0.167
+     J row 't'    (B pairs    17): max  15.16 -> 'x', min 0.260
+     J row 'x'    (B pairs     5): max  24.74 -> 'x', min 0.141
+     J row 'y'    (B pairs  8792): max   1.74 -> 'q', min 0.131
+   L on option start units: ratio range [0.080, 13.214]; ^2 [0.006, 174.62]
+     L row 'p'    (B pairs   277): max   1.79 -> 'o', diag 0.679, min 0.209
+     L row 'd'    (B pairs   265): max   1.94 -> 'q', diag 0.588, min 0.176
+     L row 'q'    (B pairs   253): max   3.62 -> 'ch', diag 0.443, min 0.242
+     L row 'y'    (B pairs   227): max   1.67 -> 'sh', diag 0.947, min 0.390
+     L row 's'    (B pairs   206): max   1.90 -> 'p', diag 1.559, min 0.224
+     L row 't'    (B pairs   205): max   1.58 -> 'r', diag 0.827, min 0.233
+     L row 'o'    (B pairs   185): max   2.01 -> 'q', diag 0.580, min 0.248
+     L row 'sh'   (B pairs    60): max   2.78 -> 'p', diag 0.855, min 0.658
+     L row 'l'    (B pairs    41): max   2.58 -> 'sh', diag 0.921, min 0.327
+     L row 'ch'   (B pairs    38): max   6.62 -> 'cth', diag 0.348, min 0.249
+     L row 'k'    (B pairs    34): max   2.57 -> 'o', diag 1.652, min 0.080
+     L row 'f'    (B pairs    15): max   4.07 -> 'cph', diag 3.700, min 0.141
+     L row 'cth'  (B pairs     8): max   5.65 -> 'cph', diag 3.533, min 0.163
+     L row 'r'    (B pairs     8): max   5.65 -> 'cph', diag 2.692, min 0.201
+     L row 'a'    (B pairs     6): max   6.36 -> 'cph', diag 3.741, min 0.187
+     L row 'c'    (B pairs     2): max   8.48 -> 'cph', diag nan, min 0.245
+     L row 'e'    (B pairs     2): max   8.48 -> 'cph', diag 6.522, min 0.245
+     L row 'cph'  (B pairs     1): max   9.25 -> 'cph', diag 9.250, min 0.267
+     L row 'h'    (B pairs     1): max  13.21 -> 'r', diag nan, min 0.267
+     L row 'x'    (B pairs     1): max   9.25 -> 'cph', diag 8.409, min 0.272
+   Zf on option units: [0.053, 6.75] (^2 max 45.6); Zl: [0.080, 8.22] (^2 max 67.5)
+   distinct first units per chunk: unigrams [3, 3, 5, 3, 4, 3, 3, 3, 4, 3, 3, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]; bigrams median 5; line-start units per chunk (786 units): unigram median 3, bigram median 5
+A3 nulls: 66 strings (dropped ['olpch', 'qofch', 'ypch']); sum q^2 = 0.0216 (effective number 46.3); top [('sh', 0.033), ('o', 0.033), ('ch', 0.033), ('shckh', 0.033), ('cph', 0.033), ('k', 0.033)]
+   null first units {'sh': 3, 'y': 3, 'ch': 5, 'o': 14, 'p': 2, 't': 2, 'd': 5, 'l': 6, 'r': 2, 'q': 9, 'cph': 1, 's': 4, 'k': 2, 'cth': 1, 'a': 3, 'e': 1, 'ckh': 1, 'f': 1, 'x': 1}; last units {'sh': 17, 't': 7, 'ckh': 5, 'cth': 5, 'o': 1, 'ch': 3, 'k': 10, 'cph': 2, 'l': 1, 's': 2, 'iiin': 1, 'q': 1, 'd': 1, 'iir': 1, 'r': 1, 'f': 2, 'p': 3, 'x': 1, 'il': 1, 'cfh': 1}
+A4 published encryptor (P-REC x3, deck draws): 256907 chunks; tokens outside lsq815 options: 0; TV(published, lsq815 weights) above the multinomial 99% band in 1 of 40 frequent chunks: [('is', 2545, np.float64(0.055), 0.053)]
+   median TV 0.0458 vs median 99% band 0.0557
+   P(two consecutive cards give the same table): independent 0.2308, deck 0.2157 (ratio 1.070)
+B1 B, fit instrument (g2_only, 200 draws, seed 0): {'G2_FK_z': 6.470261344361284, 'ASYM_FK_z': 3.215061332974742, 'SAME_RATIO': 0.5549921732641085}
+   B, run instrument (lsq813.measure, 500 draws, rng [815, 99]): G2_FK z 6.310, ASYM_FK z 3.382, SAME_RATIO 0.555
+   B D2 over 5 shuffle seeds [0.2279, 0.2284, 0.2284, 0.2281, 0.2281]; D6 [0.1718, 0.1722, 0.172, 0.173, 0.1724]
+C1 phase modules loaded after input_files() was computed: []
+   data files read by the run but not checksummed: ['phases\\PHASE_757_NAIBBE_RIVAL_PANEL\\results\\noise_model.json', 'sources\\codicillus\\codicillus_complete_latin.txt', 'sources\\antidotarium_nicolai\\antidotarium_nicolai_latin_plain.txt', 'sources\\italian_german\\dante_inferno.txt', 'external\\naibbe-cipher\\input\\examples\\nathist_book16.txt']
+B2 built-in statistics at fitted settings, 20 fresh members each (seeds [815, 7700, v, m])
+  BASE/P-REC lam (0.0, 0.0, 0.0) nu 0.0:
+     D2         median +0.0076 sd 0.0025 [+0.0033, +0.0142] | B +0.2281: z_B +88.60, members >= B 0/20
+     D6         median -0.0004 sd 0.0013 [-0.0022, +0.0029] | B +0.1722: z_B +132.59, members >= B 0/20
+     G2_FK_z    median -0.3129 sd 0.7553 [-1.0413, +1.9433] | B +6.3103: z_B +8.48, members >= B 0/20
+     ASYM_FK_z  median -0.0280 sd 0.9474 [-1.3749, +2.4386] | B +3.3819: z_B +3.59, members >= B 0/20
+     SAME_RATIO median +0.9922 sd 0.0830 [+0.8328, +1.0775] | B +0.5550: z_B -5.17, members >= B 20/20
+     recovery (first 4,000 slots, 5 members) [0.993, 0.9912, 0.9943, 0.9933, 0.9925]; two-parse share of chunk tokens median 0.0062; null share 0.000
+  A/P-REC lam (1.5, 2.0, 1.5) nu 0.0:
+     D2         median +0.2553 sd 0.0069 [+0.2459, +0.2716] | B +0.2281: z_B -4.17, members >= B 20/20
+     D6         median +0.1660 sd 0.0046 [+0.1609, +0.1753] | B +0.1722: z_B +1.18, members >= B 2/20
+     G2_FK_z    median +4.5471 sd 1.6096 [+2.1668, +7.8447] | B +6.3103: z_B +0.92, members >= B 4/20
+     ASYM_FK_z  median +2.3461 sd 1.6813 [-1.4982, +6.0121] | B +3.3819: z_B +0.48, members >= B 7/20
+     SAME_RATIO median +0.8187 sd 0.0948 [+0.7075, +1.0155] | B +0.5550: z_B -2.95, members >= B 20/20
+     recovery (first 4,000 slots, 5 members) [0.9915, 0.9884, 0.9924, 0.9901, 0.9888]; two-parse share of chunk tokens median 0.0066; null share 0.000
+  A/P-ITA lam (1.5, 2.0, 2.0) nu 0.0:
+     D2         median +0.2278 sd 0.0065 [+0.2159, +0.2375] | B +0.2281: z_B +0.28, members >= B 10/20
+     D6         median +0.1956 sd 0.0067 [+0.1831, +0.2116] | B +0.1722: z_B -3.49, members >= B 20/20
+     G2_FK_z    median +7.3784 sd 1.1897 [+4.4254, +9.6050] | B +6.3103: z_B -0.96, members >= B 18/20
+     ASYM_FK_z  median +3.7255 sd 1.4429 [+1.4244, +7.1729] | B +3.3819: z_B -0.43, members >= B 15/20
+     SAME_RATIO median +0.8246 sd 0.0756 [+0.6499, +0.9586] | B +0.5550: z_B -3.65, members >= B 20/20
+     recovery (first 4,000 slots, 5 members) [0.9911, 0.9923, 0.9914, 0.992, 0.9934]; two-parse share of chunk tokens median 0.0061; null share 0.000
+  B/P-REC lam (1.0, 1.5, 1.5) nu 0.3:
+     D2         median +0.1846 sd 0.0046 [+0.1753, +0.1931] | B +0.2281: z_B +9.32, members >= B 0/20
+     D6         median +0.2163 sd 0.0068 [+0.2036, +0.2286] | B +0.1722: z_B -6.56, members >= B 20/20
+     G2_FK_z    median +6.4574 sd 1.8553 [+3.3636, +10.2936] | B +6.3103: z_B -0.03, members >= B 11/20
+     ASYM_FK_z  median +3.2460 sd 1.4966 [+1.2150, +6.4102] | B +3.3819: z_B +0.07, members >= B 9/20
+     SAME_RATIO median +0.9207 sd 0.0864 [+0.7978, +1.1440] | B +0.5550: z_B -4.46, members >= B 20/20
+     D3         median -0.4503 sd 0.1186 [-0.6683, -0.2325] | B +0.0148: z_B +3.83, members >= B 0/20
+     recovery (first 4,000 slots, 5 members) [0.9938, 0.9901, 0.9947, 0.9916, 0.9933]; two-parse share of chunk tokens median 0.0061; null share 0.299
+runtime 37 s

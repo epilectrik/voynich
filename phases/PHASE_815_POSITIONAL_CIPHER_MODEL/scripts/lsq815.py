@@ -48,7 +48,7 @@ S = K.S                     # lsq812
 Q = S.Q                     # lsq811
 PANEL_RE = PS.GLYPH_RE
 ALPHABET = 'abcdefghijklmnopqrstuvwxyz'
-ALPHA_SMOOTH = 0.5
+KAPPA = 5.0                  # pseudo-counts added to observed and expected counts of every cell (design audit D11)
 RESPACING = 17 / 36          # the published standard respacing: probability of a one-letter chunk
 
 
@@ -111,6 +111,9 @@ class Cipher:
         self.nulls = Counter({p: w for p, w in cand.items() if not letters(p)})
         self.null_dropped = sorted(set(cand) - set(self.nulls))
         self.null_set = set(self.nulls)
+        rank = sorted(self.nulls, key=lambda x: (-self.nulls[x], x))
+        self.null_sets = {'ALL': Counter(self.nulls), 'TOP3': Counter({x: self.nulls[x] for x in rank[:3]}),
+                          'TOP1': Counter({rank[0]: self.nulls[rank[0]]})}
 
     def options(self, chunk):
         return self.uni[chunk] if len(chunk) == 1 else self.bi[chunk]
@@ -163,11 +166,14 @@ def b_tables(sk):
 
 
 def _ratio(table, keys_a, keys_b):
-    """Smoothed P(b | a) / P(b) as a matrix over keys_a x keys_b (rows: context; columns: outcome)."""
-    M = np.array([[table.get((a, b), 0) for b in keys_b] for a in keys_a], dtype=float) + ALPHA_SMOOTH
-    cond = M / M.sum(1, keepdims=True)
-    marg = M.sum(0) / M.sum()
-    return cond / marg[None, :]
+    """Observed over expected count of each cell, shrunk toward 1: (n_ab + KAPPA) / (E_ab + KAPPA), with
+    E_ab = n_a P(b) the count expected if the outcome did not depend on the context. A cell needs real evidence to move
+    far from 1, whether its row or its column is thin (design audit D11: add-0.5 smoothing had given ratios up to 29 on
+    rows of 2-40 pairs; shrinking rows alone still gave up to 85 on columns seen 5-6 times)."""
+    M = np.array([[table.get((a, b), 0) for b in keys_b] for a in keys_a], dtype=float)
+    pb = M.sum(0) / max(M.sum(), 1.0)
+    E = M.sum(1, keepdims=True) * pb[None, :]
+    return (M + KAPPA) / (E + KAPPA)
 
 
 class Conventions:
@@ -197,29 +203,43 @@ class Conventions:
 
 # ------------------------------------------------------------------ the encoder
 class Encoder:
-    def __init__(self, cipher, conv, lam=(1.0, 1.0, 1.0), nu=0.0):
+    """lam = (lambda_J, lambda_Z, lambda_L, lambda_D): junction, zone, line state, and line-start avoidance (an option
+    whose first glyph equals the first glyph of the line above is weighted exp(-lambda_D); added after the design audit
+    D3 because the line-state table alone left the same-start ratio at 0.82-0.92). nu: null rate; null_kind: 'TOP1',
+    'TOP3' or 'ALL'."""
+
+    def __init__(self, cipher, conv, lam=(1.0, 1.0, 1.0, 0.0), nu=0.0, null_kind='TOP1'):
         self.c, self.v = cipher, conv
-        self.lJ, self.lZ, self.lL = lam
-        self.nu = nu
+        lam = tuple(lam) + (0.0,) * (4 - len(lam))
+        self.lJ, self.lZ, self.lL, self.lD = lam
+        self.nu, self.null_kind = nu, null_kind
         self.J, self.Zf, self.Zl, self.Ls = conv.J ** self.lJ, conv.Zf ** self.lZ, conv.Zl ** self.lZ, conv.Ls ** self.lL
+        self.avoid = float(np.exp(-self.lD))
         self._opt = {}
 
     def _options(self, key):
         if key not in self._opt:
-            d = self.c.nulls if key is None else self.c.options(key)
+            d = self.c.null_sets[self.null_kind] if key is None else self.c.options(key)
             ws = list(d)
             ids = np.array([self.v.ids(w) for w in ws], dtype=np.int64)
             self._opt[key] = (ws, np.array([d[w] for w in ws]), ids[:, 0], ids[:, 1], ids[:, 2])
         return self._opt[key]
 
-    def choose(self, key, slot, prev_tok_ids, above_ids, rng):
+    def choose(self, key, slot, prev_tok_ids, above_ids, rng, use_first=True, use_last=True):
+        """use_first: the factors that read the option's first glyph (J, Zf, L, D); use_last: Zl."""
         ws, base, f, l_, e = self._options(key)
         li, p, zone, adj, above = slot
-        w = base * self.Zf[zone, f] * self.Zl[zone, l_]
-        if adj and prev_tok_ids is not None:
-            w = w * self.J[prev_tok_ids[1], f]
-        if above_ids is not None:
-            w = w * self.Ls[above_ids[2], e]
+        w = base.copy()
+        if use_last:
+            w = w * self.Zl[zone, l_]
+        if use_first:
+            w = w * self.Zf[zone, f]
+            if adj and prev_tok_ids is not None:
+                w = w * self.J[prev_tok_ids[1], f]
+            if above_ids is not None:
+                w = w * self.Ls[above_ids[2], e]
+                if self.lD and above_ids[2]:
+                    w = np.where(e == above_ids[2], w * self.avoid, w)
         cw = np.cumsum(w)
         i = int(np.searchsorted(cw, rng.random() * cw[-1], side='right'))
         i = min(i, len(ws) - 1)
@@ -242,27 +262,38 @@ def chunk_stream(pt_lines, rng):
         i += 1
 
 
-def encode(enc, sk, sl, pt_lines, rng):
-    """Writes the skeleton's certain slots in order. Returns (lines with None at blockers, chunks written in order,
-    per-slot flag 'N' for a null, 'C' for a chunk)."""
+def encode(enc, sk, sl, pt_lines, rng, sr=0.0):
+    """Writes the skeleton's certain slots in order. With probability sr a chunk slot takes two chunks written as one
+    joined word (the published 3% space removal, at the slot level): the first part is steered on its first glyph, the
+    second on its last (design audit D10). Returns (lines with None at blockers, chunks in order, per-slot kind
+    'N' null / 'C' chunk / 'CC' joined, the underlying tokens before joining in chunk order for decipherability)."""
     stream = chunk_stream(pt_lines, rng)
-    toks, ids, chunks, kind = [], [], [], []
+    toks, ids, chunks, kind, under = [], [], [], [], []
     for k, slot in enumerate(sl):
         prev = ids[k - 1] if k > 0 else None
         above = ids[slot[4]] if slot[4] is not None else None
         if enc.nu > 0 and rng.random() < enc.nu:
             w, i3 = enc.choose(None, slot, prev, above, rng)
             kind.append('N')
+        elif sr > 0 and rng.random() < sr:
+            c1, c2 = next(stream), next(stream)
+            w1, a = enc.choose(c1, slot, prev, above, rng, use_first=True, use_last=False)
+            w2, b = enc.choose(c2, slot, None, None, rng, use_first=False, use_last=True)
+            w, i3 = w1 + w2, (a[0], b[1], a[2])
+            chunks += [c1, c2]
+            under += [w1, w2]
+            kind.append('CC')
         else:
             ch = next(stream)
             w, i3 = enc.choose(ch, slot, prev, above, rng)
             chunks.append(ch)
+            under.append(w)
             kind.append('C')
         toks.append(w)
         ids.append(i3)
     it = iter(toks)
     lines = [[None if w is None else next(it) for w in ws] for ws in sk['lines']]
-    return lines, chunks, kind
+    return lines, chunks, kind, under
 
 
 # ------------------------------------------------------------------ decipherability
@@ -274,6 +305,19 @@ def load_decrypter():
     spec.loader.exec_module(d)
     maps = d.build_reverse_mappings(pd.read_csv(H.NAIBBE_DIR / 'references/naibbe_tables.csv'))
     return d, maps
+
+
+def recovery_any(dec, under, chunks):
+    """Decipherability gate (design audit D4): the share of written chunk tokens (before space removal and noise, nulls
+    excluded) for which some parse by the published decryptor gives back the chunk. 1.0 when every option decodes."""
+    d, maps = dec
+    ok = 0
+    for tok, ch in zip(under, chunks):
+        r = d.decrypt_naibbe_token(tok, *maps, basic=True)
+        alts = r[1:-1].split('|') if r.startswith('(') else [r]
+        alts = [a.replace('*', '').replace(' ', '').replace('[?]', '') for a in alts]
+        ok += ch in alts
+    return ok / max(len(chunks), 1)
 
 
 def recovery(dec, cipher, lines, chunks):
@@ -294,13 +338,14 @@ def recovery(dec, cipher, lines, chunks):
 
 
 # ------------------------------------------------------------------ statistics
-def g2_only(paras):
-    """PHASE_811's G2 and ASYM z (FK coding) and SAME_RATIO only, under N with 200 draws: the fit statistic for the
-    line-state convention (built in). Held-out line-start statistics are never computed here."""
+def g2_only(paras, rng=None, nnull=500):
+    """PHASE_811's G2 and ASYM z (FK coding) and SAME_RATIO only, under N (500 draws, as the run's instrument; design
+    audit D16): the fit statistics of the line-state and avoidance conventions. Held-out line-start statistics are never
+    computed here."""
     d = S.build(paras)[0]
     seqs = d['seqs']
-    rng = np.random.default_rng(0)
-    idx = T.X.null_index_hybrid(seqs, 200, rng)
+    rng = np.random.default_rng(0) if rng is None else rng
+    idx = T.X.null_index_hybrid(seqs, nnull, rng)
     D = [s[np.vstack([np.arange(len(s))[None, :], i])] for s, i in zip(seqs, idx)]
     dfk = S.recode(d)
     Tb = Q.tables(D, dfk)

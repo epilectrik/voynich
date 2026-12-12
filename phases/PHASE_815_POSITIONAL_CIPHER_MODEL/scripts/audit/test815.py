@@ -76,15 +76,24 @@ def main():
     p(f'T4 slot zones and adjacency equal the panel Corpus: {ok4}')
     # T5
     pt = L.H.plaintext('P-REC', cip.m)[0]
-    lines, chunks, kind = L.encode(L.Encoder(cip, conv, (1.0, 1.0, 1.0), 0.1), sk, sl, pt, np.random.default_rng(3))
+    lines, chunks, kind, under = L.encode(L.Encoder(cip, conv, (1.0, 1.0, 1.0, 2.0), 0.1, 'TOP3'), sk, sl, pt,
+                                          np.random.default_rng(3), sr=0.03)
     ok5 = all((a is None) == (b is None) for x, y in zip(sk['lines'], lines) for a, b in zip(x, y)) and \
         all(len(x) == len(y) for x, y in zip(sk['lines'], lines))
-    p(f'T5 blockers kept and every certain slot filled: {ok5}; nulls written {kind.count("N")} of {len(kind)}')
+    p(f'T5 blockers kept and every certain slot filled: {ok5}; nulls written {kind.count("N")}, joined slots '
+      f'{kind.count("CC")} of {len(kind)}')
+    # T7 null sets by the fixed rule; T8 any-parse recovery with nulls and space removal
+    ns = cip.null_sets
+    ok7 = len(ns['ALL']) == 66 and list(ns['TOP1']) == ['ch'] and sorted(ns['TOP3']) == ['ch', 'cph', 'cth']
+    p(f'T7 null sets: ALL {len(ns["ALL"])}, TOP3 {sorted(ns["TOP3"])}, TOP1 {list(ns["TOP1"])}: {ok7}')
+    ra = L.recovery_any((d, maps), under, chunks)
+    ok8 = ra >= 0.999
+    p(f'T8 any-parse recovery with three nulls at 0.10 and 3% space removal: {ra:.5f} ({ok8})')
     # T6
     ok6 = all(np.all(np.isfinite(M)) and np.all(M > 0) for M in (conv.J, conv.Zf, conv.Zl, conv.Ls)) and \
         conv.J[0, 0] == 1 and conv.Ls[0, 0] == 1
     p(f'T6 ratio matrices finite and positive, unseen units ratio 1: {ok6}')
-    p('ALL PASS' if (ok / n > 0.98 and not nd and dev < 0.01 and ok4 and ok5 and ok6) else 'CHECK')
+    p('ALL PASS' if (ok / n > 0.98 and not nd and dev < 0.01 and ok4 and ok5 and ok6 and ok7 and ok8) else 'CHECK')
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text('\n'.join(log) + '\n', encoding='utf-8')
 

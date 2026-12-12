@@ -1,8 +1,9 @@
 # PHASE_815 — Can a decipherable verbose cipher with scribal conventions reproduce Currier B?
 
-**Status:** PRE-REGISTRATION v1 (2026-12-11). Not locked. Not yet audited. No held-out statistic (section 4.5) has
-been computed on any model output. The fitting (section 4.4) computed only the statistics each convention is built to
-produce.
+**Status:** PRE-REGISTRATION v2 (2026-12-12). Revised after the lean-expert design audit
+(`results/audit/lean_design_audit.md`, D1–D20; five blocking items, all addressed, section 10). Not locked. No
+held-out statistic (section 4.6) has been computed on any unscrambled model output. The fitting computed only the
+statistics each knob is built to produce.
 
 ---
 
@@ -10,208 +11,275 @@ produce.
 
 - **Origin.** After PHASE_814 the user asked what fits if Currier B carries coherent information. The best-fitting
   family named was an encoding in which the same underlying unit can be written several ways, with the choice tied to
-  position. Its concrete forms (modified verbose or homophonic ciphers) are listed as untested rivals in
-  STATUS_BRIEF §4, and C2080's scope says "a modified Naibbe (e.g. line-initial conventions, boundary rules) is a new
-  test". The user agreed to build one and run it through the battery ("go ahead", 2026-12-11).
-- **The base.** The Naibbe cipher (Greshko 2025, Cryptologia; GV1 tables, PHASE_757's verified harness) is a
+  position. Its concrete forms (modified verbose or homophonic ciphers) are untested rivals in STATUS_BRIEF §4, and
+  C2080's scope says "a modified Naibbe (e.g. line-initial conventions, boundary rules) is a new test". The user
+  agreed to build one and run it through the battery ("go ahead", 2026-12-11).
+- **The base.** The Naibbe cipher (Greshko 2025, Cryptologia; GV1 tables; PHASE_757's verified harness) is a
   decipherable verbose homophonic substitution cipher of real plaintext. As published it is excluded (C2080): B lies
   outside it on edge-glyph coupling (D2), adjacent repetition (D3), line-zone dependence (D6), order information beyond
   edge coupling (D5), and in 15 of 64 variants on cross-folio trigram recurrence (D4).
 - **The modification.** In a verbose homophonic cipher the encoder chooses freely among the homophones of each chunk;
-  every choice decodes to the same letters. The published cipher makes that choice with a deck of cards. Here it is
-  made with the card weights times three scribal conventions:
+  every choice decodes to the same letters. The published cipher makes that choice with cards. Here it is made with
+  the card weights times four scribal conventions, each a ratio taken from Currier B and raised to a fitted strength:
   - **J (junction):** prefer homophones whose first glyph suits the last glyph of the word before;
   - **Z (line zone):** prefer homophones whose first and last glyphs suit the word's place in the line;
   - **L (line state):** for a line's first word, prefer homophones whose first glyph suits the first glyph of the line
-    above.
-  Family B adds **nulls**: at each word slot, with probability ν, a meaningless token from a reserved set that the
-  reader drops.
-- **Q.** Does any decipherable variant reproduce B on the statistics its conventions were not built to produce?
+    above;
+  - **D (avoidance):** for a line's first word, weight homophones that repeat the first glyph of the line above by
+    exp(−λD).
+  The null families add **nulls**: at each slot, with probability ν, a meaningless token from a small reserved set
+  that the reader drops.
+- **Q.** Does any decipherable variant whose fitted targets are reached reproduce B on the statistics its
+  conventions were not built to produce?
 
 ## 2. What is already known, and what is not blind
 
-- **B's values are known** for every statistic used here: PHASE_757's D2–D6 and descriptives, PHASE_811–813's
-  line-start statistics, PHASE_814's KOFF.
-- **The published cipher's values are known** (PHASE_757, C2080): D3 −1.07 to −0.59 (repeats suppressed; B +0.015);
-  D5 0.050–0.127 (B 0.040). Family A changes only which homophone is chosen, so its D3 is **anticipated** to remain
-  suppressed: a cipher of real text repeats adjacent tokens only when the same chunk recurs, and the conventions do
-  not create such recurrences. Family B's nulls are meant to address D3, which is therefore fitted there.
-- **Exposed in design** (model side, built-in statistics only):
-  - one member per setting (P-REC, seed 11): unsteered D2 0.011, D6 −0.001, line-start G2 z +0.53, same-start ratio
-    0.907; with all strengths 1: D2 0.147, D6 0.074, G2 z +2.15, ratio 0.758; with all strengths 2: D2 0.375, D6
-    0.151, G2 z +7.51, ratio 0.808; strengths 1 with ν 0.10: D2 0.150, D6 0.094, G2 z +4.07, ratio 0.796. Letter
-    recovery 0.991–0.993 in all;
-  - the fitting's pilot medians of D2, D6, G2 z (and D3 in family B, ν ≥ 0.025) on 10 members per grid point
-    (`results/fit815_log.txt`).
-- **Never computed on model output:** D4, D5, lag 2 (G2L2), confinement (X_ROW_S), start-word likeness (KOFF),
-  vocabulary (types, single-occurrence share), and D3 in family A.
+**B's values are known** for every statistic used here (PHASE_757 panel and descriptives; PHASE_811–813 line-start
+statistics; PHASE_814's KOFF). **The published cipher's values are known** (PHASE_757).
+
+**Anticipated outcomes, per statistic** (design audit D6; written before any held-out statistic is computed on model
+output):
+
+| Statistic | B | Known reference | Anticipated |
+|---|---|---|---|
+| D3 (BASE, family A) | +0.015 | PHASE_757 −1.07 to −0.59; v1 family-B pilots at ν 0.025: −0.61 to −0.85 | outside, B above |
+| single-occurrence type share | 0.669 | GV1/GV2 0.41–0.54 (PHASE_757); 0.585 with 3% space removal and noise; grille fits 0.45–0.65 (PHASE_778) | outside, B above |
+| types | 4,640 | PHASE_757 example 5,666; C2085 GV1 4,255 per 20,000 tokens | direction uncertain; steering lowers types |
+| D5 | 0.040 | PHASE_757: B below every variant mean; steering lowers the homophone dilution of chunk order | outside, B below (family A); open in the null families, where nulls dilute order |
+| KOFF | excess −0.0004 (at null) | no copying mechanism in the model | in band (a floor; section 4.6) |
+| G2L2_FK | z +0.10 (at null) | first-order line state only | in band (a floor) |
+| X_ROW_S_FK | z +0.74 (near null) | no mechanism | in band (a floor) |
+| D4 | 2.41–2.47 | PHASE_757 GV1/P-REC/stream z +1.75; steering concentrates homophones (raises recurrence) | **open** |
+
+**The expected reading in advance:** NOT REPRODUCED in family A, on D3 and the single-occurrence share. D4 is the main
+open statistic; D5 is open in the null families. Family A's D3 is held out but **not blind** (the v1 pilots and
+PHASE_757 give it).
+
+**Exposed in design** (model side; built-in statistics, letter recovery, and the null-concentration check):
+- v1 design members and the v1 fit (`results/audit/fit815_v1*`): D2, D6, line-start G2 and same-start ratio at several
+  settings; the 66-null family's D3 pilots (−0.81 to −0.40 at ν 0.025–0.30).
+- The design audit's checks (`results/audit/lean815_*`):
+  - built-in statistics at the v1 fitted settings on 20 members;
+  - first-parse recovery 0.988–0.995 (two-parse strings, share 0.006 in every variant);
+  - null concentration: one null (TOP1, `ch`) reaches D3 −0.012 [−0.065, +0.015] at ν 0.20; three nulls −0.33 to −0.43;
+    66 nulls −0.52 to −0.65 (ν 0.10–0.30).
+- v2 tests and checks (this revision): same-start ratio 0.882 / 0.513 / 0.228 at λD 0 / 2 / 4 (one P-REC member); any-parse
+  recovery 1.0000.
+- The v2 fit's pilot and verification values of D2, D6, G2, same-start ratio and (null families) D3
+  (`results/fit815_log.txt`).
+
+**Never computed on unscrambled model output:** D4, D5, G2L2, X_ROW_S, KOFF, K1OFF, types, single-occurrence share,
+and D3 in BASE and family A.
 
 ## 3. Data
 
-- **Currier B:** the H-track P-placement skeleton of PHASE_812–814 (`lsq812.skeleton`): 21,610 certain word slots in
-  B's lines, blockers at uncertain words, paragraphs as `lsq812.paragraphs`. The run asserts the skeleton hash against
-  PHASE_813's record.
-- **Plaintexts:** PHASE_757's four (`naibbe_harness.plaintext`): P-REC (Latin recipe, Codicillus), P-PHA (Latin
-  pharmacy, Antidotarium), P-ITA (Italian, Dante's Inferno), P-NH (Latin prose, Pliny's Natural History), cleaned by
-  the published `clean_line`.
-- **Cipher:** the published GV1 code and tables (external/naibbe-cipher, commit f2675ec; checksummed).
+- **Currier B:** the H-track P-placement skeleton of PHASE_812–814 (`lsq812.skeleton`): 21,610 certain word slots,
+  blockers at uncertain words, paragraphs as `lsq812.paragraphs`. The run asserts the skeleton hash against PHASE_813.
+- **Plaintexts:** PHASE_757's four: P-REC (Latin recipe, Codicillus), P-PHA (Latin pharmacy, Antidotarium), P-ITA
+  (Italian, Dante's Inferno), P-NH (Latin prose, Pliny's Natural History); source files checksummed.
+- **Cipher:** the published GV1 code and tables (external/naibbe-cipher, commit f2675ec); checksummed.
+- **Transcription noise:** PHASE_757's H–F-matched model (ρ 0.068 per token; `noise_model.json`, checksummed), applied
+  to every model member, including in the fitting, because B is a transcription (design audit D10).
 
 ## 4. Design (`scripts/lsq815.py`)
 
 ### 4.1 The cipher's options
-- Respacing as published: each plaintext line is cut into one-letter chunks (probability 17/36 at each step) and
-  two-letter chunks; the stream continues from a random start line and cycles.
-- A one-letter chunk has up to six homophones (the six tables' entries), a two-letter chunk up to 36 (prefix entry ×
-  suffix entry), minus strings that equal a one-letter token (the published UNAMBIGUOUS rule). Base weight: the card
-  weights (20, 8, 8, 8, 4, 4 of 52), multiplied for prefix × suffix, summed where two tables give the same string.
-- Letters the published cleaner removes (no table entries) do not occur.
-- **Simplification:** the published cipher draws tables from a shuffled deck without replacement; here each choice is
-  independent with the card weights (test T3: frequencies within 0.006 of the weights when unsteered).
-- Decodability by construction: 99.46% of all options decode to their chunk with the published decryptor (test T1);
-  the rest are bigram strings with two parses, which the published cipher shares.
+- Respacing as published (one-letter chunk with probability 17/36 at each step); the stream starts at a random
+  plaintext line; no member cycles its plaintext (design audit).
+- Homophones: up to 6 per one-letter chunk, up to 36 per two-letter chunk (prefix × suffix), minus strings equal to a
+  one-letter token (the published UNAMBIGUOUS rule). Base weight: card weights (20, 8, 8, 8, 4, 4 of 52).
+- **Simplification:** independent draws with the card weights instead of a shuffled deck. Consecutive draws repeat a
+  table with probability 0.231 against 0.216 under the deck (design audit D15), which favours the model slightly on D3.
+- **Decodability:** every option decodes to its chunk under some parse of the published decryptor (19,050 of 19,050);
+  18,947 do so under the first parse (the tables' two-parse strings).
 
 ### 4.2 Conventions
-Each convention is a ratio from Currier B's real text on the skeleton, smoothed (add 0.5), raised to its strength λ:
-- **J:** P_B(first glyph | last glyph of the previous token in the same line segment) / P_B(first glyph); applied when
-  the slot follows another certain slot in the same line with no blocker between (PHASE_757's adjacency).
-- **Z:** P_B(first glyph | zone) / P_B(first glyph) × P_B(last glyph | zone) / P_B(last glyph); zones as PHASE_757's
-  D6: the line's first position, its last position, others (blockers count as positions).
-- **L:** for a line's first word, when the line above in the same paragraph has a certain first word:
-  P_B(first glyph | first glyph of the line above) / P_B(first glyph of such a line).
-- Glyph units: PHASE_757's panel units for J and Z (the units of D2 and D6), PHASE_786's for L (the units of the
-  line-start statistics).
-- An option's weight is base × J^λJ × Z^λZ × L^λL; the encoder draws one option in proportion.
+- Each convention is an observed-over-expected ratio from Currier B's real text on the skeleton, shrunk toward 1:
+  (n + κ) / (E + κ), with E the count expected if the outcome did not depend on the context and κ = 5 (design audit
+  D11; the v1 add-0.5 smoothing gave ratios up to 29 on thin rows). The largest ratios are now well supported (J: s→a
+  4.9 from 164 pairs; L: q→ch 2.7 from 28).
+- **J:** context = the last glyph of the previous token in the same line segment (PHASE_757's adjacency).
+- **Z:** context = zone (the line's first position, its last, others; blockers count as positions), applied to the
+  first and to the last glyph.
+- **L:** context = the first glyph of the line above, same paragraph (PHASE_786 units).
+- **D:** a homophone whose first glyph equals the first glyph of the line above is weighted exp(−λD).
+- An option's weight is base × J^λJ × Z^λZ × L^λL × D; the encoder draws one option in proportion.
+- **The model carries B's tables, not only fitted numbers** (design audit D19): its J, Z and L ratios are B's.
 
-### 4.3 Nulls (family B)
-At each certain slot, with probability ν, the encoder writes a null instead of the next chunk. Nulls are the
-published prefix entries that are never a whole token and that the published decryptor parses as no letters (66 of
-69 candidates; T2). Their weight is the card weight of their table; the conventions apply to them as to any token.
+### 4.3 Nulls
+- At each slot, with probability ν, the encoder writes a null instead of the next chunk. Null candidates: the published
+  prefix entries that are never a whole token and that the decryptor parses as no letters (66).
+- **Null sets, chosen by a fixed rule, never from B:** candidates ranked by card weight, then alphabetically. TOP1 = the
+  first (`ch`); TOP3 = the first three (`ch`, `cph`, `cth`); ALL = all 66.
+- **Families:** A (no nulls), B1 (TOP1), B3 (TOP3). The 66-null family of v1 is kept only as a record: **FIT AT GRID
+  EDGE, D3 not reached** (ν 0.30, D3 about −0.43 against B's +0.015), scoped to that null set (design audit D5); it is
+  not run.
 
 ### 4.4 Fitting (pre-lock; `scripts/fit815.py`; `results/fit815.json`, `fit815_log.txt`)
-- **Per plaintext and family.** Coordinate descent from λ = (1, 1, 1) (ν = 0.10 in family B), two passes. Each
-  coordinate takes the grid value whose pilot median is closest to B's value on its own statistic, the others fixed:
-  λJ on D2, λZ on D6, λL on PHASE_811's G2 z (FK coding, N, 200 draws), ν on D3 (family B only).
-- **Grids:** λ ∈ {0.5, 1, 1.5, 2, 2.5, 3}; ν ∈ {0.025, 0.05, 0.10, 0.15, 0.20, 0.30} (zero excluded, so family A's D3
-  is never computed).
-- **Pilot:** 10 members per grid point, seeds `[815, 900 + family, plaintext, coordinate, pass, grid index, member]`,
-  disjoint from the run's.
-- A fitted value at a grid edge is recorded as such; it means the statistic may not be reachable inside the grid.
-- **Fitted values** (`results/fit815.json`; 710 s; B's targets D2 0.228, D6 0.172, G2 z +6.47 with this
-  instrument, D3 +0.015):
+- Knobs and their fit statistics: λJ on D2, λZ on D6, λL on PHASE_811's G2 z (FK, N, 500 draws), λD on the same-start
+  ratio, ν on D3 (B1, B3). Every member is written with transcription noise before measurement.
+- Fits: A × {P-REC, P-PHA, P-ITA, P-NH}; B1 and B3 × {P-REC, P-NH}.
+- **Stage 1:** coordinate descent on coarse grids (λJ, λZ, λL ∈ {0.5 … 3}; λD ∈ {0, 1, 2, 3, 4, 6}; ν ∈ {0.025 …
+  0.30}), 10 members per point, two passes.
+- **Stage 2:** for each knob, bisection between the coarse neighbours that bracket B's value, 30 members per
+  evaluation, 4 halvings; passes repeated (at most 3) until no knob moves by more than 0.05 (ν 0.01). A knob whose
+  coarse curve does not bracket B's value stays at its grid edge and is flagged.
+- **Stage 3 (verification gate):** 50 fresh members at the final point. **PASS if B lies inside the members' 10–90%
+  band on every fitted target** (D2, D6, G2; D3 in B1 and B3). The same-start ratio is reported separately: a target
+  where reachable (section 4.6).
+- **A variant whose fit fails verification is not run**; it is recorded as FIT NOT REACHED (pre-lock). The SR3 variants
+  use the P-REC fit of their family.
+- B's targets with the fit instruments: (to be filled).
+- **Fitted values and verification:** (to be filled from `results/fit815.json`).
 
-  | Family / plaintext | λJ | λZ | λL | ν | Grid edge |
-  |---|---|---|---|---|---|
-  | A / P-REC | 1.5 | 2.0 | 1.5 | 0 | none |
-  | A / P-PHA | 1.5 | 2.0 | 2.0 | 0 | none |
-  | A / P-ITA | 1.5 | 2.0 | 2.0 | 0 | none |
-  | A / P-NH | 1.5 | 2.0 | 2.0 | 0 | none |
-  | B / P-REC | 1.0 | 1.5 | 1.5 | 0.30 | ν |
-  | B / P-PHA | 1.0 | 1.5 | 1.5 | 0.30 | ν |
-  | B / P-ITA | 1.0 | 1.0 | 1.5 | 0.30 | ν |
-  | B / P-NH | 1.0 | 1.5 | 1.5 | 0.30 | ν |
+### 4.5 Variants (`scripts/run815.py`; 1,000 members each; every member noised)
 
-  - In family A, the strengths reach B's D2, D6 and G2 inside the grid (second-pass medians bracket B's values).
-  - **In family B, ν stops at the grid edge: D3 is not reached.** At ν = 0.30 (three slots in ten written as nulls)
-    the pilot medians of D3 are −0.42, −0.45, −0.40 and −0.44, against B's +0.015; at ν 0.025–0.20 they lie between
-    −0.81 and −0.48. With this null set, nulls do not bring adjacent repetition to chance. This is an expressibility
-    limit of the family as designed, observed in the fitting, before the lock.
-  - The pilot D3 values at small ν also show approximately what family A's held-out D3 will be (about −0.5 to −0.8),
-    consistent with the published cipher's −1.07 to −0.59 (section 2). Family A's D3 is therefore not blind.
-
-### 4.5 Statistics
-
-| Statistic | Source | Role |
+| Variant | Plaintext | Strengths, nulls, space removal |
 |---|---|---|
-| D2 edge-glyph coupling | PHASE_757 | built in (λJ) |
-| D6 line-zone dependence | PHASE_757 | built in (λZ) |
-| G2_FK, ASYM_FK (line-start link), SAME_RATIO (avoidance) | PHASE_811/813 (`lsq813.measure`, N, 500 draws) | built in (λL) |
-| D3 adjacent repetition | PHASE_757 | **held out** in BASE and family A; built in (ν) in family B |
-| D4 cross-folio trigram recurrence | PHASE_757 | **held out** |
-| D5 order information beyond edge coupling | PHASE_757 | **held out** |
-| G2L2_FK (lag 2) | PHASE_811/813 | **held out** |
-| X_ROW_S_FK (confinement: other words of the line above → start below) | PHASE_812/813 | **held out** |
-| KOFF (start-word likeness beneath the first glyph) | PHASE_814 (X, 1,000 draws) | **held out** |
-| types, single-occurrence type share | PHASE_757 descriptives | **held out** |
-| Zipf slope, mean token length, maximum identical run, K1OFF, ASYM_TRIM_FK | PHASE_757, 811–814 | descriptive |
+| BASE/P-REC | P-REC | no steering, no nulls (the published choice, independent draws); pipeline check only, no reading |
+| A/P-REC, A/P-PHA, A/P-ITA, A/P-NH | each | fitted λ; no nulls |
+| A/P-REC/SR3 | P-REC | A/P-REC's λ; 3% space removal (a slot takes two chunks written as one word; the first part steered on its first glyph, the second on its last) |
+| B1/P-REC, B1/P-NH, B1/P-REC/SR3 | | fitted λ and ν; one null |
+| B3/P-REC, B3/P-NH, B3/P-REC/SR3 | | fitted λ and ν; three nulls |
 
-## 5. Variants, run and readings (`scripts/run815.py`)
+Seeds `[815, variant, member]` (encoding), `[…, 1]` (noise), `[…, 3]` (statistics); B `[815, 99]`. Smoke: seed base 8150.
 
-### 5.1 Variants (1,000 members each)
+### 4.6 Statistics and their roles
 
-| Variant | Plaintext | Strengths, nulls | Noise |
-|---|---|---|---|
-| BASE/P-REC | P-REC | λ = (0, 0, 0), ν = 0 (the published cipher's choice, independent draws) | none |
-| A/P-REC, A/P-PHA, A/P-ITA, A/P-NH | each | fitted λ, ν = 0 | none |
-| A/P-REC/noise | P-REC | fitted λ, ν = 0 | PHASE_757's H–F-matched transcription noise |
-| B/P-REC, B/P-PHA, B/P-ITA, B/P-NH | each | fitted λ and ν | none |
-| B/P-REC/noise | P-REC | fitted λ and ν | PHASE_757's H–F-matched noise |
+| Role | Statistics | Use |
+|---|---|---|
+| **fitted targets** | D2, D6, G2_FK; the same-start ratio where its fit verified; D3 in B1, B3 | must be reached (5.3) |
+| **built in, not fitted** | ASYM_FK; the same-start ratio where its fit did not verify | reported; "B outside on [statistic], built in, not reached" |
+| **discriminating held-out** | D3 (BASE and family A only; anticipated), D4, D5, types, single-occurrence share | decide the reading |
+| **guards** | KOFF, G2L2_FK, X_ROW_S_FK | floors for this model class: B and the model are both near null, so they detect overshoot only (design audit D9) |
+| descriptive | Zipf slope, mean token length, maximum identical run, top-token share, ASYM_TRIM_FK, G2 per-pair excess, K1OFF | reported |
 
-Seeds `[815, variant, member]` (encoding), `[815, variant, member, 1]` (noise), `[815, variant, member, 3]`
-(statistics); B `[815, 99]`. Layout: stream (tokens poured into B's certain slots in order).
+- D3 and D4 were certified by controls that do not build them in (PHASE_757, 778). D5 was certified only by a control
+  that builds it in (M1); an outside D5 is stated so. Types and the single-occurrence share were never certified;
+  their member spread is small, so small gaps reach p2 ≤ 0.01 (section 5.4).
+- G2 z is not scale-free; its per-pair excess is reported beside it (design audit D17).
 
-### 5.2 Gates
-- **Decipherability:** on the first 20 members of every variant, a reader who drops the nulls and decrypts the first
-  4,000 slots with the published decryptor recovers at least 0.99 of the plaintext letters (PHASE_757's G1 threshold).
-  A variant that fails is NOT DECIPHERABLE and is not read.
+## 5. Gates, placement and the reading
+
+### 5.1 Gates
+- **Decipherability:** on every chunk of the first 20 members of each variant (before space removal and noise; nulls
+  excluded), the share recovered under some parse of the published decryptor is at least 0.999. First-parse letter
+  recovery (PHASE_757's measure) is reported as descriptive.
+- **BASE pipeline check** (design audit D13): BASE's members' medians must lie within D2 [0.002, 0.015], D3 [−1.3,
+  −0.4], D5 [0.03, 0.15], D6 [−0.01, 0.02] (PHASE_757's published-cipher ranges, widened for noise and independent
+  draws). If not, every reading is UNRESOLVED (pipeline). BASE itself gets no reading.
 - **Bad members:** more than 5% failed members makes a variant UNRESOLVED.
-- **Pipeline check (descriptive):** BASE should sit near PHASE_757's published-cipher values on D2, D3, D5, D6.
 
-### 5.3 Placement and the reading
+### 5.2 Placement
 B's value on each statistic is placed against the variant's members with PHASE_812's `place`: outside at p2 ≤ 0.01 (at
-most 4 of 1,000 members at or beyond B), in band at 5–95%, otherwise tail.
+most 4 of 1,000 at or beyond B), in band at 5–95%, otherwise tail.
 
-| Variant reading | Condition |
+### 5.3 The reading (checked in this order)
+
+| Reading | Condition |
 |---|---|
-| NOT DECIPHERABLE / UNRESOLVED | as in 5.2 |
-| NOT REPRODUCED on [statistics] | B outside the variant on at least one held-out statistic |
-| NOT SEPARATED on every held-out statistic | B outside on none |
+| UNRESOLVED (pipeline) / UNRESOLVED / NOT DECIPHERABLE | as in 5.1 |
+| **FIT NOT REACHED on [targets]** | B outside on a fitted target; held-out placements reported as descriptive, no NOT SEPARATED reading |
+| **NOT REPRODUCED on [statistics]** | B outside on a discriminating held-out statistic (family A's D3 marked "anticipated") or on a guard (marked "overshoot") |
+| **NOT SEPARATED on [the discriminating statistics]; guards at the floor** | none outside |
 
-Built-in statistics are reported with their placements ("reached" or not); they never change the reading.
-Multiplicity: with eight held-out statistics (seven in family B), a model that truly generates B would show at least
-one outside in about 8% of runs.
+Every reading also states the built-in statistics B lies outside of ("B outside on SAME_RATIO, built in, not
+reached").
+
+### 5.4 Reported with every variant (design audit D8)
+- **PHASE_757/778's locked exclusion rule, for comparison:** outside = B beyond the members' [min, max] and |z| > 3.09;
+  a variant excludes with at least two outside, including D3 or D4. Counted: D3 (family A only), D4, D5.
+- **Size check:** members 0–49 as pseudo-B, each placed against the other members under the same rule; the share that
+  would read NOT REPRODUCED (expected about 0.08 under exchangeability). If it exceeds 0.15, readings are given per
+  statistic only.
+- **Outside thresholds:** per statistic, the members' 0.4% and 99.6% quantiles: the interval B must leave to be called
+  outside. A NOT SEPARATED reading is bounded by them.
+- NOT REPRODUCED is a placement label, weaker than the exclusion rule. It is never called an exclusion.
 
 ## 6. Rule check
-(To be designed after the design audit: at least a scrambled smoke; possibly B-derived positive controls for the
-held-out statistics.)
+- **R1 scrambled smoke** (`PHASE815_SMOKE=1`): every model member and B scrambled (tokens within lines, lines within
+  paragraphs), vocabulary statistics of model members masked (design audit D1), seed base 8150; pipeline and finiteness
+  only, no thresholds.
+- **R2 fit verification** (section 4.4, stage 3): a gate.
+- **R3 BASE pipeline check** (section 5.1): a gate, in the run.
+- **R4 size check, R5 outside thresholds** (section 5.4): in the run.
+- No new positive control is needed for D3 and D4 (certified in PHASE_757/778); the guards are not decision-bearing
+  beyond overshoot.
 
 ## 7. Reading (pre-written)
 
-- **A variant NOT SEPARATED on every held-out statistic.** "A decipherable verbose homophonic cipher of [plaintext],
-  with its homophone choice steered by junction, line-zone and line-state conventions fitted to Currier B (and nulls
-  at rate ν), is not separated from B on adjacent repetition, cross-folio recurrence, order information, lag 2,
-  confinement, start-word likeness and vocabulary."
-  - This would be the first content-carrying model the project has not separated from B on these statistics. It is
-    not evidence that B is a cipher, nor of any content: other statistics are untested, the conventions are fitted to
-    B, and the tables were tuned on B by their author.
-- **Every variant NOT REPRODUCED.** Per held-out statistic, the number of variants in which B is outside and the side.
-  A statistic on which B is outside every decipherable variant is stated as: "B's [statistic] lies outside every
-  tested decipherable cipher of real plaintext with these conventions [side]." For D3 and D5 this bears on what a
-  content-carrying encoding of this family can produce: repeats suppressed below chance, or order information above
-  B's.
-- **Built-in statistics not reached** at the fitted strengths (a grid edge, or B outside the variant): "the conventions
-  could not produce B's [statistic] within this cipher's homophone choice", an expressibility limit of the family.
-- **Every reading:** "This is a measurement about one cipher family with fitted conventions. It is not evidence about
-  what produced B, and supports no reading of B's content."
+Every reading names: the statistics; that the guards are floors; that the model carries B's J, Z and L tables and
+fitted strengths; that the GV1 tables were tuned on B by their author.
 
-**Registry (proposed at the write-up):** one Tier-2 row (measurement about a generator family); a scope note on C2080
-("a modified Naibbe … is a new test": now tested in this form). No Tier-0 change.
+- **Family A (no nulls).**
+  - NOT REPRODUCED on D3 (anticipated) adds only one thing to C2080: these conventions do not change the cipher's
+    suppression of adjacent repeats.
+  - On the other statistics: "A decipherable verbose homophonic cipher of [plaintext], with its homophone choice
+    steered by junction, line-zone, line-state and avoidance conventions fitted to Currier B, is [not separated from /
+    outside] B on [statistics]."
+- **Null families (B1, B3).** The same, with "and [one / three] reserved nulls at rate ν" added, and without adjacent
+  repetition among the statistics read (it is fitted there).
+- **NOT SEPARATED** (if it applies): "… is not separated from Currier B on D4, D5, types and single-occurrence share
+  [and D3 in family A], within the outside thresholds stated; the guards are at the floor." This would be the first
+  content-carrying model the project has not separated from B on these statistics. It is not evidence that B is a
+  cipher, nor of any content: other statistics are untested, the conventions and tables come from B, and the GV1
+  tables were tuned on B. **Any sentence relating it to B carrying content is echo-class and needs the user's
+  sign-off.**
+- **NOT REPRODUCED on D5 or D3** in every decipherable variant: "B's [statistic] lies outside every tested
+  decipherable cipher of real plaintext with these conventions [side]." For D5, in PHASE_757's framing: B carries less
+  token-to-token order information than these decodable encryptions of real text. Scoped to this family and these
+  conventions.
+- **FIT NOT REACHED:** "within this cipher's homophone choice (and these nulls), the conventions could not produce B's
+  [statistic]": an expressibility limit of the family as designed.
+- **Every reading:** "This is a measurement about one cipher family with conventions fitted to B. It is not evidence
+  about what produced B, and supports no reading of B's content."
+
+**Registry (proposed at the write-up):** one Tier-2 row (measurement about a generator family); a C2080 scope note
+naming the exact form tested (GV1 tables, independent draws, stream layout, J/Z/L/D steering, the null sets actually
+run); the same scope in STATUS_BRIEF §4's "modified verbose ciphers" entry. No Tier-0 change.
 
 ## 8. Not excluded, and limits (whatever the result)
-- One table family (Greshko's, tuned on Currier B by its author), one respacing rule, stream layout only, four
-  plaintexts.
-- Conventions as defined here (first/last glyph ratios); other conventions, other units (syllables, words) and other
-  null designs are untested.
+- One table family (Greshko's, tuned on Currier B by its author), one respacing rule, stream layout only (design audit
+  D18), four plaintexts (two in the null families).
+- Conventions as defined here (first/last glyph ratios, line-start avoidance); other conventions, other units
+  (syllables, words) and other null designs are untested. The 66-null set is recorded at its grid edge only.
 - Independent card draws instead of a deck.
-- Strengths fitted per plaintext on pilot medians; the run uses those values.
-- Not tested: word-level codebooks, syllable codebooks with spelling variation, other verbose ciphers.
+- Strengths fitted per plaintext; the SR3 variants reuse the P-REC fit.
+- Not tested: word-level codebooks, syllable codebooks with spelling variation, other verbose ciphers, position-keyed
+  word tables.
 
 ## 9. Files
 | File | Role |
 |---|---|
-| `scripts/lsq815.py` | cipher options, B's convention tables, encoder, decipherability, G2-only fit statistic |
+| `scripts/lsq815.py` | cipher options, null sets, B's convention tables, encoder, decipherability, the G2 fit statistic |
 | `scripts/fit815.py` | the fitting (section 4.4) |
 | `scripts/run815.py` | the locked run (`PHASE815_SMOKE=1`: scrambled smoke) and the checksum step |
-| `scripts/audit/test815.py` | T1–T6 |
+| `scripts/audit/test815.py` | structural tests |
+| `scripts/audit/lean815_*.py` | the design audit's checks |
+
+Lock step: `python scripts/run815.py --write-checksums`; commit; tag `phase815-lock`.
 
 ## 10. Audit record
-(To be filled.)
+
+**Design audit (lean-expert, `results/audit/lean_design_audit.md`).**
+
+| Item | Severity | Fix in v2 |
+|---|---|---|
+| D1 | blocking | the smoke masks the vocabulary statistics of model members |
+| D2 | blocking | fitting refined (bisection, 30 members) and verified on 50 fresh members against a pre-registered tolerance (10–90% band); fit instrument = run instrument (G2 with 500 draws) |
+| D3 | blocking | reading hierarchy with FIT NOT REACHED; fitted targets separated from built-in-not-fitted statistics; per-family reading text; the avoidance convention D added and fitted to the same-start ratio, reported separately where not reached |
+| D4 | blocking | decipherability gated on any-parse recovery (≥ 0.999 on every chunk of 20 members); first-parse recovery descriptive |
+| D5 | blocking | concentrated-null families B1 (TOP1) and B3 (TOP3), chosen by card weight; the 66-null family kept only as a FIT AT GRID EDGE record |
+| D6 | should-fix | anticipated outcomes per statistic (section 2) |
+| D7 | should-fix | family A's D3 labelled held out, not blind, anticipated; reading split |
+| D8 | should-fix | NOT REPRODUCED never called an exclusion; PHASE_757/778 rule reported; size check; outside thresholds; certification notes |
+| D9 | should-fix | KOFF, G2L2, X_ROW_S are guards (overshoot only) |
+| D10 | should-fix | noise on every member (fit and run); SR3 + noise variant per family |
+| D11 | should-fix | observed-over-expected ratios shrunk toward 1 (κ = 5) |
+| D12 | should-fix | missing checksum file stops the locked run; plaintext sources and the noise model checksummed |
+| D13 | should-fix | BASE pipeline tolerances; no reading |
+| D14 | should-fix | run815's roles, "reached" fields and BASE handling |
+| D15–D19 | note | stated in sections 4 and 8 |
+| D20 | note | section 7's echo-class sentence; registry scope |
+
+**Confirmation pass:** (to be filled.)

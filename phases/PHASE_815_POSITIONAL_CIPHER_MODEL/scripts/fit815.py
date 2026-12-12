@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""PHASE_815 fitting (pre-lock): the convention strengths and the null rate, per plaintext, on pilot seeds.
+"""PHASE_815 fitting, v2 (pre-lock; design audit D2, D3, D5, D10, D11, D16).
 
-Only the statistics each knob is built to produce are computed: D2 (lambda_J), D6 (lambda_Z), PHASE_811's G2 z in the
-FK coding (lambda_L), and, for family B only, D3 (nu). No held-out statistic (D4, D5, lag 2, confinement, start-word
-likeness, vocabulary; D3 in family A) is computed on any model output here.
-
-Procedure (PRE_REGISTRATION section 4.4): coordinate descent from lambda = (1, 1, 1) (and nu = 0.10 in family B), two
-passes; each coordinate takes the grid value whose pilot median is closest to B's value, the others held at their
-current values. Grid: lambda in LAM_GRID, nu in NU_GRID (zero excluded, so family A's D3 is not computed). Pilot: P
-members per grid point, seeds [815, 900 + family, plaintext, coordinate, pass, grid index, member].
-Writes results/fit815.json and results/fit815_log.txt.
+Knobs and their fit statistics (only these are computed on model output here):
+  lJ on D2, lZ on D6, lL on PHASE_811's G2 z (FK, N, 500 draws), lD on the same-start ratio, and, in the null
+  families, nu on D3. Family A's D3 and every other held-out statistic are never computed here.
+Every member is written with PHASE_757's H-F-matched transcription noise before measurement, as in the run.
+Fits: A x {P-REC, P-PHA, P-ITA, P-NH}; B1 (one null, TOP1) and B3 (three nulls, TOP3) x {P-REC, P-NH}.
+Procedure (PRE_REGISTRATION section 4.4):
+  stage 1  coordinate descent on coarse grids, 10 members per point, two passes;
+  stage 2  for each knob, bisection between the coarse neighbours that bracket B's value, 30 members per evaluation,
+           4 halvings; passes repeated (at most 3) until no knob moves by more than 0.05 (nu: 0.01); a knob whose
+           median curve does not bracket B's value stays at its grid edge and is flagged;
+  stage 3  verification on 50 fresh members at the final point: PASS if B lies inside the members' 10-90% band on
+           every fitted target (D2, D6, G2; D3 in the null families). The same-start ratio is checked and reported
+           separately ("fitted where reachable").
+Seeds [815, 900 + family, plaintext, stage, ...], disjoint from the run's and the smoke's.
+Writes results/fit815.json and results/fit815_log.txt (v1's are kept in results/audit/fit815_v1*).
 """
 import json
 import multiprocessing as mp
@@ -25,10 +31,16 @@ import lsq815 as L  # noqa: E402
 
 PHD = HERE.parent
 OUT = PHD / 'results'
-PLAINTEXTS = ('P-REC', 'P-PHA', 'P-ITA', 'P-NH')
-LAM_GRID = (0.5, 1.0, 1.5, 2.0, 2.5, 3.0)
-NU_GRID = (0.025, 0.05, 0.10, 0.15, 0.20, 0.30)
-P = 10
+FITS = [('A', 'P-REC'), ('A', 'P-PHA'), ('A', 'P-ITA'), ('A', 'P-NH'),
+        ('B1', 'P-REC'), ('B1', 'P-NH'), ('B3', 'P-REC'), ('B3', 'P-NH')]
+NULL_KIND = {'A': 'TOP1', 'B1': 'TOP1', 'B3': 'TOP3'}
+GRID = {'lJ': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0), 'lZ': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0),
+        'lL': (0.5, 1.0, 1.5, 2.0, 2.5, 3.0), 'lD': (0.0, 1.0, 2.0, 3.0, 4.0, 6.0),
+        'nu': (0.025, 0.05, 0.10, 0.15, 0.20, 0.30)}
+STAT = {'lJ': 'D2', 'lZ': 'D6', 'lL': 'G2', 'lD': 'SAME', 'nu': 'D3'}
+INCREASING = {'lJ': True, 'lZ': True, 'lL': True, 'lD': False, 'nu': True}
+TOL = {'lJ': 0.05, 'lZ': 0.05, 'lL': 0.05, 'lD': 0.05, 'nu': 0.01}
+P_COARSE, P_FINE, P_VERIFY, HALVINGS, MAX_PASSES = 10, 30, 50, 4, 3
 WORKERS = 4
 _G = {}
 
@@ -39,29 +51,42 @@ def init():
     cip = L.Cipher()
     sk = L.S.skeleton()
     _G.update(cip=cip, sk=sk, merged=L.S.merged_flags(sk), sl=L.slots(sk), conv=L.Conventions(L.b_tables(sk)),
-              pt={p: L.H.plaintext(p, cip.m)[0] for p in PLAINTEXTS})
+              pt={p: L.H.plaintext(p, cip.m)[0] for p in ('P-REC', 'P-PHA', 'P-ITA', 'P-NH')},
+              noise=L.H.noise_model())
 
 
-def stat(name, lines):
+def stats_of(lines, names, seed):
     sk = _G['sk']
-    if name == 'G2':
-        return L.g2_only(L.S.paragraphs(sk, lines, _G['merged']))['G2_FK_z']
-    C = L.PS.Corpus(lines, sk['folio'])
-    rng = np.random.default_rng(1)
-    if name == 'D2':
-        return float(L.PS.d2(C, rng))
-    if name == 'D6':
-        return float(L.PS.d6(C, rng))
-    if name == 'D3':
-        return float(L.PS.d3(C)[0])
-    raise ValueError(name)
+    out = {}
+    if 'G2' in names or 'SAME' in names:
+        g = L.g2_only(L.S.paragraphs(sk, lines, _G['merged']), np.random.default_rng(seed + [7]))
+        out['G2'], out['SAME'] = g['G2_FK_z'], g['SAME_RATIO']
+    if {'D2', 'D6', 'D3'} & set(names):
+        C = L.PS.Corpus(lines, sk['folio'])
+        rng = np.random.default_rng(seed + [8])
+        if 'D2' in names:
+            out['D2'] = float(L.PS.d2(C, rng))
+        if 'D6' in names:
+            out['D6'] = float(L.PS.d6(C, rng))
+        if 'D3' in names:
+            out['D3'] = float(L.PS.d3(C)[0])
+    return out
 
 
 def one(task):
-    pt, lam, nu, name, seed = task
-    enc = L.Encoder(_G['cip'], _G['conv'], lam, nu)
-    lines, _, _ = L.encode(enc, _G['sk'], _G['sl'], _G['pt'][pt], np.random.default_rng(seed))
-    return stat(name, lines)
+    fam, pt, knobs, names, seed = task
+    enc = L.Encoder(_G['cip'], _G['conv'], (knobs['lJ'], knobs['lZ'], knobs['lL'], knobs['lD']), knobs['nu'],
+                    NULL_KIND[fam])
+    lines, _, _, _ = L.encode(enc, _G['sk'], _G['sl'], _G['pt'][pt], np.random.default_rng(seed))
+    lines = L.H.apply_noise(lines, _G['noise'], np.random.default_rng(seed + [1]))
+    return stats_of(lines, names, seed)
+
+
+def medians(pool, fam, pt, cur, key, values, n, tag):
+    tasks = [(fam, pt, dict(cur, **{key: v}), [STAT[key]], tag + [vi, m]) for vi, v in enumerate(values)
+             for m in range(n)]
+    vals = pool.map(one, tasks, chunksize=2)
+    return [float(np.median([vals[vi * n + m][STAT[key]] for m in range(n)])) for vi in range(len(values))]
 
 
 def main():
@@ -78,39 +103,80 @@ def main():
     init()
     sk = _G['sk']
     C = L.PS.Corpus(sk['lines'], sk['folio'])
-    target = {'D2': float(L.PS.d2(C, np.random.default_rng(1))), 'D6': float(L.PS.d6(C, np.random.default_rng(1))),
-              'G2': L.g2_only(L.S.paragraphs(sk, sk['lines'], _G['merged']))['G2_FK_z'],
-              'D3': float(L.PS.d3(C)[0])}
-    log(f'B targets (built-in statistics; known): {target}')
-    res = {'targets': target, 'grid': {'lambda': LAM_GRID, 'nu': NU_GRID}, 'P': P, 'fits': {}}
-    coords = [('lJ', 'D2'), ('lZ', 'D6'), ('lL', 'G2')]
+    gB = L.g2_only(L.S.paragraphs(sk, sk['lines'], _G['merged']), np.random.default_rng([815, 99, 7]))
+    target = {'D2': float(L.PS.d2(C, np.random.default_rng([815, 99, 8]))),
+              'D6': float(L.PS.d6(C, np.random.default_rng([815, 99, 8]))),
+              'G2': gB['G2_FK_z'], 'SAME': gB['SAME_RATIO'], 'D3': float(L.PS.d3(C)[0])}
+    log(f'B targets (fit instruments; known): {target}')
+    res = {'targets': target, 'grid': GRID, 'stages': {'coarse': P_COARSE, 'fine': P_FINE, 'verify': P_VERIFY,
+                                                       'halvings': HALVINGS}, 'fits': {}}
     with mp.Pool(WORKERS, initializer=init) as pool:
-        for fam in ('A', 'B'):
-            for pi, pt in enumerate(PLAINTEXTS):
-                cur = {'lJ': 1.0, 'lZ': 1.0, 'lL': 1.0, 'nu': 0.10 if fam == 'B' else 0.0}
-                trace = []
-                for ps in range(2):
-                    for ci, (key, name) in enumerate(coords + ([('nu', 'D3')] if fam == 'B' else [])):
-                        grid = NU_GRID if key == 'nu' else LAM_GRID
-                        tasks = []
-                        for gi, v in enumerate(grid):
-                            c = dict(cur, **{key: v})
-                            lam = (c['lJ'], c['lZ'], c['lL'])
-                            for m in range(P):
-                                tasks.append((pt, lam, c['nu'], name,
-                                              [815, 900 + (fam == 'B'), pi, ci, ps, gi, m]))
-                        vals = pool.map(one, tasks, chunksize=2)
-                        med = [float(np.median(vals[gi * P:(gi + 1) * P])) for gi in range(len(grid))]
-                        best = int(np.argmin([abs(x - target[name]) for x in med]))
-                        cur[key] = grid[best]
-                        trace.append({'pass': ps, 'coord': key, 'stat': name, 'medians': med, 'chosen': grid[best],
-                                      'at_grid_edge': best in (0, len(grid) - 1)})
-                        log(f'{fam} {pt} pass {ps} {key} on {name}: medians '
-                            + ', '.join(f'{v}:{x:+.3f}' for v, x in zip(grid, med))
-                            + f' -> {grid[best]}{" (grid edge)" if best in (0, len(grid) - 1) else ""}  ({time.time() - t0:.0f} s)')
-                res['fits'][f'{fam}/{pt}'] = {'final': cur, 'trace': trace}
-                log(f'== {fam} {pt}: fitted {cur}')
-                (OUT / 'fit815.json').write_text(json.dumps(res, indent=1), encoding='utf-8')
+        for fi, (fam, pt) in enumerate(FITS):
+            keys = ['lJ', 'lZ', 'lL', 'lD'] + (['nu'] if fam != 'A' else [])
+            cur = {'lJ': 1.0, 'lZ': 1.0, 'lL': 1.0, 'lD': 1.0, 'nu': 0.10 if fam != 'A' else 0.0}
+            trace, coarse_curves, edge = [], {}, {}
+            # stage 1: coarse
+            for ps in range(2):
+                for ci, key in enumerate(keys):
+                    med = medians(pool, fam, pt, cur, key, GRID[key], P_COARSE, [815, 900 + fi, 1, ps, ci])
+                    best = int(np.argmin([abs(x - target[STAT[key]]) for x in med]))
+                    cur[key] = GRID[key][best]
+                    coarse_curves[key] = med
+                    trace.append({'stage': 'coarse', 'pass': ps, 'knob': key, 'medians': med, 'chosen': cur[key]})
+                    log(f'{fam}/{pt} coarse {ps} {key} on {STAT[key]}: ' + ', '.join(
+                        f'{v}:{x:+.3f}' for v, x in zip(GRID[key], med)) + f' -> {cur[key]}  ({time.time() - t0:.0f} s)')
+            # stage 2: fine
+            for ps in range(MAX_PASSES):
+                moved = False
+                for ci, key in enumerate(keys):
+                    g, tgt, inc = GRID[key], target[STAT[key]], INCREASING[key]
+                    med = coarse_curves[key]
+                    sgn = [(x - tgt) * (1 if inc else -1) for x in med]
+                    lo = hi = None
+                    for j in range(len(g) - 1):
+                        if sgn[j] <= 0 <= sgn[j + 1]:
+                            lo, hi = g[j], g[j + 1]
+                            break
+                    if lo is None:                       # not bracketed: stay at the nearer edge
+                        edge[key] = True
+                        new = g[0] if abs(med[0] - tgt) < abs(med[-1] - tgt) else g[-1]
+                        log(f'{fam}/{pt} fine {ps} {key}: {STAT[key]} not bracketed by the coarse curve; stays at {new}')
+                    else:
+                        edge[key] = False
+                        for h in range(HALVINGS):
+                            mid = (lo + hi) / 2
+                            m = medians(pool, fam, pt, cur, key, [mid], P_FINE, [815, 900 + fi, 2, ps, ci, h])[0]
+                            if ((m - tgt) * (1 if inc else -1)) < 0:
+                                lo = mid
+                            else:
+                                hi = mid
+                        new = round((lo + hi) / 2, 4)
+                        log(f'{fam}/{pt} fine {ps} {key}: -> {new}  ({time.time() - t0:.0f} s)')
+                    if abs(new - cur[key]) > TOL[key]:
+                        moved = True
+                    cur[key] = new
+                    trace.append({'stage': 'fine', 'pass': ps, 'knob': key, 'chosen': new, 'edge': edge[key]})
+                if not moved:
+                    break
+            # stage 3: verification
+            names = ['D2', 'D6', 'G2', 'SAME'] + (['D3'] if fam != 'A' else [])
+            tasks = [(fam, pt, cur, names, [815, 900 + fi, 3, m]) for m in range(P_VERIFY)]
+            vals = pool.map(one, tasks, chunksize=2)
+            ver = {}
+            for nm in names:
+                v = np.array([x[nm] for x in vals])
+                q10, q50, q90 = np.quantile(v, (0.1, 0.5, 0.9))
+                ver[nm] = {'B': target[nm], 'q10': float(q10), 'median': float(q50), 'q90': float(q90),
+                           'sd': float(v.std()), 'inside_10_90': bool(q10 <= target[nm] <= q90)}
+            core = [n for n in names if n != 'SAME']
+            passed = all(ver[n]['inside_10_90'] for n in core)
+            res['fits'][f'{fam}/{pt}'] = {'final': cur, 'null_kind': NULL_KIND[fam] if fam != 'A' else None,
+                                          'edge': edge, 'verification': ver, 'verification_pass': passed,
+                                          'same_ratio_reached': ver['SAME']['inside_10_90'], 'trace': trace}
+            log(f'== {fam}/{pt}: fitted {cur}; verification {"PASS" if passed else "FAIL"}; '
+                + '; '.join(f'{n} B {ver[n]["B"]:+.3f} in [{ver[n]["q10"]:+.3f}, {ver[n]["q90"]:+.3f}] '
+                            f'{"ok" if ver[n]["inside_10_90"] else "MISS"}' for n in names))
+            (OUT / 'fit815.json').write_text(json.dumps(res, indent=1), encoding='utf-8')
     log(f'runtime {time.time() - t0:.0f} s')
     (OUT / 'fit815.json').write_text(json.dumps(res, indent=1), encoding='utf-8')
 

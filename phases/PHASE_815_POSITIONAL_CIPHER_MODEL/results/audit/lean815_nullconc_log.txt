@@ -1,0 +1,10 @@
+top null strings (weight order): ['ch', 'cph', 'cth']; B D3 +0.0148, D2 0.228, D6 0.172
+ALL   nu 0.10: D3 median -0.533 [-0.729, -0.391]; D2 median 0.152; D6 median 0.156
+ALL   nu 0.20: D3 median -0.649 [-0.826, -0.348]; D2 median 0.167; D6 median 0.189
+ALL   nu 0.30: D3 median -0.519 [-0.868, -0.353]; D2 median 0.182; D6 median 0.217
+TOP3  nu 0.10: D3 median -0.433 [-0.778, -0.338]; D2 median 0.131; D6 median 0.108
+TOP3  nu 0.20: D3 median -0.368 [-0.484, -0.253]; D2 median 0.121; D6 median 0.102
+TOP3  nu 0.30: D3 median -0.327 [-0.416, -0.268]; D2 median 0.116; D6 median 0.094
+TOP1  nu 0.10: D3 median -0.136 [-0.228, -0.038]; D2 median 0.132; D6 median 0.102
+TOP1  nu 0.20: D3 median -0.012 [-0.065, +0.015]; D2 median 0.117; D6 median 0.085
+TOP1  nu 0.30: D3 median -0.012 [-0.040, +0.013]; D2 median 0.098; D6 median 0.065

@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""PHASE_815 locked run: decipherable verbose homophonic cipher with scribal conventions, against Currier B.
+"""PHASE_815 locked run (v2): a decipherable verbose cipher with scribal conventions, against Currier B.
 
 Steps (PRE_REGISTRATION section 5):
-  1. provenance; skeleton asserted against PHASE_813's record; fitted strengths read from results/fit815.json;
+  1. provenance (a missing checksum file stops the locked run); skeleton asserted against PHASE_813's record; fitted
+     strengths and verification read from results/fit815.json; only variants whose fit verification passed are run;
   2. Currier B: PHASE_757's panel (D2-D6, descriptives), PHASE_811's line-start statistics (lsq813.measure, N, 500
      draws), PHASE_814's KOFF (X, 1,000 draws);
-  3. VARIANTS x R members: encode, (noise), the same statistics; decipherability on the first CHECK members;
-  4. placements of B on every held-out statistic; labels; per-variant reading.
-Modes: default = locked run (tag LOCK_TAG, unchanged checksums). PHASE815_SMOKE=1: scrambled smoke (every model member
-and B have their tokens shuffled within lines and their lines shuffled within paragraphs before measurement), 12
-members per variant, seed base 8150, outputs in results/audit. --write-checksums writes the lock checksums. No other
-argument is read.
+  3. VARIANTS x R members: encode (H-F-matched noise on every member; 3% space removal in the SR3 variants), the same
+     statistics; decipherability (any parse) on every chunk of the first CHECK members;
+  4. BASE pipeline check; per variant: placements, the reading hierarchy, PHASE_757/778's exclusion rule (for
+     comparison), a size check (members as pseudo-B) and the outside thresholds.
+Modes: default = locked run. PHASE815_SMOKE=1: scrambled smoke (tokens shuffled within lines and lines within
+paragraphs before measurement; the vocabulary statistics of model members masked), 12 members per variant, seed base
+8150, outputs in results/audit. --write-checksums writes the lock checksums. No other argument is read.
 """
 import hashlib
 import json
@@ -37,29 +39,38 @@ FIT = PHD / 'results' / 'fit815.json'
 LOCK_TAG = 'phase815-lock'
 SEED = 8150 if SMOKE else 815
 R = 12 if SMOKE else 1000
-CHECK = 3 if SMOKE else 20                     # members per variant whose decipherability is measured
-RECOVERY_MIN = 0.99
+CHECK = 3 if SMOKE else 20
+RECOVERY_MIN = 0.999
 NNULL_LS, NPERM_K = 500, 1000
 WORKERS = 4
+SR_RATE = 0.03
+Z_STAR = 3.09
+SIZE_N = 50
 PLAINTEXTS = ('P-REC', 'P-PHA', 'P-ITA', 'P-NH')
-HELD_OUT_A = ('D3', 'D4', 'D5', 'G2L2_FK', 'X_ROW_S_FK', 'KOFF', 'types', 'hapax_type_fraction')
-HELD_OUT_B = tuple(s for s in HELD_OUT_A if s != 'D3')
-BUILT_IN = ('D2', 'D6', 'G2_FK', 'ASYM_FK', 'SAME_RATIO')
-DESCRIPTIVE = ('zipf_slope', 'mean_token_length', 'max_identical_run', 'K1OFF', 'ASYM_TRIM_FK', 'D3')
+VOCAB = ('types', 'hapax_type_fraction')
+GUARDS = ('KOFF', 'G2L2_FK', 'X_ROW_S_FK')
+BASE_TOL = {'D2': (0.002, 0.015), 'D3': (-1.3, -0.4), 'D5': (0.03, 0.15), 'D6': (-0.01, 0.02)}
+ALL_STATS = ('D2', 'D3', 'D4', 'D5', 'D6', 'types', 'hapax_type_fraction', 'zipf_slope', 'mean_token_length',
+             'max_identical_run', 'top_token_share', 'G2_FK', 'ASYM_FK', 'G2L2_FK', 'X_ROW_S_FK', 'ASYM_TRIM_FK',
+             'SAME_RATIO', 'G2_FK_pp', 'KOFF', 'K1OFF')
 _G = {}
 
 
 def variants():
     fit = json.loads(FIT.read_text(encoding='utf-8'))['fits']
-    out = [{'name': 'BASE/P-REC', 'family': 'BASE', 'plaintext': 'P-REC', 'noise': False, 'lam': (0.0, 0.0, 0.0),
-            'nu': 0.0}]
-    for fam in ('A', 'B'):
-        for pt in PLAINTEXTS:
-            f = fit[f'{fam}/{pt}']['final']
-            v = {'family': fam, 'plaintext': pt, 'lam': (f['lJ'], f['lZ'], f['lL']), 'nu': f['nu']}
-            out.append({**v, 'name': f'{fam}/{pt}', 'noise': False})
-            if pt == 'P-REC':
-                out.append({**v, 'name': f'{fam}/{pt}/noise', 'noise': True})
+    out = [{'name': 'BASE/P-REC', 'family': 'BASE', 'plaintext': 'P-REC', 'lam': (0.0, 0.0, 0.0, 0.0), 'nu': 0.0,
+            'null_kind': 'TOP1', 'sr': 0.0, 'fit': None}]
+    plan = [('A', pt, 0.0) for pt in PLAINTEXTS] + [('A', 'P-REC', SR_RATE)]
+    for fam in ('B1', 'B3'):
+        plan += [(fam, 'P-REC', 0.0), (fam, 'P-NH', 0.0), (fam, 'P-REC', SR_RATE)]
+    for fam, pt, sr in plan:
+        f = fit[f'{fam}/{pt}']
+        k = f['final']
+        out.append({'name': f'{fam}/{pt}' + ('/SR3' if sr else ''), 'family': fam, 'plaintext': pt,
+                    'lam': (k['lJ'], k['lZ'], k['lL'], k['lD']), 'nu': k['nu'],
+                    'null_kind': {'A': 'TOP1', 'B1': 'TOP1', 'B3': 'TOP3'}[fam], 'sr': sr,
+                    'fit': {'verification_pass': f['verification_pass'], 'same_ratio_reached': f['same_ratio_reached'],
+                            'edge': f['edge']}})
     return out
 
 
@@ -76,31 +87,37 @@ def sha(p):
 
 def input_files():
     ph = L.PH
-    for p in (ph / 'PHASE_778_GRILLE_RIVAL_PANEL' / 'scripts',):
-        if str(p) not in sys.path:
-            sys.path.insert(0, str(p))
+    p778 = ph / 'PHASE_778_GRILLE_RIVAL_PANEL' / 'scripts'
+    if str(p778) not in sys.path:
+        sys.path.insert(0, str(p778))
     import grille778  # noqa: F401  (the skeleton's lazily imported module)
     fs = sorted((PHD / 'scripts').glob('*.py')) + sorted((PHD / 'scripts' / 'audit').glob('*.py'))
     fs += [Path(m.__file__).resolve() for m in list(sys.modules.values())
            if getattr(m, '__file__', None) and str(Path(m.__file__).resolve()).startswith(str(ph.resolve()))]
     nd = L.H.NAIBBE_DIR
-    fs += [nd / 'naibbe.py', nd / 'decrypt_naibbe.py', nd / 'references' / 'naibbe_tables.csv', FIT,
-           ph / 'PHASE_813_ALIGNED_COPY_LINE_STARTS' / 'results' / 'run813.json',
+    fs += [nd / 'naibbe.py', nd / 'decrypt_naibbe.py', nd / 'references' / 'naibbe_tables.csv',
+           nd / 'input' / 'examples' / 'nathist_book16.txt',
+           ROOT / 'sources' / 'codicillus' / 'codicillus_complete_latin.txt',
+           ROOT / 'sources' / 'italian_german' / 'dante_inferno.txt',
+           ROOT / 'sources' / 'antidotarium_nicolai' / 'antidotarium_nicolai_latin_plain.txt',
+           ph / 'PHASE_757_NAIBBE_RIVAL_PANEL' / 'results' / 'noise_model.json',
+           FIT, ph / 'PHASE_813_ALIGNED_COPY_LINE_STARTS' / 'results' / 'run813.json',
            ROOT / 'scripts' / 'voynich.py', PHD / 'PRE_REGISTRATION.md']
     return sorted(set(Path(f).resolve() for f in fs))
 
 
 def provenance():
     cur = {str(p.relative_to(ROOT)).replace('\\', '/'): sha(p) for p in input_files()}
-    locked = json.loads(CHECKSUMS.read_text(encoding='utf-8')) if CHECKSUMS.exists() else {}
-    changed = sorted(k for k in set(cur) | set(locked) if cur.get(k) != locked.get(k)) if locked else None
+    locked = json.loads(CHECKSUMS.read_text(encoding='utf-8')) if CHECKSUMS.exists() else None
+    changed = sorted(k for k in set(cur) | set(locked) if cur.get(k) != locked.get(k)) if locked is not None else None
     return {'git_head': git('rev-parse', 'HEAD'), 'lock_tag': git('rev-parse', f'{LOCK_TAG}^{{commit}}'),
-            'lock_tag_name': LOCK_TAG, 'checksums': cur, 'changed_since_lock_checksums': changed,
-            'allow_unlocked': bool(os.environ.get('ALLOW_UNLOCKED'))}
+            'lock_tag_name': LOCK_TAG, 'checksums': cur, 'checksum_file_present': locked is not None,
+            'changed_since_lock_checksums': changed, 'allow_unlocked': bool(os.environ.get('ALLOW_UNLOCKED'))}
 
 
 def scramble(sk, lines, rng):
-    """Smoke only: tokens shuffled within each line (blockers fixed), lines shuffled within each paragraph."""
+    """Smoke only: tokens shuffled within each line, lines shuffled within each paragraph, the stream re-poured into
+    the skeleton's slots."""
     out = []
     for ws in lines:
         idx = [i for i, w in enumerate(ws) if w is not None]
@@ -117,8 +134,6 @@ def scramble(sk, lines, rng):
             cur = []
         cur.append(li)
     order += [cur[i] for i in rng.permutation(len(cur))]
-    # keep each line's own length: reorder only lines of equal certain-slot pattern is not possible in general, so the
-    # smoke re-pours the scrambled token stream into the skeleton's slots
     toks = [w for li in order for w in out[li] if w is not None]
     it = iter(toks)
     return [[None if w is None else next(it) for w in ws] for ws in sk['lines']]
@@ -130,11 +145,14 @@ def measure_all(lines, rng):
     paras = L.S.paragraphs(sk, lines, _G['merged'])
     ls = L.T.measure(paras, rng, NNULL_LS, b4=False)
     kk = L.K.measure(paras, rng, NPERM_K)
-    out = {'D2': pan['D2'], 'D3': pan['D3'], 'D4': pan['D4'], 'D5': pan['D5'], 'D6': pan['D6']}
+    out = {k: pan[k] for k in ('D2', 'D3', 'D4', 'D5', 'D6')}
     out.update({k: pan['desc'][k] for k in ('types', 'hapax_type_fraction', 'zipf_slope', 'mean_token_length',
                                              'max_identical_run')})
+    toks = [w for ws in lines for w in ws if w is not None]
+    out['top_token_share'] = max(np.unique(np.array(toks, dtype=object).astype(str), return_counts=True)[1]) / len(toks)
     for k in ('G2_FK', 'ASYM_FK', 'G2L2_FK', 'X_ROW_S_FK', 'ASYM_TRIM_FK'):
         out[k] = ls[k]['z']
+    out['G2_FK_pp'] = ls['G2_FK'].get('excess_per_pair', float('nan'))
     out['SAME_RATIO'] = ls['meta']['SAME_RATIO']
     out['KOFF'] = kk['KOFF']['excess']
     out['K1OFF'] = kk['K1OFF']['excess']
@@ -148,7 +166,7 @@ def init():
     sk = L.S.skeleton()
     _G.update(cip=cip, sk=sk, merged=L.S.merged_flags(sk), sl=L.slots(sk), conv=L.Conventions(L.b_tables(sk)),
               pt={p: L.H.plaintext(p, cip.m)[0] for p in PLAINTEXTS}, noise=L.H.noise_model(), dec=L.load_decrypter(),
-              variants=variants())
+              variants=[v for v in variants() if v['family'] == 'BASE' or v['fit']['verification_pass']])
 
 
 def one(task):
@@ -156,25 +174,30 @@ def one(task):
     v = _G['variants'][vi]
     t0 = time.time()
     try:
-        enc = L.Encoder(_G['cip'], _G['conv'], v['lam'], v['nu'])
-        rng = np.random.default_rng([SEED, vi, m])
-        lines, chunks, kind = L.encode(enc, _G['sk'], _G['sl'], _G['pt'][v['plaintext']], rng)
-        rec = None
+        enc = L.Encoder(_G['cip'], _G['conv'], v['lam'], v['nu'], v['null_kind'])
+        lines, chunks, kind, under = L.encode(enc, _G['sk'], _G['sl'], _G['pt'][v['plaintext']],
+                                              np.random.default_rng([SEED, vi, m]), sr=v['sr'])
+        rec_any = rec_first = None
         if m < CHECK:
-            n = sum(1 for k in kind[:4000] if k == 'C')
-            flat = [w for ws in lines for w in ws if w is not None][:4000]
-            part = [[w for w in flat]]
-            rec = L.recovery(_G['dec'], _G['cip'], part, chunks[:n])
-        if v['noise']:
-            lines = L.H.apply_noise(lines, _G['noise'], np.random.default_rng([SEED, vi, m, 1]))
+            rec_any = L.recovery_any(_G['dec'], under, chunks)
+            rec_first = L.recovery(_G['dec'], _G['cip'], [under[:3000]], chunks[:3000])
+        lines = L.H.apply_noise(lines, _G['noise'], np.random.default_rng([SEED, vi, m, 1]))
         if SMOKE:
-            lines = scramble(_G['sk'], lines, np.random.default_rng([SEED, vi, m, 2]))
+            lines = L_scramble(lines, vi, m)
         st = measure_all(lines, np.random.default_rng([SEED, vi, m, 3]))
-        row = {'v': vi, 'm': m, 'status': 'ok', 'recovery': rec, 'nulls': kind.count('N'), **st}
+        if SMOKE:                                   # design audit D1: scrambling keeps the vocabulary
+            for k in VOCAB + ('top_token_share', 'zipf_slope', 'mean_token_length'):
+                st[k] = float('nan')
+        row = {'v': vi, 'm': m, 'status': 'ok', 'recovery_any': rec_any, 'recovery_first': rec_first,
+               'nulls': kind.count('N'), 'joined': kind.count('CC'), **st}
     except Exception as ex:
         row = {'v': vi, 'm': m, 'status': f'error: {ex!r}'}
     row['sec'] = time.time() - t0
     return row
+
+
+def L_scramble(lines, vi, m):
+    return scramble(_G['sk'], lines, np.random.default_rng([SEED, vi, m, 2]))
 
 
 def label(pl):
@@ -183,6 +206,30 @@ def label(pl):
     if pl['outside']:
         return f'OUTSIDE ({pl["side"]})'
     return 'IN BAND' if pl['in_band'] else ('TAIL (B high)' if pl['B'] > pl['q95'] else 'TAIL (B low)')
+
+
+def roles(v):
+    fam = v['family']
+    fitted = ['D2', 'D6', 'G2_FK'] + (['SAME_RATIO'] if v['fit'] and v['fit']['same_ratio_reached'] else []) + \
+        (['D3'] if fam in ('B1', 'B3') else [])
+    built_not_fitted = ['ASYM_FK'] + ([] if v['fit'] and v['fit']['same_ratio_reached'] else ['SAME_RATIO'])
+    disc = (['D3'] if fam in ('A', 'BASE') else []) + ['D4', 'D5'] + list(VOCAB)
+    return fitted, built_not_fitted, disc, list(GUARDS)
+
+
+def rule_757(b, vals, counted):
+    """PHASE_757/778's locked exclusion rule, for comparison: outside = beyond the members' [min, max] and |z| > z*; a
+    variant excludes if two or more counted discriminators are outside and one of them is D3 or D4."""
+    out = []
+    for s in counted:
+        x = np.array(vals[s], dtype=float)
+        x = x[np.isfinite(x)]
+        if len(x) < 2:
+            continue
+        z = (b[s] - x.mean()) / x.std() if x.std() > 0 else float('nan')
+        if (b[s] < x.min() or b[s] > x.max()) and abs(z) > Z_STAR:
+            out.append(s)
+    return {'counted': counted, 'outside': out, 'excludes': len(out) >= 2 and any(s in ('D3', 'D4') for s in out)}
 
 
 def main():
@@ -208,15 +255,23 @@ def main():
     if not SMOKE and not os.environ.get('ALLOW_UNLOCKED'):
         if not pv['lock_tag']:
             raise SystemExit(f'tag {LOCK_TAG} not found: the locked run needs the lock')
+        if not pv['checksum_file_present']:
+            raise SystemExit('the lock checksum file is missing: the locked run needs it (design audit D12)')
         if pv['changed_since_lock_checksums']:
             raise SystemExit(f'input files differ from the lock checksums: {pv["changed_since_lock_checksums"]}')
     init()
     sk = _G['sk']
     r13 = json.loads((L.PH / 'PHASE_813_ALIGNED_COPY_LINE_STARTS' / 'results' / 'run813.json').read_text(encoding='utf-8'))
     assert L.T.skeleton_sha256(sk) == r13['skeleton_sha256'], 'skeleton differs from PHASE_813 record'
+    allv = variants()
     V = _G['variants']
+    res['variants_planned'] = allv
+    res['not_run_fit_not_reached'] = [v['name'] for v in allv if v['family'] != 'BASE' and not v['fit']['verification_pass']]
     res['variants'] = V
-    log('variants: ' + '; '.join(f'{v["name"]} lam {v["lam"]} nu {v["nu"]}' for v in V))
+    log('variants run: ' + '; '.join(f'{v["name"]} lam {v["lam"]} nu {v["nu"]} nulls {v["null_kind"]} sr {v["sr"]}'
+                                      for v in V))
+    if res['not_run_fit_not_reached']:
+        log(f'not run (FIT NOT REACHED before the lock): {res["not_run_fit_not_reached"]}')
 
     lines_b = sk['lines']
     if SMOKE:
@@ -237,37 +292,83 @@ def main():
     rows.sort(key=lambda r: (r['v'], r['m']))
     (OUT / f'{STEM}_members.json').write_text(json.dumps(rows, default=float), encoding='utf-8')
 
+    # BASE pipeline check (design audit D13): no reading
+    base_rows = [r for r in rows if r['v'] == 0 and r['status'] == 'ok']
+    base_ok = {s: (lo <= float(np.nanmedian([r[s] for r in base_rows])) <= hi) for s, (lo, hi) in BASE_TOL.items()} \
+        if base_rows else {}
+    pipeline_pass = bool(base_ok) and all(base_ok.values())
+    res['BASE_pipeline'] = {'tolerances': BASE_TOL, 'medians': {s: float(np.nanmedian([r[s] for r in base_rows]))
+                                                                for s in BASE_TOL} if base_rows else None,
+                            'pass': pipeline_pass}
+    log(f'BASE pipeline check: {"PASS" if pipeline_pass else "FAIL"} {res["BASE_pipeline"]["medians"]}')
+
     res['readings'] = {}
     for vi, v in enumerate(V):
         mine = [r for r in rows if r['v'] == vi]
         ok = [r for r in mine if r['status'] == 'ok']
-        recs = [r['recovery'] for r in ok if r.get('recovery') is not None]
-        decipherable = bool(recs) and min(recs) >= RECOVERY_MIN
-        held = HELD_OUT_B if v['family'] == 'B' else HELD_OUT_A
-        pls = {s: L.S.place(bst[s], [r[s] for r in ok]) for s in set(held) | set(BUILT_IN) | set(DESCRIPTIVE)}
-        labs = {s: label(pls[s]) for s in pls}
-        outside = [s for s in held if pls[s].get('outside')]
         n_bad = len(mine) - len(ok)
-        if n_bad / max(len(mine), 1) > 0.05:
+        vals = {s: [r[s] for r in ok] for s in ALL_STATS}
+        pls = {s: L.S.place(bst[s], vals[s]) for s in ALL_STATS}
+        labs = {s: label(pls[s]) for s in ALL_STATS}
+        recs = [r['recovery_any'] for r in ok if r.get('recovery_any') is not None]
+        recf = [r['recovery_first'] for r in ok if r.get('recovery_first') is not None]
+        decipherable = bool(recs) and min(recs) >= RECOVERY_MIN
+        info = {'variant': v, 'n_total': len(mine), 'n_bad': n_bad, 'decipherable': decipherable,
+                'recovery_any_min': min(recs) if recs else None, 'recovery_first_min': min(recf) if recf else None,
+                'labels': labs, 'placements': pls,
+                'outside_thresholds': {s: [float(np.nanquantile(vals[s], 0.004)), float(np.nanquantile(vals[s], 0.996))]
+                                       for s in ALL_STATS if np.isfinite(np.array(vals[s], dtype=float)).any()},
+                'nulls_median': float(np.median([r['nulls'] for r in ok])) if ok else None,
+                'joined_median': float(np.median([r['joined'] for r in ok])) if ok else None}
+        if v['family'] == 'BASE':
+            info['reading'] = 'BASE: pipeline check only, no reading'
+            res['readings'][v['name']] = info
+            log(f'== {v["name"]}: {info["reading"]} | recovery any-parse min {info["recovery_any_min"]}')
+            continue
+        fitted, bnf, disc, guards = roles(v)
+        fit_miss = [s for s in fitted if pls[s].get('outside')]
+        out_disc = [s for s in disc if pls[s].get('outside')]
+        out_guard = [s for s in guards if pls[s].get('outside')]
+        if not pipeline_pass:
+            reading = 'UNRESOLVED (pipeline)'
+        elif n_bad / max(len(mine), 1) > 0.05:
             reading = 'UNRESOLVED'
         elif not decipherable:
             reading = 'NOT DECIPHERABLE'
-        elif outside:
-            reading = 'NOT REPRODUCED on ' + ', '.join(outside)
+        elif fit_miss:
+            reading = 'FIT NOT REACHED on ' + ', '.join(fit_miss)
+        elif out_disc or out_guard:
+            parts = [s + (' (anticipated)' if (s == 'D3' and v['family'] == 'A') else '') for s in out_disc]
+            parts += [s + ' (guard: overshoot)' for s in out_guard]
+            reading = 'NOT REPRODUCED on ' + ', '.join(parts)
         else:
-            reading = 'NOT SEPARATED on every held-out statistic'
-        res['readings'][v['name']] = {'variant': v, 'n_total': len(mine), 'n_bad': n_bad, 'decipherable': decipherable,
-                                      'recovery_min': min(recs) if recs else None, 'held_out': list(held),
-                                      'outside': outside, 'reading': reading, 'labels': labs, 'placements': pls,
-                                      'nulls_median': float(np.median([r['nulls'] for r in ok])) if ok else None}
-        log(f'== {v["name"]} (lam {v["lam"]}, nu {v["nu"]}): {reading} | n {len(mine)}, bad {n_bad}, recovery min '
-            f'{min(recs) if recs else float("nan"):.4f}')
-        for s in list(held) + list(BUILT_IN) + [d for d in DESCRIPTIVE if d not in held]:
-            y = pls[s]
-            if y.get('R'):
-                role = 'held-out' if s in held else ('built-in' if s in BUILT_IN else 'descriptive')
-                log(f'   {s:20s} [{role:11s}] B {y["B"]:+.4f} | members median {y["median"]:+.4f} [q05 {y["q05"]:+.4f}, '
-                    f'q95 {y["q95"]:+.4f}] | n>=B {y["n_ge_B"]}, n<=B {y["n_le_B"]}, p2 {y["p_two_sided"]:.4f} -> {labs[s]}')
+            reading = 'NOT SEPARATED on ' + ', '.join(disc) + '; guards (' + ', '.join(guards) + ') at the floor'
+        info.update({'reading': reading, 'fitted_targets': fitted, 'built_in_not_fitted': bnf, 'discriminating': disc,
+                     'guards': guards, 'fit_missed': fit_miss, 'outside_discriminating': out_disc,
+                     'outside_guards': out_guard,
+                     'built_in_not_reached': [s for s in bnf if pls[s].get('outside')],
+                     'rule_757_778': rule_757(bst, vals, (['D3'] if v['family'] == 'A' else []) + ['D4', 'D5'])})
+        # size check (design audit D8): members 0..SIZE_N-1 as pseudo-B against the other members
+        nr = 0
+        for k in range(min(SIZE_N, len(ok))):
+            pb = ok[k]
+            others = ok[:k] + ok[k + 1:]
+            if any(L.S.place(pb[s], [o[s] for o in others]).get('outside') for s in disc + guards):
+                nr += 1
+        info['size_check'] = {'pseudo_B': min(SIZE_N, len(ok)), 'not_reproduced_share': nr / max(min(SIZE_N, len(ok)), 1)}
+        res['readings'][v['name']] = info
+        log(f'== {v["name"]} (lam {v["lam"]}, nu {v["nu"]}, nulls {v["null_kind"]}, sr {v["sr"]}): {reading}')
+        log(f'   n {len(mine)}, bad {n_bad}; recovery any-parse min {info["recovery_any_min"]}, first-parse min '
+            f'{info["recovery_first_min"]}; size check {info["size_check"]["not_reproduced_share"]:.2f}; '
+            f'757/778 rule {info["rule_757_778"]}; built in, not reached: {info["built_in_not_reached"]}')
+        for grp, names in (('fitted', fitted), ('built-in, not fitted', bnf), ('discriminating', disc),
+                           ('guard', guards), ('descriptive', ['zipf_slope', 'mean_token_length', 'max_identical_run',
+                                                               'top_token_share', 'ASYM_TRIM_FK', 'G2_FK_pp', 'K1OFF'])):
+            for s in names:
+                y = pls[s]
+                if y.get('R'):
+                    log(f'   {s:20s} [{grp:20s}] B {y["B"]:+.4f} | members median {y["median"]:+.4f} [q05 {y["q05"]:+.4f}, '
+                        f'q95 {y["q95"]:+.4f}] | n>=B {y["n_ge_B"]}, n<=B {y["n_le_B"]}, p2 {y["p_two_sided"]:.4f} -> {labs[s]}')
     log(f'runtime {time.time() - t0:.0f} s')
     (OUT / f'{STEM}.json').write_text(json.dumps(res, indent=1, default=float), encoding='utf-8')
     fh.close()

@@ -1,0 +1,2 @@
+options 19050: first parse = chunk 18947; chunk among parses 19050; chunk in no parse 0; examples of the last []
+card-weighted share per chunk (mean over chunks): first parse 0.9926, any parse 1.0000
