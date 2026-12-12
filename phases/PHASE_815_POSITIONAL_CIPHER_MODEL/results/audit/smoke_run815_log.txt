@@ -1,0 +1,91 @@
+variants run: BASE/P-REC lam (0.0, 0.0, 0.0, 0.0) nu 0.0 nulls TOP1 sr 0.0; A/P-REC lam (1.5469, 2.2344, 1.9844, 1.6562) nu 0.0 nulls TOP1 sr 0.0; A/P-PHA lam (1.5781, 2.2344, 2.0156, 1.7812) nu 0.0 nulls TOP1 sr 0.0; A/P-ITA lam (1.6719, 1.9531, 2.2656, 2.0312) nu 0.0 nulls TOP1 sr 0.0; A/P-NH lam (1.6094, 2.3594, 2.1094, 1.6562) nu 0.0 nulls TOP1 sr 0.0; A/P-REC/SR3 lam (1.5469, 2.2344, 1.9844, 1.6562) nu 0.0 nulls TOP1 sr 0.03
+not run (FIT NOT REACHED before the lock): ['B1/P-REC', 'B1/P-NH', 'B1/P-REC/SR3', 'B3/P-REC', 'B3/P-NH', 'B3/P-REC/SR3']
+B (SCRAMBLED): D2 0.0010, D3 -0.0351, D4 -0.5306, D5 0.0020, D6 -0.0017, types 4640, hapax_type_fraction 0.6694, zipf_slope -1.0511, mean_token_length 5.1688, max_identical_run 3, top_token_share 0.0211, G2_FK -0.5456, ASYM_FK -0.5463, G2L2_FK -0.7634, X_ROW_S_FK -0.7963, ASYM_TRIM_FK 0.0499, G2_FK_pp -0.0173, SAME_RATIO 0.9259, KOFF 0.0025, K1OFF 0.0143
+BASE pipeline check: FAIL {'D2': 0.00025526900990438615, 'D3': -0.0446724520844599, 'D5': 0.00011444418546882607, 'D6': -0.00051185660626696}
+== BASE/P-REC: BASE: pipeline check only, no reading | recovery any-parse min 1.0
+== A/P-REC (lam (1.5469, 2.2344, 1.9844, 1.6562), nu 0.0, nulls TOP1, sr 0.0): UNRESOLVED (pipeline)
+   n 12, bad 0; recovery any-parse min 1.0, first-parse min 0.9911268855368234; size check 0.00; 757/778 rule {'counted': ['D3', 'D4', 'D5'], 'outside': [], 'excludes': False}; built in, not reached: []
+   D2                   [fitted              ] B +0.0010 | members median +0.0011 [q05 -0.0004, q95 +0.0024] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   D6                   [fitted              ] B -0.0017 | members median +0.0006 [q05 -0.0023, q95 +0.0025] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   G2_FK                [fitted              ] B -0.5456 | members median -0.3037 [q05 -2.0768, q95 +1.3183] | n>=B 8, n<=B 4, p2 0.7692 -> IN BAND
+   SAME_RATIO           [fitted              ] B +0.9259 | members median +1.0488 [q05 +0.9172, q95 +1.2014] | n>=B 10, n<=B 2, p2 0.4615 -> IN BAND
+   ASYM_FK              [built-in, not fitted] B -0.5463 | members median -0.4497 [q05 -1.3957, q95 +1.3075] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   D3                   [discriminating      ] B -0.0351 | members median -0.0242 [q05 -0.2212, q95 +0.1265] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   D4                   [discriminating      ] B -0.5306 | members median -0.0477 [q05 -0.1823, q95 +0.9543] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   D5                   [discriminating      ] B +0.0020 | members median +0.0024 [q05 -0.0066, q95 +0.0075] | n>=B 6, n<=B 6, p2 1.0000 -> IN BAND
+   KOFF                 [guard               ] B +0.0025 | members median -0.0001 [q05 -0.0125, q95 +0.0128] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   G2L2_FK              [guard               ] B -0.7634 | members median +0.1741 [q05 -1.2485, q95 +0.9970] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   X_ROW_S_FK           [guard               ] B -0.7963 | members median -0.2652 [q05 -0.7480, q95 +1.1564] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   max_identical_run    [descriptive         ] B +3.0000 | members median +2.0000 [q05 +2.0000, q95 +3.0000] | n>=B 2, n<=B 12, p2 0.4615 -> IN BAND
+   ASYM_TRIM_FK         [descriptive         ] B +0.0499 | members median -0.4101 [q05 -1.5217, q95 +2.0652] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   G2_FK_pp             [descriptive         ] B -0.0173 | members median -0.0100 [q05 -0.0677, q95 +0.0416] | n>=B 8, n<=B 4, p2 0.7692 -> IN BAND
+   K1OFF                [descriptive         ] B +0.0143 | members median +0.0003 [q05 -0.0095, q95 +0.0096] | n>=B 0, n<=B 12, p2 0.1538 -> TAIL (B high)
+== A/P-PHA (lam (1.5781, 2.2344, 2.0156, 1.7812), nu 0.0, nulls TOP1, sr 0.0): UNRESOLVED (pipeline)
+   n 12, bad 0; recovery any-parse min 1.0, first-parse min 0.9899541384581786; size check 0.00; 757/778 rule {'counted': ['D3', 'D4', 'D5'], 'outside': ['D4'], 'excludes': False}; built in, not reached: []
+   D2                   [fitted              ] B +0.0010 | members median +0.0007 [q05 -0.0009, q95 +0.0020] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   D6                   [fitted              ] B -0.0017 | members median +0.0008 [q05 -0.0009, q95 +0.0022] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   G2_FK                [fitted              ] B -0.5456 | members median -0.5512 [q05 -1.1513, q95 +1.2579] | n>=B 6, n<=B 6, p2 1.0000 -> IN BAND
+   SAME_RATIO           [fitted              ] B +0.9259 | members median +1.0126 [q05 +0.9358, q95 +1.1000] | n>=B 11, n<=B 1, p2 0.3077 -> TAIL (B low)
+   ASYM_FK              [built-in, not fitted] B -0.5463 | members median +0.0570 [q05 -0.6611, q95 +1.6402] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   D3                   [discriminating      ] B -0.0351 | members median -0.0235 [q05 -0.2364, q95 +0.0896] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   D4                   [discriminating      ] B -0.5306 | members median -0.0953 [q05 -0.1823, q95 +0.0000] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   D5                   [discriminating      ] B +0.0020 | members median +0.0028 [q05 -0.0057, q95 +0.0068] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   KOFF                 [guard               ] B +0.0025 | members median +0.0027 [q05 -0.0221, q95 +0.0110] | n>=B 6, n<=B 6, p2 1.0000 -> IN BAND
+   G2L2_FK              [guard               ] B -0.7634 | members median +0.0775 [q05 -1.5981, q95 +1.2497] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   X_ROW_S_FK           [guard               ] B -0.7963 | members median +0.2998 [q05 -2.0321, q95 +1.1618] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   max_identical_run    [descriptive         ] B +3.0000 | members median +3.0000 [q05 +2.0000, q95 +3.0000] | n>=B 7, n<=B 12, p2 1.0000 -> IN BAND
+   ASYM_TRIM_FK         [descriptive         ] B +0.0499 | members median +0.2411 [q05 -1.3728, q95 +2.1375] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   G2_FK_pp             [descriptive         ] B -0.0173 | members median -0.0171 [q05 -0.0367, q95 +0.0406] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   K1OFF                [descriptive         ] B +0.0143 | members median -0.0001 [q05 -0.0105, q95 +0.0086] | n>=B 0, n<=B 12, p2 0.1538 -> TAIL (B high)
+== A/P-ITA (lam (1.6719, 1.9531, 2.2656, 2.0312), nu 0.0, nulls TOP1, sr 0.0): UNRESOLVED (pipeline)
+   n 12, bad 0; recovery any-parse min 1.0, first-parse min 0.9908096280087527; size check 0.00; 757/778 rule {'counted': ['D3', 'D4', 'D5'], 'outside': ['D4'], 'excludes': False}; built in, not reached: []
+   D2                   [fitted              ] B +0.0010 | members median +0.0009 [q05 -0.0004, q95 +0.0022] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   D6                   [fitted              ] B -0.0017 | members median -0.0010 [q05 -0.0037, q95 +0.0027] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   G2_FK                [fitted              ] B -0.5456 | members median +0.1421 [q05 -1.2709, q95 +0.7910] | n>=B 10, n<=B 2, p2 0.4615 -> IN BAND
+   SAME_RATIO           [fitted              ] B +0.9259 | members median +1.0825 [q05 +0.9658, q95 +1.2380] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   ASYM_FK              [built-in, not fitted] B -0.5463 | members median -0.0472 [q05 -1.1107, q95 +0.5713] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   D3                   [discriminating      ] B -0.0351 | members median -0.0256 [q05 -0.1262, q95 +0.0678] | n>=B 8, n<=B 4, p2 0.7692 -> IN BAND
+   D4                   [discriminating      ] B -0.5306 | members median -0.0477 [q05 -0.2183, q95 +0.0000] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   D5                   [discriminating      ] B +0.0020 | members median -0.0005 [q05 -0.0047, q95 +0.0070] | n>=B 3, n<=B 9, p2 0.6154 -> IN BAND
+   KOFF                 [guard               ] B +0.0025 | members median -0.0038 [q05 -0.0160, q95 +0.0130] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   G2L2_FK              [guard               ] B -0.7634 | members median +0.3082 [q05 -1.1369, q95 +1.8562] | n>=B 10, n<=B 2, p2 0.4615 -> IN BAND
+   X_ROW_S_FK           [guard               ] B -0.7963 | members median -0.4587 [q05 -1.2547, q95 +1.4448] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   max_identical_run    [descriptive         ] B +3.0000 | members median +2.0000 [q05 +2.0000, q95 +2.4500] | n>=B 1, n<=B 12, p2 0.3077 -> TAIL (B high)
+   ASYM_TRIM_FK         [descriptive         ] B +0.0499 | members median +0.1941 [q05 -1.8318, q95 +0.5722] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   G2_FK_pp             [descriptive         ] B -0.0173 | members median +0.0043 [q05 -0.0399, q95 +0.0248] | n>=B 10, n<=B 2, p2 0.4615 -> IN BAND
+   K1OFF                [descriptive         ] B +0.0143 | members median -0.0039 [q05 -0.0120, q95 +0.0082] | n>=B 0, n<=B 12, p2 0.1538 -> TAIL (B high)
+== A/P-NH (lam (1.6094, 2.3594, 2.1094, 1.6562), nu 0.0, nulls TOP1, sr 0.0): UNRESOLVED (pipeline)
+   n 12, bad 0; recovery any-parse min 1.0, first-parse min 0.9898745322474136; size check 0.00; 757/778 rule {'counted': ['D3', 'D4', 'D5'], 'outside': [], 'excludes': False}; built in, not reached: []
+   D2                   [fitted              ] B +0.0010 | members median +0.0005 [q05 -0.0008, q95 +0.0035] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   D6                   [fitted              ] B -0.0017 | members median -0.0010 [q05 -0.0035, q95 +0.0032] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   G2_FK                [fitted              ] B -0.5456 | members median -0.8578 [q05 -1.4759, q95 +0.3971] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   SAME_RATIO           [fitted              ] B +0.9259 | members median +0.9957 [q05 +0.9616, q95 +1.1356] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   ASYM_FK              [built-in, not fitted] B -0.5463 | members median -0.8949 [q05 -1.4338, q95 +0.0925] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   D3                   [discriminating      ] B -0.0351 | members median -0.0450 [q05 -0.1509, q95 +0.0936] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   D4                   [discriminating      ] B -0.5306 | members median -0.0953 [q05 -0.2517, q95 +0.3763] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   D5                   [discriminating      ] B +0.0020 | members median -0.0014 [q05 -0.0060, q95 +0.0071] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   KOFF                 [guard               ] B +0.0025 | members median +0.0003 [q05 -0.0128, q95 +0.0197] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   G2L2_FK              [guard               ] B -0.7634 | members median -0.1138 [q05 -0.7924, q95 +1.4238] | n>=B 11, n<=B 1, p2 0.3077 -> IN BAND
+   X_ROW_S_FK           [guard               ] B -0.7963 | members median -0.4228 [q05 -1.1687, q95 +1.3605] | n>=B 10, n<=B 2, p2 0.4615 -> IN BAND
+   max_identical_run    [descriptive         ] B +3.0000 | members median +2.0000 [q05 +2.0000, q95 +3.0000] | n>=B 2, n<=B 12, p2 0.4615 -> IN BAND
+   ASYM_TRIM_FK         [descriptive         ] B +0.0499 | members median -0.4864 [q05 -1.0479, q95 +1.2002] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   G2_FK_pp             [descriptive         ] B -0.0173 | members median -0.0254 [q05 -0.0449, q95 +0.0124] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   K1OFF                [descriptive         ] B +0.0143 | members median +0.0010 [q05 -0.0109, q95 +0.0105] | n>=B 0, n<=B 12, p2 0.1538 -> TAIL (B high)
+== A/P-REC/SR3 (lam (1.5469, 2.2344, 1.9844, 1.6562), nu 0.0, nulls TOP1, sr 0.03): UNRESOLVED (pipeline)
+   n 12, bad 0; recovery any-parse min 1.0, first-parse min 0.99076110866696; size check 0.00; 757/778 rule {'counted': ['D3', 'D4', 'D5'], 'outside': ['D4'], 'excludes': False}; built in, not reached: []
+   D2                   [fitted              ] B +0.0010 | members median +0.0014 [q05 -0.0006, q95 +0.0023] | n>=B 8, n<=B 4, p2 0.7692 -> IN BAND
+   D6                   [fitted              ] B -0.0017 | members median -0.0013 [q05 -0.0047, q95 +0.0020] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   G2_FK                [fitted              ] B -0.5456 | members median -0.7117 [q05 -1.2062, q95 +0.7437] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   SAME_RATIO           [fitted              ] B +0.9259 | members median +1.0121 [q05 +0.8663, q95 +1.0806] | n>=B 9, n<=B 3, p2 0.6154 -> IN BAND
+   ASYM_FK              [built-in, not fitted] B -0.5463 | members median -0.2941 [q05 -2.0632, q95 +0.4556] | n>=B 8, n<=B 4, p2 0.7692 -> IN BAND
+   D3                   [discriminating      ] B -0.0351 | members median -0.0300 [q05 -0.2814, q95 +0.2146] | n>=B 7, n<=B 5, p2 0.9231 -> IN BAND
+   D4                   [discriminating      ] B -0.5306 | members median -0.0953 [q05 -0.1823, q95 +0.0000] | n>=B 12, n<=B 0, p2 0.1538 -> TAIL (B low)
+   D5                   [discriminating      ] B +0.0020 | members median +0.0005 [q05 -0.0056, q95 +0.0057] | n>=B 4, n<=B 8, p2 0.7692 -> IN BAND
+   KOFF                 [guard               ] B +0.0025 | members median -0.0040 [q05 -0.0147, q95 +0.0091] | n>=B 3, n<=B 9, p2 0.6154 -> IN BAND
+   G2L2_FK              [guard               ] B -0.7634 | members median +0.1157 [q05 -0.7057, q95 +1.3243] | n>=B 11, n<=B 1, p2 0.3077 -> TAIL (B low)
+   X_ROW_S_FK           [guard               ] B -0.7963 | members median -0.0188 [q05 -1.4216, q95 +0.9909] | n>=B 10, n<=B 2, p2 0.4615 -> IN BAND
+   max_identical_run    [descriptive         ] B +3.0000 | members median +2.0000 [q05 +2.0000, q95 +3.0000] | n>=B 2, n<=B 12, p2 0.4615 -> IN BAND
+   ASYM_TRIM_FK         [descriptive         ] B +0.0499 | members median -0.4951 [q05 -1.8236, q95 +0.5158] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   G2_FK_pp             [descriptive         ] B -0.0173 | members median -0.0220 [q05 -0.0394, q95 +0.0242] | n>=B 5, n<=B 7, p2 0.9231 -> IN BAND
+   K1OFF                [descriptive         ] B +0.0143 | members median +0.0004 [q05 -0.0090, q95 +0.0102] | n>=B 0, n<=B 12, p2 0.1538 -> TAIL (B high)
+runtime 94 s
