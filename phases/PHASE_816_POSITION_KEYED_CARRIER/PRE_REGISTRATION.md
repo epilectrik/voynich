@@ -11,7 +11,9 @@
   (4 runs done). Neither was read by the analyst; the audit saw one design-log line by accident (a KZ-keyed NT_la
   carrier: KZ G +0.0127, KB G −0.0054), which it declares.
 - **Thresholds:** the rules are fixed in `scripts/derive816.py` (commit 2e23f76c, written before any design result was
-  read). Their values go into §5 as v1.1, before the certification.
+  read). Their values went into §5 as v1.1, before the certification.
+- **Certification (v1.2, §6.1).** No arm passes R1–R3. The calls are KZ and KBL, one-sided, at measured rates of 5/8 and
+  14/16. KB is descriptive (R2 failed). No arm carries lag wording.
 - **Blindness:** no position-keyed statistic (S, dS or G under any place key) has been computed on Currier B. Structural
   counts on B's skeleton are declared in §9.
 
@@ -249,8 +251,55 @@ A run is **PRESENT** on arm K if G_K ≥ τ_K and p_G ≤ α. It is **ORDERED** 
 | R2 | no NEG, within-folio twin, K1/K2 cipher, plain code, Naibbe or junction-only PHASE_815 run is PRESENT | the arm becomes descriptive (no call); α is not recomputed |
 | R3 | δ_K defined; no within-line twin reads PRESENT-ORDERED; every PRESENT in-scope carrier reads ORDERED, and at least one does | PRESENT on the arm carries no ORDERED / CLUSTERED wording |
 
-No verdict is written if any certification run failed (audit B1).
 | R4 | confusion matrix (carriers by true key × arm) and power map reported | — |
+
+No verdict is written if any certification run failed (audit B1).
+
+### 6.1 Certification result (v1.2; `results/cert816_verdict.json` from `results/cal816_cert.json`; 306 runs, 0 errors; commit be7cc1eb)
+
+| Arm | R1 (in-scope carriers PRESENT) | R2 (false PRESENT / runs) | R3 | Consequence for the run (as fixed above) |
+|---|---|---|---|---|
+| KZ | FAIL 5/8 | pass 0/114 | fail (δ undefined) | call, one-sided; certification rate 5/8; no lag wording |
+| KB | FAIL 12/16 | **FAIL 1/114** (MIN-D R2L, seed 0: G +0.00389 ≥ τ 0.00276, p 0.0025) | pass | **descriptive, no call**; α stays 0.0033 |
+| KBL | FAIL 14/16 | pass 0/114 | fail (δ undefined) | call, one-sided; certification rate 14/16; no lag wording |
+
+- **R1 misses.**
+  - TUR_nt misses on every arm. It is in scope at O 0.036, but its G is near zero or below (rank recovery 0.24–0.47):
+    Turkish word units are too many and too evenly used for 20 ranks to carry them.
+  - On KZ, also LAT_sismel (G +0.00687, p 0.0005; τ 0.00739) and LAT_rec (+0.00451).
+  - On KB, also the KI-keyed NT_la (+0.00248) and LAT_rec (+0.00274), each just under τ.
+- **R2.**
+  - KB's false PRESENT is MIN-D: PHASE_779's no-message device, with B-fitted page stock, zone tables and two-unit
+    routing.
+  - On KBL the same run reaches G +0.00249 (τ 0.00271, p 0.019). It is the nearest R2 run on KBL.
+  - On KZ the nearest R2 run is a within-folio letter twin, at G +0.00275 (τ 0.00739).
+- **R3.**
+  - δ is defined only on KB (section 5), and KB is now descriptive, so no arm carries lag wording.
+  - The verdict log lists every PRESENT KZ and KBL carrier under R3. Without δ none can read ORDERED, and the listing
+    has no further consequence.
+- **R4, confusion.** The rows are word carriers, h 1, aligned tables, all nine segments including those out of scope;
+  each cell is the share PRESENT:
+
+  | Carrier key | KZ arm | KB arm | KBL arm |
+  |---|---|---|---|
+  | KZ | 5/9 | 0/9 | 0/9 |
+  | KB | 0/9 | 7/9 | 6/9 |
+  | KBL | 2/9 | 6/9 | 7/9 |
+  | KI | 0/9 | 5/9 | 3/9 |
+  | KIL | 1/9 | 7/9 | 7/9 |
+
+  - The band arms do not tell band, slot and slot-with-last keying apart.
+  - KZ separates zone keying from the other keys.
+- **PHASE_815's zone-steered cipher in real order** reads G −0.005 to −0.008 on every arm (p 1.00). It fired no arm.
+- **Certification power, other forms.**
+  - Band- or slot-keyed letter carriers: h 1–2 PRESENT on the band arms in 3–4 of 4; h 8 at most 2 of 4; h 16 at
+    most 1 of 4; h 32 and 42 0 of 4.
+  - Keyed habit streams: 1 of 4 (on KB).
+- **For the run (section 7, unchanged):**
+  - Calls are made on KZ and KBL. KB, KI and KIL are descriptive.
+  - Every KZ and KBL reading states its certification rate (5/8, 14/16): the sensitivity was measured, not certified.
+  - A PRESENT on KBL also reports, under R4, that the arm cannot tell band, slot and slot-with-last keying apart, and
+    gives the nearest R2 run on the arm (MIN-D, G +0.00249 against τ 0.00271).
 
 ## 7. Calls and readings (`scripts/run816.py`)
 **Per arm**, for the arms with a threshold that R2 did not withdraw:
