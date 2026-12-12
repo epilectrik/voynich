@@ -50,6 +50,12 @@ K5 = _imp('key775', 'phases/PHASE_775_BOUNDARY_KEY/scripts/key775.py')
 E = K5.E                                   # ef774
 IMAX = 10
 KEYS = ('K0', 'KZ', 'KI', 'KIL')
+BANDS = (0, 1, 2, 3, 3, 4, 4, 5, 5, 5, 6)        # slot 0..10 -> band (design consult A1 fallback): 0|1|2|3-4|5-6|7-9|10+
+NBAND = 7
+
+
+def band_of(idx):
+    return np.asarray(BANDS)[np.minimum(idx, IMAX)]
 
 
 def slot_index(C):
@@ -77,6 +83,10 @@ class PosDecoder(K5.Decoder):
             ctx = np.minimum(idx, IMAX)
         elif key == 'KIL':
             ctx = np.where(C.zone == 2, IMAX + 1, np.minimum(idx, IMAX))
+        elif key == 'KB':
+            ctx = band_of(idx)
+        elif key == 'KBL':
+            ctx = np.where(C.zone == 2, NBAND, band_of(idx))
         else:
             raise ValueError(key)
         self._ctx = ctx
@@ -123,22 +133,38 @@ def key_context(C, key):
         return np.minimum(idx, IMAX)
     if key == 'KIL':
         return np.where(C.zone == 2, IMAX + 1, np.minimum(idx, IMAX))
+    if key == 'KB':
+        return band_of(idx)
+    if key == 'KBL':
+        return np.where(C.zone == 2, NBAND, band_of(idx))
     raise ValueError(key)
 
 
 class PCorpus(E.Corpus):
-    """ef774.Corpus whose cells also hold a per-position extra key (the key context): EF-P."""
+    """ef774.Corpus whose cells also hold a per-position extra key (the key context): EF-P. With k2=True the cell also
+    holds the previous position's last two glyph units ('^' at a line start or after a blocker): EF-K2-P (design
+    consult A2; C2094's EF-K2 with the key context). Every position keeps its own signature under EF, so the previous
+    position's last two units are fixed per position and the cells stay exact."""
 
-    def __init__(self, lines, folios, key, sig=E.sig_fl2, ns=(2,)):
+    def __init__(self, lines, folios, key, sig=E.sig_fl2, ns=(2,), k2=False):
         super().__init__(lines, folios, sig=sig, ns=ns)
         extra = key_context(self, key)
         sig_id = {}
         vsig = np.array([sig_id.setdefault(sig(w), len(sig_id)) for w in self.vocab], dtype=np.int64)
         n = len(self.tok)
+        prev_e = np.zeros(n, dtype=np.int64)
+        if k2:
+            eid = {'^': 0}
+            vend = np.array([eid.setdefault(''.join(K5.GLYPH_RE.findall(w)[-2:]), len(eid)) for w in self.vocab],
+                            dtype=np.int64)
+            same = np.zeros(n, dtype=bool)
+            same[1:] = self.line_of[1:] == self.line_of[:-1]
+            prev = np.roll(self.tok, 1)
+            prev_e = np.where(same & (prev >= 0), vend[np.where(prev >= 0, prev, 0)], 0)
         cell_key, cell = {}, np.full(n, -1, dtype=np.int64)
         for q in range(n):
             if self.tok[q] >= 0:
-                k = (int(self.fol_of[q]), int(self.zone[q]), int(extra[q]), int(vsig[self.tok[q]]))
+                k = (int(self.fol_of[q]), int(self.zone[q]), int(extra[q]), int(vsig[self.tok[q]]), int(prev_e[q]))
                 cell[q] = cell_key.setdefault(k, len(cell_key))
         self.cell = cell
         self.n_cells = len(cell_key)
@@ -156,40 +182,70 @@ class PCorpus(E.Corpus):
         self.frac_effective = float(eff.mean()) if len(eff) else 0.0
 
 
-def run(lines, groups, keys=KEYS, R=2000, seed=0):
-    """Primary: for each key K, EF-P_K samples; dS_K and dS_K0 on the same samples; G_K = dS_K - dS_K0 at lags 1..5
-    within the line (G at lag 1 is the decision statistic; the lag profile separates ordered from line-clustered,
-    design consult B2). Each sample is decoded once per decoder. Descriptive: PHASE_775's plain EF arm."""
-    rng = np.random.default_rng(seed)
-    out = {'EFP': {}, 'EF_plain': None}
-    for k in keys:
-        if k == 'K0':
-            continue
-        Ck = PCorpus(lines, groups, k)
-        D0, Dk = PosDecoder(Ck, 'K0'), PosDecoder(Ck, k)
-        pairs = {d: D0.lag_pairs(d) for d in LAGS}
+class SymTable:
+    """Decoded symbols of every (token, key context) from the observed tokens. Under EF-P_K (and EF-K2-P_K) every
+    cell lies inside one key context and a sample permutes tokens within cells, so per-context token counts, global
+    counts and the global tie-break are unchanged: a sample's symbols are a lookup of its tokens (checked against a
+    full decode on the observed tokens and on the first samples)."""
 
-        def stats(t):
-            r0, rk = D0.decode(t), Dk.decode(t)
-            return np.array([mi_ranks(r0, pairs[d]) for d in LAGS]), np.array([mi_ranks(rk, pairs[d]) for d in LAGS])
-        o0, ok_ = stats(Ck.tok)
-        n0, nk = np.zeros((R, len(LAGS))), np.zeros((R, len(LAGS)))
-        for j in range(R):
-            n0[j], nk[j] = stats(Ck.sample(rng))
-        gv = nk - n0                                     # (R, lags): raw key gain per null sample
-        g_obs = ok_ - o0
-        G = g_obs - gv.mean(0)
-        out['EFP'][k] = {'S_K': float(ok_[0]), 'S_K0': float(o0[0]),
-                         'dS_K': float(ok_[0] - nk[:, 0].mean()), 'dS_K0': float(o0[0] - n0[:, 0].mean()),
-                         'z_K': float((ok_[0] - nk[:, 0].mean()) / max(nk[:, 0].std(ddof=1), 1e-12)),
-                         'G': float(G[0]), 'G_sd': float(gv[:, 0].std(ddof=1)),
-                         'G_p': float((1 + (gv[:, 0] >= g_obs[0]).sum()) / (1 + R)),
-                         'G_lags': {int(d): float(g) for d, g in zip(LAGS, G)},
-                         'G_lag3plus_mean': float(G[2:].mean()),
-                         'ordered_index': float(G[0] - G[2:].mean()),
-                         'cells': {'n_cells': Ck.n_cells, 'frac_movable': Ck.frac_movable,
-                                   'frac_effective': Ck.frac_effective}}
-    out['EF_plain'] = run_plain(lines, groups, keys, R=min(R, 500), seed=seed + 1)
+    def __init__(self, D, tok):
+        self.D = D
+        self.ctx = D._ctx
+        self.valid = tok >= 0
+        r = D.decode(tok)
+        V = len(D.C.vocab)
+        self.T = np.full((V, int(self.ctx.max()) + 1), -999, dtype=np.int64)
+        self.T[tok[self.valid], self.ctx[self.valid]] = r[self.valid]
+        self.r_obs = r
+
+    def __call__(self, t, check=False):
+        r = np.full(len(t), -1, dtype=np.int64)
+        r[self.valid] = self.T[t[self.valid], self.ctx[self.valid]]
+        assert (r[self.valid] > 0).all(), 'a sample left its cell context'
+        if check:
+            assert np.array_equal(r, self.D.decode(t)), 'lookup and decode disagree'
+        return r
+
+
+def run(lines, groups, keys=KEYS, R=2000, seed=0, nulls=('EFP',), plain=True, n_check=2):
+    """Primary: for each null (EFP; EFK2P as the A2 alternative) and key K, samples of that null; dS_K and dS_K0 on the
+    same samples; G_K = dS_K - dS_K0 at lags 1..5 within the line (G at lag 1 is the decision statistic; the lag
+    profile separates ordered from line-clustered, design consult B2). Symbols of a sample are a lookup (SymTable),
+    checked against a full decode on the first n_check samples. Descriptive: PHASE_775's plain EF arm."""
+    rng = np.random.default_rng(seed)
+    out = {nl: {} for nl in nulls}
+    for nl in nulls:
+        for k in keys:
+            if k == 'K0':
+                continue
+            Ck = PCorpus(lines, groups, k, k2=(nl == 'EFK2P'))
+            D0, Dk = PosDecoder(Ck, 'K0'), PosDecoder(Ck, k)
+            T0, Tk = SymTable(D0, Ck.tok), SymTable(Dk, Ck.tok)
+            pairs = {d: D0.lag_pairs(d) for d in LAGS}
+
+            def stats(r0, rk):
+                return (np.array([mi_ranks(r0, pairs[d]) for d in LAGS]),
+                        np.array([mi_ranks(rk, pairs[d]) for d in LAGS]))
+            o0, ok_ = stats(T0.r_obs, Tk.r_obs)
+            n0, nk = np.zeros((R, len(LAGS))), np.zeros((R, len(LAGS)))
+            for j in range(R):
+                t = Ck.sample(rng)
+                n0[j], nk[j] = stats(T0(t, check=j < n_check), Tk(t, check=j < n_check))
+            gv = nk - n0                                     # (R, lags): raw key gain per null sample
+            g_obs = ok_ - o0
+            G = g_obs - gv.mean(0)
+            out[nl][k] = {'S_K': float(ok_[0]), 'S_K0': float(o0[0]),
+                          'dS_K': float(ok_[0] - nk[:, 0].mean()), 'dS_K0': float(o0[0] - n0[:, 0].mean()),
+                          'z_K': float((ok_[0] - nk[:, 0].mean()) / max(nk[:, 0].std(ddof=1), 1e-12)),
+                          'G': float(G[0]), 'G_sd': float(gv[:, 0].std(ddof=1)),
+                          'G_z': float(G[0] / max(gv[:, 0].std(ddof=1), 1e-12)),
+                          'G_p': float((1 + (gv[:, 0] >= g_obs[0]).sum()) / (1 + R)),
+                          'G_lags': {int(d): float(g) for d, g in zip(LAGS, G)},
+                          'G_lag3plus_mean': float(G[2:].mean()),
+                          'ordered_index': float(G[0] - G[2:].mean()),
+                          'cells': {'n_cells': Ck.n_cells, 'frac_movable': Ck.frac_movable,
+                                    'frac_effective': Ck.frac_effective}}
+    out['EF_plain'] = run_plain(lines, groups, keys, R=min(R, 500), seed=seed + 1) if plain else None
     return out
 
 
@@ -226,3 +282,85 @@ def run_plain(lines, groups, keys=KEYS, R=200, seed=0):
         out[k]['G_lag2'] = g2_obs - float(g2v.mean())
     out['_cells'] = {'n_cells': C.n_cells, 'frac_movable': C.frac_movable}
     return out
+
+
+# ------------------------------------------------------------------ locked descriptives (design consult B3)
+def _pmi_table(a, b, alpha=0.5):
+    Kk = K5.R_MAX + 1
+    j = np.bincount(a * Kk + b, minlength=Kk * Kk).reshape(Kk, Kk).astype(float) + alpha
+    pj = j / j.sum()
+    return np.log2(pj / np.outer(pj.sum(1), pj.sum(0)))
+
+
+def transfer(lines, groups, key, R=500, seed=0):
+    """B3 (1): decoded-rank bigram dependence learnt on pairs starting at even slots and scored on pairs starting at
+    odd slots, and the reverse (mean PMI, bits per pair), against EF-P_K. A carrier's hidden bigram structure is the
+    same at every place and transfers; place-specific habits need not. Lag 1 within the line, blockers dropped."""
+    rng = np.random.default_rng(seed)
+    C = PCorpus(lines, groups, key)
+    Dk = PosDecoder(C, key)
+    Tk = SymTable(Dk, C.tok)
+    i, j = Dk.lag_pairs(1)
+    par = slot_index(C)[i] % 2
+
+    def score(r):
+        a, b = r[i], r[j]
+        ok = (a > 0) & (b > 0)
+        tot = 0.0
+        for s in (0, 1):
+            tr, te = ok & (par == s), ok & (par != s)
+            P = _pmi_table(a[tr], b[tr])
+            tot += float(P[a[te], b[te]].mean())
+        return tot / 2
+    obs = score(Tk.r_obs)
+    null = np.array([score(Tk(C.sample(rng))) for _ in range(R)])
+    sd = float(null.std(ddof=1))
+    return {'obs': obs, 'null_mean': float(null.mean()), 'excess': obs - float(null.mean()),
+            'z': (obs - float(null.mean())) / max(sd, 1e-12), 'p': float((1 + (null >= obs).sum()) / (1 + R))}
+
+
+def _jsd(p, q):
+    m = (p + q) / 2
+    def kl(x, y):
+        nz = x > 0
+        return float((x[nz] * np.log2(x[nz] / y[nz])).sum())
+    return (kl(p, m) + kl(q, m)) / 2
+
+
+def profile_shape(lines, groups, key, R=500, seed=0):
+    """B3 (2): does every place have the same sorted rank-frequency profile? D = sum over places of n_c x JSD(place's
+    sorted share vector, pooled sorted profile); null: each place's counts drawn multinomially from the pooled sorted
+    profile, then sorted. A bijective carrier with a stationary unit distribution sits inside the null; places with
+    different profile shapes (e.g. more rare tokens at the edges, C803) sit above it."""
+    rng = np.random.default_rng(seed)
+    C = E.Corpus(lines, groups, sig=E.sig_fl2, ns=(2,))
+    ctx = PosDecoder(C, key)._ctx
+    ok = C.tok >= 0
+    prof, ns = [], []
+    for c in np.unique(ctx[ok]):
+        cnt = np.sort(np.bincount(C.tok[ok & (ctx == c)]))[::-1]
+        cnt = cnt[cnt > 0].astype(float)
+        prof.append(cnt)
+        ns.append(int(cnt.sum()))
+    Lm = max(len(x) for x in prof)
+    S = np.zeros((len(prof), Lm))
+    for k, x in enumerate(prof):
+        S[k, :len(x)] = x / x.sum()
+    w = np.array(ns, dtype=float)
+    pooled = (S * w[:, None]).sum(0) / w.sum()
+
+    def D(shares):
+        return float(sum(n * _jsd(s, pooled) for n, s in zip(ns, shares)))
+    obs = D(S)
+    null = []
+    for _ in range(R):
+        sh = []
+        for n in ns:
+            x = np.sort(rng.multinomial(n, pooled))[::-1].astype(float)
+            sh.append(x / n)
+        null.append(D(sh))
+    null = np.array(null)
+    sd = float(null.std(ddof=1))
+    return {'obs': obs, 'null_mean': float(null.mean()), 'excess': obs - float(null.mean()),
+            'z': (obs - float(null.mean())) / max(sd, 1e-12), 'p': float((1 + (null >= obs).sum()) / (1 + R)),
+            'places': len(ns)}
