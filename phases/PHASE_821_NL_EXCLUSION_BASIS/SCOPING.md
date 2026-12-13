@@ -142,3 +142,62 @@ the user's "proceed as you see fit" (2026-12-13). v1 is in git history (b89b207a
   diplomatic editions, Hebrew or Arabic manuscripts if available.
 - **Local:** Aberdeen Bestiary (usable only with a complete word-break model); Brunschwig 1500 (not usable: repair
   recall 0.42, null fails).
+
+## 9. Scouting result and decisions (v2.1, 2026-12-13)
+Scouting: `data_scout/MANIFEST.md`.
+- **Result.** 23 candidate texts in 8 languages from 23 manuscripts. Every §4 minimum looks reachable except
+  14th–15th-century Latin: no Latin set of that period keeps manuscript lines, recoverable splits and unexpanded
+  abbreviations at 2,000 tokens or more.
+- **Descriptive observation, not a finding.** B splits no words across lines (PHASE_820). Latin-script prose
+  manuscripts of the period split words on 10–35% of lines. Texts that split almost none are mostly verse, registers
+  and non-Latin-script prose.
+
+**Decisions on the manifest's open questions**, under the user's delegation of methodology. They are frozen into the
+pre-registration before any NL statistic.
+- **Q1, split policy: option (c).**
+  - The decisive panel admits only texts with a line-end split rate of 0.03 or less per line, measured from metadata
+    counts already taken. Under R_NL, B's writer never split words, so this compares the same convention.
+  - Higher-split texts form a descriptive class: a split word is rejoined and assigned to the line where it begins.
+  - The no-split re-wrap of high-split prose (§3) stays descriptive.
+- **Q2, units for the "at most 3" cap.**
+  - MHG and ENHG count as one language (German); Middle Low German is separate.
+  - One witness per work in the decisive panel; other witnesses of the same work (the Mishnah; Libro de buen amor) are
+    descriptive.
+  - Texts sharing a codex, and charter groups that pool writers, count as one hand cluster.
+- **Q3, written form.** Base letters plus one generic abbreviation mark per marked expansion; sign shapes are kept where
+  the corpus keeps them. Texts whose documentation states that word division is editorial are descriptive only.
+- **Q4, line fillers.** Kept as tokens in the decisive comparison, because they are the rival's own line-end convention.
+  The variant with fillers dropped is descriptive.
+- **Q5, two verses per manuscript line.** The manuscript line is the unit in every text; the layout class is line-unit
+  (paired).
+- **Q6, licences.** Corpora stay out of git (the data folders are ignored). Only code, per-text SHA-256 hashes,
+  metadata and derived statistics are committed. Sources and licences are recorded in the manifest; non-commercial
+  licences permit this research use.
+- **Q7, human-mediated access: the user's decision.** Menota (Old Norse) through its web app; the MEG-C / MELD 15th-c.
+  English Medica, Herbal and Cookery samples by browser download; written permission from Cardiff (Middle Welsh) and
+  SEENET (Piers Plowman).
+- **Q8, Latin.** One more focused search (Himanis, monasterium.net CEI charters, Latin herbals and glossaries in
+  diplomatic line-by-line editions). If nothing meets the requirements before the freeze, the phase proceeds and the
+  scope sentence names Latin as open. Aberdeen is descriptive only.
+- **Q9, ReM verse.** Only texts whose manuscript lines are the primary lineation; edition-primary verse is excluded.
+- **Q10, blindness.** Acceptable and declared. The per-text counts seen (tokens, lines, tokens per line, line-end split
+  rate) condition on no word's line position.
+- **Q11, period.** Out-of-period texts (Hebrew, Arabic, Syriac) enter the decisive panel, because R_NL is any natural
+  language. Period and script are recorded, and an in-period-only result is reported descriptively.
+- **Q12, transcription quality.** Hand-corrected ground truth only; HTR-only layers are excluded.
+- **Q13, deduplication.** By shelfmark, before the freeze.
+
+**Panel count under these rules.** About 16 decisive texts are usable now:
+- German 2 (+1 alternate);
+- Middle Low German 3;
+- Castilian 3;
+- Italian 1;
+- Middle English 1;
+- Middle Dutch 1;
+- Hebrew 1;
+- Arabic 3;
+- Syriac 1.
+
+That is below the minimum of 20. The candidates to reach it are Middle Dutch texts 22 and 23 (unmarked splits to
+verify), Old Norse (Menota) and MEG-C (both need a person to download), and any Latin text the search finds. If 20 is
+not reached, the feasibility gate (§4) applies.
