@@ -1,0 +1,143 @@
+{
+ "smoke": true,
+ "environment": "python 3.11.4; numpy 1.26.3",
+ "python": "C:\\Users\\epilectrik\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+ "rules": {
+  "G1_corpora": "data/: the 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 input_checksums819.json, GER-BR1500 differing from both; in-place GER-BR1500 with PHASE_810's line count, units and splits in order, differing on exactly the 23 recorded lines, none emptied; data_ref/GER-BR1500.json = PHASE_810's file; build820_report pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
+  "G2_rotation_null": "|D_rot(rot0)| <= 1.96 x paired unit-bootstrap sd for the in-place GER-BR1500 (PHASE_819 gate A2 code, R 10, its seeds)",
+  "G3_fidelity": "PHASE_819 A1 (totals only, KMAX 4): (k, beta) equal, |bits/letter - ref| <= 1e-9, test letters equal, on the 7 unchanged corpora (entropy810.json) and the 3 R3 sets"
+ },
+ "gates": {
+  "G1_corpora": {
+   "passes": true,
+   "rule": "data/: the 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 input_checksums819.json, GER-BR1500 differing from both; in-place GER-BR1500 with PHASE_810's line count, units and splits in order, differing on exactly the 23 recorded lines, none emptied; data_ref/GER-BR1500.json = PHASE_810's file; build820_report pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
+   "seconds": 0.04759931564331055,
+   "identity": {
+    "VOY-ALL": {
+     "sha256": "9f738007e0896c44d9eb7991d3926bae43643363f3b9cb0c9397425411855d89",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "VOY-ALL__B": {
+     "sha256": "6e367f45d416e833566ab03b231e3606be133a3b107ecde14720a07d7c6be8c2",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "LAT-691": {
+     "sha256": "83f9f565a2fe5d76f70b3258d2aa7ab0ef2ab6117484ca05d9aa6c4105caef4a",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "ENG-691": {
+     "sha256": "e7f3d58c987a7036b237e9f2d41ee019edafb34da9ea6280cfe296174b83c54a",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "LAT-EBEN": {
+     "sha256": "527e81ad696e12440b03651f26dfbcc28805322c75ee69cab010a2a5c3d18364",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "LAT-PICC": {
+     "sha256": "457c1f8afa4f1dd5f956b0c97654e7ff3da5596216cd1d117a1a6f08ac66fdd6",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "ITA-DANTE": {
+     "sha256": "48c83303353a0a247ce3a3d9670f4994fa534d70833ee39eefaa368bb84d22b2",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "GER-BR1500": {
+     "sha256": "85bf9171504b49c1f7feec3d0a3a5b0fcea0fbe63e1645a38498ef8a5658fc7c",
+     "identical_to_810": false,
+     "identical_to_819_lock": false
+    }
+   },
+   "inplace": {
+    "line_count": 5809,
+    "line_count_810": 5809,
+    "excluded": [],
+    "same_count_units_splits": true,
+    "differing_lines": 23,
+    "differing_equals_record": true,
+    "differing_equals_expected": true,
+    "reference_ok": true
+   },
+   "pattern": "[\\-\u00ac=]\\s*\\n\\s*"
+  },
+  "G2_rotation_null": {
+   "passes": true,
+   "rule": "|D_rot(rot0)| <= 1.96 x paired unit-bootstrap sd for the in-place GER-BR1500 (PHASE_819 gate A2 code, R 10, its seeds)",
+   "seconds": 4.580393075942993,
+   "corpora": {
+    "GER-BR1500": {
+     "corpus": "GER-BR1500",
+     "context": "line",
+     "unit_type": "print-line fragment",
+     "R": 2,
+     "D_rot": -0.033536621444915315,
+     "D_rot_ci": [
+      -0.11337352438591247,
+      0.08379901514191392
+     ],
+     "D_rot_boot_sd": 0.05095008586009818,
+     "K": 1,
+     "beta": 16,
+     "kmax": 8,
+     "kmax_ceiling_binds": false,
+     "rotations_k_beta_kmax_ceiling": [
+      [
+       1,
+       16,
+       8,
+       false
+      ],
+      [
+       1,
+       16,
+       8,
+       false
+      ]
+     ],
+     "units": 7,
+     "positions": 4070,
+     "lines_scored": 140,
+     "lines_skipped_691": 0,
+     "lines_truncated_691": 0,
+     "nboot": 2000,
+     "covers_0_95": true,
+     "bonf_half_width": 0.1370557309636641,
+     "covers_0": true,
+     "half_width_820": 0.09986216828579243,
+     "covers_0_820": true
+    }
+   }
+  },
+  "G3_fidelity": {
+   "passes": true,
+   "rule": "PHASE_819 A1 (totals only, KMAX 4): (k, beta) equal, |bits/letter - ref| <= 1e-9, test letters equal, on the 7 unchanged corpora (entropy810.json) and the 3 R3 sets",
+   "seconds": 2.548417329788208,
+   "smoke_vs_entropy810_run": {
+    "ENG-691#smoke": {
+     "ok": true,
+     "K": 1,
+     "beta": 16,
+     "bits": 4.294560257150546,
+     "ref_K": 1,
+     "ref_beta": 16,
+     "ref_bits": 4.294560257150546,
+     "abs_diff": 0.0
+    }
+   }
+  }
+ },
+ "pos819_matches_phase819_lock": true,
+ "data_dir": "phases/PHASE_820_LINE_POSITION_REBUILD/data",
+ "all_passed": true,
+ "memory": {
+  "rss_mb": 59.5,
+  "peak_rss_mb": 199.5
+ },
+ "runtime_s": 7.184911251068115
+}

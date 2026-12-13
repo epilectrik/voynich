@@ -1,0 +1,253 @@
+{
+ "VOY-ALL": {
+  "source": "H track, labels/uncertain/empty/non-a-z excluded; PHASE_691 folio split",
+  "dropped": {
+   "label": 350,
+   "uncertain": 161,
+   "empty": 17,
+   "non_az": 0
+  },
+  "folios_not_in_691_split": 0,
+  "word_shares": {
+   "train": 0.8198990087899757,
+   "val": 0.08915546768548452,
+   "test": 0.0909455235245398
+  },
+  "lines": 4899,
+  "words": 37429,
+  "words_by_split": {
+   "train": 30688,
+   "val": 3337,
+   "test": 3404
+  },
+  "units_by_split": {
+   "train": 182,
+   "val": 21,
+   "test": 21
+  }
+ },
+ "VOY-ALL__B": {
+  "source": "Currier B subset of VOY-ALL",
+  "word_shares": {
+   "train": 0.8181503290613094,
+   "val": 0.08468998960859023,
+   "test": 0.09715968133010044
+  },
+  "lines": 2555,
+  "words": 23096,
+  "words_by_split": {
+   "train": 18896,
+   "test": 2244,
+   "val": 1956
+  },
+  "units_by_split": {
+   "train": 66,
+   "val": 8,
+   "test": 8
+  }
+ },
+ "LAT-691": {
+  "source": "phases\\PHASE_691_VOYNICH_CHARLM\\data\\lang_latin",
+  "source_lines": 4435,
+  "run_start_line": 231,
+  "source_words": 39591,
+  "lines": 4204,
+  "words": 37431,
+  "words_by_split": {
+   "train": 30452,
+   "test": 3620,
+   "val": 3359
+  },
+  "units_by_split": {
+   "train": 172,
+   "val": 19,
+   "test": 20
+  }
+ },
+ "LAT-691__B": {
+  "source": "phases\\PHASE_691_VOYNICH_CHARLM\\data\\lang_latin",
+  "note": "first VOY-B-size words of the full-size run",
+  "lines": 2579,
+  "words": 23099,
+  "words_by_split": {
+   "train": 18850,
+   "test": 2290,
+   "val": 1959
+  },
+  "units_by_split": {
+   "train": 105,
+   "val": 11,
+   "test": 13
+  }
+ },
+ "ENG-691": {
+  "source": "phases\\PHASE_691_VOYNICH_CHARLM\\data\\lang_english",
+  "source_lines": 4435,
+  "run_start_line": 0,
+  "source_words": 37262,
+  "lines": 4435,
+  "words": 37262,
+  "words_by_split": {
+   "train": 30393,
+   "val": 3450,
+   "test": 3419
+  },
+  "units_by_split": {
+   "train": 182,
+   "val": 20,
+   "test": 20
+  }
+ },
+ "ENG-691__B": {
+  "source": "phases\\PHASE_691_VOYNICH_CHARLM\\data\\lang_english",
+  "note": "first VOY-B-size words of the full-size run",
+  "lines": 2748,
+  "words": 23104,
+  "words_by_split": {
+   "train": 18843,
+   "test": 2291,
+   "val": 1970
+  },
+  "units_by_split": {
+   "train": 113,
+   "val": 11,
+   "test": 14
+  }
+ },
+ "LAT-EBEN": {
+  "source": "sources\\ebendorfer\\ebendorfer_chronica_austriae.txt",
+  "source_lines": 16672,
+  "run_start_line": 1667,
+  "source_words": 123355,
+  "lines": 5209,
+  "words": 37437,
+  "words_by_split": {
+   "train": 30622,
+   "test": 3458,
+   "val": 3357
+  },
+  "units_by_split": {
+   "train": 213,
+   "val": 23,
+   "test": 25
+  }
+ },
+ "LAT-EBEN__B": {
+  "source": "sources\\ebendorfer\\ebendorfer_chronica_austriae.txt",
+  "note": "first VOY-B-size words of the full-size run",
+  "lines": 3212,
+  "words": 23103,
+  "words_by_split": {
+   "train": 18745,
+   "test": 2319,
+   "val": 2039
+  },
+  "units_by_split": {
+   "train": 131,
+   "val": 14,
+   "test": 16
+  }
+ },
+ "LAT-PICC": {
+  "source": "sources\\piccolomini\\piccolomini_briefwechsel_vol1_1431_1445.txt",
+  "source_lines": 25661,
+  "run_start_line": 2566,
+  "source_words": 192813,
+  "lines": 4980,
+  "words": 37438,
+  "words_by_split": {
+   "train": 30588,
+   "test": 3495,
+   "val": 3355
+  },
+  "units_by_split": {
+   "train": 204,
+   "val": 22,
+   "test": 23
+  }
+ },
+ "LAT-PICC__B": {
+  "source": "sources\\piccolomini\\piccolomini_briefwechsel_vol1_1431_1445.txt",
+  "note": "first VOY-B-size words of the full-size run",
+  "lines": 3087,
+  "words": 23103,
+  "words_by_split": {
+   "train": 18728,
+   "test": 2373,
+   "val": 2002
+  },
+  "units_by_split": {
+   "train": 127,
+   "val": 13,
+   "test": 15
+  }
+ },
+ "GER-BR1500": {
+  "source": "sources\\brunschwig_1500\\brunschwig_1500_corrected.txt",
+  "source_lines": 25359,
+  "run_start_line": 2535,
+  "source_words": 168978,
+  "lines": 5799,
+  "words": 37434,
+  "words_by_split": {
+   "train": 30625,
+   "test": 3405,
+   "val": 3404
+  },
+  "units_by_split": {
+   "train": 238,
+   "val": 26,
+   "test": 26
+  }
+ },
+ "GER-BR1500__B": {
+  "source": "sources\\brunschwig_1500\\brunschwig_1500_corrected.txt",
+  "note": "first VOY-B-size words of the full-size run",
+  "lines": 3631,
+  "words": 23097,
+  "words_by_split": {
+   "train": 18745,
+   "test": 2309,
+   "val": 2043
+  },
+  "units_by_split": {
+   "train": 148,
+   "val": 16,
+   "test": 18
+  }
+ },
+ "ITA-DANTE": {
+  "source": "sources\\italian_german\\dante_inferno.txt",
+  "source_lines": 14974,
+  "run_start_line": 1497,
+  "source_words": 104658,
+  "lines": 5297,
+  "words": 37432,
+  "words_by_split": {
+   "train": 30544,
+   "test": 3516,
+   "val": 3372
+  },
+  "units_by_split": {
+   "train": 216,
+   "val": 24,
+   "test": 25
+  }
+ },
+ "ITA-DANTE__B": {
+  "source": "sources\\italian_german\\dante_inferno.txt",
+  "note": "first VOY-B-size words of the full-size run",
+  "lines": 3254,
+  "words": 23100,
+  "words_by_split": {
+   "train": 18836,
+   "val": 1980,
+   "test": 2284
+  },
+  "units_by_split": {
+   "train": 133,
+   "val": 14,
+   "test": 16
+  }
+ }
+}

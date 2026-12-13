@@ -1,0 +1,20 @@
+PHASE_820 gates (SMOKE); python 3.11.4; numpy 1.26.3; pos819.py = phase819-lock: True; data phases/PHASE_820_LINE_POSITION_REBUILD/data
+GATE G1: corpora
+  VOY-ALL     identical to PHASE_810 data True, to PHASE_819 lock True
+  VOY-ALL__B  identical to PHASE_810 data True, to PHASE_819 lock True
+  LAT-691     identical to PHASE_810 data True, to PHASE_819 lock True
+  ENG-691     identical to PHASE_810 data True, to PHASE_819 lock True
+  LAT-EBEN    identical to PHASE_810 data True, to PHASE_819 lock True
+  LAT-PICC    identical to PHASE_810 data True, to PHASE_819 lock True
+  ITA-DANTE   identical to PHASE_810 data True, to PHASE_819 lock True
+  GER-BR1500  identical to PHASE_810 data False, to PHASE_819 lock False
+  in-place check: {'line_count': 5809, 'line_count_810': 5809, 'excluded': [], 'same_count_units_splits': True, 'differing_lines': 23, 'differing_equals_record': True, 'differing_equals_expected': True, 'reference_ok': True}
+  re-drawn build pattern '[\\-¬=]\\s*\\n\\s*'
+  -> G1_corpora: PASS (0 s)
+GATE G2: rotation null, in-place GER-BR1500 (R 2; z 1.96; only D_rot formed)
+  GER-BR1500  D_rot(rot0) -0.0335; half-width 0.0999 covers 0: True  (k 1, KMAX 8, 7 units)
+  -> G2_rotation_null: PASS (5 s)
+GATE G3: fidelity, totals only (KMAX 4)
+  ENG-691#smoke  k 1 beta 16 bits 4.294560 (ref k 1 beta 16 bits 4.294560; |diff| 0.0e+00) ok
+  -> G3_fidelity: PASS (3 s)
+ALL GATES PASSED: True; runtime 7 s; memory {'rss_mb': 59.5, 'peak_rss_mb': 199.5}

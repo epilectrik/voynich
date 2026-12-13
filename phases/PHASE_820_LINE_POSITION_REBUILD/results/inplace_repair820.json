@@ -1,0 +1,4219 @@
+{
+ "record": {
+  "source": "sources/brunschwig_1500/brunschwig_1500_corrected.txt",
+  "run_start_line": 2575,
+  "lines": 5809,
+  "breaks_in_source": 459,
+  "repaired_in_source": 459,
+  "pairs_both_lines_in_corpus": 11,
+  "pairs_only_extended_line_in_corpus": 2,
+  "pairs_only_fragment_line_in_corpus": 0,
+  "unmapped": [],
+  "unmapped_in_corpus_span": 0,
+  "chains": 0,
+  "emptied_lines": [],
+  "lines_changed": 23,
+  "lines_changed_by_split": {
+   "train": 10,
+   "val": 7,
+   "test": 6
+  },
+  "excluded_from_scoring_both_versions": []
+ },
+ "changed_lines": [
+  {
+   "line": 1430,
+   "unit": "blk0071",
+   "split": "val",
+   "before": [
+    "vnd",
+    "geriben",
+    "vnd",
+    "von",
+    "im",
+    "selber",
+    "lassen",
+    "tru"
+   ],
+   "after": [
+    "vnd",
+    "geriben",
+    "vnd",
+    "von",
+    "im",
+    "selber",
+    "lassen",
+    "trucken"
+   ]
+  },
+  {
+   "line": 1431,
+   "unit": "blk0071",
+   "split": "val",
+   "before": [
+    "cken",
+    "werden",
+    "so",
+    "verstenck",
+    "vnd",
+    "vallent",
+    "ab"
+   ],
+   "after": [
+    "werden",
+    "so",
+    "verstenck",
+    "vnd",
+    "vallent",
+    "ab"
+   ]
+  },
+  {
+   "line": 1436,
+   "unit": "blk0071",
+   "split": "val",
+   "before": [
+    "etlichen",
+    "latinische",
+    "barba",
+    "hircina",
+    "ge"
+   ],
+   "after": [
+    "etlichen",
+    "latinische",
+    "barba",
+    "hircina",
+    "genant"
+   ]
+  },
+  {
+   "line": 1437,
+   "unit": "blk0071",
+   "split": "val",
+   "before": [
+    "nant",
+    "vnd",
+    "in",
+    "tutsch",
+    "bocksbart",
+    "vnd"
+   ],
+   "after": [
+    "vnd",
+    "in",
+    "tutsch",
+    "bocksbart",
+    "vnd"
+   ]
+  },
+  {
+   "line": 1448,
+   "unit": "blk0072",
+   "split": "train",
+   "before": [
+    "ellenbogen",
+    "hoch",
+    "tra"
+   ],
+   "after": [
+    "ellenbogen",
+    "hoch",
+    "tragent"
+   ]
+  },
+  {
+   "line": 1449,
+   "unit": "blk0072",
+   "split": "train",
+   "before": [
+    "gent",
+    "ist",
+    "zwo",
+    "oder",
+    "drey",
+    "gelber",
+    "blumen",
+    "gar",
+    "nohe"
+   ],
+   "after": [
+    "ist",
+    "zwo",
+    "oder",
+    "drey",
+    "gelber",
+    "blumen",
+    "gar",
+    "nohe"
+   ]
+  },
+  {
+   "line": 1482,
+   "unit": "blk0074",
+   "split": "train",
+   "before": [
+    "a",
+    "bromber",
+    "wasser",
+    "getrun"
+   ],
+   "after": [
+    "a",
+    "bromber",
+    "wasser",
+    "getruncken"
+   ]
+  },
+  {
+   "line": 1483,
+   "unit": "blk0074",
+   "split": "train",
+   "before": [
+    "cken",
+    "morgens",
+    "vnd",
+    "abens",
+    "ist",
+    "gut",
+    "den",
+    "iungen",
+    "kin"
+   ],
+   "after": [
+    "morgens",
+    "vnd",
+    "abens",
+    "ist",
+    "gut",
+    "den",
+    "iungen",
+    "kin"
+   ]
+  },
+  {
+   "line": 1659,
+   "unit": "blk0082",
+   "split": "train",
+   "before": [
+    "massen",
+    "getruncken",
+    "reiniget",
+    "die",
+    "muter",
+    "vnd",
+    "zer"
+   ],
+   "after": [
+    "massen",
+    "getruncken",
+    "reiniget",
+    "die",
+    "muter",
+    "vnd",
+    "zerbrichet"
+   ]
+  },
+  {
+   "line": 1660,
+   "unit": "blk0083",
+   "split": "val",
+   "before": [
+    "brichet",
+    "die",
+    "geschwer",
+    "der",
+    "muter"
+   ],
+   "after": [
+    "die",
+    "geschwer",
+    "der",
+    "muter"
+   ]
+  },
+  {
+   "line": 1663,
+   "unit": "blk0083",
+   "split": "val",
+   "before": [
+    "vnd",
+    "geroch",
+    "getruncken",
+    "vnd",
+    "dz",
+    "houpt",
+    "mit",
+    "be"
+   ],
+   "after": [
+    "vnd",
+    "geroch",
+    "getruncken",
+    "vnd",
+    "dz",
+    "houpt",
+    "mit",
+    "bestrichen"
+   ]
+  },
+  {
+   "line": 1664,
+   "unit": "blk0083",
+   "split": "val",
+   "before": [
+    "strichen",
+    "vnd",
+    "von",
+    "im",
+    "selber",
+    "lassen",
+    "trucken",
+    "wer"
+   ],
+   "after": [
+    "vnd",
+    "von",
+    "im",
+    "selber",
+    "lassen",
+    "trucken",
+    "wer"
+   ]
+  },
+  {
+   "line": 1699,
+   "unit": "blk0084",
+   "split": "train",
+   "before": [
+    "t",
+    "das",
+    "wasser",
+    "morgens",
+    "nuchtern",
+    "getrun"
+   ],
+   "after": [
+    "t",
+    "das",
+    "wasser",
+    "morgens",
+    "nuchtern",
+    "getruncken"
+   ]
+  },
+  {
+   "line": 1726,
+   "unit": "blk0086",
+   "split": "train",
+   "before": [
+    "das",
+    "wasser",
+    "also",
+    "getruncken",
+    "reiniget",
+    "die",
+    "nye"
+   ],
+   "after": [
+    "das",
+    "wasser",
+    "also",
+    "getruncken",
+    "reiniget",
+    "die",
+    "nyeren"
+   ]
+  },
+  {
+   "line": 1730,
+   "unit": "blk0086",
+   "split": "train",
+   "before": [
+    "gut",
+    "den",
+    "die",
+    "da",
+    "vast",
+    "heiss",
+    "sint",
+    "sundelich",
+    "iun"
+   ],
+   "after": [
+    "gut",
+    "den",
+    "die",
+    "da",
+    "vast",
+    "heiss",
+    "sint",
+    "sundelich",
+    "iungen"
+   ]
+  },
+  {
+   "line": 1731,
+   "unit": "blk0086",
+   "split": "train",
+   "before": [
+    "gen",
+    "luten",
+    "den",
+    "hilfft",
+    "es",
+    "wol"
+   ],
+   "after": [
+    "luten",
+    "den",
+    "hilfft",
+    "es",
+    "wol"
+   ]
+  },
+  {
+   "line": 1739,
+   "unit": "blk0086",
+   "split": "train",
+   "before": [
+    "hirnschal",
+    "zerschlagen",
+    "ist",
+    "dz",
+    "er",
+    "sin",
+    "sproch",
+    "ver"
+   ],
+   "after": [
+    "hirnschal",
+    "zerschlagen",
+    "ist",
+    "dz",
+    "er",
+    "sin",
+    "sproch",
+    "verlurt"
+   ]
+  },
+  {
+   "line": 1740,
+   "unit": "blk0087",
+   "split": "test",
+   "before": [
+    "lurt",
+    "vnd",
+    "der",
+    "zungen",
+    "kein",
+    "gewalt",
+    "hat",
+    "der",
+    "sol",
+    "dz"
+   ],
+   "after": [
+    "vnd",
+    "der",
+    "zungen",
+    "kein",
+    "gewalt",
+    "hat",
+    "der",
+    "sol",
+    "dz"
+   ]
+  },
+  {
+   "line": 1748,
+   "unit": "blk0087",
+   "split": "test",
+   "before": [
+    "in",
+    "genetzt",
+    "dz",
+    "zwei",
+    "oder",
+    "dryfeltig",
+    "daruber",
+    "ge"
+   ],
+   "after": [
+    "in",
+    "genetzt",
+    "dz",
+    "zwei",
+    "oder",
+    "dryfeltig",
+    "daruber",
+    "geleyt"
+   ]
+  },
+  {
+   "line": 1749,
+   "unit": "blk0087",
+   "split": "test",
+   "before": [
+    "leyt",
+    "des",
+    "morgens",
+    "vnd",
+    "abens",
+    "werde",
+    "es",
+    "wider",
+    "ge"
+   ],
+   "after": [
+    "des",
+    "morgens",
+    "vnd",
+    "abens",
+    "werde",
+    "es",
+    "wider",
+    "genetzt"
+   ]
+  },
+  {
+   "line": 1750,
+   "unit": "blk0087",
+   "split": "test",
+   "before": [
+    "netzt",
+    "vnd",
+    "daruber",
+    "geleit",
+    "als",
+    "vor"
+   ],
+   "after": [
+    "vnd",
+    "daruber",
+    "geleit",
+    "als",
+    "vor"
+   ]
+  },
+  {
+   "line": 1756,
+   "unit": "blk0087",
+   "split": "test",
+   "before": [
+    "chen",
+    "vnd",
+    "von",
+    "den",
+    "arabischen",
+    "vnd",
+    "lati"
+   ],
+   "after": [
+    "chen",
+    "vnd",
+    "von",
+    "den",
+    "arabischen",
+    "vnd",
+    "latinischer"
+   ]
+  },
+  {
+   "line": 1757,
+   "unit": "blk0087",
+   "split": "test",
+   "before": [
+    "nischer",
+    "zungen",
+    "arthemesia",
+    "id",
+    "est",
+    "mater",
+    "her"
+   ],
+   "after": [
+    "zungen",
+    "arthemesia",
+    "id",
+    "est",
+    "mater",
+    "her"
+   ]
+  }
+ ],
+ "breaks": [
+  {
+   "from_chunk": 835,
+   "to_chunk": 834,
+   "fragment": "chen",
+   "word": "machen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 6068,
+   "to_chunk": 6067,
+   "fragment": "cken",
+   "word": "trucken",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6079,
+   "to_chunk": 6078,
+   "fragment": "nant",
+   "word": "genant",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6096,
+   "to_chunk": 6095,
+   "fragment": "gent",
+   "word": "tragent",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6144,
+   "to_chunk": 6143,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6434,
+   "to_chunk": 6433,
+   "fragment": "brichet",
+   "word": "zerbrichet",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6439,
+   "to_chunk": 6438,
+   "fragment": "strichen",
+   "word": "bestrichen",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6496,
+   "to_chunk": 6495,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": true,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 6540,
+   "to_chunk": 6539,
+   "fragment": "ren",
+   "word": "nyeren",
+   "to_in_corpus": true,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 6546,
+   "to_chunk": 6545,
+   "fragment": "gen",
+   "word": "iungen",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6557,
+   "to_chunk": 6556,
+   "fragment": "lurt",
+   "word": "verlurt",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6569,
+   "to_chunk": 6568,
+   "fragment": "leyt",
+   "word": "geleyt",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6570,
+   "to_chunk": 6569,
+   "fragment": "netzt",
+   "word": "genetzt",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 6584,
+   "to_chunk": 6583,
+   "fragment": "nischer",
+   "word": "latinischer",
+   "to_in_corpus": true,
+   "from_in_corpus": true
+  },
+  {
+   "from_chunk": 17188,
+   "to_chunk": 17187,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17198,
+   "to_chunk": 17197,
+   "fragment": "schen",
+   "word": "geweschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17215,
+   "to_chunk": 17214,
+   "fragment": "lichen",
+   "word": "gemeinlichen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17267,
+   "to_chunk": 17266,
+   "fragment": "schen",
+   "word": "geweschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17278,
+   "to_chunk": 17277,
+   "fragment": "nant",
+   "word": "genant",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17295,
+   "to_chunk": 17294,
+   "fragment": "antos",
+   "word": "adiantos",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17302,
+   "to_chunk": 17301,
+   "fragment": "nant",
+   "word": "genant",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17306,
+   "to_chunk": 17305,
+   "fragment": "len",
+   "word": "allen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17307,
+   "to_chunk": 17306,
+   "fragment": "der",
+   "word": "sunder",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17313,
+   "to_chunk": 17312,
+   "fragment": "brant",
+   "word": "gebrant",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17317,
+   "to_chunk": 17316,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17334,
+   "to_chunk": 17333,
+   "fragment": "se",
+   "word": "bose",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17339,
+   "to_chunk": 17338,
+   "fragment": "chet",
+   "word": "gebruchet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17343,
+   "to_chunk": 17342,
+   "fragment": "der",
+   "word": "wider",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17344,
+   "to_chunk": 17343,
+   "fragment": "gens",
+   "word": "magens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17346,
+   "to_chunk": 17345,
+   "fragment": "ter",
+   "word": "gemelter",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17354,
+   "to_chunk": 17353,
+   "fragment": "er",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17368,
+   "to_chunk": 17367,
+   "fragment": "ben",
+   "word": "geriben",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17400,
+   "to_chunk": 17399,
+   "fragment": "deln",
+   "word": "schwyndeln",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17409,
+   "to_chunk": 17408,
+   "fragment": "chtigen",
+   "word": "wassersuchtigen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17415,
+   "to_chunk": 17414,
+   "fragment": "cher",
+   "word": "ducher",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17450,
+   "to_chunk": 17449,
+   "fragment": "der",
+   "word": "glider",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17480,
+   "to_chunk": 17479,
+   "fragment": "beren",
+   "word": "geberen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17505,
+   "to_chunk": 17504,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17514,
+   "to_chunk": 17513,
+   "fragment": "chtern",
+   "word": "nuchtern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17517,
+   "to_chunk": 17516,
+   "fragment": "druncken",
+   "word": "gedruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17548,
+   "to_chunk": 17547,
+   "fragment": "zen",
+   "word": "fulzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17565,
+   "to_chunk": 17564,
+   "fragment": "leyt",
+   "word": "geleyt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17568,
+   "to_chunk": 17567,
+   "fragment": "hand",
+   "word": "allerhand",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17575,
+   "to_chunk": 17574,
+   "fragment": "den",
+   "word": "schaden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17582,
+   "to_chunk": 17581,
+   "fragment": "netzet",
+   "word": "genetzet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17599,
+   "to_chunk": 17598,
+   "fragment": "bischen",
+   "word": "arabischen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17601,
+   "to_chunk": 17600,
+   "fragment": "schen",
+   "word": "latinschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17602,
+   "to_chunk": 17601,
+   "fragment": "nant",
+   "word": "genant",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17611,
+   "to_chunk": 17610,
+   "fragment": "gossen",
+   "word": "gegossen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17618,
+   "to_chunk": 17617,
+   "fragment": "dent",
+   "word": "werdent",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17622,
+   "to_chunk": 17621,
+   "fragment": "leit",
+   "word": "geleit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17623,
+   "to_chunk": 17622,
+   "fragment": "ser",
+   "word": "glidwasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17639,
+   "to_chunk": 17638,
+   "fragment": "stalt",
+   "word": "gestalt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17640,
+   "to_chunk": 17639,
+   "fragment": "cher",
+   "word": "erlicher",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17642,
+   "to_chunk": 17641,
+   "fragment": "derhalb",
+   "word": "anderhalb",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17647,
+   "to_chunk": 17646,
+   "fragment": "monat",
+   "word": "brachmonat",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17670,
+   "to_chunk": 17669,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17681,
+   "to_chunk": 17680,
+   "fragment": "te",
+   "word": "rote",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17693,
+   "to_chunk": 17692,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17695,
+   "to_chunk": 17694,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17722,
+   "to_chunk": 17721,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17729,
+   "to_chunk": 17728,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17744,
+   "to_chunk": 17743,
+   "fragment": "der",
+   "word": "vnder",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17745,
+   "to_chunk": 17744,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17755,
+   "to_chunk": 17754,
+   "fragment": "ren",
+   "word": "korren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17764,
+   "to_chunk": 17763,
+   "fragment": "schen",
+   "word": "tutschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 17766,
+   "to_chunk": 17765,
+   "fragment": "ste",
+   "word": "beste",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18863,
+   "to_chunk": 18862,
+   "fragment": "he",
+   "word": "hohe",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18876,
+   "to_chunk": 18875,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18901,
+   "to_chunk": 18900,
+   "fragment": "melter",
+   "word": "vorgemelter",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18905,
+   "to_chunk": 18904,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18911,
+   "to_chunk": 18910,
+   "fragment": "sen",
+   "word": "wachsen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18913,
+   "to_chunk": 18912,
+   "fragment": "sen",
+   "word": "scabiosen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18916,
+   "to_chunk": 18915,
+   "fragment": "tzet",
+   "word": "genetzet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18920,
+   "to_chunk": 18919,
+   "fragment": "dig",
+   "word": "vsswendig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18925,
+   "to_chunk": 18924,
+   "fragment": "get",
+   "word": "reyniget",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18926,
+   "to_chunk": 18925,
+   "fragment": "tribet",
+   "word": "vertribet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18929,
+   "to_chunk": 18928,
+   "fragment": "tern",
+   "word": "dickblattern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18932,
+   "to_chunk": 18931,
+   "fragment": "sen",
+   "word": "scabiosen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18937,
+   "to_chunk": 18936,
+   "fragment": "des",
+   "word": "yedes",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18950,
+   "to_chunk": 18949,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18974,
+   "to_chunk": 18973,
+   "fragment": "ber",
+   "word": "leber",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 18990,
+   "to_chunk": 18989,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19006,
+   "to_chunk": 19005,
+   "fragment": "recht",
+   "word": "vnrecht",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19010,
+   "to_chunk": 19009,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19013,
+   "to_chunk": 19012,
+   "fragment": "nen",
+   "word": "schmernen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19026,
+   "to_chunk": 19025,
+   "fragment": "len",
+   "word": "allen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19030,
+   "to_chunk": 19029,
+   "fragment": "riben",
+   "word": "geriben",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19033,
+   "to_chunk": 19032,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19042,
+   "to_chunk": 19041,
+   "fragment": "riben",
+   "word": "geriben",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19044,
+   "to_chunk": 19043,
+   "fragment": "gen",
+   "word": "morgen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19052,
+   "to_chunk": 19051,
+   "fragment": "schen",
+   "word": "menschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19055,
+   "to_chunk": 19054,
+   "fragment": "leit",
+   "word": "geleit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19061,
+   "to_chunk": 19060,
+   "fragment": "woll",
+   "word": "boumwoll",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19073,
+   "to_chunk": 19072,
+   "fragment": "stemen",
+   "word": "apostemen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19079,
+   "to_chunk": 19078,
+   "fragment": "trenckt",
+   "word": "getrenckt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19097,
+   "to_chunk": 19096,
+   "fragment": "cken",
+   "word": "drucken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19109,
+   "to_chunk": 19108,
+   "fragment": "ch",
+   "word": "ouch",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19121,
+   "to_chunk": 19120,
+   "fragment": "myschet",
+   "word": "gemyschet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19122,
+   "to_chunk": 19121,
+   "fragment": "riben",
+   "word": "geriben",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19127,
+   "to_chunk": 19126,
+   "fragment": "lung",
+   "word": "wackelung",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19144,
+   "to_chunk": 19143,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19149,
+   "to_chunk": 19148,
+   "fragment": "ralisis",
+   "word": "paralisis",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19150,
+   "to_chunk": 19149,
+   "fragment": "dern",
+   "word": "glidern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19155,
+   "to_chunk": 19154,
+   "fragment": "ren",
+   "word": "dissoluiren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19159,
+   "to_chunk": 19158,
+   "fragment": "so",
+   "word": "also",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19176,
+   "to_chunk": 19175,
+   "fragment": "tinschen",
+   "word": "latinschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19177,
+   "to_chunk": 19176,
+   "fragment": "da",
+   "word": "consolida",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19180,
+   "to_chunk": 19179,
+   "fragment": "halb",
+   "word": "anderthalb",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19183,
+   "to_chunk": 19182,
+   "fragment": "ckel",
+   "word": "sanickel",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19184,
+   "to_chunk": 19183,
+   "fragment": "lin",
+   "word": "wurmlin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19185,
+   "to_chunk": 19184,
+   "fragment": "men",
+   "word": "blumen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19186,
+   "to_chunk": 19185,
+   "fragment": "nach",
+   "word": "darnach",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19191,
+   "to_chunk": 19190,
+   "fragment": "zig",
+   "word": "vierzig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19204,
+   "to_chunk": 19203,
+   "fragment": "tribt",
+   "word": "vertribt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19207,
+   "to_chunk": 19206,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19222,
+   "to_chunk": 19221,
+   "fragment": "cken",
+   "word": "schnecken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19227,
+   "to_chunk": 19226,
+   "fragment": "springen",
+   "word": "entspringen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19230,
+   "to_chunk": 19229,
+   "fragment": "gestrockt",
+   "word": "vssgestrockt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19233,
+   "to_chunk": 19232,
+   "fragment": "cken",
+   "word": "schnecken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19238,
+   "to_chunk": 19237,
+   "fragment": "cken",
+   "word": "schnecken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19247,
+   "to_chunk": 19246,
+   "fragment": "bung",
+   "word": "habung",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19249,
+   "to_chunk": 19248,
+   "fragment": "der",
+   "word": "ander",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19250,
+   "to_chunk": 19249,
+   "fragment": "schen",
+   "word": "latinischen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19252,
+   "to_chunk": 19251,
+   "fragment": "liche",
+   "word": "etliche",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19255,
+   "to_chunk": 19254,
+   "fragment": "tinschen",
+   "word": "latinschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19258,
+   "to_chunk": 19257,
+   "fragment": "schlecht",
+   "word": "geschlecht",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19259,
+   "to_chunk": 19258,
+   "fragment": "nant",
+   "word": "genant",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19276,
+   "to_chunk": 19275,
+   "fragment": "gont",
+   "word": "vergont",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19278,
+   "to_chunk": 19277,
+   "fragment": "tzen",
+   "word": "wartzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19294,
+   "to_chunk": 19293,
+   "fragment": "vmb",
+   "word": "darvmb",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19297,
+   "to_chunk": 19296,
+   "fragment": "rich",
+   "word": "wegrich",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19312,
+   "to_chunk": 19311,
+   "fragment": "rich",
+   "word": "wegrich",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19318,
+   "to_chunk": 19317,
+   "fragment": "teglichen",
+   "word": "verteglichen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19344,
+   "to_chunk": 19343,
+   "fragment": "lin",
+   "word": "duchelin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19350,
+   "to_chunk": 19349,
+   "fragment": "nen",
+   "word": "lynen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19361,
+   "to_chunk": 19360,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19367,
+   "to_chunk": 19366,
+   "fragment": "gifftige",
+   "word": "vergifftige",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 19369,
+   "to_chunk": 19368,
+   "fragment": "netzet",
+   "word": "genetzet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21644,
+   "to_chunk": 21643,
+   "fragment": "ren",
+   "word": "leren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21648,
+   "to_chunk": 21647,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21656,
+   "to_chunk": 21655,
+   "fragment": "wet",
+   "word": "erfrowet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21659,
+   "to_chunk": 21658,
+   "fragment": "rein",
+   "word": "vnrein",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21667,
+   "to_chunk": 21666,
+   "fragment": "ck",
+   "word": "tranck",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21668,
+   "to_chunk": 21667,
+   "fragment": "in",
+   "word": "darin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21676,
+   "to_chunk": 21675,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21686,
+   "to_chunk": 21685,
+   "fragment": "cke",
+   "word": "getruncke",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21698,
+   "to_chunk": 21697,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21702,
+   "to_chunk": 21701,
+   "fragment": "mut",
+   "word": "gemut",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21708,
+   "to_chunk": 21707,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21719,
+   "to_chunk": 21718,
+   "fragment": "tern",
+   "word": "nuchtern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21729,
+   "to_chunk": 21728,
+   "fragment": "chet",
+   "word": "machet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21732,
+   "to_chunk": 21731,
+   "fragment": "coli",
+   "word": "melancoli",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21747,
+   "to_chunk": 21746,
+   "fragment": "chtfertiget",
+   "word": "rechtfertiget",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21748,
+   "to_chunk": 21747,
+   "fragment": "turlich",
+   "word": "naturlich",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21753,
+   "to_chunk": 21752,
+   "fragment": "ken",
+   "word": "getrunken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21776,
+   "to_chunk": 21775,
+   "fragment": "same",
+   "word": "grusame",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21781,
+   "to_chunk": 21780,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21808,
+   "to_chunk": 21807,
+   "fragment": "tasy",
+   "word": "fantasy",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21816,
+   "to_chunk": 21815,
+   "fragment": "sten",
+   "word": "ersten",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21841,
+   "to_chunk": 21840,
+   "fragment": "em",
+   "word": "welchem",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21858,
+   "to_chunk": 21857,
+   "fragment": "ren",
+   "word": "leren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21859,
+   "to_chunk": 21858,
+   "fragment": "eket",
+   "word": "erschrieket",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21881,
+   "to_chunk": 21880,
+   "fragment": "der",
+   "word": "vnder",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21883,
+   "to_chunk": 21882,
+   "fragment": "ren",
+   "word": "wasseren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21899,
+   "to_chunk": 21898,
+   "fragment": "schen",
+   "word": "frischen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21927,
+   "to_chunk": 21926,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21944,
+   "to_chunk": 21943,
+   "fragment": "lancoli",
+   "word": "melancoli",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21951,
+   "to_chunk": 21950,
+   "fragment": "schen",
+   "word": "tutschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21953,
+   "to_chunk": 21952,
+   "fragment": "heiten",
+   "word": "kranckheiten",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21959,
+   "to_chunk": 21958,
+   "fragment": "chtern",
+   "word": "nuchtern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21970,
+   "to_chunk": 21969,
+   "fragment": "chet",
+   "word": "machet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21971,
+   "to_chunk": 21970,
+   "fragment": "schen",
+   "word": "principalischen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21978,
+   "to_chunk": 21977,
+   "fragment": "ck",
+   "word": "tranck",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21984,
+   "to_chunk": 21983,
+   "fragment": "tig",
+   "word": "mutig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 21997,
+   "to_chunk": 21996,
+   "fragment": "ren",
+   "word": "leren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22003,
+   "to_chunk": 22002,
+   "fragment": "von",
+   "word": "darvon",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22018,
+   "to_chunk": 22017,
+   "fragment": "sundheit",
+   "word": "gesundheit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22023,
+   "to_chunk": 22022,
+   "fragment": "gen",
+   "word": "kreftigen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22040,
+   "to_chunk": 22039,
+   "fragment": "pitel",
+   "word": "capitel",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22044,
+   "to_chunk": 22043,
+   "fragment": "tigen",
+   "word": "kreftigen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22045,
+   "to_chunk": 22044,
+   "fragment": "lten",
+   "word": "behalten",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22052,
+   "to_chunk": 22051,
+   "fragment": "sten",
+   "word": "ersten",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22059,
+   "to_chunk": 22058,
+   "fragment": "pitel",
+   "word": "capitel",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22066,
+   "to_chunk": 22065,
+   "fragment": "gen",
+   "word": "kreftigen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22084,
+   "to_chunk": 22083,
+   "fragment": "suntheit",
+   "word": "gesuntheit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22093,
+   "to_chunk": 22092,
+   "fragment": "heit",
+   "word": "gesuntheit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22094,
+   "to_chunk": 22093,
+   "fragment": "pitel",
+   "word": "capitel",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22101,
+   "to_chunk": 22100,
+   "fragment": "cken",
+   "word": "stercken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22104,
+   "to_chunk": 22103,
+   "fragment": "tes",
+   "word": "tractates",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22110,
+   "to_chunk": 22109,
+   "fragment": "suntheit",
+   "word": "gesuntheit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22111,
+   "to_chunk": 22110,
+   "fragment": "pitel",
+   "word": "capitel",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22119,
+   "to_chunk": 22118,
+   "fragment": "suntheit",
+   "word": "gesuntheit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22128,
+   "to_chunk": 22127,
+   "fragment": "halten",
+   "word": "zebehalten",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22150,
+   "to_chunk": 22149,
+   "fragment": "setzigkeit",
+   "word": "vsssetzigkeit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22153,
+   "to_chunk": 22152,
+   "fragment": "pitel",
+   "word": "capitel",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22160,
+   "to_chunk": 22159,
+   "fragment": "en",
+   "word": "menschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22173,
+   "to_chunk": 22172,
+   "fragment": "ctat",
+   "word": "tractat",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22178,
+   "to_chunk": 22177,
+   "fragment": "lichen",
+   "word": "wellichen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22187,
+   "to_chunk": 22186,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22189,
+   "to_chunk": 22188,
+   "fragment": "strichen",
+   "word": "bestrichen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22191,
+   "to_chunk": 22190,
+   "fragment": "cket",
+   "word": "stercket",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22218,
+   "to_chunk": 22217,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22233,
+   "to_chunk": 22232,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22247,
+   "to_chunk": 22246,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22254,
+   "to_chunk": 22253,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22260,
+   "to_chunk": 22259,
+   "fragment": "ckt",
+   "word": "sterckt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22265,
+   "to_chunk": 22264,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22289,
+   "to_chunk": 22288,
+   "fragment": "ber",
+   "word": "selber",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22294,
+   "to_chunk": 22293,
+   "fragment": "get",
+   "word": "krefftiget",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22303,
+   "to_chunk": 22302,
+   "fragment": "ber",
+   "word": "selber",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22326,
+   "to_chunk": 22325,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22342,
+   "to_chunk": 22341,
+   "fragment": "nen",
+   "word": "styrnen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22353,
+   "to_chunk": 22352,
+   "fragment": "get",
+   "word": "entlediget",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22374,
+   "to_chunk": 22373,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22388,
+   "to_chunk": 22387,
+   "fragment": "ralysi",
+   "word": "paralysi",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22432,
+   "to_chunk": 22431,
+   "fragment": "trybt",
+   "word": "vertrybt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22433,
+   "to_chunk": 22432,
+   "fragment": "tzen",
+   "word": "hytzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22442,
+   "to_chunk": 22441,
+   "fragment": "mit",
+   "word": "damit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22460,
+   "to_chunk": 22459,
+   "fragment": "ber",
+   "word": "selber",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22466,
+   "to_chunk": 22465,
+   "fragment": "trybt",
+   "word": "vertrybt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22482,
+   "to_chunk": 22481,
+   "fragment": "den",
+   "word": "gebunden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22489,
+   "to_chunk": 22488,
+   "fragment": "tiget",
+   "word": "senftiget",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22490,
+   "to_chunk": 22489,
+   "fragment": "tzen",
+   "word": "hytzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22501,
+   "to_chunk": 22500,
+   "fragment": "an",
+   "word": "daran",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22508,
+   "to_chunk": 22507,
+   "fragment": "laff",
+   "word": "schlaff",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22519,
+   "to_chunk": 22518,
+   "fragment": "sen",
+   "word": "lassen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22528,
+   "to_chunk": 22527,
+   "fragment": "ren",
+   "word": "leren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22529,
+   "to_chunk": 22528,
+   "fragment": "ertzen",
+   "word": "schmertzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 22539,
+   "to_chunk": 22535,
+   "fragment": "netzt",
+   "word": "genetzt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 23531,
+   "to_chunk": 23530,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 23641,
+   "to_chunk": 23640,
+   "fragment": "chen",
+   "word": "bestrychen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 23746,
+   "to_chunk": 23745,
+   "fragment": "nesis",
+   "word": "frenesis",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 23809,
+   "to_chunk": 23805,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 23858,
+   "to_chunk": 23857,
+   "fragment": "bent",
+   "word": "habent",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 23953,
+   "to_chunk": 23952,
+   "fragment": "sern",
+   "word": "wassern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 23995,
+   "to_chunk": 23994,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 24031,
+   "to_chunk": 24030,
+   "fragment": "ren",
+   "word": "verloren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 24037,
+   "to_chunk": 24036,
+   "fragment": "nig",
+   "word": "wenig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 24055,
+   "to_chunk": 24054,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 24188,
+   "to_chunk": 24187,
+   "fragment": "sern",
+   "word": "wassern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 24203,
+   "to_chunk": 24202,
+   "fragment": "let",
+   "word": "heilet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 24238,
+   "to_chunk": 24237,
+   "fragment": "nympt",
+   "word": "benympt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32594,
+   "to_chunk": 32593,
+   "fragment": "cher",
+   "word": "ducher",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32595,
+   "to_chunk": 32594,
+   "fragment": "leit",
+   "word": "geleit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32608,
+   "to_chunk": 32607,
+   "fragment": "nympt",
+   "word": "benympt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32610,
+   "to_chunk": 32609,
+   "fragment": "wendig",
+   "word": "vsswendig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32672,
+   "to_chunk": 32671,
+   "fragment": "chten",
+   "word": "rechten",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32678,
+   "to_chunk": 32677,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32680,
+   "to_chunk": 32679,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32686,
+   "to_chunk": 32685,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32698,
+   "to_chunk": 32697,
+   "fragment": "bern",
+   "word": "lebern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32705,
+   "to_chunk": 32704,
+   "fragment": "bern",
+   "word": "lebern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32719,
+   "to_chunk": 32718,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32720,
+   "to_chunk": 32719,
+   "fragment": "wer",
+   "word": "geschwer",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32727,
+   "to_chunk": 32726,
+   "fragment": "xxi",
+   "word": "lxxxi",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32738,
+   "to_chunk": 32737,
+   "fragment": "xii",
+   "word": "dysxii",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32740,
+   "to_chunk": 32739,
+   "fragment": "ben",
+   "word": "haben",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32741,
+   "to_chunk": 32740,
+   "fragment": "er",
+   "word": "wyder",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32745,
+   "to_chunk": 32744,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32769,
+   "to_chunk": 32768,
+   "fragment": "ken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32826,
+   "to_chunk": 32825,
+   "fragment": "bern",
+   "word": "lebern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32832,
+   "to_chunk": 32831,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32855,
+   "to_chunk": 32854,
+   "fragment": "t",
+   "word": "gelsucht",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32891,
+   "to_chunk": 32890,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32909,
+   "to_chunk": 32908,
+   "fragment": "ken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32923,
+   "to_chunk": 32922,
+   "fragment": "bet",
+   "word": "vertribet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32939,
+   "to_chunk": 32938,
+   "fragment": "den",
+   "word": "moden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32952,
+   "to_chunk": 32951,
+   "fragment": "lin",
+   "word": "menlin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32971,
+   "to_chunk": 32970,
+   "fragment": "t",
+   "word": "gelsucht",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32976,
+   "to_chunk": 32975,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32982,
+   "to_chunk": 32981,
+   "fragment": "ken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 32998,
+   "to_chunk": 32997,
+   "fragment": "wulst",
+   "word": "geschwulst",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33004,
+   "to_chunk": 33003,
+   "fragment": "wulst",
+   "word": "geschwulst",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33022,
+   "to_chunk": 33021,
+   "fragment": "ret",
+   "word": "entleret",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33027,
+   "to_chunk": 33026,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33041,
+   "to_chunk": 33040,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33042,
+   "to_chunk": 33041,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33055,
+   "to_chunk": 33054,
+   "fragment": "so",
+   "word": "also",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33062,
+   "to_chunk": 33061,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33075,
+   "to_chunk": 33074,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33082,
+   "to_chunk": 33081,
+   "fragment": "cher",
+   "word": "ducher",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33108,
+   "to_chunk": 33107,
+   "fragment": "suchtigen",
+   "word": "wassersuchtigen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33121,
+   "to_chunk": 33120,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33124,
+   "to_chunk": 33123,
+   "fragment": "sucht",
+   "word": "wassersucht",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33132,
+   "to_chunk": 33131,
+   "fragment": "helffen",
+   "word": "zehelffen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33136,
+   "to_chunk": 33135,
+   "fragment": "tzig",
+   "word": "viertzig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33152,
+   "to_chunk": 33151,
+   "fragment": "sersuchtig",
+   "word": "wassersuchtig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33153,
+   "to_chunk": 33152,
+   "fragment": "schwulst",
+   "word": "geschwulst",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33165,
+   "to_chunk": 33164,
+   "fragment": "pitel",
+   "word": "capitel",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33178,
+   "to_chunk": 33177,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33184,
+   "to_chunk": 33183,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33187,
+   "to_chunk": 33186,
+   "fragment": "tigkeit",
+   "word": "fuchtigkeit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33192,
+   "to_chunk": 33191,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33204,
+   "to_chunk": 33203,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33206,
+   "to_chunk": 33205,
+   "fragment": "wendig",
+   "word": "vsswendig",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33207,
+   "to_chunk": 33206,
+   "fragment": "tiget",
+   "word": "krefftiget",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33220,
+   "to_chunk": 33219,
+   "fragment": "tigen",
+   "word": "krefftigen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33226,
+   "to_chunk": 33225,
+   "fragment": "tze",
+   "word": "nutze",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33247,
+   "to_chunk": 33246,
+   "fragment": "stopfft",
+   "word": "verstopfft",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33252,
+   "to_chunk": 33251,
+   "fragment": "net",
+   "word": "offnet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33253,
+   "to_chunk": 33252,
+   "fragment": "gen",
+   "word": "lungen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33258,
+   "to_chunk": 33257,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33267,
+   "to_chunk": 33266,
+   "fragment": "chen",
+   "word": "welchen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33273,
+   "to_chunk": 33272,
+   "fragment": "gen",
+   "word": "lungen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33285,
+   "to_chunk": 33284,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33287,
+   "to_chunk": 33286,
+   "fragment": "bent",
+   "word": "habent",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33292,
+   "to_chunk": 33291,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33294,
+   "to_chunk": 33293,
+   "fragment": "wer",
+   "word": "geschwer",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 33306,
+   "to_chunk": 33305,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37879,
+   "to_chunk": 37878,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37889,
+   "to_chunk": 37888,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37896,
+   "to_chunk": 37895,
+   "fragment": "ren",
+   "word": "nieren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37916,
+   "to_chunk": 37915,
+   "fragment": "lich",
+   "word": "wunderbarlich",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37948,
+   "to_chunk": 37947,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37956,
+   "to_chunk": 37955,
+   "fragment": "cken",
+   "word": "getrucken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37963,
+   "to_chunk": 37962,
+   "fragment": "den",
+   "word": "lenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 37987,
+   "to_chunk": 37986,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38009,
+   "to_chunk": 38008,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38013,
+   "to_chunk": 38012,
+   "fragment": "den",
+   "word": "lenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38031,
+   "to_chunk": 38030,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38040,
+   "to_chunk": 38039,
+   "fragment": "den",
+   "word": "lenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38041,
+   "to_chunk": 38040,
+   "fragment": "derbarliche",
+   "word": "wunderbarliche",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38062,
+   "to_chunk": 38061,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38074,
+   "to_chunk": 38073,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38119,
+   "to_chunk": 38118,
+   "fragment": "des",
+   "word": "yedes",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38138,
+   "to_chunk": 38137,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38157,
+   "to_chunk": 38156,
+   "fragment": "den",
+   "word": "lenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38163,
+   "to_chunk": 38162,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38174,
+   "to_chunk": 38173,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38183,
+   "to_chunk": 38182,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38198,
+   "to_chunk": 38197,
+   "fragment": "len",
+   "word": "flaschlen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38206,
+   "to_chunk": 38205,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38250,
+   "to_chunk": 38249,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38263,
+   "to_chunk": 38262,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38292,
+   "to_chunk": 38291,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38318,
+   "to_chunk": 38317,
+   "fragment": "get",
+   "word": "beweget",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38350,
+   "to_chunk": 38349,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38359,
+   "to_chunk": 38358,
+   "fragment": "tern",
+   "word": "nuchtern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38367,
+   "to_chunk": 38366,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38392,
+   "to_chunk": 38391,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38403,
+   "to_chunk": 38402,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38405,
+   "to_chunk": 38404,
+   "fragment": "en",
+   "word": "blaseen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38407,
+   "to_chunk": 38406,
+   "fragment": "wert",
+   "word": "bewert",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38413,
+   "to_chunk": 38412,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38420,
+   "to_chunk": 38419,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38449,
+   "to_chunk": 38448,
+   "fragment": "tem",
+   "word": "schlechtem",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38479,
+   "to_chunk": 38478,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38491,
+   "to_chunk": 38490,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38501,
+   "to_chunk": 38500,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38521,
+   "to_chunk": 38520,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38592,
+   "to_chunk": 38591,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38599,
+   "to_chunk": 38598,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38611,
+   "to_chunk": 38610,
+   "fragment": "pelen",
+   "word": "pampelen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38616,
+   "to_chunk": 38615,
+   "fragment": "gen",
+   "word": "wurgen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38650,
+   "to_chunk": 38649,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38658,
+   "to_chunk": 38657,
+   "fragment": "cken",
+   "word": "getrucken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38684,
+   "to_chunk": 38683,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38719,
+   "to_chunk": 38718,
+   "fragment": "waltigklichen",
+   "word": "gewaltigklichen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38741,
+   "to_chunk": 38740,
+   "fragment": "wiss",
+   "word": "gewiss",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38779,
+   "to_chunk": 38778,
+   "fragment": "den",
+   "word": "risenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38782,
+   "to_chunk": 38781,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38790,
+   "to_chunk": 38789,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38792,
+   "to_chunk": 38791,
+   "fragment": "sen",
+   "word": "essen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38796,
+   "to_chunk": 38795,
+   "fragment": "den",
+   "word": "lenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38805,
+   "to_chunk": 38804,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38813,
+   "to_chunk": 38812,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38816,
+   "to_chunk": 38815,
+   "fragment": "gen",
+   "word": "morgen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38829,
+   "to_chunk": 38828,
+   "fragment": "des",
+   "word": "yedes",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38834,
+   "to_chunk": 38833,
+   "fragment": "den",
+   "word": "risenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38849,
+   "to_chunk": 38848,
+   "fragment": "den",
+   "word": "risenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38870,
+   "to_chunk": 38869,
+   "fragment": "brant",
+   "word": "gebrant",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38876,
+   "to_chunk": 38875,
+   "fragment": "den",
+   "word": "risenden",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38891,
+   "to_chunk": 38890,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38907,
+   "to_chunk": 38906,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38946,
+   "to_chunk": 38945,
+   "fragment": "der",
+   "word": "wider",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38969,
+   "to_chunk": 38968,
+   "fragment": "nen",
+   "word": "harnen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 38997,
+   "to_chunk": 38996,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39008,
+   "to_chunk": 39007,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39015,
+   "to_chunk": 39014,
+   "fragment": "chen",
+   "word": "getrunchen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39028,
+   "to_chunk": 39027,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39045,
+   "to_chunk": 39044,
+   "fragment": "nen",
+   "word": "harnnen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39059,
+   "to_chunk": 39058,
+   "fragment": "tigkeit",
+   "word": "fuchtigkeit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39082,
+   "to_chunk": 39081,
+   "fragment": "cken",
+   "word": "getrucken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39110,
+   "to_chunk": 39109,
+   "fragment": "des",
+   "word": "yedes",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39114,
+   "to_chunk": 39113,
+   "fragment": "hart",
+   "word": "erhart",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39159,
+   "to_chunk": 39158,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39214,
+   "to_chunk": 39213,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39236,
+   "to_chunk": 39235,
+   "fragment": "nen",
+   "word": "harnen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39251,
+   "to_chunk": 39250,
+   "fragment": "nen",
+   "word": "harnen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39257,
+   "to_chunk": 39256,
+   "fragment": "lin",
+   "word": "menlin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39269,
+   "to_chunk": 39268,
+   "fragment": "des",
+   "word": "yedes",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39290,
+   "to_chunk": 39289,
+   "fragment": "nach",
+   "word": "darnach",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39320,
+   "to_chunk": 39319,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39339,
+   "to_chunk": 39338,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39348,
+   "to_chunk": 39347,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39375,
+   "to_chunk": 39374,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39379,
+   "to_chunk": 39378,
+   "fragment": "nen",
+   "word": "harnen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39404,
+   "to_chunk": 39403,
+   "fragment": "ffet",
+   "word": "hilffet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39417,
+   "to_chunk": 39416,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39421,
+   "to_chunk": 39420,
+   "fragment": "bent",
+   "word": "habent",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39431,
+   "to_chunk": 39430,
+   "fragment": "net",
+   "word": "harnet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39433,
+   "to_chunk": 39432,
+   "fragment": "triben",
+   "word": "vertriben",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39446,
+   "to_chunk": 39445,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39460,
+   "to_chunk": 39459,
+   "fragment": "wynd",
+   "word": "harnwynd",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39463,
+   "to_chunk": 39462,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39472,
+   "to_chunk": 39471,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39490,
+   "to_chunk": 39489,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39511,
+   "to_chunk": 39510,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39513,
+   "to_chunk": 39512,
+   "fragment": "der",
+   "word": "wider",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39526,
+   "to_chunk": 39525,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39545,
+   "to_chunk": 39544,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39565,
+   "to_chunk": 39564,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39566,
+   "to_chunk": 39565,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39570,
+   "to_chunk": 39569,
+   "fragment": "wind",
+   "word": "harnwind",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39585,
+   "to_chunk": 39584,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39604,
+   "to_chunk": 39603,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39618,
+   "to_chunk": 39617,
+   "fragment": "ren",
+   "word": "leren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39619,
+   "to_chunk": 39618,
+   "fragment": "net",
+   "word": "harnet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39629,
+   "to_chunk": 39628,
+   "fragment": "rur",
+   "word": "blutrur",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39647,
+   "to_chunk": 39646,
+   "fragment": "truncken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39657,
+   "to_chunk": 39656,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39672,
+   "to_chunk": 39671,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39688,
+   "to_chunk": 39687,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39708,
+   "to_chunk": 39707,
+   "fragment": "sern",
+   "word": "wassern",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39714,
+   "to_chunk": 39713,
+   "fragment": "ren",
+   "word": "leren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39716,
+   "to_chunk": 39715,
+   "fragment": "schen",
+   "word": "menschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39733,
+   "to_chunk": 39732,
+   "fragment": "in",
+   "word": "darin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39752,
+   "to_chunk": 39751,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39762,
+   "to_chunk": 39761,
+   "fragment": "tzen",
+   "word": "wartzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39773,
+   "to_chunk": 39772,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39814,
+   "to_chunk": 39813,
+   "fragment": "len",
+   "word": "allen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39815,
+   "to_chunk": 39814,
+   "fragment": "in",
+   "word": "darin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39821,
+   "to_chunk": 39820,
+   "fragment": "wartzen",
+   "word": "vickwartzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39822,
+   "to_chunk": 39821,
+   "fragment": "schen",
+   "word": "geweschen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39829,
+   "to_chunk": 39828,
+   "fragment": "cken",
+   "word": "getruncken",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39833,
+   "to_chunk": 39832,
+   "fragment": "wartzen",
+   "word": "vickwartzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39837,
+   "to_chunk": 39836,
+   "fragment": "gens",
+   "word": "morgens",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39849,
+   "to_chunk": 39848,
+   "fragment": "ren",
+   "word": "leren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39850,
+   "to_chunk": 39849,
+   "fragment": "ren",
+   "word": "vickblateren",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39851,
+   "to_chunk": 39850,
+   "fragment": "triben",
+   "word": "vertriben",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39866,
+   "to_chunk": 39865,
+   "fragment": "tzen",
+   "word": "wartzen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39868,
+   "to_chunk": 39867,
+   "fragment": "ser",
+   "word": "wasser",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39878,
+   "to_chunk": 39877,
+   "fragment": "fallent",
+   "word": "abfallent",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39881,
+   "to_chunk": 39880,
+   "fragment": "nyst",
+   "word": "genyst",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39895,
+   "to_chunk": 39894,
+   "fragment": "in",
+   "word": "darin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39910,
+   "to_chunk": 39909,
+   "fragment": "tagen",
+   "word": "weetagen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 39932,
+   "to_chunk": 39931,
+   "fragment": "ster",
+   "word": "priester",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 44847,
+   "to_chunk": 44846,
+   "fragment": "gen",
+   "word": "geschlagen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 44931,
+   "to_chunk": 44930,
+   "fragment": "legt",
+   "word": "gelegt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 44932,
+   "to_chunk": 44931,
+   "fragment": "sen",
+   "word": "bosen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 44971,
+   "to_chunk": 44970,
+   "fragment": "sen",
+   "word": "bosen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 45006,
+   "to_chunk": 45005,
+   "fragment": "legt",
+   "word": "gelegt",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 45200,
+   "to_chunk": 45199,
+   "fragment": "lin",
+   "word": "tuchlin",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 45284,
+   "to_chunk": 45283,
+   "fragment": "cknet",
+   "word": "trucknet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 45293,
+   "to_chunk": 45292,
+   "fragment": "nen",
+   "word": "vnreinen",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 45294,
+   "to_chunk": 45293,
+   "fragment": "sent",
+   "word": "fliesent",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 45382,
+   "to_chunk": 45381,
+   "fragment": "leit",
+   "word": "geleit",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  },
+  {
+   "from_chunk": 45568,
+   "to_chunk": 45567,
+   "fragment": "cknet",
+   "word": "trucknet",
+   "to_in_corpus": false,
+   "from_in_corpus": false
+  }
+ ]
+}
