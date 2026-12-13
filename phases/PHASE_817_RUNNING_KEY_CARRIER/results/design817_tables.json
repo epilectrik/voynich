@@ -1,0 +1,477 @@
+{
+ "role": "design",
+ "alpha": 0.0025,
+ "tau_T": {
+  "UP": 3.9982212876173917,
+  "UF": 4.153002363254583
+ },
+ "strata": "paragraph",
+ "n_runs": 277,
+ "errors": [],
+ "arms": {
+  "UP": {
+   "S1": {
+    "pass": true,
+    "n_neg_cross": 160,
+    "n_detected": 0,
+    "n_p_le_01": 4,
+    "rate_p_le_05": 0.0875,
+    "families_two_at_01": [],
+    "blike_p_le_05": {
+     "mind|R2L": "0/10",
+     "poschain2|KBL": "2/10",
+     "register|KBL": "1/10",
+     "lenchain|None": "0/10",
+     "parreglen|None": "0/10"
+    },
+    "blike_failed": [],
+    "runs_p_le_05": [
+     [
+      0.0024987506246876563,
+      3.7624992067619236,
+      "NEG|timm813|ts_position|0|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.004497751124437781,
+      3.639662738852764,
+      "NEG|mind|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|R2Lw|None|None"
+     ],
+     [
+      0.0069965017491254375,
+      3.6186075351751428,
+      "NEG|mind|None|1|None|class|random|paragraph|1|1.0|0.0|0.0|R2L|P11|0.2"
+     ],
+     [
+      0.0074962518740629685,
+      3.5244246339042036,
+      "NEG|register|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|KBL|None|None"
+     ],
+     [
+      0.01649175412293853,
+      3.3222315746925193,
+      "NEG|scramble|None|1|None|class|random|paragraph|1|1.0|0.0|0.0|folio|None|None"
+     ],
+     [
+      0.027486256871564217,
+      3.227544269218314,
+      "NEG|scramble|None|2|None|class|random|paragraph|1|1.0|0.0|0.0|section_type|None|None"
+     ],
+     [
+      0.028985507246376812,
+      3.201876594063418,
+      "NEG|mind|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|R2L|P11|0.5"
+     ],
+     [
+      0.031984007996002,
+      3.166357853738419,
+      "NEG|poschain2|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|KBL|None|None"
+     ],
+     [
+      0.03248375812093953,
+      3.1418988090408875,
+      "CROSS|place_letters|NT_la|150000|None|class|random|paragraph|8|1.0|0.0|0.0|KI|None|None"
+     ],
+     [
+      0.03498250874562719,
+      3.1318249123961337,
+      "NEG|habit3|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.0384807596201899,
+      3.0447190612657073,
+      "NEG|poschain2|None|9|None|class|random|paragraph|1|1.0|0.0|0.0|KBL|None|None"
+     ],
+     [
+      0.041979010494752625,
+      3.0423745731860365,
+      "NEG|mind|None|1|None|class|random|paragraph|1|1.0|0.0|0.0|R2L|P2|70.0"
+     ],
+     [
+      0.04897551224387806,
+      2.980235152064176,
+      "NEG|timm813|ts_align100|1|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.04897551224387806,
+      3.016506340705449,
+      "NEG|timm813|ts_page|1|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ]
+    ]
+   },
+   "call_available": true,
+   "S2": {
+    "n_in_scope": 20,
+    "n_detected": 17,
+    "rate": 0.85,
+    "sensitivity": "certified",
+    "HF_point_lam1_eta0.04": [
+     0,
+     2
+    ],
+    "lambda_table": {
+     "lam=0.2|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=0.3|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=0.4|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=0.5|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=1.0|eta=0.0": [
+      4,
+      4
+     ],
+     "lam=0.2|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=0.3|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=0.4|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=0.5|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=1.0|eta=0.02": [
+      1,
+      2
+     ],
+     "lam=0.2|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=0.3|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=0.4|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=0.5|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=1.0|eta=0.04": [
+      0,
+      2
+     ]
+    },
+    "smallest_lambda_ge_0.8": {
+     "eta0": 1.0,
+     "eta0.04": null
+    }
+   },
+   "S3_no_message": {
+    "POSNM:lagcopy:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:record:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:rk_iid:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2"
+   },
+   "restart_x_arm": {
+    "restart=folio|P<=40=False": "0/4",
+    "restart=folio|P<=40=True": "3/4",
+    "restart=global|P<=40=False": "0/1",
+    "restart=global|P<=40=True": "3/3",
+    "restart=paragraph|P<=40=True": "17/20"
+   },
+   "power_map": {
+    "POS:rk:form=class|balance=balanced|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "1/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=60|h=1|lam=1.0|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.01": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=96|h=1|lam=1.0|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=global|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POS:rk:form=class|balance=random|restart=global|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=class|balance=random|restart=global|P=96|h=1|lam=1.0|eps=0.0|eta=0.0": "0/1",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "4/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.02|eta=0.0": "2/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.05|eta=0.0": "1/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "4/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.01": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.02": "1/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.1|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.2|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.3|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=40|h=1|lam=1.0|eps=0.0|eta=0.0": "1/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=5|h=1|lam=1.0|eps=0.0|eta=0.0": "4/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=8|h=1|lam=1.0|eps=0.0|eta=0.0": "4/4",
+    "POS:rk:form=table|balance=random|restart=folio|P=60|h=8|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=12|h=32|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=12|h=8|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=24|h=32|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=24|h=8|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POSNM:lagcopy:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:record:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:rk_iid:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2"
+   }
+  },
+  "UF": {
+   "S1": {
+    "pass": true,
+    "n_neg_cross": 160,
+    "n_detected": 0,
+    "n_p_le_01": 4,
+    "rate_p_le_05": 0.06875,
+    "families_two_at_01": [],
+    "blike_p_le_05": {
+     "mind|R2L": "0/10",
+     "poschain2|KBL": "0/10",
+     "register|KBL": "1/10",
+     "lenchain|None": "0/10",
+     "parreglen|None": "1/10"
+    },
+    "blike_failed": [],
+    "runs_p_le_05": [
+     [
+      0.004497751124437781,
+      4.107711420946306,
+      "NEG|mind|None|1|None|class|random|paragraph|1|1.0|0.0|0.0|R2L|P11|0.2"
+     ],
+     [
+      0.0069965017491254375,
+      3.8381971577912,
+      "NEG|habit3b|None|2|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.008995502248875561,
+      3.7904382692896728,
+      "NEG|habit3|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.009995002498750625,
+      3.755780113012711,
+      "NEG|parreglen|None|9|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.012993503248375811,
+      3.789641420812737,
+      "NEG|M1|None|1|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.02148925537231384,
+      3.616217252099844,
+      "NEG|timm813|ts_page|1|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.0239880059970015,
+      3.567714108752276,
+      "CROSS|place_letters|NT_la|150000|None|class|random|paragraph|8|1.0|0.0|0.0|KB|None|None"
+     ],
+     [
+      0.03248375812093953,
+      3.3869840031154017,
+      "NEG|scramble|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|folio|None|None"
+     ],
+     [
+      0.03548225887056472,
+      3.482863232114924,
+      "NEG|M1|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None"
+     ],
+     [
+      0.03648175912043978,
+      3.4098431973249728,
+      "NEG|register|None|3|None|class|random|paragraph|1|1.0|0.0|0.0|KBL|None|None"
+     ],
+     [
+      0.047476261869065464,
+      3.3580954605949507,
+      "NEG|mind|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|R2Lw|None|None"
+     ]
+    ]
+   },
+   "call_available": true,
+   "S2": {
+    "n_in_scope": 12,
+    "n_detected": 11,
+    "rate": 0.9166666666666666,
+    "sensitivity": "certified",
+    "HF_point_lam1_eta0.04": [
+     0,
+     2
+    ],
+    "lambda_table": {
+     "lam=0.2|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=0.3|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=0.4|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=0.5|eta=0.0": [
+      0,
+      2
+     ],
+     "lam=1.0|eta=0.0": [
+      0,
+      0
+     ],
+     "lam=0.2|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=0.3|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=0.4|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=0.5|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=1.0|eta=0.02": [
+      0,
+      2
+     ],
+     "lam=0.2|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=0.3|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=0.4|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=0.5|eta=0.04": [
+      0,
+      2
+     ],
+     "lam=1.0|eta=0.04": [
+      0,
+      2
+     ]
+    },
+    "smallest_lambda_ge_0.8": {
+     "eta0": null,
+     "eta0.04": null
+    }
+   },
+   "S3_no_message": {
+    "POSNM:lagcopy:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:record:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:rk_iid:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "0/2"
+   },
+   "restart_x_arm": {
+    "restart=folio|P<=40=False": "3/4",
+    "restart=folio|P<=40=True": "4/4",
+    "restart=global|P<=40=False": "1/1",
+    "restart=global|P<=40=True": "3/3",
+    "restart=paragraph|P<=40=True": "7/20"
+   },
+   "power_map": {
+    "POS:rk:form=class|balance=balanced|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=60|h=1|lam=1.0|eps=0.0|eta=0.0": "1/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.01": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=folio|P=96|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POS:rk:form=class|balance=random|restart=global|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POS:rk:form=class|balance=random|restart=global|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=class|balance=random|restart=global|P=96|h=1|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "1/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.02|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.05|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "0/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.01": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.02": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.04": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.1|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.2|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.3|eta=0.0": "0/2",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=40|h=1|lam=1.0|eps=0.0|eta=0.0": "0/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=5|h=1|lam=1.0|eps=0.0|eta=0.0": "3/4",
+    "POS:rk:form=class|balance=random|restart=paragraph|P=8|h=1|lam=1.0|eps=0.0|eta=0.0": "3/4",
+    "POS:rk:form=table|balance=random|restart=folio|P=60|h=8|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=12|h=32|lam=1.0|eps=0.0|eta=0.0": "0/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=12|h=8|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=24|h=32|lam=1.0|eps=0.0|eta=0.0": "0/1",
+    "POS:rk:form=table|balance=random|restart=paragraph|P=24|h=8|lam=1.0|eps=0.0|eta=0.0": "1/1",
+    "POSNM:lagcopy:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:record:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0": "2/2",
+    "POSNM:rk_iid:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0": "0/2"
+   }
+  }
+ },
+ "scrambles_dropped_movable_lt_0.9": []
+}
