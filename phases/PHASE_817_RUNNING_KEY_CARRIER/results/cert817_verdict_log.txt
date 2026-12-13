@@ -1,0 +1,141 @@
+cert: 311 runs, errors 0; alpha 0.0025; tau_T {'UP': 3.9982212876173917, 'UF': 4.153002363254583}; strata paragraph
+UP: S1 pass (detections 0/178; p<=.01 0; p<=.05 0.056; families two at .01 []; B-like p<=.05 {'mind|R2L': '0/10', 'poschain2|KBL': '0/10', 'register|KBL': '1/10', 'lenchain|None': '0/10', 'parreglen|None': '1/10'}, failed []); S2 26/30 = 0.87 -> certified; HF point (0, 2); smallest lambda >= 0.8 {'eta0': 1.0, 'eta0.04': None}
+   UP NEG/CROSS p 0.0110 T +3.41: NEG|scramble|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|folio|None|None
+   UP NEG/CROSS p 0.0170 T +3.31: NEG|M1|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UP NEG/CROSS p 0.0170 T +3.32: NEG|timm813|ts_align100|6|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UP NEG/CROSS p 0.0175 T +3.38: NEG|habit3|None|5|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UP NEG/CROSS p 0.0202 T +3.21: CROSS|place_letters|NT_la|160000|None|class|random|paragraph|1|1.0|0.0|0.0|KI|None|None
+   UP NEG/CROSS p 0.0232 T +3.20: NEG|mind|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|R2L|P2|20.0
+   UP NEG/CROSS p 0.0317 T +3.15: CROSS|place_letters|NT_la|160000|None|class|random|paragraph|8|1.0|0.0|0.0|KZ|None|None
+   UP NEG/CROSS p 0.0317 T +3.18: NEG|register|None|5|None|class|random|paragraph|1|1.0|0.0|0.0|KBL|None|None
+   UP NEG/CROSS p 0.0380 T +3.09: CROSS|place_letters|NT_la|160000|None|class|random|paragraph|1|1.0|0.0|0.0|KB|None|None
+   UP NEG/CROSS p 0.0410 T +3.08: NEG|parreglen|None|3|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UP lambda table: {'lam=0.2|eta=0.0': (0, 2), 'lam=0.3|eta=0.0': (0, 2), 'lam=0.4|eta=0.0': (0, 2), 'lam=0.5|eta=0.0': (0, 2), 'lam=1.0|eta=0.0': (5, 6), 'lam=0.2|eta=0.02': (0, 2), 'lam=0.3|eta=0.02': (0, 2), 'lam=0.4|eta=0.02': (0, 2), 'lam=0.5|eta=0.02': (0, 2), 'lam=1.0|eta=0.02': (0, 2), 'lam=0.2|eta=0.04': (0, 2), 'lam=0.3|eta=0.04': (0, 2), 'lam=0.4|eta=0.04': (0, 2), 'lam=0.5|eta=0.04': (0, 2), 'lam=1.0|eta=0.04': (0, 2)}
+   UP restart x arm: {'restart=folio|P<=40=False': '0/12', 'restart=folio|P<=40=True': '2/2', 'restart=global|P<=40=False': '0/2', 'restart=global|P<=40=True': '2/2', 'restart=paragraph|P<=40=True': '26/30'}
+   UP power POS:rk:form=class|balance=balanced|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=120|h=1|lam=1.0|eps=0.0|eta=0.0: 0/4
+   UP power POS:rk:form=class|balance=random|restart=folio|P=16|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=48|h=1|lam=1.0|eps=0.0|eta=0.0: 0/4
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.0: 0/4
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.01: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=global|P=120|h=1|lam=1.0|eps=0.0|eta=0.0: 0/1
+   UP power POS:rk:form=class|balance=random|restart=global|P=16|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UP power POS:rk:form=class|balance=random|restart=global|P=48|h=1|lam=1.0|eps=0.0|eta=0.0: 0/1
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=10|h=1|lam=1.0|eps=0.0|eta=0.0: 6/6
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=16|h=1|lam=1.0|eps=0.0|eta=0.0: 6/6
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.02|eta=0.0: 2/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.05|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 5/6
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.01: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.02: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.04: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.1|eta=0.0: 1/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.2|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.3|eta=0.0: 0/2
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=32|h=1|lam=1.0|eps=0.0|eta=0.0: 3/6
+   UP power POS:rk:form=class|balance=random|restart=paragraph|P=6|h=1|lam=1.0|eps=0.0|eta=0.0: 6/6
+   UP power POS:rk:form=table|balance=random|restart=folio|P=60|h=8|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UP power POS:rk:form=table|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UP power POS:rk:form=table|balance=random|restart=paragraph|P=12|h=32|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UP power POS:rk:form=table|balance=random|restart=paragraph|P=12|h=8|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UP power POS:rk:form=table|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UP power POS:rk:form=table|balance=random|restart=paragraph|P=24|h=32|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UP power POS:rk:form=table|balance=random|restart=paragraph|P=24|h=8|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UP power POSNM:lagcopy:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UP power POSNM:record:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UP power POSNM:rk_iid:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 1/2
+UF: S1 pass (detections 0/178; p<=.01 0; p<=.05 0.045; families two at .01 []; B-like p<=.05 {'mind|R2L': '0/10', 'poschain2|KBL': '0/10', 'register|KBL': '0/10', 'lenchain|None': '0/10', 'parreglen|None': '2/10'}, failed []); S2 16/18 = 0.89 -> certified; HF point (0, 2); smallest lambda >= 0.8 {'eta0': 1.0, 'eta0.04': None}
+   UF NEG/CROSS p 0.0122 T +3.79: CROSS|K2|NT_la|2|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UF NEG/CROSS p 0.0160 T +3.72: NEG|parreglen|None|4|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UF NEG/CROSS p 0.0162 T +3.63: NEG|poschain2|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|KI|None|None
+   UF NEG/CROSS p 0.0165 T +3.61: CROSS|place_letters|NT_la|160000|None|class|random|paragraph|8|1.0|0.0|0.0|KI|None|None
+   UF NEG/CROSS p 0.0182 T +3.61: NEG|habit3b|None|4|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UF NEG/CROSS p 0.0255 T +3.51: NEG|habit3_sec|None|1|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UF NEG/CROSS p 0.0445 T +3.40: NEG|parreglen|None|2|None|class|random|paragraph|1|1.0|0.0|0.0|None|None|None
+   UF NEG/CROSS p 0.0477 T +3.33: NEG|mind|None|0|None|class|random|paragraph|1|1.0|0.0|0.0|R2L|P2|70.0
+   UF lambda table: {'lam=0.2|eta=0.0': (0, 2), 'lam=0.3|eta=0.0': (0, 2), 'lam=0.4|eta=0.0': (0, 2), 'lam=0.5|eta=0.0': (0, 2), 'lam=1.0|eta=0.0': (4, 4), 'lam=0.2|eta=0.02': (0, 2), 'lam=0.3|eta=0.02': (0, 2), 'lam=0.4|eta=0.02': (0, 2), 'lam=0.5|eta=0.02': (0, 2), 'lam=1.0|eta=0.02': (0, 2), 'lam=0.2|eta=0.04': (0, 2), 'lam=0.3|eta=0.04': (0, 2), 'lam=0.4|eta=0.04': (0, 2), 'lam=0.5|eta=0.04': (0, 2), 'lam=1.0|eta=0.04': (0, 2)}
+   UF restart x arm: {'restart=folio|P<=40=False': '10/12', 'restart=folio|P<=40=True': '2/2', 'restart=global|P<=40=False': '2/2', 'restart=global|P<=40=True': '2/2', 'restart=paragraph|P<=40=True': '6/30'}
+   UF power POS:rk:form=class|balance=balanced|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=120|h=1|lam=1.0|eps=0.0|eta=0.0: 2/4
+   UF power POS:rk:form=class|balance=random|restart=folio|P=16|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=48|h=1|lam=1.0|eps=0.0|eta=0.0: 4/4
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.2|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.3|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.4|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=0.5|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.0: 4/4
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.01: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=folio|P=80|h=1|lam=1.0|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=global|P=120|h=1|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POS:rk:form=class|balance=random|restart=global|P=16|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UF power POS:rk:form=class|balance=random|restart=global|P=48|h=1|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=10|h=1|lam=1.0|eps=0.0|eta=0.0: 1/6
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=16|h=1|lam=1.0|eps=0.0|eta=0.0: 0/6
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.2|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.3|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.4|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=0.5|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.02|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.05|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 1/6
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.01: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.02: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.04: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.1|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.2|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.3|eta=0.0: 0/2
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=32|h=1|lam=1.0|eps=0.0|eta=0.0: 0/6
+   UF power POS:rk:form=class|balance=random|restart=paragraph|P=6|h=1|lam=1.0|eps=0.0|eta=0.0: 4/6
+   UF power POS:rk:form=table|balance=random|restart=folio|P=60|h=8|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POS:rk:form=table|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POS:rk:form=table|balance=random|restart=paragraph|P=12|h=32|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POS:rk:form=table|balance=random|restart=paragraph|P=12|h=8|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POS:rk:form=table|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POS:rk:form=table|balance=random|restart=paragraph|P=24|h=32|lam=1.0|eps=0.0|eta=0.0: 0/1
+   UF power POS:rk:form=table|balance=random|restart=paragraph|P=24|h=8|lam=1.0|eps=0.0|eta=0.0: 1/1
+   UF power POSNM:lagcopy:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UF power POSNM:record:form=class|balance=random|restart=paragraph|P=12|h=1|lam=1.0|eps=0.0|eta=0.0: 2/2
+   UF power POSNM:rk_iid:form=class|balance=random|restart=paragraph|P=24|h=1|lam=1.0|eps=0.0|eta=0.0: 0/2
