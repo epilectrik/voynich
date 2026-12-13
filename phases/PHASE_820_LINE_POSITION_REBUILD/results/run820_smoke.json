@@ -1,7 +1,7 @@
 {
  "smoke": true,
  "provenance": {
-  "git_head": "b9da1b486ed6748a5367695a2a80d3a461157257",
+  "git_head": "0eab6520e2b3eec32c9c5b0ab707700429c7fcdb",
   "lock_tag": null,
   "python": "C:\\Users\\epilectrik\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
   "data_dir": "phases/PHASE_820_LINE_POSITION_REBUILD/data",
@@ -27,24 +27,29 @@
    "phases/PHASE_819_LM_PROBE_RETESTS/results/run819.json": "843979384bdc6384db62cdca799dbfa4f9b75609956c9e65512d4a8de652e5bc",
    "phases/PHASE_819_LM_PROBE_RETESTS/scripts/pos819.py": "084a43e6e070e459010869151fa49e0abc3265474b3df295c503388c62bfa9d7",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data/ENG-691.json": "e7f3d58c987a7036b237e9f2d41ee019edafb34da9ea6280cfe296174b83c54a",
-   "phases/PHASE_820_LINE_POSITION_REBUILD/data/GER-BR1500.json": "85bf9171504b49c1f7feec3d0a3a5b0fcea0fbe63e1645a38498ef8a5658fc7c",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/data/GER-BR1500.json": "38c908f27a06e6eb5e2c8f103575add92c9c8327d9caf594d612143851cbc5b4",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data/ITA-DANTE.json": "48c83303353a0a247ce3a3d9670f4994fa534d70833ee39eefaa368bb84d22b2",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data/LAT-691.json": "83f9f565a2fe5d76f70b3258d2aa7ab0ef2ab6117484ca05d9aa6c4105caef4a",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data/LAT-EBEN.json": "527e81ad696e12440b03651f26dfbcc28805322c75ee69cab010a2a5c3d18364",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data/LAT-PICC.json": "457c1f8afa4f1dd5f956b0c97654e7ff3da5596216cd1d117a1a6f08ac66fdd6",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data/VOY-ALL.json": "9f738007e0896c44d9eb7991d3926bae43643363f3b9cb0c9397425411855d89",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data/VOY-ALL__B.json": "6e367f45d416e833566ab03b231e3606be133a3b107ecde14720a07d7c6be8c2",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/data_marked/GER-BR1500.json": "b5064538313adc1dff8204f5a4f035d261f9acd9a7a598fd82e364ddd3d46f23",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data_redrawn/build_report.json": "e2256fb9f832258375c02b1bb2b7747f72b8938d94bf5ce17ca3e8e3d8054788",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data_redrawn/GER-BR1500.json": "be4119d570ac6488174e415d14c98c6bd04f558469e363a89ad8e75d87b52758",
    "phases/PHASE_820_LINE_POSITION_REBUILD/data_ref/GER-BR1500.json": "b91e4ca49a0fda64c157cf88ff9c6a849eb542d81f7363ced6278ca742de271e",
-   "phases/PHASE_820_LINE_POSITION_REBUILD/PRE_REGISTRATION.md": "2fefac6b23a5986f10f00a1d8176f03f67ec9cdfbc915be50fc00e8a8568bf09",
-   "phases/PHASE_820_LINE_POSITION_REBUILD/results/build820_report.json": "c9858445b9b66946e730e7c174f4f82d014f732152096c5714fcb518dfb128ba",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/PRE_REGISTRATION.md": "bdb30023b7dec432d79e1506f083e1f7aec996d842e5e2799120cf0069324e10",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/results/build820_report.json": "81c534209ff240f52f1baeeff5547c7084c10fbd73197d7338e6676e2b651556",
    "phases/PHASE_820_LINE_POSITION_REBUILD/results/cal820.json": null,
-   "phases/PHASE_820_LINE_POSITION_REBUILD/results/inplace_repair820.json": "02e385925075d07ac72fc439b3a7c252aec2c103317892b0cbe1c9629d41e983",
-   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/build_corpora820.py": "2b47daa7344279f5dfc094ec8c11ff02ff12bd8bf2f4bdbfc08d4650e571cb71",
-   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/cal820.py": "a0e2eaf80d3b064ad4f359d74bf1a3a07687b08be71cf6906623aab32c12e8e4",
-   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/common820.py": "07f67a0bbde119fb1367f7a3a0ce28d7534540698405549113ec2bbc556954b6",
-   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/run820.py": "e9667571246fe699a6a3ca4becf7b86ac97ebafc23dd50238d11e0ab4a9cf9cf",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/results/data_manifest820.json": "69e8ab16c0cc89ac6e70fb7eca83ce302ad4f43d3347445c5860738d0a2a85a2",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/results/inplace_repair820.json": "edb726b35bc96516bfe30cca52fa5d21fd5a9f5b4fa572a061f88bd2c2334053",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/results/precision820_judgements.json": "8acfd517961bfea4254cda742a2bd2ea84d173095947e8ec29bb59a4d608114a",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/build_corpora820.py": "bd89f34c6136f794bb0542459a9b83d2234301a699abcd1a45da57dbbcb3aa1c",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/cal820.py": "24b493b7c57e3724d9296097dee1679ac62ddbd0ecc1bb7cd8de635795c233e6",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/common820.py": "206f7a0aeff88dafb98e3752957c2f93d53740f0f74f9da5ea54aa9edf17a620",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/precision820.py": "3a97363d12521e4f714019f33cbb91b3211a4dbe91ae7b397671ca52f0858e11",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/repair820.py": "b7c6eb0a1ec59c1db8cb560cdcba1cf7ff68c6c41e949933b7e2c348f2046f06",
+   "phases/PHASE_820_LINE_POSITION_REBUILD/scripts/run820.py": "40bb309d22df9ca9a18a516624ad3be1598231b436fa46bb19208dbf3a19fffa",
    "sources/brunschwig_1500/brunschwig_1500_corrected.txt": "cc397dc4d6a4d2871f7242597cd0b8af9f498dc0ff3e1993cb5489d47669a410",
    "sources/ebendorfer/ebendorfer_chronica_austriae.txt": "67d1d1aab1721dcb0ae85549af35d3cf9003c02419e6e55107af5e793830c5a5",
    "sources/italian_german/dante_inferno.txt": "76a06f77ea52d4c815f27251fa253ddc8383dfdae49a44065e45a15adec828a6",
@@ -54,25 +59,53 @@
   }
  },
  "inplace_repair": {
-  "source": "sources/brunschwig_1500/brunschwig_1500_corrected.txt",
+  "corpus": "GER-BR1500",
   "run_start_line": 2575,
   "lines": 5809,
-  "breaks_in_source": 459,
-  "repaired_in_source": 459,
-  "pairs_both_lines_in_corpus": 11,
-  "pairs_only_extended_line_in_corpus": 2,
-  "pairs_only_fragment_line_in_corpus": 0,
-  "unmapped": [],
-  "unmapped_in_corpus_span": 0,
+  "repaired_in_source": {
+   "marked": 459,
+   "lexical": 1762
+  },
+  "touching_corpus": {
+   "marked": 13,
+   "lexical": 432
+  },
+  "pairs_both_lines_in_corpus": 346,
+  "pairs_only_extended_line_in_corpus": 52,
+  "pairs_only_fragment_line_in_corpus": 47,
   "chains": 0,
   "emptied_lines": [],
-  "lines_changed": 23,
+  "lines_changed": 765,
   "lines_changed_by_split": {
-   "train": 10,
-   "val": 7,
-   "test": 6
+   "train": 621,
+   "val": 79,
+   "test": 65
   },
-  "excluded_from_scoring_both_versions": []
+  "test_units_with_changes": [
+   "blk0002",
+   "blk0005",
+   "blk0017",
+   "blk0023",
+   "blk0027",
+   "blk0066",
+   "blk0087",
+   "blk0140",
+   "blk0143",
+   "blk0175",
+   "blk0192",
+   "blk0200",
+   "blk0204",
+   "blk0225",
+   "blk0270",
+   "blk0285",
+   "blk0288"
+  ],
+  "test_units": 27,
+  "test_lines": 540,
+  "words_before": 37436,
+  "words_after": 37043,
+  "letters_before": 170523,
+  "letters_after": 170552
  },
  "settings": {
   "R_rot": 2,
@@ -730,12 +763,12 @@
    "context": "line",
    "unit_type": "print-line fragment",
    "R": 2,
-   "D_rot": -0.03312296424564121,
+   "D_rot": -0.07748054779884184,
    "D_rot_ci": [
-    -0.09533322067814322,
-    0.04397933811148169
+    -0.2150121498179614,
+    0.050773071171136025
    ],
-   "D_rot_boot_sd": 0.03749251284197718,
+   "D_rot_boot_sd": 0.06921090409640972,
    "K": 1,
    "beta": 16,
    "kmax": 8,
@@ -755,101 +788,101 @@
     ]
    ],
    "units": 7,
-   "positions": 4070,
+   "positions": 4074,
    "lines_scored": 140,
    "lines_skipped_691": 0,
    "lines_truncated_691": 0,
    "nboot": 2000,
-   "U_pool": 0.0005753358352231785,
+   "U_pool": -0.09408780656296933,
    "U_pool_ci": [
-    -0.0967039166663266,
-    0.102530453543066
+    -0.21439428006039704,
+    0.0059686841400265825
    ],
-   "rot_term": 0.033698300080864385,
-   "rot_term_sd_over_r": 0.017904425470847137,
+   "rot_term": -0.016607258764127497,
+   "rot_term_sd_over_r": 0.05377002662975242,
    "buckets": [
-    4.239580022291038,
-    4.267191367847655,
-    4.354569062800688,
-    4.276246500629201,
-    4.301951784218978,
-    4.209449309174877,
-    4.266624780760456,
-    4.348603934619936,
-    4.205182898889725,
-    4.2729717427732625
+    4.2690722437579085,
+    4.280144318496417,
+    4.334463767166253,
+    4.265139528069989,
+    4.35970372034544,
+    4.252826811544899,
+    4.341178788502016,
+    4.281748042314829,
+    4.361181519181859,
+    4.155282675006492
    ],
    "bucket_n": [
     457,
-    387,
-    402,
-    377,
-    375,
-    420,
-    393,
     386,
-    403,
-    470
+    405,
+    376,
+    377,
+    417,
+    394,
+    387,
+    404,
+    471
    ],
    "bucket_ci": [
     [
-     4.192225961034921,
-     4.276958751858371
+     4.143696096738808,
+     4.388291615039162
     ],
     [
-     4.084638570989209,
-     4.442919783300628
+     4.131629247906716,
+     4.416851649211038
     ],
     [
-     4.29474287534289,
-     4.418673857586523
+     4.259937446545712,
+     4.424422587772567
     ],
     [
-     4.1205716267468055,
-     4.453340955929543
+     4.0994914574250005,
+     4.4136414889543
     ],
     [
-     4.169066078525423,
-     4.45190042779486
+     4.174885373576896,
+     4.47899241329597
     ],
     [
-     4.0871330852697545,
-     4.334812851566286
+     4.104570225556678,
+     4.387660310245826
     ],
     [
-     4.128656748403813,
-     4.455953406968913
+     4.215767378884278,
+     4.486432532434699
     ],
     [
-     4.27245323018166,
-     4.411355789589628
+     4.175463229890277,
+     4.398297979470777
     ],
     [
-     4.106101975712428,
-     4.314726456215638
+     4.242258379178671,
+     4.493392658686835
     ],
     [
-     4.1815146677567485,
-     4.411602773685481
+     4.069278076064392,
+     4.230780977793464
     ]
    ],
-   "bits_per_letter": 4.272998412142713,
-   "D_masked": -0.03858686401607603,
+   "bits_per_letter": 4.287139298552097,
+   "D_masked": -0.06570022942476106,
    "D_masked_ci": [
-    -0.11820508869350176,
-    0.04441718510392524
+    -0.2036184019595737,
+    0.06854840384182694
    ],
-   "masked_letter_share": 0.05528255528255528,
-   "D_rot_w20": -0.030776159510032233,
+   "masked_letter_share": 0.05522827687776141,
+   "D_rot_w20": -0.03547754333429619,
    "D_rot_w20_ci": [
-    -0.11547273975017346,
-    0.06080651506846177
+    -0.159687308734771,
+    0.06859817287210086
    ],
-   "lines_w20": 109,
-   "U_w20": 0.01908615580299541,
+   "lines_w20": 110,
+   "U_w20": -0.06349304101938615,
    "U_w20_ci": [
-    -0.07347667871029152,
-    0.11051312609757
+    -0.1480313671163171,
+    0.012777578804413806
    ]
   },
   "ITA-DANTE": {
@@ -1277,10 +1310,10 @@
     ]
    },
    "GER-BR1500": {
-    "diff": -0.06610349594443266,
+    "diff": -0.021745912391232025,
     "ci": [
-     -0.23002114518168298,
-     0.026113995745891135
+     -0.22154810971931407,
+     0.13336775098022102
     ]
    },
    "ITA-DANTE": {
@@ -1336,10 +1369,10 @@
     ]
    },
    "GER-BR1500": {
-    "diff": -0.05770713593469168,
+    "diff": 0.036956006463500835,
     "ci": [
-     -0.18885472961150007,
-     0.053783264715922076
+     -0.09850562314580061,
+     0.1771003851533827
     ]
    },
    "ITA-DANTE": {
@@ -1381,10 +1414,10 @@
     ]
    },
    "GER-BR1500": {
-    "diff": -0.057236254857879754,
+    "diff": -0.030122889449194723,
     "ci": [
-     -0.21713622372407773,
-     0.0424192927489155
+     -0.22411283646147628,
+     0.12350603725374548
     ]
    },
    "ITA-DANTE": {
@@ -1409,19 +1442,241 @@
   "consequence": "C2016 stays Tier 3 as a whole"
  },
  "attribution": {
-  "delta_D_rot": -0.011452121417154792,
-  "delta_D_rot_ci": [
-   -0.026722046656309405,
-   0.005398554911019826
+  "delta_D_rot": -0.05580970497035542,
+  "delta_U_pool": -0.10028911137214891,
+  "paired_draw_spread_95": [
+   -0.20042190217345418,
+   0.09965158255687623
   ],
-  "delta_D_rot_sd": 0.008136502475063844,
-  "delta_U_pool": -0.005625968973956397,
-  "delta_U_pool_ci": [
-   -0.014131078126830144,
-   0.005144632843543601
+  "selection": {
+   "reference": [
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "repaired": [
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "fits_differing": [],
+   "selection_changed": false
+  },
+  "note": "repaired minus unrepaired; negative = the repair lowered GER-BR1500's D_rot",
+  "refit_component": 0.11797695122185603,
+  "refit_units": [
+   "blk0132",
+   "blk0201"
   ],
-  "label": "no detectable fragment contribution",
-  "note": "repaired minus unrepaired: a negative value means the fragments were adding to D_rot"
+  "mirror": {
+   "repaired": {
+    "full": -0.07748054779884184,
+    "unchanged_units": 0.10197527739051537
+   },
+   "reference": {
+    "full": -0.021670842828486414,
+    "unchanged_units": -0.016001673831340657
+   }
+  },
+  "mirror_reproduces_d_rot": true,
+  "reading_names_model_selection": false
+ },
+ "marked_only_GER": {
+  "corpus": "GER-BR1500",
+  "context": "line",
+  "unit_type": "print-line fragment",
+  "R": 2,
+  "D_rot": -0.03312296424564121,
+  "D_rot_ci": [
+   -0.09533322067814322,
+   0.04397933811148169
+  ],
+  "D_rot_boot_sd": 0.03749251284197718,
+  "K": 1,
+  "beta": 16,
+  "kmax": 8,
+  "kmax_ceiling_binds": false,
+  "rotations_k_beta_kmax_ceiling": [
+   [
+    1,
+    16,
+    8,
+    false
+   ],
+   [
+    1,
+    16,
+    8,
+    false
+   ]
+  ],
+  "units": 7,
+  "positions": 4070,
+  "lines_scored": 140,
+  "lines_skipped_691": 0,
+  "lines_truncated_691": 0,
+  "nboot": 2000,
+  "U_pool": 0.0005753358352231785,
+  "U_pool_ci": [
+   -0.0967039166663266,
+   0.102530453543066
+  ],
+  "rot_term": 0.033698300080864385,
+  "rot_term_sd_over_r": 0.017904425470847137,
+  "buckets": [
+   4.239580022291038,
+   4.267191367847655,
+   4.354569062800688,
+   4.276246500629201,
+   4.301951784218978,
+   4.209449309174877,
+   4.266624780760456,
+   4.348603934619936,
+   4.205182898889725,
+   4.2729717427732625
+  ],
+  "bucket_n": [
+   457,
+   387,
+   402,
+   377,
+   375,
+   420,
+   393,
+   386,
+   403,
+   470
+  ],
+  "bucket_ci": [
+   [
+    4.192225961034921,
+    4.276958751858371
+   ],
+   [
+    4.084638570989209,
+    4.442919783300628
+   ],
+   [
+    4.29474287534289,
+    4.418673857586523
+   ],
+   [
+    4.1205716267468055,
+    4.453340955929543
+   ],
+   [
+    4.169066078525423,
+    4.45190042779486
+   ],
+   [
+    4.0871330852697545,
+    4.334812851566286
+   ],
+   [
+    4.128656748403813,
+    4.455953406968913
+   ],
+   [
+    4.27245323018166,
+    4.411355789589628
+   ],
+   [
+    4.106101975712428,
+    4.314726456215638
+   ],
+   [
+    4.1815146677567485,
+    4.411602773685481
+   ]
+  ],
+  "bits_per_letter": 4.272998412142713,
+  "D_masked": -0.03858686401607603,
+  "D_masked_ci": [
+   -0.11820508869350176,
+   0.04441718510392524
+  ],
+  "masked_letter_share": 0.05528255528255528,
+  "D_rot_w20": -0.030776159510032233,
+  "D_rot_w20_ci": [
+   -0.11547273975017346,
+   0.06080651506846177
+  ],
+  "lines_w20": 109,
+  "U_w20": 0.01908615580299541,
+  "U_w20_ci": [
+   -0.07347667871029152,
+   0.11051312609757
+  ],
+  "delta_vs_reference": -0.011452121417154792,
+  "selection_vs_reference": {
+   "reference": [
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "repaired": [
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ],
+    [
+     1,
+     16,
+     8
+    ]
+   ],
+   "fits_differing": [],
+   "selection_changed": false
+  },
+  "pair_with_voynich": {
+   "diff": -0.06610349594443266,
+   "ci": [
+    -0.23002114518168298,
+    0.026113995745891135
+   ]
+  }
  },
  "redrawn_GER": {
   "corpus": "GER-BR1500",
@@ -1945,12 +2200,12 @@
    "context": "stream",
    "unit_type": "print-line fragment",
    "R": 2,
-   "D_rot": -0.03377269312902209,
+   "D_rot": -0.08042807541356822,
    "D_rot_ci": [
-    -0.10276924735855557,
-    0.04618298554684055
+    -0.23370161491180286,
+    0.049336569142892896
    ],
-   "D_rot_boot_sd": 0.03851611323714739,
+   "D_rot_boot_sd": 0.07235531386540923,
    "K": 1,
    "beta": 16,
    "kmax": 8,
@@ -1970,101 +2225,101 @@
     ]
    ],
    "units": 7,
-   "positions": 4070,
+   "positions": 4074,
    "lines_scored": 140,
    "lines_skipped_691": 0,
    "lines_truncated_691": 0,
    "nboot": 2000,
-   "U_pool": -0.002843346400275948,
+   "U_pool": -0.09566725727176983,
    "U_pool_ci": [
-    -0.10650171978411523,
-    0.10814774413897123
+    -0.22740004512380055,
+    0.004655692585374483
    ],
-   "rot_term": 0.030929346728746143,
-   "rot_term_sd_over_r": 0.015048083674085182,
+   "rot_term": -0.015239181858201611,
+   "rot_term_sd_over_r": 0.054954316851219064,
    "buckets": [
-    4.23274265782004,
-    4.267191367847655,
-    4.354569062800688,
-    4.276246500629201,
-    4.301951784218978,
-    4.209449309174877,
-    4.266624780760456,
-    4.348603934619936,
-    4.205182898889725,
-    4.2729717427732625
+    4.2659133423403075,
+    4.280144318496417,
+    4.334463767166253,
+    4.265139528069989,
+    4.35970372034544,
+    4.252826811544899,
+    4.341178788502016,
+    4.281748042314829,
+    4.361181519181859,
+    4.155282675006492
    ],
    "bucket_n": [
     457,
-    387,
-    402,
-    377,
-    375,
-    420,
-    393,
     386,
-    403,
-    470
+    405,
+    376,
+    377,
+    417,
+    394,
+    387,
+    404,
+    471
    ],
    "bucket_ci": [
     [
-     4.191731533866468,
-     4.271647572352874
+     4.134648452819186,
+     4.390058413130129
     ],
     [
-     4.094936691181123,
-     4.455802372084491
+     4.122996604118908,
+     4.416392808626826
     ],
     [
-     4.2947617314012305,
-     4.41706562270034
+     4.257599020512114,
+     4.425467993932688
     ],
     [
-     4.114482875324254,
-     4.44725607083191
+     4.106708332339848,
+     4.40916260450715
     ],
     [
-     4.164524441169223,
-     4.444759044146674
+     4.18654823459883,
+     4.478285564843943
     ],
     [
-     4.092371069992452,
-     4.342089223001373
+     4.093948744550806,
+     4.3936465661439765
     ],
     [
-     4.131447403456393,
-     4.454387241720604
+     4.214587578903932,
+     4.486755557377052
     ],
     [
-     4.273681010002313,
-     4.416716160903634
+     4.175463229890277,
+     4.4084184136855065
     ],
     [
-     4.105374808560944,
-     4.31678943136164
+     4.233922673015057,
+     4.49088246106801
     ],
     [
-     4.179471421499024,
-     4.412035238857947
+     4.076103165957624,
+     4.226424692570614
     ]
    ],
-   "bits_per_letter": 4.27223067858909,
-   "D_masked": -0.03914890379184577,
+   "bits_per_letter": 4.2867849495221915,
+   "D_masked": -0.06875572266774777,
    "D_masked_ci": [
-    -0.1225038193187941,
-    0.04870360650851825
+    -0.22272945450179166,
+    0.06813767030410099
    ],
-   "masked_letter_share": 0.05528255528255528,
-   "D_rot_w20": -0.029146232369472835,
+   "masked_letter_share": 0.05522827687776141,
+   "D_rot_w20": -0.038388597268241606,
    "D_rot_w20_ci": [
-    -0.11694371223577152,
-    0.06555912591028842
+    -0.18194338608475155,
+    0.06575346635924119
    ],
-   "lines_w20": 109,
-   "U_w20": 0.017467533320375643,
+   "lines_w20": 110,
+   "U_w20": -0.06566057624511477,
    "U_w20_ci": [
-    -0.07709835337430714,
-    0.10562587268760905
+    -0.15786069578908798,
+    0.010881149462456892
    ]
   },
   "ITA-DANTE": {
@@ -3148,18 +3403,18 @@
     ],
     "lines": 540,
     "words_per_line": {
-     "mean": 6.42962962962963,
+     "mean": 6.372222222222222,
      "p10": 3.0,
-     "p25": 5.0,
+     "p25": 4.0,
      "p50": 6.0,
      "p75": 8.0,
      "p90": 9.0,
      "max": 25
     },
     "letters_per_line": {
-     "mean": 29.762962962962963,
+     "mean": 29.764814814814816,
      "p10": 15.0,
-     "p25": 22.0,
+     "p25": 21.0,
      "p50": 31.0,
      "p75": 36.0,
      "p90": 38.0,
@@ -3189,11 +3444,11 @@
      200
     ],
     "letters_hist": [
-     9,
-     103,
-     123,
-     269,
-     19,
+     10,
+     101,
+     122,
+     267,
+     23,
      2,
      8,
      3,
@@ -3220,16 +3475,16 @@
     ],
     "lines": 5809,
     "words_per_line": {
-     "mean": 6.442589085901187,
+     "mean": 6.376829058357721,
      "p10": 3.0,
-     "p25": 5.0,
-     "p50": 7.0,
+     "p25": 4.0,
+     "p50": 6.0,
      "p75": 8.0,
      "p90": 9.0,
      "max": 26
     },
     "letters_per_line": {
-     "mean": 29.356171458082287,
+     "mean": 29.359958684799448,
      "p10": 14.0,
      "p25": 21.0,
      "p50": 31.0,
@@ -3261,11 +3516,11 @@
      200
     ],
     "letters_hist": [
-     87,
-     1175,
-     1268,
-     2924,
-     179,
+     83,
+     1184,
+     1306,
+     2817,
+     243,
      52,
      40,
      38,
@@ -3574,9 +3829,9 @@
    }
   }
  },
- "runtime_s": 104.05253601074219,
+ "runtime_s": 109.01991844177246,
  "memory": {
-  "rss_mb": 116.8,
-  "peak_rss_mb": 554.0
+  "rss_mb": 126.9,
+  "peak_rss_mb": 554.3
  }
 }

@@ -1,20 +1,20 @@
-PHASE_820 gates (SMOKE); python 3.11.4; numpy 1.26.3; pos819.py = phase819-lock: True; data phases/PHASE_820_LINE_POSITION_REBUILD/data
-GATE G1: corpora
-  VOY-ALL     identical to PHASE_810 data True, to PHASE_819 lock True
-  VOY-ALL__B  identical to PHASE_810 data True, to PHASE_819 lock True
-  LAT-691     identical to PHASE_810 data True, to PHASE_819 lock True
-  ENG-691     identical to PHASE_810 data True, to PHASE_819 lock True
-  LAT-EBEN    identical to PHASE_810 data True, to PHASE_819 lock True
-  LAT-PICC    identical to PHASE_810 data True, to PHASE_819 lock True
-  ITA-DANTE   identical to PHASE_810 data True, to PHASE_819 lock True
-  GER-BR1500  identical to PHASE_810 data False, to PHASE_819 lock False
-  in-place check: {'line_count': 5809, 'line_count_810': 5809, 'excluded': [], 'same_count_units_splits': True, 'differing_lines': 23, 'differing_equals_record': True, 'differing_equals_expected': True, 'reference_ok': True}
-  re-drawn build pattern '[\\-¬=]\\s*\\n\\s*'
-  -> G1_corpora: PASS (0 s)
-GATE G2: rotation null, in-place GER-BR1500 (R 2; z 1.96; only D_rot formed)
-  GER-BR1500  D_rot(rot0) -0.0335; half-width 0.0999 covers 0: True  (k 1, KMAX 8, 7 units)
+PHASE_820 v3 gates (SMOKE); python 3.11.4; numpy 1.26.3; pos819.py = phase819-lock: True
+GATE G1: corpora (zero-bit)
+  identity: VOY-ALL same, VOY-ALL__B same, LAT-691 same, ENG-691 same, LAT-EBEN same, LAT-PICC same, ITA-DANTE same, GER-BR1500 CHANGED
+  in-place: {'ok': True, 'full': {'same_count_units_splits': True, 'line_count': 5809, 'replay_equals_file': True, 'replay_mismatches': 0, 'lines_changed': 765, 'test_lines_changed': 65, 'emptied': 0, 'record_lines_changed': 765}, 'marked': {'same_count_units_splits': True, 'line_count': 5809, 'replay_equals_file': True, 'replay_mismatches': 0, 'lines_changed': 23, 'test_lines_changed': 6, 'emptied': 0, 'record_lines_changed': 23}, 'reference_is_810_file': True}
+  offsets: {'ok': True, 'lines_checked': 59576, 'mismatches': 0, 'seeds': 11}; manifest: True (25 files); re-drawn pattern '[\\-¬=]\\s*\\n\\s*'
+  -> G1_corpora: PASS (1 s)
+GATE G2: rotation null, repaired GER-BR1500 (R 2; z 2.69; only D_rot formed)
+  GER-BR1500  D_rot(rot0) -0.0299; half-width 0.1470 covers 0: True  (k 1, KMAX 8, 7 units)
   -> G2_rotation_null: PASS (5 s)
 GATE G3: fidelity, totals only (KMAX 4)
-  ENG-691#smoke  k 1 beta 16 bits 4.294560 (ref k 1 beta 16 bits 4.294560; |diff| 0.0e+00) ok
+  ENG-691#smoke  k 1 beta 16 bits 4.294560 (ref 4.294560; |diff| 0.0e+00) ok
   -> G3_fidelity: PASS (3 s)
-ALL GATES PASSED: True; runtime 7 s; memory {'rss_mb': 59.5, 'peak_rss_mb': 199.5}
+GATE G4: quality recorded (text only)
+  flags by corpus {'LAT-EBEN': {'unmarked_flagged': 1, 'unmarked_candidates': 13227}, 'LAT-PICC': {'unmarked_flagged': 0, 'unmarked_candidates': 13431}, 'GER-BR1500': {'unmarked_flagged': 1762, 'unmarked_candidates': 19518}, 'ITA-DANTE': {'unmarked_flagged': 0, 'unmarked_candidates': 5096}}
+  recall by corpus LAT-EBEN 0/0, LAT-PICC 1480/4384, GER-BR1500 378/907, ITA-DANTE 0/1
+  precision strict 0.98, inclusive 1.00 {'breaks': 49, 'probable': 1, 'not_breaks': 0, 'n': 50}
+  residual estimate in the window {'flagged_in_window': 432, 'precision': 0.98, 'recall': 0.41675854465270123, 'true_breaks_repaired_est': 423.36, 'residual_est': 592.48, 'test_share_of_changed_lines': 0.08496732026143791}
+  Voynich descriptive {'observed': 0, 'pairs': 4675, 'null_mean': 0.199, 'null_sd': 0.42139835853569313, 'null_p_ge_observed': 1.0, 'n_null': 1000}
+  -> G4_quality: PASS (5 s)
+ALL GATES PASSED: True; runtime 12 s; memory {'rss_mb': 56.0, 'peak_rss_mb': 199.4}

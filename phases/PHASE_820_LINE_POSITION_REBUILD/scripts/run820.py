@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""PHASE_820 v2 locked run (PRE_REGISTRATION.md): PHASE_819's locked arm A with GER-BR1500 repaired in place, scored once.
+"""PHASE_820 v3 locked run (PRE_REGISTRATION.md): PHASE_819's locked arm A with GER-BR1500's detected line-end word
+breaks repaired in place, scored once.
 
 Only the data directory differs from PHASE_819's arm A (common820.use_data); every function is pos819's own.
 1. Fidelity first (totals only, KMAX 4) on the seven unchanged corpora and the three R3 sets; if it fails, arm A is not
    scored.
-2. PRIMARY: D_rot (line context, R 10) for all eight corpora from data/ (GER-BR1500 repaired in place).
-3. Reference: D_rot of the unrepaired GER-BR1500 (data_ref/: PHASE_810's lines, same exclusions; same name, so the same
-   seeds and unit draws).
-4. Reproduction check: the seven unchanged corpora, and the reference when nothing is excluded, must reproduce
-   PHASE_819's run819.json to 1e-9. If not, the call is reported as DESCRIPTIVE.
-5. call_a on the primary and the consequence from PHASE_819's 3x2 table; the attribution descriptive (repaired minus
-   unrepaired GER-BR1500, paired bootstrap). JSON written after the call.
-6. Descriptives: the re-drawn rebuild's GER-BR1500 (data_redrawn/; re-drawn split, not attributable) and its pair with
+2. PRIMARY: D_rot (line context, R 10) for all eight corpora from data/ (GER-BR1500 repaired in place: '='-marked and
+   lexically detected unmarked breaks; 765 lines changed).
+3. Reference: D_rot of the unrepaired GER-BR1500 (data_ref/: PHASE_810's file; same name, so the same seeds and draws).
+4. Reproduction check: the seven unchanged corpora and the reference must reproduce PHASE_819's run819.json to 1e-9.
+   If not, the call is reported as DESCRIPTIVE.
+5. call_a on the primary and the consequence from PHASE_819's 3x2 table. Attribution (descriptive): repaired minus
+   unrepaired D_rot as a point value, the paired-draw spread, the refit component (a mirror of the fits, restricted to
+   test units with no changed test line) and the (K, beta, KMAX) selection record. JSON written after the call.
+6. Descriptives: the marked-only repair (v2) and the re-drawn rebuild (v1; not attributable) with their pairs with
    Voynich; stream-context D_rot (pos819.STREAM_DESC, primary data); the like-for-like run; line lengths.
 Lock checks: tag phase820-lock; results/input_checksums820.json unchanged (files, environment line, pos819 = its
   phase819-lock checksum) and equal to its copy at the tag; results/cal820.json non-smoke with every gate passed.
@@ -54,9 +56,11 @@ def git(*a):
 
 def inputs():
     import build_corpora810 as B810
-    fs = sorted(HERE.glob('*.py')) + [PHD / 'PRE_REGISTRATION.md', CAL, C.REPORT, C.REPAIR, C.POS819, C.CHECKSUMS819,
+    fs = sorted(HERE.glob('*.py')) + [PHD / 'PRE_REGISTRATION.md', CAL, C.REPORT, C.REPAIR, C.MANIFEST, C.PRECISION,
+                                      C.POS819, C.CHECKSUMS819,
                                       C.RUN819, A.ENT810_JSON, A.R3_JSON, A.ENT810_PY, A.BUILD810_PY, A.DIAG810_PY,
                                       A.POSTHOC810_PY, C.DATA_REF / f'{C.CHANGED}.json',
+                                      C.DATA_MARKED / f'{C.CHANGED}.json',
                                       C.DATA_REDRAWN / f'{C.CHANGED}.json', C.DATA_REDRAWN / 'build_report.json',
                                       C.P810 / 'data' / f'{C.CHANGED}.json', C.P810 / 'data' / 'build_report.json']
     fs += [C.DATA820 / f'{n}.json' for n in A.ALL_A] + list(B810.RAW_SOURCES.values())
@@ -127,7 +131,7 @@ def main():
     partial = OUT / f'{stem}.partial.json'
     R = SMOKE_R if SMOKE else A.R_ROT
     tf = A.smoke_transform(SMOKE_SEED) if SMOKE else None
-    repair = json.loads(C.REPAIR.read_text(encoding='utf-8'))['record']
+    repair = json.loads(C.REPAIR.read_text(encoding='utf-8'))[C.CHANGED]['record']
     res = {'smoke': SMOKE, 'provenance': prov, 'inplace_repair': repair,
            'settings': {'R_rot': R, 'nboot_A': A.NBOOT_A, 'kmax_rule': [A.KMAX_START, A.KMAX_STEP, A.KMAX_LIMIT],
                         'smoke_seed': SMOKE_SEED if SMOKE else None},
@@ -165,7 +169,7 @@ def main():
     res['reference_GER'] = ref_s
     log(f"  reference D_rot {ref_s['D_rot']:+.4f} [{ref_s['D_rot_ci'][0]:+.4f}, {ref_s['D_rot_ci'][1]:+.4f}]")
     atomic(partial, res)
-    no_excl = not repair['excluded_from_scoring_both_versions']
+    no_excl = not repair['emptied_lines']
     rep = None if SMOKE else C.reproduction(resA, ref_s if no_excl else None)
     res['reproduction_vs_819'] = rep or {'all_ok': None, 'note': 'smoke: not applicable'}
     log(f"reproduction of PHASE_819 (unchanged corpora{' and the reference' if no_excl else ''}): "
@@ -174,17 +178,42 @@ def main():
     ca['status'] = 'CALL' if (SMOKE or rep['all_ok']) else 'DESCRIPTIVE (reproduction of PHASE_819 failed)'
     ca['consequence'] = C.consequence(ca['call'], ca['raw_U_holds'])
     res['call'] = ca
-    att = C.attribution(resA[C.CHANGED], ref_s, boots[C.CHANGED], ref_b)
+    log('attribution: refit component (mirror of the fits; test units with no changed test line)')
+    keep_units = set()
+    mir = {}
+    for lab, lines in (('repaired', prep(A.load_lines(C.CHANGED), C.CHANGED)),
+                       ('reference', prep(C.load_from(C.DATA_REF, C.CHANGED), C.CHANGED))):
+        uu, S0, Sr = C.unit_pipeline(C.CHANGED, lines, R)
+        changed_units = set(repair['test_units_with_changes'])
+        keep_units = {u for u in uu if u not in changed_units}
+        mir[lab] = {'full': C.d_rot_on(uu, S0, Sr, set(uu)), 'unchanged_units': C.d_rot_on(uu, S0, Sr, keep_units)}
+    mirror_ok = (abs(mir['repaired']['full'] - resA[C.CHANGED]['D_rot']) <= C.MIRROR_TOL and
+                 abs(mir['reference']['full'] - ref_s['D_rot']) <= C.MIRROR_TOL)
+    refit = (mir['repaired']['unchanged_units'] - mir['reference']['unchanged_units']
+             if mir['repaired']['unchanged_units'] is not None else None)
+    att = C.attribution(resA[C.CHANGED], ref_s, boots[C.CHANGED], ref_b,
+                        {'refit_component': refit, 'refit_units': sorted(keep_units), 'mirror': mir,
+                         'mirror_reproduces_d_rot': bool(mirror_ok)})
     res['attribution'] = att
     log(f"CALL: {ca['call']} [{ca['status']}]  Voynich D_rot {ca['voynich_D_rot']:+.4f}; NL max {ca['nl_max_D_rot']:+.4f} "
         f"({ca['nl_max_corpus']}); pairs not separated: {ca['pairs_not_separated']}; VOY-ALL__B agrees: "
         f"{ca['voynich_B_direction_agrees']}; raw U holds: {ca['raw_U_holds']}")
     p = ca['pairs_D_rot'][C.CHANGED]
     log(f"  Voynich - {C.CHANGED} (in place) D_rot {p['diff']:+.4f} [{p['ci'][0]:+.4f}, {p['ci'][1]:+.4f}]")
-    log(f"  attribution (repaired - unrepaired GER-BR1500): {att['delta_D_rot']:+.4f} [{att['delta_D_rot_ci'][0]:+.4f}, "
-        f"{att['delta_D_rot_ci'][1]:+.4f}] -> {att['label']}")
+    log(f"  attribution (repaired - unrepaired GER-BR1500): delta D_rot {att['delta_D_rot']:+.4f} (paired-draw spread "
+        f"{att['paired_draw_spread_95'][0]:+.4f}, {att['paired_draw_spread_95'][1]:+.4f}); refit component "
+        f"{att['refit_component']} on {len(att['refit_units'])} units; selection changed: "
+        f"{att['selection']['selection_changed']} (fits {att['selection']['fits_differing']}); mirror ok "
+        f"{att['mirror_reproduces_d_rot']}")
     log(f"  consequence (PHASE_819 3x2 table): {ca['consequence']}")
     atomic(OUT / f'{stem}.json', res)
+    atomic(partial, res)
+    log('descriptive: marked-only in-place repair of GER-BR1500 (v2; 23 lines)')
+    mk_s, mk_b = A.d_rot(C.CHANGED, prep(C.load_from(C.DATA_MARKED, C.CHANGED), C.CHANGED), 'line', R)
+    res['marked_only_GER'] = {**mk_s, 'delta_vs_reference': mk_s['D_rot'] - ref_s['D_rot'],
+                              'selection_vs_reference': C.selection(mk_s, ref_s),
+                              'pair_with_voynich': A.pair(resA[A.VOY]['D_rot'], mk_s['D_rot'], boots[A.VOY]['D'], mk_b['D'])}
+    log(f"  marked-only D_rot {mk_s['D_rot']:+.4f} (delta vs reference {res['marked_only_GER']['delta_vs_reference']:+.4f})")
     atomic(partial, res)
     log('descriptive: re-drawn rebuild of GER-BR1500 (re-drawn split; not attributable)')
     rd_s, rd_b = A.d_rot(C.CHANGED, prep(C.load_from(C.DATA_REDRAWN, C.CHANGED), C.CHANGED), 'line', R)

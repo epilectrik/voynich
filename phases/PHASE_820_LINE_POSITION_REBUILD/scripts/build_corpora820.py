@@ -1,28 +1,20 @@
 #!/usr/bin/env python3
-"""PHASE_820 v2: corpora for the corrected re-test (PRE_REGISTRATION §2). PHASE_810's build_corpora810.py is imported
-unedited.
+"""PHASE_820 v3: corpora for the corrected re-test (PRE_REGISTRATION §2). PHASE_810's build_corpora810.py is imported
+unedited; the repair rules live in repair820.py.
 
-1. Scan: every NL source file build_corpora810 reads, for line-end hyphenation marks (after the page-marker removal the
-   build applies): line ends, how many follow a letter, and how many are word continuations (after a letter, next
-   non-empty line starting with a lowercase letter). The PHASE_691 corpora (LAT-691, ENG-691) are pre-tokenized JSONL;
-   the rejoin does not apply to them.
-2. PRIMARY, in-place repair (data/): PHASE_810's exact built GER-BR1500 corpus (the lines, units, splits and order
-   PHASE_819 scored). The built lines are mapped back to the raw source: build_corpora810.raw_lines is reconstructed
-   chunk by chunk (verified equal), and PHASE_810's corpus is verified equal to raw_lines[run_start : run_start + n].
-   For every raw line ending in '=' directly after a letter whose next non-empty raw line starts with a letter, the
-   first word of that next line (the continuation fragment) is moved onto the end of the last word of the '=' line.
-   No line is merged or dropped; every line keeps its unit and split. A chain (a one-word line that is itself the
-   middle of a word) passes the fragment on to the line that received the previous piece. Lines are kept or not by
-   PHASE_810's original word counts. A line emptied by the repair would be excluded from scoring in both the repaired
-   and the reference version (recorded). The other seven corpora are byte copies of PHASE_810's data/.
-   data_ref/GER-BR1500.json: the reference, PHASE_810's GER-BR1500 with the same exclusions (a byte copy if none).
-3. DESCRIPTIVE, re-drawn rebuild (data_redrawn/): build_corpora810.main() with its rejoin pattern extended to the
-   hyphen-type marks with word continuations ('-', '¬', '='; dashes and tilde are never added). The override is a proxy
-   on build_corpora810's `re` that swaps that single pattern in re.sub. GER-BR1500's run window moves, so its blocks and
-   splits are re-drawn: not attributable.
-Report: results/build820_report.json (scan, pattern, rejoin counts, the in-place record, sha256 identity of data/ and
-data_redrawn/ against PHASE_810's data/ and PHASE_819's locked checksums); results/inplace_repair820.json (every
-repaired line, before and after).
+1. Scan: every NL source file build_corpora810 reads, for line-end hyphenation marks (dashes and tilde are reported,
+   never treated as hyphens).
+2. PRIMARY (data/): every raw-text NL corpus (LAT-EBEN, LAT-PICC, GER-BR1500, ITA-DANTE) repaired in place on
+   PHASE_810's exact lines under the pre-registered rule (repair820: '='-marked continuations, plus the design audit's
+   lexical join rule for unmarked breaks). A corpus whose lines do not change is a byte copy of PHASE_810's file, as are
+   VOY-ALL, VOY-ALL__B, LAT-691 and ENG-691 (VOY-ALL is the target and is never repaired; LAT-691 and ENG-691 are
+   pre-tokenized with random line order, so no adjacency exists).
+   data_ref/GER-BR1500.json: the unrepaired reference (PHASE_810's file; nothing is excluded).
+3. DESCRIPTIVE: data_marked/GER-BR1500.json (v2's marked-only in-place repair) and data_redrawn/ (v1's re-drawn
+   rebuild: build_corpora810.main() with the rejoin class '-', '¬', '=' via a proxy on its `re`; re-drawn split).
+Records: results/build820_report.json (scan, lexical census and recall per corpus, repair records, identity),
+results/inplace_repair820.json (per corpus: record, changed lines, breaks touching the corpus),
+results/data_manifest820.json (sha256 of every data file; the build is deterministic: rerun to regenerate).
 Usage: python build_corpora820.py [--scan-only]. No work at import. Idle priority. Writes data, no statistic.
 """
 import hashlib
@@ -33,22 +25,24 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
 PH = HERE.parent
 ROOT = PH.parents[1]
 P810 = ROOT / 'phases' / 'PHASE_810_GLYPH_UNIT_COMPRESSION'
 P819 = ROOT / 'phases' / 'PHASE_819_LM_PROBE_RETESTS'
 DATA820 = PH / 'data'
 DATA_REF = PH / 'data_ref'
+DATA_MARKED = PH / 'data_marked'
 DATA_REDRAWN = PH / 'data_redrawn'
 REPORT = PH / 'results' / 'build820_report.json'
 REPAIR = PH / 'results' / 'inplace_repair820.json'
+MANIFEST = PH / 'results' / 'data_manifest820.json'
 CHECKSUMS819 = P819 / 'results' / 'input_checksums819.json'
-if str(P810 / 'scripts') not in sys.path:
-    sys.path.insert(0, str(P810 / 'scripts'))
-import build_corpora810 as B810  # noqa: E402  imported unedited
+import repair820 as R  # noqa: E402
+B810 = R.B
 
-OLD_PATTERN = r'[-¬]\s*\n\s*'
-CANDIDATES = {  # candidate line-end marks (hyphen-type, plus dashes and tilde for the record)
+OLD_PATTERN = R.OLD_PATTERN
+CANDIDATES = {
     'hyphen-minus': '-', 'not sign': '¬', 'equals': '=', 'double oblique hyphen U+2E17': '⸗',
     'hyphen U+2010': '‐', 'non-breaking hyphen U+2011': '‑', 'en dash': '–', 'em dash': '—',
     'soft hyphen U+00AD': '­', 'double hyphen U+2E40': '⹀', 'small hyphen-minus U+FE63': '﹣',
@@ -57,7 +51,6 @@ CANDIDATES = {  # candidate line-end marks (hyphen-type, plus dashes and tilde f
 HYPHEN_TYPE = {'-', '¬', '=', '⸗', '‐', '‑', '­', '⹀', '﹣', '－'}
 CORPORA = ('VOY-ALL', 'VOY-ALL__B', 'LAT-691', 'ENG-691', 'LAT-EBEN', 'LAT-PICC', 'GER-BR1500', 'ITA-DANTE')
 TARGET = 'GER-BR1500'
-UNCHANGED = tuple(n for n in CORPORA if n != TARGET)
 
 
 def sha(p):
@@ -68,7 +61,6 @@ def rel(p):
     return str(Path(p).resolve().relative_to(ROOT.resolve())).replace('\\', '/')
 
 
-# ---------------------------------------------------------------- 1. scan
 def scan_text(text):
     lines = text.split('\n')
     out = {}
@@ -102,16 +94,13 @@ def scan_sources():
     res = {}
     for name, path in B810.RAW_SOURCES.items():
         text = B810.PAGE_MARK.sub('\n', path.read_text(encoding='utf-8', errors='ignore'))
-        res[name] = {'file': rel(path), 'kind': 'raw text (rejoin applies)',
-                     'non_empty_lines': sum(1 for ln in text.split('\n') if ln.strip()), 'marks': scan_text(text)}
+        res[name] = {'file': rel(path), 'non_empty_lines': sum(1 for ln in text.split('\n') if ln.strip()),
+                     'marks': scan_text(text)}
     for name, d in B810.P691_SOURCES.items():
         files = [d / f'corpus_{s}.jsonl' for s in ('train', 'val', 'test')]
-        marked = 0
-        for f in files:
-            for line in open(f, encoding='utf-8'):
-                marked += sum(1 for t in json.loads(line)['tokens'] if any(c in t for c in CANDIDATES.values()))
-        res[name] = {'file': [rel(f) for f in files], 'kind': 'pre-tokenized JSONL (rejoin does not apply)',
-                     'tokens_containing_a_mark': marked}
+        marked = sum(sum(1 for t in json.loads(line)['tokens'] if any(c in t for c in CANDIDATES.values()))
+                     for f in files for line in open(f, encoding='utf-8'))
+        res[name] = {'file': [rel(f) for f in files], 'kind': 'pre-tokenized JSONL', 'tokens_containing_a_mark': marked}
     return res
 
 
@@ -128,99 +117,38 @@ def new_pattern(chars):
     return '[' + ''.join(_re.escape(c) for c in chars) + r']\s*\n\s*'
 
 
-# ---------------------------------------------------------------- 2. in-place repair (primary)
-def chunks_of(path):
-    """build_corpora810.raw_lines, step by step, keeping every chunk (kept or not)."""
-    text = path.read_text(encoding='utf-8', errors='ignore')
-    text = B810.PAGE_MARK.sub('\n', text)
-    text = _re.sub(OLD_PATTERN, '', text)
-    text = B810.fold(text)
-    chunks = B810.SENT_SPLIT.split(text)
-    return chunks, [B810.WORD.findall(c) for c in chunks]
-
-
-def inplace_repair():
-    path = B810.RAW_SOURCES[TARGET]
-    chunks, words = chunks_of(path)
-    orig = [list(w) for w in words]
-    kept = [ci for ci, w in enumerate(orig) if 3 <= len(w) <= 30]
-    if [orig[ci] for ci in kept] != B810.raw_lines(path):
-        raise AssertionError('reconstruction differs from build_corpora810.raw_lines')
-    built = json.load(open(P810 / 'data' / f'{TARGET}.json', encoding='utf-8'))
-    s0 = json.load(open(P810 / 'data' / 'build_report.json', encoding='utf-8'))[TARGET]['run_start_line']
-    run = kept[s0:s0 + len(built['lines'])]
-    if [r['words'] for r in built['lines']] != [orig[ci] for ci in run]:
-        raise AssertionError("PHASE_810's built lines are not raw_lines[run_start : run_start + n]")
-    pos_in_run = {ci: j for j, ci in enumerate(run)}
-    breaks, unmapped, chains = [], [], 0
-    dest = {}                                     # chunk -> chunk that received its leading word
-    for ci, c in enumerate(chunks):
-        s = c.rstrip()
-        if not (s.endswith('=') and len(s) >= 2 and s[-2].isalpha()):
-            continue
-        j = ci + 1
-        while j < len(chunks) and not chunks[j].strip():
-            j += 1
-        if j >= len(chunks) or not chunks[j].lstrip()[:1].isalpha() or not words[j]:
-            unmapped.append({'chunk': ci, 'reason': 'no continuation word'})
-            continue
-        tgt = ci
-        while not words[tgt] and tgt in dest:     # chain: this line's only word already moved up
-            tgt = dest[tgt]
-            chains += 1
-        if not words[tgt]:
-            unmapped.append({'chunk': ci, 'reason': 'no word to extend'})
-            continue
-        frag = words[j].pop(0)
-        words[tgt][-1] += frag
-        dest[j] = tgt
-        breaks.append({'from_chunk': j, 'to_chunk': tgt, 'fragment': frag, 'word': words[tgt][-1],
-                       'to_in_corpus': tgt in pos_in_run, 'from_in_corpus': j in pos_in_run})
-    lines, changed, emptied = [], [], []
-    for r, ci in zip(built['lines'], run):
-        w = words[ci]
-        if w != r['words']:
-            changed.append({'line': pos_in_run[ci], 'unit': r['unit'], 'split': r['split'], 'before': r['words'],
-                            'after': w})
-        if not w:
-            emptied.append(pos_in_run[ci])
-        lines.append({'unit': r['unit'], 'split': r['split'], 'words': w})
-    rec = {
-        'source': rel(path), 'run_start_line': s0, 'lines': len(lines),
-        'breaks_in_source': len(breaks) + len(unmapped), 'repaired_in_source': len(breaks),
-        'pairs_both_lines_in_corpus': sum(1 for b in breaks if b['to_in_corpus'] and b['from_in_corpus']),
-        'pairs_only_extended_line_in_corpus': sum(1 for b in breaks if b['to_in_corpus'] and not b['from_in_corpus']),
-        'pairs_only_fragment_line_in_corpus': sum(1 for b in breaks if b['from_in_corpus'] and not b['to_in_corpus']),
-        'unmapped': unmapped, 'unmapped_in_corpus_span': sum(1 for u in unmapped if run[0] <= u['chunk'] <= run[-1]),
-        'chains': chains, 'emptied_lines': emptied, 'lines_changed': len(changed),
-        'lines_changed_by_split': {s: sum(1 for c in changed if c['split'] == s) for s in ('train', 'val', 'test')},
-        'excluded_from_scoring_both_versions': emptied,
-    }
-    keep = [k for k in range(len(lines)) if k not in set(emptied)]
-    rep_rec = {'name': TARGET, 'meta': {**built['meta'], 'phase820_inplace_repair': {
-        k: v for k, v in rec.items() if k not in ('unmapped',)}}, 'lines': [lines[k] for k in keep]}
-    return rec, rep_rec, keep, built, changed, breaks
+def write_json(path, rec):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(rec), encoding='utf-8')
 
 
 def write_primary():
-    rec, rep_rec, keep, built, changed, breaks = inplace_repair()
-    for d in (DATA820, DATA_REF):
+    """data/ (full repair, every raw-text NL corpus), data_ref/ and data_marked/ (GER-BR1500)."""
+    for d in (DATA820, DATA_REF, DATA_MARKED):
         d.mkdir(parents=True, exist_ok=True)
-    for n in UNCHANGED:
+    recs, census = {}, {}
+    for n in ('VOY-ALL', 'VOY-ALL__B', 'LAT-691', 'ENG-691'):
         shutil.copyfile(P810 / 'data' / f'{n}.json', DATA820 / f'{n}.json')
-    (DATA820 / f'{TARGET}.json').write_text(json.dumps(rep_rec), encoding='utf-8')
-    if len(keep) == len(built['lines']):
-        shutil.copyfile(P810 / 'data' / f'{TARGET}.json', DATA_REF / f'{TARGET}.json')
-    else:
-        ref = {**built, 'lines': [built['lines'][k] for k in keep]}
-        (DATA_REF / f'{TARGET}.json').write_text(json.dumps(ref), encoding='utf-8')
+    for n in R.RAW_CORPORA:
+        c = R.audit_pairs(n)
+        census[n] = {'flagged': c['flagged'], 'candidates': c['candidates'], 'recall': R.recall(c)}
+        rec, built, out, changed, inc = R.repair_corpus(n, mid=c['mid'])
+        recs[n] = {'record': rec, 'changed_lines': changed, 'breaks': inc}
+        if not changed:
+            shutil.copyfile(P810 / 'data' / f'{n}.json', DATA820 / f'{n}.json')
+        else:
+            write_json(DATA820 / f'{n}.json', {'name': n, 'meta': {**built['meta'], 'phase820_repair': rec},
+                                               'lines': out})
+    shutil.copyfile(P810 / 'data' / f'{TARGET}.json', DATA_REF / f'{TARGET}.json')
+    mrec, mbuilt, mout, mchanged, minc = R.repair_corpus(TARGET, marked=True, lexical=False)
+    write_json(DATA_MARKED / f'{TARGET}.json', {'name': TARGET, 'meta': {**mbuilt['meta'], 'phase820_repair': mrec},
+                                                'lines': mout})
+    recs[TARGET + ' (marked only, descriptive)'] = {'record': mrec, 'changed_lines': mchanged, 'breaks': minc}
     REPAIR.parent.mkdir(parents=True, exist_ok=True)
-    REPAIR.write_text(json.dumps({'record': rec, 'changed_lines': changed, 'breaks': breaks}, indent=1,
-                                 ensure_ascii=False), encoding='utf-8')
-    return rec
+    REPAIR.write_text(json.dumps(recs, indent=1, ensure_ascii=False), encoding='utf-8')
+    return recs, census
 
 
-# ---------------------------------------------------------------- 3. re-drawn rebuild (descriptive)
 class ReProxy:
     """Stands in for build_corpora810's `re`: re.sub with OLD_PATTERN uses the extended pattern; every other call is
     passed through. Records (old count, new count) per call, in call order."""
@@ -265,6 +193,14 @@ def identity(data_dir):
     return rows
 
 
+def manifest():
+    out = {}
+    for d in (DATA820, DATA_REF, DATA_MARKED, DATA_REDRAWN):
+        for p in sorted(d.glob('*.json')):
+            out[rel(p)] = sha(p)
+    return out
+
+
 def main():
     try:
         import psutil
@@ -274,35 +210,31 @@ def main():
     scan = scan_sources()
     chars = rejoin_class(scan)
     pat = new_pattern(chars)
-    for n, r in scan.items():
-        if 'marks' in r:
-            print(f"{n:<11s} {r['file']}: " + '; '.join(
-                f"{k} {m['line_ends']} line ends ({m['after_letter']} after a letter, {m['word_continuations']} word "
-                f"continuations{'' if m['hyphen_type'] else '; not hyphen-type, excluded'})" for k, m in r['marks'].items()))
-        else:
-            print(f"{n:<11s} {r['kind']}; tokens containing a mark: {r['tokens_containing_a_mark']}")
     print(f"rejoin class {chars!r} -> pattern {pat!r}")
     if '--scan-only' in sys.argv:
+        print(json.dumps(scan, indent=1, ensure_ascii=False))
         return
-    rec = write_primary()
-    print(f"in-place repair of {TARGET}: {rec['repaired_in_source']} breaks repaired in the source "
-          f"({len(rec['unmapped'])} unmapped, {rec['unmapped_in_corpus_span']} of them in the corpus span); in the corpus: "
-          f"{rec['pairs_both_lines_in_corpus']} pairs with both lines, {rec['pairs_only_extended_line_in_corpus']} with "
-          f"only the extended line, {rec['pairs_only_fragment_line_in_corpus']} with only the fragment line; "
-          f"{rec['lines_changed']} lines changed {rec['lines_changed_by_split']}; chains {rec['chains']}; emptied "
-          f"{rec['emptied_lines']}")
+    recs, census = write_primary()
+    for n, c in census.items():
+        r = recs[n]['record']
+        print(f"{n:<11s} lexical flags in source {c['flagged'].get('none', 0)} of {c['candidates'].get('none', 0)}; recall on "
+              f"marked {c['recall']['recovered']}/{c['recall']['marked']}; repairs touching the corpus "
+              f"{r['touching_corpus']}; lines changed {r['lines_changed']} {r['lines_changed_by_split']}")
+    m = recs[TARGET + ' (marked only, descriptive)']['record']
+    print(f"marked-only GER-BR1500 (descriptive): lines changed {m['lines_changed']} {m['lines_changed_by_split']}")
     rejoins = write_redrawn(pat)
     rep = {'scan': scan, 'rejoin_class': chars, 'old_pattern': OLD_PATTERN, 'new_pattern': pat,
-           'inplace_repair': rec, 'identity_primary': identity(DATA820), 'redrawn_rejoins': rejoins,
-           'identity_redrawn': identity(DATA_REDRAWN),
+           'lexical_census': census, 'repair_records': {k: v['record'] for k, v in recs.items()},
+           'identity_primary': identity(DATA820), 'redrawn_rejoins': rejoins, 'identity_redrawn': identity(DATA_REDRAWN),
            'redrawn_build_report': json.loads((DATA_REDRAWN / 'build_report.json').read_text(encoding='utf-8'))}
     tmp = REPORT.with_name(REPORT.name + '.tmp')
     tmp.write_text(json.dumps(rep, indent=1, ensure_ascii=False), encoding='utf-8')
     tmp.replace(REPORT)
+    MANIFEST.write_text(json.dumps(manifest(), indent=1), encoding='utf-8')
     for lab in ('identity_primary', 'identity_redrawn'):
         print(lab + ': ' + ', '.join(f"{n} {'same' if r['identical_to_810'] and r['identical_to_819_lock'] else 'CHANGED'}"
                                      for n, r in rep[lab].items()))
-    print(f"wrote {REPORT} and {REPAIR}")
+    print(f"wrote {REPORT}, {REPAIR}, {MANIFEST}")
 
 
 if __name__ == '__main__':

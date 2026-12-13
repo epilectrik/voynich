@@ -3,15 +3,16 @@
  "environment": "python 3.11.4; numpy 1.26.3",
  "python": "C:\\Users\\epilectrik\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
  "rules": {
-  "G1_corpora": "data/: the 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 input_checksums819.json, GER-BR1500 differing from both; in-place GER-BR1500 with PHASE_810's line count, units and splits in order, differing on exactly the 23 recorded lines, none emptied; data_ref/GER-BR1500.json = PHASE_810's file; build820_report pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
-  "G2_rotation_null": "|D_rot(rot0)| <= 1.96 x paired unit-bootstrap sd for the in-place GER-BR1500 (PHASE_819 gate A2 code, R 10, its seeds)",
-  "G3_fidelity": "PHASE_819 A1 (totals only, KMAX 4): (k, beta) equal, |bits/letter - ref| <= 1e-9, test letters equal, on the 7 unchanged corpora (entropy810.json) and the 3 R3 sets"
+  "G1_corpora": "data/: 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 lock, GER-BR1500 differing; repaired GER-BR1500 = PHASE_810 lines + recorded moves (765 lines, 65 test, none emptied; same count, units, splits); marked-only likewise (23 lines); data_ref = PHASE_810 file; rotation offsets aligned on unchanged-count lines; manifest matches; re-drawn pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
+  "G2_rotation_null": "|D_rot(rot0)| <= 2.69 x paired unit-bootstrap sd, repaired GER-BR1500 (PHASE_819 A2 code)",
+  "G3_fidelity": "PHASE_819 A1 (totals only, KMAX 4) exact on the 7 unchanged corpora and the 3 R3 sets",
+  "G4_quality": "precision sample complete (50, matching the seeded draw, every row judged); recall, precision, residual estimate and Voynich descriptive recorded"
  },
  "gates": {
   "G1_corpora": {
    "passes": true,
-   "rule": "data/: the 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 input_checksums819.json, GER-BR1500 differing from both; in-place GER-BR1500 with PHASE_810's line count, units and splits in order, differing on exactly the 23 recorded lines, none emptied; data_ref/GER-BR1500.json = PHASE_810's file; build820_report pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
-   "seconds": 0.04759931564331055,
+   "rule": "data/: 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 lock, GER-BR1500 differing; repaired GER-BR1500 = PHASE_810 lines + recorded moves (765 lines, 65 test, none emptied; same count, units, splits); marked-only likewise (23 lines); data_ref = PHASE_810 file; rotation offsets aligned on unchanged-count lines; manifest matches; re-drawn pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
+   "seconds": 0.7904837131500244,
    "identity": {
     "VOY-ALL": {
      "sha256": "9f738007e0896c44d9eb7991d3926bae43643363f3b9cb0c9397425411855d89",
@@ -49,39 +50,64 @@
      "identical_to_819_lock": true
     },
     "GER-BR1500": {
-     "sha256": "85bf9171504b49c1f7feec3d0a3a5b0fcea0fbe63e1645a38498ef8a5658fc7c",
+     "sha256": "38c908f27a06e6eb5e2c8f103575add92c9c8327d9caf594d612143851cbc5b4",
      "identical_to_810": false,
      "identical_to_819_lock": false
     }
    },
    "inplace": {
-    "line_count": 5809,
-    "line_count_810": 5809,
-    "excluded": [],
-    "same_count_units_splits": true,
-    "differing_lines": 23,
-    "differing_equals_record": true,
-    "differing_equals_expected": true,
-    "reference_ok": true
+    "ok": true,
+    "full": {
+     "same_count_units_splits": true,
+     "line_count": 5809,
+     "replay_equals_file": true,
+     "replay_mismatches": 0,
+     "lines_changed": 765,
+     "test_lines_changed": 65,
+     "emptied": 0,
+     "record_lines_changed": 765
+    },
+    "marked": {
+     "same_count_units_splits": true,
+     "line_count": 5809,
+     "replay_equals_file": true,
+     "replay_mismatches": 0,
+     "lines_changed": 23,
+     "test_lines_changed": 6,
+     "emptied": 0,
+     "record_lines_changed": 23
+    },
+    "reference_is_810_file": true
+   },
+   "offsets": {
+    "ok": true,
+    "lines_checked": 59576,
+    "mismatches": 0,
+    "seeds": 11
+   },
+   "manifest": {
+    "ok": true,
+    "files": 25,
+    "mismatched": []
    },
    "pattern": "[\\-\u00ac=]\\s*\\n\\s*"
   },
   "G2_rotation_null": {
    "passes": true,
-   "rule": "|D_rot(rot0)| <= 1.96 x paired unit-bootstrap sd for the in-place GER-BR1500 (PHASE_819 gate A2 code, R 10, its seeds)",
-   "seconds": 4.580393075942993,
+   "rule": "|D_rot(rot0)| <= 2.69 x paired unit-bootstrap sd, repaired GER-BR1500 (PHASE_819 A2 code)",
+   "seconds": 4.50638747215271,
    "corpora": {
     "GER-BR1500": {
      "corpus": "GER-BR1500",
      "context": "line",
      "unit_type": "print-line fragment",
      "R": 2,
-     "D_rot": -0.033536621444915315,
+     "D_rot": -0.02988449138074012,
      "D_rot_ci": [
-      -0.11337352438591247,
-      0.08379901514191392
+      -0.1340365231124392,
+      0.06667034351619577
      ],
-     "D_rot_boot_sd": 0.05095008586009818,
+     "D_rot_boot_sd": 0.05463331473443229,
      "K": 1,
      "beta": 16,
      "kmax": 8,
@@ -101,23 +127,23 @@
       ]
      ],
      "units": 7,
-     "positions": 4070,
+     "positions": 4074,
      "lines_scored": 140,
      "lines_skipped_691": 0,
      "lines_truncated_691": 0,
      "nboot": 2000,
      "covers_0_95": true,
-     "bonf_half_width": 0.1370557309636641,
+     "bonf_half_width": 0.14696361663562285,
      "covers_0": true,
-     "half_width_820": 0.09986216828579243,
+     "half_width_820": 0.14696361663562285,
      "covers_0_820": true
     }
    }
   },
   "G3_fidelity": {
    "passes": true,
-   "rule": "PHASE_819 A1 (totals only, KMAX 4): (k, beta) equal, |bits/letter - ref| <= 1e-9, test letters equal, on the 7 unchanged corpora (entropy810.json) and the 3 R3 sets",
-   "seconds": 2.548417329788208,
+   "rule": "PHASE_819 A1 (totals only, KMAX 4) exact on the 7 unchanged corpora and the 3 R3 sets",
+   "seconds": 2.6527516841888428,
    "smoke_vs_entropy810_run": {
     "ENG-691#smoke": {
      "ok": true,
@@ -130,14 +156,109 @@
      "abs_diff": 0.0
     }
    }
+  },
+  "G4_quality": {
+   "passes": true,
+   "rule": "precision sample complete (50, matching the seeded draw, every row judged); recall, precision, residual estimate and Voynich descriptive recorded",
+   "seconds": 4.527763366699219,
+   "quality": {
+    "complete": true,
+    "recall_by_corpus": {
+     "LAT-EBEN": {
+      "recovered": 0,
+      "marked": 0,
+      "recall": null,
+      "by_mark": {}
+     },
+     "LAT-PICC": {
+      "recovered": 1480,
+      "marked": 4384,
+      "recall": 0.3375912408759124,
+      "by_mark": {
+       "-": [
+        1480,
+        4384
+       ]
+      }
+     },
+     "GER-BR1500": {
+      "recovered": 378,
+      "marked": 907,
+      "recall": 0.41675854465270123,
+      "by_mark": {
+       "=": [
+        195,
+        459
+       ],
+       "-": [
+        183,
+        448
+       ]
+      }
+     },
+     "ITA-DANTE": {
+      "recovered": 0,
+      "marked": 1,
+      "recall": 0.0,
+      "by_mark": {
+       "-": [
+        0,
+        1
+       ]
+      }
+     }
+    },
+    "flags_by_corpus": {
+     "LAT-EBEN": {
+      "unmarked_flagged": 1,
+      "unmarked_candidates": 13227
+     },
+     "LAT-PICC": {
+      "unmarked_flagged": 0,
+      "unmarked_candidates": 13431
+     },
+     "GER-BR1500": {
+      "unmarked_flagged": 1762,
+      "unmarked_candidates": 19518
+     },
+     "ITA-DANTE": {
+      "unmarked_flagged": 0,
+      "unmarked_candidates": 5096
+     }
+    },
+    "precision_strict": 0.98,
+    "precision_inclusive": 1.0,
+    "precision_counts": {
+     "breaks": 49,
+     "probable": 1,
+     "not_breaks": 0,
+     "n": 50
+    },
+    "residual_estimate_in_window": {
+     "flagged_in_window": 432,
+     "precision": 0.98,
+     "recall": 0.41675854465270123,
+     "true_breaks_repaired_est": 423.36,
+     "residual_est": 592.48,
+     "test_share_of_changed_lines": 0.08496732026143791
+    },
+    "voynich_descriptive": {
+     "observed": 0,
+     "pairs": 4675,
+     "null_mean": 0.199,
+     "null_sd": 0.42139835853569313,
+     "null_p_ge_observed": 1.0,
+     "n_null": 1000
+    }
+   }
   }
  },
  "pos819_matches_phase819_lock": true,
  "data_dir": "phases/PHASE_820_LINE_POSITION_REBUILD/data",
  "all_passed": true,
  "memory": {
-  "rss_mb": 59.5,
-  "peak_rss_mb": 199.5
+  "rss_mb": 56.0,
+  "peak_rss_mb": 199.4
  },
- "runtime_s": 7.184911251068115
+ "runtime_s": 12.488371849060059
 }

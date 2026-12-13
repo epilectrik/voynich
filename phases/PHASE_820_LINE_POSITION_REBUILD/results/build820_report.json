@@ -2,7 +2,6 @@
  "scan": {
   "LAT-EBEN": {
    "file": "sources/ebendorfer/ebendorfer_chronica_austriae.txt",
-   "kind": "raw text (rejoin applies)",
    "non_empty_lines": 16154,
    "marks": {
     "equals": {
@@ -34,7 +33,6 @@
   },
   "LAT-PICC": {
    "file": "sources/piccolomini/piccolomini_briefwechsel_vol1_1431_1445.txt",
-   "kind": "raw text (rejoin applies)",
    "non_empty_lines": 24811,
    "marks": {
     "hyphen-minus": {
@@ -67,7 +65,6 @@
   },
   "GER-BR1500": {
    "file": "sources/brunschwig_1500/brunschwig_1500_corrected.txt",
-   "kind": "raw text (rejoin applies)",
    "non_empty_lines": 25807,
    "marks": {
     "hyphen-minus": {
@@ -100,7 +97,6 @@
   },
   "ITA-DANTE": {
    "file": "sources/italian_german/dante_inferno.txt",
-   "kind": "raw text (rejoin applies)",
    "non_empty_lines": 14677,
    "marks": {
     "hyphen-minus": {
@@ -135,7 +131,7 @@
     "phases/PHASE_691_VOYNICH_CHARLM/data/lang_latin/corpus_val.jsonl",
     "phases/PHASE_691_VOYNICH_CHARLM/data/lang_latin/corpus_test.jsonl"
    ],
-   "kind": "pre-tokenized JSONL (rejoin does not apply)",
+   "kind": "pre-tokenized JSONL",
    "tokens_containing_a_mark": 0
   },
   "ENG-691": {
@@ -144,7 +140,7 @@
     "phases/PHASE_691_VOYNICH_CHARLM/data/lang_english/corpus_val.jsonl",
     "phases/PHASE_691_VOYNICH_CHARLM/data/lang_english/corpus_test.jsonl"
    ],
-   "kind": "pre-tokenized JSONL (rejoin does not apply)",
+   "kind": "pre-tokenized JSONL",
    "tokens_containing_a_mark": 0
   }
  },
@@ -155,26 +151,263 @@
  ],
  "old_pattern": "[-¬]\\s*\\n\\s*",
  "new_pattern": "[\\-¬=]\\s*\\n\\s*",
- "inplace_repair": {
-  "source": "sources/brunschwig_1500/brunschwig_1500_corrected.txt",
-  "run_start_line": 2575,
-  "lines": 5809,
-  "breaks_in_source": 459,
-  "repaired_in_source": 459,
-  "pairs_both_lines_in_corpus": 11,
-  "pairs_only_extended_line_in_corpus": 2,
-  "pairs_only_fragment_line_in_corpus": 0,
-  "unmapped": [],
-  "unmapped_in_corpus_span": 0,
-  "chains": 0,
-  "emptied_lines": [],
-  "lines_changed": 23,
-  "lines_changed_by_split": {
-   "train": 10,
-   "val": 7,
-   "test": 6
+ "lexical_census": {
+  "LAT-EBEN": {
+   "flagged": {
+    "none": 1
+   },
+   "candidates": {
+    "none": 13227
+   },
+   "recall": {
+    "recovered": 0,
+    "marked": 0,
+    "recall": null,
+    "by_mark": {}
+   }
   },
-  "excluded_from_scoring_both_versions": []
+  "LAT-PICC": {
+   "flagged": {
+    "-": 1480
+   },
+   "candidates": {
+    "none": 13431,
+    "-": 4384
+   },
+   "recall": {
+    "recovered": 1480,
+    "marked": 4384,
+    "recall": 0.3375912408759124,
+    "by_mark": {
+     "-": [
+      1480,
+      4384
+     ]
+    }
+   }
+  },
+  "GER-BR1500": {
+   "flagged": {
+    "none": 1762,
+    "=": 195,
+    "-": 183
+   },
+   "candidates": {
+    "none": 19518,
+    "=": 459,
+    "-": 448
+   },
+   "recall": {
+    "recovered": 378,
+    "marked": 907,
+    "recall": 0.41675854465270123,
+    "by_mark": {
+     "=": [
+      195,
+      459
+     ],
+     "-": [
+      183,
+      448
+     ]
+    }
+   }
+  },
+  "ITA-DANTE": {
+   "flagged": {},
+   "candidates": {
+    "none": 5096,
+    "-": 1
+   },
+   "recall": {
+    "recovered": 0,
+    "marked": 1,
+    "recall": 0.0,
+    "by_mark": {
+     "-": [
+      0,
+      1
+     ]
+    }
+   }
+  }
+ },
+ "repair_records": {
+  "LAT-EBEN": {
+   "corpus": "LAT-EBEN",
+   "run_start_line": 1667,
+   "lines": 5209,
+   "repaired_in_source": {
+    "marked": 0,
+    "lexical": 1
+   },
+   "touching_corpus": {
+    "marked": 0,
+    "lexical": 0
+   },
+   "pairs_both_lines_in_corpus": 0,
+   "pairs_only_extended_line_in_corpus": 0,
+   "pairs_only_fragment_line_in_corpus": 0,
+   "chains": 0,
+   "emptied_lines": [],
+   "lines_changed": 0,
+   "lines_changed_by_split": {
+    "train": 0,
+    "val": 0,
+    "test": 0
+   },
+   "test_units_with_changes": [],
+   "test_units": 25,
+   "test_lines": 489,
+   "words_before": 37437,
+   "words_after": 37437,
+   "letters_before": 224661,
+   "letters_after": 224661
+  },
+  "LAT-PICC": {
+   "corpus": "LAT-PICC",
+   "run_start_line": 2566,
+   "lines": 4980,
+   "repaired_in_source": {
+    "marked": 0,
+    "lexical": 0
+   },
+   "touching_corpus": {
+    "marked": 0,
+    "lexical": 0
+   },
+   "pairs_both_lines_in_corpus": 0,
+   "pairs_only_extended_line_in_corpus": 0,
+   "pairs_only_fragment_line_in_corpus": 0,
+   "chains": 0,
+   "emptied_lines": [],
+   "lines_changed": 0,
+   "lines_changed_by_split": {
+    "train": 0,
+    "val": 0,
+    "test": 0
+   },
+   "test_units_with_changes": [],
+   "test_units": 23,
+   "test_lines": 460,
+   "words_before": 37438,
+   "words_after": 37438,
+   "letters_before": 212418,
+   "letters_after": 212418
+  },
+  "GER-BR1500": {
+   "corpus": "GER-BR1500",
+   "run_start_line": 2575,
+   "lines": 5809,
+   "repaired_in_source": {
+    "marked": 459,
+    "lexical": 1762
+   },
+   "touching_corpus": {
+    "marked": 13,
+    "lexical": 432
+   },
+   "pairs_both_lines_in_corpus": 346,
+   "pairs_only_extended_line_in_corpus": 52,
+   "pairs_only_fragment_line_in_corpus": 47,
+   "chains": 0,
+   "emptied_lines": [],
+   "lines_changed": 765,
+   "lines_changed_by_split": {
+    "train": 621,
+    "val": 79,
+    "test": 65
+   },
+   "test_units_with_changes": [
+    "blk0002",
+    "blk0005",
+    "blk0017",
+    "blk0023",
+    "blk0027",
+    "blk0066",
+    "blk0087",
+    "blk0140",
+    "blk0143",
+    "blk0175",
+    "blk0192",
+    "blk0200",
+    "blk0204",
+    "blk0225",
+    "blk0270",
+    "blk0285",
+    "blk0288"
+   ],
+   "test_units": 27,
+   "test_lines": 540,
+   "words_before": 37436,
+   "words_after": 37043,
+   "letters_before": 170523,
+   "letters_after": 170552
+  },
+  "ITA-DANTE": {
+   "corpus": "ITA-DANTE",
+   "run_start_line": 1497,
+   "lines": 5297,
+   "repaired_in_source": {
+    "marked": 0,
+    "lexical": 0
+   },
+   "touching_corpus": {
+    "marked": 0,
+    "lexical": 0
+   },
+   "pairs_both_lines_in_corpus": 0,
+   "pairs_only_extended_line_in_corpus": 0,
+   "pairs_only_fragment_line_in_corpus": 0,
+   "chains": 0,
+   "emptied_lines": [],
+   "lines_changed": 0,
+   "lines_changed_by_split": {
+    "train": 0,
+    "val": 0,
+    "test": 0
+   },
+   "test_units_with_changes": [],
+   "test_units": 25,
+   "test_lines": 500,
+   "words_before": 37432,
+   "words_after": 37432,
+   "letters_before": 146632,
+   "letters_after": 146632
+  },
+  "GER-BR1500 (marked only, descriptive)": {
+   "corpus": "GER-BR1500",
+   "run_start_line": 2575,
+   "lines": 5809,
+   "repaired_in_source": {
+    "marked": 459,
+    "lexical": 0
+   },
+   "touching_corpus": {
+    "marked": 13,
+    "lexical": 0
+   },
+   "pairs_both_lines_in_corpus": 11,
+   "pairs_only_extended_line_in_corpus": 2,
+   "pairs_only_fragment_line_in_corpus": 0,
+   "chains": 0,
+   "emptied_lines": [],
+   "lines_changed": 23,
+   "lines_changed_by_split": {
+    "train": 10,
+    "val": 7,
+    "test": 6
+   },
+   "test_units_with_changes": [
+    "blk0087"
+   ],
+   "test_units": 27,
+   "test_lines": 540,
+   "words_before": 37436,
+   "words_after": 37425,
+   "letters_before": 170523,
+   "letters_after": 170530
+  }
  },
  "identity_primary": {
   "VOY-ALL": {
@@ -208,7 +441,7 @@
    "identical_to_819_lock": true
   },
   "GER-BR1500": {
-   "sha256": "85bf9171504b49c1f7feec3d0a3a5b0fcea0fbe63e1645a38498ef8a5658fc7c",
+   "sha256": "38c908f27a06e6eb5e2c8f103575add92c9c8327d9caf594d612143851cbc5b4",
    "identical_to_810": false,
    "identical_to_819_lock": false
   },

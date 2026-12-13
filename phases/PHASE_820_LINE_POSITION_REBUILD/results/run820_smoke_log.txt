@@ -1,4 +1,4 @@
-SMOKE: letter-shuffled quarter corpora only  (git b9da1b486ed6748a5367695a2a80d3a461157257, lock None; primary data phases/PHASE_820_LINE_POSITION_REBUILD/data)
+SMOKE: letter-shuffled quarter corpora only  (git 0eab6520e2b3eec32c9c5b0ab707700429c7fcdb, lock None; primary data phases/PHASE_820_LINE_POSITION_REBUILD/data)
 fidelity (totals only, KMAX 4, unchanged corpora and R3): None
 PRIMARY: D_rot, line context, R 2 (GER-BR1500 repaired in place)
   VOY-ALL     (manuscript line (Currier A, B and AZC)) D_rot -0.0992 [-0.2430, -0.0407]  U_pool -0.0571  k 1 (KMAX 8)
@@ -6,24 +6,27 @@ PRIMARY: D_rot, line context, R 2 (GER-BR1500 repaired in place)
   ENG-691     (clause chunk (random line order)) D_rot -0.0071 [-0.0909, +0.0770]  U_pool +0.0090  k 1 (KMAX 8)
   LAT-EBEN    (print-line fragment) D_rot +0.0269 [-0.1101, +0.1546]  U_pool +0.0646  k 1 (KMAX 8)
   LAT-PICC    (print-line fragment) D_rot -0.0428 [-0.1435, +0.0596]  U_pool -0.0159  k 1 (KMAX 8)
-  GER-BR1500  (print-line fragment) D_rot -0.0331 [-0.0953, +0.0440]  U_pool +0.0006  k 1 (KMAX 8)
+  GER-BR1500  (print-line fragment) D_rot -0.0775 [-0.2150, +0.0508]  U_pool -0.0941  k 1 (KMAX 8)
   ITA-DANTE   (verse line) D_rot +0.1356 [+0.0295, +0.2336]  U_pool +0.0841  k 1 (KMAX 8)
   VOY-ALL__B  (manuscript line (Currier B)) D_rot -0.0642 [-0.2422, +0.1759]  U_pool +0.0241  k 1 (KMAX 8)
 reference: unrepaired GER-BR1500 (PHASE_810 lines, same exclusions, same seeds)
   reference D_rot -0.0217 [-0.0813, +0.0493]
 reproduction of PHASE_819 (unchanged corpora and the reference): None
+attribution: refit component (mirror of the fits; test units with no changed test line)
 CALL: NOT REPRODUCED (opposite sign) [CALL]  Voynich D_rot -0.0992; NL max +0.1356 (ITA-DANTE); pairs not separated: ['ENG-691', 'GER-BR1500', 'ITA-DANTE', 'LAT-691', 'LAT-EBEN', 'LAT-PICC']; VOY-ALL__B agrees: False; raw U holds: False
-  Voynich - GER-BR1500 (in place) D_rot -0.0661 [-0.2300, +0.0261]
-  attribution (repaired - unrepaired GER-BR1500): -0.0115 [-0.0267, +0.0054] -> no detectable fragment contribution
+  Voynich - GER-BR1500 (in place) D_rot -0.0217 [-0.2215, +0.1334]
+  attribution (repaired - unrepaired GER-BR1500): delta D_rot -0.0558 (paired-draw spread -0.2004, +0.0997); refit component 0.11797695122185603 on 2 units; selection changed: False (fits []); mirror ok True
   consequence (PHASE_819 3x2 table): C2016 stays Tier 3 as a whole
+descriptive: marked-only in-place repair of GER-BR1500 (v2; 23 lines)
+  marked-only D_rot -0.0331 (delta vs reference -0.0115)
 descriptive: re-drawn rebuild of GER-BR1500 (re-drawn split; not attributable)
   re-drawn GER-BR1500 D_rot +0.0458 [-0.0218, +0.1243]; Voynich - re-drawn -0.1451 [-0.3094, -0.0523]
 descriptive: stream context (primary data)
   VOY-ALL     stream D_rot -0.0922 [-0.2373, -0.0319]
   LAT-EBEN    stream D_rot +0.0259 [-0.1129, +0.1351]
   LAT-PICC    stream D_rot -0.0428 [-0.1415, +0.0583]
-  GER-BR1500  stream D_rot -0.0338 [-0.1028, +0.0462]
+  GER-BR1500  stream D_rot -0.0804 [-0.2337, +0.0493]
   ITA-DANTE   stream D_rot +0.1402 [+0.0324, +0.2415]
   VOY-ALL__B  stream D_rot -0.0672 [-0.2373, +0.1623]
 like-for-like: not reproduced on C2016 own corpora
-runtime 104 s; memory {'rss_mb': 116.8, 'peak_rss_mb': 554.0}
+runtime 109 s; memory {'rss_mb': 126.9, 'peak_rss_mb': 554.3}
