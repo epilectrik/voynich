@@ -248,7 +248,9 @@ def main():
                                      for a in RK.ARMS}}
         log(f"F transcription (descriptive): {res['F_transcription']}")
     res['runtime_s'] = time.time() - t0
-    (OUT / f'{stem}.json').write_text(json.dumps(res, indent=1, default=float), encoding='utf-8')
+    tmp = OUT / f'{stem}.json.tmp'
+    tmp.write_text(json.dumps(res, indent=1, default=float), encoding='utf-8')
+    os.replace(tmp, OUT / f'{stem}.json')
     log(f"runtime {res['runtime_s']:.0f} s")
 
 

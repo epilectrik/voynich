@@ -271,6 +271,17 @@ ranges.
 4. Confirmation pass (lean-expert), smoke (`PHASE817_SMOKE=1 run817.py`), lock (tag `phase817-lock`, input checksums).
 5. One run on B (`run817.py`). Raw results are committed, then a lean results check, then the write-up.
 
+Interruptions (added 2026-12-13, before any run, for a scheduled power-off; no rule above changes). Every run is
+seeded per draw or per control, so a repeat computes the same numbers.
+- `size817.py` keeps its interim rows in `size817_rows.partial.json` and writes `size817.json` only at the end
+  (atomically). A cut-off run is rerun whole; it refuses to start over a completed `size817.json`.
+- `cal817.py` keeps finished controls in `cal817_<role>.partial.json` with a guard (input-file hashes, strata, tau_T,
+  R, the spec list). A restart with an identical guard resumes and appends to the log with a "resumed" line; a
+  different guard starts afresh. `cal817_<role>.json` is written only when every control has finished, and
+  `certify817.py` refuses a file whose runs differ from the spec list.
+- `run817.py` (the locked run) writes its JSON only at the end. If it is cut off, the partial log is kept as
+  `run817_cutoff_log.txt` and the run is repeated once with the same inputs and seeds; both logs are committed.
+
 ## Design audit of v1: disposition (`results/audit/lean_design_audit_v1.md`)
 | Item | Severity | Disposition |
 |---|---|---|

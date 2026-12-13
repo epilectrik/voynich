@@ -207,6 +207,11 @@ def make_lines(sp):
     return lines, groups, info
 
 
+def spec_name(sp):
+    return '|'.join(str(sp.get(k)) for k in ('kind', 'unit', 'pt', 'seg', 'P', 'form', 'balance', 'restart', 'h',
+                                             'lam', 'eps', 'eta', 'key', 'plant', 'mlam'))
+
+
 def run_one(sp):
     import psutil
     psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
@@ -222,8 +227,7 @@ def run_one(sp):
         status = 'ok'
     except Exception as ex:                                       # noqa: BLE001
         res, info, status = None, {}, f'error: {ex!r}'
-    name = '|'.join(str(sp.get(k)) for k in ('kind', 'unit', 'pt', 'seg', 'P', 'form', 'balance', 'restart', 'h',
-                                            'lam', 'eps', 'eta', 'key', 'plant', 'mlam'))
+    name = spec_name(sp)
     return name, {**sp, **info, 'status': status, 'res': res, 'runtime_s': time.time() - t0}
 
 
@@ -272,38 +276,67 @@ def main():
     if role == 'cert':
         assert (OUT / 'design817_tables.json').exists(), 'certification follows the design role and its tables'
     OUT.mkdir(parents=True, exist_ok=True)
-    fh = open(OUT / f'cal817_{role}_log.txt', 'w', encoding='utf-8')
-
-    def log(s):
-        print(s, flush=True)
-        fh.write(s + '\n')
-        fh.flush()
+    final, part = OUT / f'cal817_{role}.json', OUT / f'cal817_{role}.partial.json'
+    if final.exists():
+        raise SystemExit(f'{final.name} exists: the {role} role is complete (move it aside to rerun)')
+    import hashlib
     import psutil
     psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
     t0 = time.time()
     S = specs(role)
+    names = [spec_name(sp) for sp in S]
+    assert len(set(names)) == len(S), 'two controls share a name'
     ranges = assert_disjoint()
     import gen816  # noqa: F401  (so provenance covers the generator modules)
     import gen817  # noqa: F401
     import rk817  # noqa: F401
     prov = provenance()
-    (OUT / f'cal817_{role}_provenance.json').write_text(json.dumps({'provenance': prov, 'ranges': ranges}, indent=1),
-                                                        encoding='utf-8')
+    guard = {'sha256': prov['sha256'], 'strata': sz['strata'], 'tau_T': sz['tau_T'], 'R': R_ROLE[role],
+             'specs_sha256': hashlib.sha256(json.dumps(S, sort_keys=True).encode()).hexdigest()}
+    rows, note = {}, None
+    if part.exists():
+        pj = json.loads(part.read_text(encoding='utf-8'))
+        if pj.get('guard') == guard:
+            rows = {k: v for k, v in pj['rows'].items() if k in set(names) and v.get('status') == 'ok'}
+            note = f'resumed: {len(rows)} of {len(S)} controls carried from {part.name} (identical guard)'
+        else:
+            note = f'{part.name} has another guard (inputs, strata, R or specs changed): starting afresh'
+    resumed = bool(rows)
+    fh = open(OUT / f'cal817_{role}_log.txt', 'a' if resumed else 'w', encoding='utf-8')
+
+    def log(s):
+        print(s, flush=True)
+        fh.write(s + '\n')
+        fh.flush()
+
+    def atomic(path, obj, **kw):
+        tmp = path.with_name(path.name + '.tmp')
+        tmp.write_text(json.dumps(obj, default=float, **kw), encoding='utf-8')
+        os.replace(tmp, path)
+    pv = OUT / f'cal817_{role}_provenance.json'
+    pj = json.loads(pv.read_text(encoding='utf-8')) if resumed and pv.exists() else {}
+    pj.update({'provenance': prov, 'ranges': ranges, 'guard': guard})
+    pj.setdefault('starts', []).append({'time': time.strftime('%Y-%m-%d %H:%M:%S'), 'carried': len(rows)})
+    atomic(pv, pj, indent=1)
+    if note:
+        log(note)
     log(f'{role}: {len(S)} runs, R {R_ROLE[role]}, strata {sz["strata"]}, tau_T {sz["tau_T"]}; HEAD '
         f'{prov["git_head"]}; dirty inputs {prov["dirty_inputs"]}')
-    rows = {}
+    todo = [sp for sp, nm in zip(S, names) if nm not in rows]
     with mp.Pool(WORKERS, maxtasksperchild=10) as pool:
-        for name, r in pool.imap_unordered(run_one, S):
-            rows[name] = r
+        for name, r in pool.imap_unordered(run_one, todo):
             if r['status'] != 'ok':
                 log(f'{name}: {r["status"]}')
                 raise SystemExit('a control failed: fatal (PHASE_816 audit rule)')
+            rows[name] = r
             log(f'{name}: ' + '; '.join(f'{a} T {v["T"]:+.2f} p {v["p"]:.4f} P^ {v["P_hat"]} o/e {v["oe_at_P_hat"]:.2f} '
                                         f'pairs {v["pairs"]}' for a, v in r['res'].items())
                 + f' | types {r["types"]} | {r["runtime_s"]:.0f} s')
-            (OUT / f'cal817_{role}.json').write_text(json.dumps(rows, indent=1, default=float), encoding='utf-8')
-    log(f'runtime {time.time() - t0:.0f} s; errors {sum(r["status"] != "ok" for r in rows.values())}')
-    (OUT / f'cal817_{role}.json').write_text(json.dumps(rows, indent=1, default=float), encoding='utf-8')
+            atomic(part, {'guard': guard, 'rows': rows})
+    assert set(rows) == set(names), 'controls missing at the end of the run'
+    log(f'runtime {time.time() - t0:.0f} s (this start); errors {sum(r["status"] != "ok" for r in rows.values())}')
+    atomic(final, rows, indent=1)
+    part.unlink()
 
 
 if __name__ == '__main__':

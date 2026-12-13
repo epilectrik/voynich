@@ -60,6 +60,11 @@ def main():
     sz = json.loads((OUT / 'size817.json').read_text(encoding='utf-8'))
     tau = sz['tau_T']
     rows = json.loads((OUT / f'cal817_{role}.json').read_text(encoding='utf-8'))
+    import cal817 as CAL
+    want = {CAL.spec_name(sp) for sp in CAL.specs(role)}
+    if set(rows) != want:
+        raise SystemExit(f'cal817_{role}.json does not match the spec list ({len(set(rows) & want)}/{len(want)} '
+                         f'controls match, {len(set(rows) - want)} extra): not certified')
     stem = 'cert817_verdict' if role == 'cert' else 'design817_tables'
     fh = open(OUT / f'{stem}_log.txt', 'w', encoding='utf-8')
 

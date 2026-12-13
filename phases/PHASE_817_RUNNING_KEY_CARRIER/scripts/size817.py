@@ -24,6 +24,7 @@ Writes results/size817.json and results/size817_log.txt.
 """
 import json
 import multiprocessing as mp
+import os
 import sys
 import time
 from pathlib import Path
@@ -134,10 +135,19 @@ def one(job):
     return kind, d, out
 
 
+def _atomic(path, text):
+    tmp = path.with_name(path.name + '.tmp')
+    tmp.write_text(text, encoding='utf-8')
+    os.replace(tmp, path)
+
+
 def main():
     import psutil
     psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
     OUT.mkdir(parents=True, exist_ok=True)
+    if (OUT / 'size817.json').exists():
+        raise SystemExit('size817.json exists: S0 is complete (move it aside to rerun)')
+    part = OUT / 'size817_rows.partial.json'
     fh = open(OUT / 'size817_log.txt', 'w', encoding='utf-8')
 
     def log(s):
@@ -153,7 +163,7 @@ def main():
             rows.append({'kind': kind, 'draw': d, **out})
             if (j + 1) % 200 == 0:
                 log(f'{j + 1}/{len(jobs)} draws, {time.time() - t0:.0f} s')
-                (OUT / 'size817_rows.json').write_text(json.dumps(rows), encoding='utf-8')
+                _atomic(part, json.dumps(rows))
     res = {'N_SIZE': N_SIZE, 'N_POW': N_POW, 'R': R_SIZE, 'size': {}, 'power': {}}
     for st in STRATA:
         sz = [r for r in rows if r['kind'] in GENS]
@@ -185,8 +195,10 @@ def main():
         res['tau_T'] = {a: max(res['size'][st]['T_q9975'][a], ZSTAR[a]) for a in ('UP', 'UF')}
         log(f'chosen strata: {st}; tau_T {res["tau_T"]}')
     res['runtime_s'] = time.time() - t0
-    (OUT / 'size817.json').write_text(json.dumps(res, indent=1, default=float), encoding='utf-8')
-    (OUT / 'size817_rows.json').write_text(json.dumps(rows), encoding='utf-8')
+    _atomic(OUT / 'size817_rows.json', json.dumps(rows))
+    _atomic(OUT / 'size817.json', json.dumps(res, indent=1, default=float))
+    if part.exists():
+        part.unlink()
     log(f'runtime {res["runtime_s"]:.0f} s')
 
 
