@@ -38,7 +38,7 @@ Example: `CAud_currier_a_audit` = Currier A Audit phase
 | Phase | Target | Result |
 |-------|--------|--------|
 | X | Adversarial audit | 6/8 survived |
-| X.5 | DSL discriminator | Language REJECTED [C130's 0.19% figure is tainted and not relied on; the NL exclusion now rests on C132, C2015, C2022] |
+| X.5 | DSL discriminator | Language REJECTED [C130's 0.19% figure is tainted and not relied on; the NL exclusion now rests on C132, C2022; C2015 demoted to Tier 3 in v7.50, PHASE_810] |
 
 ---
 

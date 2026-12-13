@@ -6,6 +6,8 @@
 **Extends:** C670 (adjacent-line vocabulary coupling = zero), C673 (CC trigger sequential independence), C674 (EN lane balance autocorrelation = zero), C1233 (cross-line independence)
 **Relates to:** C681 (sequential coupling verdict), C964 (boundary-constrained free-interior), C1312 (no cross-line sequential category coupling)
 
+> **Note (v7.50).** Scope (PHASE_786/788, C2101, C2104; extended by PHASE_811, C2115): this row did not test the line's first glyph. Consecutive lines avoid the same first glyph unit (C2101), and the second line of a paragraph has its own distribution of first glyphs (C2104). Nor did it test whether a line's first glyph depends on the one above beyond the avoidance; in interiors it does (C2115). That qualifies "lines are i.i.d. samples" at the line start only; this row's measurements are not contradicted.
+
 ---
 
 ## Statement

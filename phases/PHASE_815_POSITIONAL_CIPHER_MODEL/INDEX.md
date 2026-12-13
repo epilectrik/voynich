@@ -1,5 +1,7 @@
 # PHASE_815 — Can a decipherable verbose cipher with scribal conventions reproduce Currier B?
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2119 (Tier 2; family A NOT REPRODUCED, a placement label), with the headline turned to the placement-label direction ("Currier B is NOT REPRODUCED by …"); the registry entry below reads the other way round. C2080 scope note; STATUS_BRIEF §4 bullet added and its Untested entry changed to "verbose ciphers with nulls or other modifications". Tier 0 unchanged. The status lines below are as recorded at the run.
+
 **Status:** RUN (2026-12-12). Written up after a lean-expert results check (`results/audit/lean_results_check.md`,
 findings 1–12, all adopted). Bookkeeping awaits the user's word.
 - **Lock.** Tag `phase815-lock` (b7dbb6a8): pre-registration v2 with the v2.1 grid extension and the v2.2 null-family

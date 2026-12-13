@@ -56,7 +56,8 @@ the pre-registered gate. (PHASE_752, PHASE_759)
   settings; 1,000 ciphertexts each). Any cipher proposed for Currier B must reproduce boundary coupling, chance-level
   repetition, line-position vocabulary and B's low order information. (C2080; PHASE_757)
 - **Timm & Schinner self-citation generation:** excluded. (C2077)
-- **Natural language written one token per word:** excluded (C132, C2015, C2022). **Token ≈ word codes, atom-level
+- **Natural language written one token per word:** excluded (C132, C2022; C2015 demoted to Tier 3 in v7.50: its
+  comparison models were unequally fitted, PHASE_810). **Token ≈ word codes, atom-level
   polyalphabetic cipher, three published decipherments:** excluded (C1976, C2017).
 - **Tokens produced by walking a table of coordinates:** no signature (C2079).
 - **"Forbidden transitions":** the token-level zero bigrams reduce to line composition, positional zones and boundary

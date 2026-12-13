@@ -1,5 +1,7 @@
 # PHASE_817 — Does a Currier B token depend on its running word count? (a running-key carrier test)
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2121 (Tier 2; the scope in the headline). Scope note on C2120; STATUS_BRIEF §4 running-word-count entry. Transcriber F's UF result, the UF split and the decompositions stay in this record, not in the row. Tier 0 unchanged. The status lines below are as recorded at the run.
+
 **Status:** RUN (2026-12-13). Written up after a lean-expert results check (`results/audit/lean_results_check.md`: one
 ERROR in the premise, E1; wording W1–W11; notes N1–N7; all adopted). Bookkeeping awaits the user's word.
 

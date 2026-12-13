@@ -19,13 +19,15 @@ These hypotheses have been **explicitly tested and rejected**. Each has document
 
 | Rival | Scope of the exclusion | Registry |
 |---|---|---|
-| Natural language | Written one token per word. C130's "0.19% reference rate" is tainted and not relied on | C132, C2015, C2022 |
+| Natural language | Written one token per word. C130's "0.19% reference rate" is tainted and not relied on. C2015 removed from this basis in v7.50 (demoted to Tier 3: unequal fit of the comparison estimators, PHASE_810); C2022 carries an open review flag | C132, C2022 |
+| Word code, several spellings | Topical text written as a word code with up to four random or page-profile-steered spellings per word (herbal, recipe, regimen and treatise works in five languages; assuming topical content); codes at B-matched spelling counts (8–32) not excluded | C2114 |
 | Word codes / ciphers | Token ≈ word codes, atom-level polyalphabetic ciphers, three published decipherments | C1976, C2017 |
 | Naibbe cipher | Greshko's verbose homophonic substitution cipher **as published** (all 64 declared variants excluded); other verbose/homophonic designs untested | C2080 |
 | Timm & Schinner | Self-citation / copy-and-modify generation, as a complete account of Currier B | C2077 |
 | Table walk | Token = coordinate into a lookup table, read by moving to neighbouring cells (adjacent-token scope) | C2079 |
 | Plain syllable writing | Syllable writing, or a syllable codebook, with one spelling per syllable and a space after each: B's unit inventory is too large in every tested language (Mandarin Pinyin, Vietnamese, Lahu Si, five syllabified European texts) | C2085 |
-| **Untested** | Syllables written with spelling variation (including homophonic syllable codebooks); morpheme-sized units; word-level codebooks; modified verbose ciphers; the Rugg grille; improvisation in a practised script at book scale | — |
+| **Tested, not excluded** | A Naibbe-table cipher with B-fitted scribal conventions, without nulls (NOT REPRODUCED, a placement label); position-keyed and running-word-count carriers (not PRESENT at measured sensitivity); the Rugg grille's fitted variants (NOT EXCLUDED; the published configuration's partial fits are excluded) | C2119, C2120, C2121, C2096 |
+| **Untested** | Syllables written with spelling variation (including homophonic syllable codebooks); morpheme-sized units; word-level codebooks with more than four spellings per word; verbose ciphers with nulls or other modifications; grilles with boundary or line-position rules; position-keyed tables that vary only token edges; running-word-count keys with count slips, on part of the tokens, at P < 5 or P > 120; running line-count keys; improvisation in a practised script at book scale | — |
 
 Excluding a rival is not evidence for the working interpretation (STATUS_BRIEF §1, §4).
 
@@ -35,7 +37,7 @@ Excluding a rival is not evidence for the working interpretation (STATUS_BRIEF �
 
 ### Language Encoding
 **Status:** FALSIFIED (scoped: natural language written one token per word)
-**Evidence:** ~~Phase X.5 found 0.19% reference rate~~ — tainted statistic, not relied on (X.5 is the C131-retracted phase; NEGATIVE_AUDIT Disposition 1). Current basis: C132, C2015, C2022.
+**Evidence:** ~~Phase X.5 found 0.19% reference rate~~ — tainted statistic, not relied on (X.5 is the C131-retracted phase; NEGATIVE_AUDIT Disposition 1). Current basis: C132, C2022 (C2015 demoted to Tier 3 in v7.50, PHASE_810).
 **Meaning:** Tokens do not behave like the words of a natural language written one token per word. [Scope 2026-09-28: absence of reference is not established — C171 is demoted to Tier 3, plain syllable writing is excluded on unit inventory (C2085), and syllables written with spelling variation and word-level codebooks are untested (STATUS_BRIEF §4).]
 
 ### Cipher Encoding
@@ -71,7 +73,7 @@ beginnings and endings). **This is a FORMAT claim only.** It does NOT eliminate 
 |-------|----------|-------|
 | Fire degree predicts PP signature | Material class conflation, p>0.05 | PP_MULTICLASS_TEST |
 | Bayesian posteriors valid for PP prediction | 0.9x enrichment in Bayesian-only records | PP_DILUTION_TEST |
-| Text encodes language | 0.19% reference rate (tainted, not relied on — C130/C131; see C132, C2015, C2022) | X.5 |
+| Text encodes language | 0.19% reference rate (tainted, not relied on — C130/C131; see C132, C2022; C2015 demoted to Tier 3 in v7.50) | X.5 |
 | Tokens have translatable meanings | 0 identifier tokens | 19 |
 | Illustrations are instructional | Swap invariance p=1.0 | ILL |
 | Illustrations organize constraints | 8/8 tests failed | ILL-TOP-1 |

@@ -1,5 +1,7 @@
 # PHASE_812 — Do the rival generators reproduce Currier B's line-start dependence (PHASE_811)?
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2116 (Tier 2), with PHASE_813's cross-reference and its not-tested list updated as PHASE_813 specifies. Scope note on C2096; cross-reference on C2115. No change to Tier 0, C2077 or C2080. The status lines below are as recorded at the run.
+
 **Status:** RUN (2026-12-11). Written up after a lean-expert results check (`results/audit/lean_results_check.md`,
 findings 1–12, all adopted). Bookkeeping awaits the user's word.
 - **Lock.** Tag `phase812-lock` (3525fc19).

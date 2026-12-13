@@ -1,5 +1,7 @@
 # PHASE_809 — Recurring vocabulary across pages beyond glyph habit: content under a multi-spelling code, or habit?
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2114 (Tier 2). STATUS_BRIEF §4 changed as proposed (the Untested entry now reads "more than four spellings per word"; a rivals-tested bullet added); RESEARCH_AGENDA notes that this statistic family is unblinded on B. The status lines below are as recorded at the run.
+
 **Status:** RUN COMPLETE (2026-12-09); results recorded and checked (lean-expert results check:
 `results/audit/lean_results_check.md`, call correct; its wording fixes applied). **Bookkeeping not done**: no registry
 change, no version bump, not pushed. Locked at `phase809-lock` (53e9f630); raw results committed before the write-up
@@ -81,7 +83,7 @@ detects them in about half of the works. Also not covered:
 
 ## Post hoc placement (written after the locked result was read; `scripts/posthoc809.py`, `results/posthoc/`)
 This comparison was not pre-registered; it is descriptive. B is no longer blind for this statistic family.
-- **Against the no-message productions,** B's z (+0.68) lies inside the size set: 44% of its 168 runs score at least
+- **Against the no-message productions,** B's z (+0.68) lies inside the size set: 43% (73) of its 168 runs score at least
   as high (21% and 51% at split seeds 8091 and 8092).
 - **Against coded text, by where in B's repeat-rate band the code sits** (runs at or below B; split seeds 809 / 8091 /
   8092):
@@ -151,7 +153,7 @@ It was not registered, and adopting it now would be a post hoc threshold.
     works); stem codes; spellings steered by registers on unmodelled features; homophone codes; letter- or
     syllable-level ciphers; non-topical content; meaningless text.
   - **Post hoc** (descriptive, unregistered; B unblinded for this statistic family): B's z lies inside the 168
-    no-message size-set runs (44% at or above it). It is below 28 of 29 CB-S and 29 of 29 CB-SR coded runs at each
+    no-message size-set runs (73 of 168, 43%, at or above it; 44% before the bookkeeping check of 2026-12-13, a double rounding). It is below 28 of 29 CB-S and 29 of 29 CB-SR coded runs at each
     work's B-matched k, the smallest k at which the CB-S page repeat rate reaches the top of B's band. At the middle
     and bottom of B's band, 9–28% of coded runs are as low as B.
 - **STATUS_BRIEF §4:**

@@ -2,6 +2,8 @@
 
 **Tier:** 2 | **Scope:** B | **Phase:** CONTROL_LOOP_ARCHITECTURE (Phase 441)
 
+> **Note (v7.50).** Scope (PHASE_786, C2101; extended by PHASE_811, C2115): this row did not test the line's first glyph. Consecutive lines of a Currier B paragraph begin with the same glyph unit less often than chance (C2101). Nor did it test whether a line's first glyph depends on the one above beyond the avoidance; in paragraph interiors it does, directionally (C2115). That qualifies "each line independently composed" at the line start only; this row's measurements are not contradicted.
+
 > **Script-fault flag (v7.49, PHASE_797).** the decoder's lettered-line placement is negligible here (about 3 of 1,611 transitions); the test is the problem: the three-way χ² asks whether three derived variables are mutually independent, not whether a line depends on the previous one, and "entropy 97.8% of maximum" is scored against 1 bit, not the marginal entropy. With the current parser P(A|A) is 0.82 vs P(A|B) 0.64. Same-model code review, not a locked re-test; tier unchanged.
 
 ## Statement

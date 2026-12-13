@@ -1,5 +1,7 @@
 # PHASE_808 — Locked re-test of C1400: does a paragraph's terminal state carry information about the next paragraph?
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). No constraint row. C1400 stays at Tier 3 with its note restated (state clause UNRESOLVED; the −0.161 alternation within its null and withdrawn; the numeric-order T6 positive does not survive; no 17-feature coupling above about 0.06 on today's parser); C1785 flagged (the same folio-mean construction; re-test or demote). The user's 2026-12-09 sign-off that the six v7.49 demotions stay at Tier 3, and the v7.50 library line-order fix (611bf55a), are recorded in the changelog. The status lines below are as recorded at the run.
+
 **Status:** RUN COMPLETE (2026-12-09); results recorded. **Bookkeeping not done**: no registry change, no version
 bump, not pushed. Locked at `phase808-lock` (1877aff7).
 

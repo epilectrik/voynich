@@ -1,5 +1,7 @@
 # PHASE_811 — Do consecutive line starts carry anything beyond the same-glyph avoidance?
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2115 (Tier 2; T1 partly not blind), with the PHASE_812–814 cross-references and PHASE_813's verbatim scope note. Scope note on C2101; the line-start scope notes on C1233 and C1429 extended; cross-reference on C2105. The status lines below are as recorded at the run.
+
 **Status:** RUN (2026-12-10). Written up after a lean-expert results check (`results/audit/lean_results_check.md`,
 R1–R15, all adopted). Bookkeeping awaits the user's word.
 - **Lock.** Tag `phase811-lock` (31219b50), after a lean-expert design audit (D1–D18, 2 blocking) and a confirmation

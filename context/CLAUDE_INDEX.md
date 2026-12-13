@@ -1,6 +1,6 @@
 # Voynich Manuscript Analysis - Context Index
 
-**Version:** 7.49 | **Status:** characterization ACTIVE | **Constraints:** 1,911 live in the generated table (T0 0, T1 38, T2 1,695, T3 174, T4 4) | **Phases:** 807 (784, 790, 797, 798, 800–806: phase records without rows) | **Date:** 2026-12-07
+**Version:** 7.50 | **Status:** characterization ACTIVE | **Constraints:** 1,919 live in the generated table (T0 0, T1 38, T2 1,702, T3 175, T4 4) | **Phases:** 817 (784, 790, 797, 798, 800–806, 808, 810: phase records without rows) | **Date:** 2026-12-13
 
 *(Header previously read "Version 6.03 | FROZEN | 1907 constraints | 2026-03-29" — historical.)*
 
@@ -20,7 +20,7 @@
 
 **Working interpretation (Tier 3):** the grammar is read as procedural notation (a family of programs for a process); no current measurement distinguishes this from other constrained notations. The former reading ("closed-loop, kernel-centric control programs") lost its supports on re-check — kernel C089 superseded by C2082; closed-loop legs withdrawn (C171, Tier 3); see [CORE/frozen_conclusion.md](CORE/frozen_conclusion.md).
 
-Not natural language written one token per word (C132, C2015, C2022); the cipher classes tested so far are excluded — token≈word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017), Timm & Schinner copy-and-modify (C2077), and the Naibbe verbose homophonic cipher as published (PHASE_757, C2080). Plain syllable writing (one spelling per syllable) is excluded on unit inventory (C2085); syllables written with spelling variation, word-level codebooks, modified verbose ciphers and the Rugg grille remain untested (STATUS_BRIEF §4). The older Tier-3 phrase "a control-system reference manual" rests on the withdrawn control legs (C171, C120 demoted to Tier 3).
+Not natural language written one token per word (C132, C2022; C2015 demoted to Tier 3 in v7.50, PHASE_810); these cipher classes are excluded — token≈word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017), Timm & Schinner copy-and-modify (C2077), and the Naibbe verbose homophonic cipher as published (PHASE_757, C2080). Plain syllable writing (one spelling per syllable) is excluded on unit inventory (C2085); a word code with up to four random or page-profile-steered spellings per word is excluded for topical text (C2114; codes at B-matched spelling counts, stem codes and register-steered spellings are not); a Naibbe-table cipher with B-fitted conventions is NOT REPRODUCED, not excluded (C2119); position-keyed and running-word-count carriers are not PRESENT at measured sensitivity, no exclusion claim (C2120, C2121); the Rugg grille's published configuration is excluded and two fitted variants are not (C2096). Syllables written with spelling variation, word-level codebooks with more than four spellings per word and verbose ciphers with nulls or other modifications remain untested (STATUS_BRIEF §4). The older Tier-3 phrase "a control-system reference manual" rests on the withdrawn control legs (C171, C120 demoted to Tier 3).
 
 | Metric | Value |
 |--------|-------|
@@ -245,8 +245,8 @@ requires explicit authorization from the user.
 
 These approaches have been tested and rejected (tiers vary — check each number in `CONSTRAINT_TABLE.txt`; the current scoped list of excluded rivals is [SYSTEM/STATUS_BRIEF.md](SYSTEM/STATUS_BRIEF.md) §4):
 
-- **Language encoding** - natural language written one token per word is excluded (C132, C2015, C2022). The older "0.19% reference rate" figure (C130, Phase X.5) is tainted and not relied on.
-- **Cipher encoding** - only the classes actually tested are excluded: token≈word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017), Timm & Schinner (C2077), the Naibbe cipher as published (C2080). The older blanket line "transforms decrease mutual information (Phase G)" is scoped: plain syllable writing is excluded on unit inventory (C2085); syllables written with spelling variation, word-level codebooks, modified verbose ciphers and the Rugg grille are untested.
+- **Language encoding** - natural language written one token per word is excluded (C132, C2022; C2015 demoted to Tier 3 in v7.50: unequal fit of the comparison estimators, PHASE_810). The older "0.19% reference rate" figure (C130, Phase X.5) is tainted and not relied on.
+- **Cipher encoding** - only the classes actually tested are excluded: token≈word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017), Timm & Schinner (C2077), the Naibbe cipher as published (C2080). The older blanket line "transforms decrease mutual information (Phase G)" is scoped: plain syllable writing is excluded on unit inventory (C2085); syllables written with spelling variation, word-level codebooks with more than four spellings per word (C2114) and verbose ciphers with nulls or other modifications (C2119: one modified form NOT REPRODUCED) are untested; the Rugg grille is tested (C2096).
 - **Glyph-level semantics** - 0 identifier tokens found (Phase 19)
 - **Illustration-dependent logic** - swap invariance p=1.0 (Phase ILL)
 - **Step-by-step recipe format** - families are emergent (Phase FSS)
@@ -297,7 +297,7 @@ See [CORE/model_boundary.md](CORE/model_boundary.md) for complete boundary.
 
 | Category | Count |
 |----------|-------|
-| Live constraints (generated table, v7.49) | 1,911 (T0 0, T1 38, T2 1,695, T3 174, T4 4) |
+| Live constraints (generated table, v7.50) | 1,919 (T0 0, T1 38, T2 1,702, T3 175, T4 4) |
 | Completed phases | 763 |
 | Folios enumerated | 83 |
 | Currier B tokens (H-track) | 23,243 (the legacy "75,248 instructions cataloged" appears to be a pre-H-filter count) |

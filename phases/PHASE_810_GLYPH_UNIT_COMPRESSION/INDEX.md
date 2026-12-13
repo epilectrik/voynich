@@ -1,5 +1,7 @@
 # PHASE_810 — Character compression in glyph units (re-measurement of C2015)
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). No constraint row. C2015 Tier 2 → 3 (option (b): a named flaw, declared deviation from §5.1, null-driven; route back: the §5.1 transformer re-run with a fit gate); pointer notes on C2032, C2033 and C2055; the review flags on C2022 and C2016 recorded as OPEN, tiers unchanged. C2015 removed from the basis of the natural-language exclusion in STATUS_BRIEF §4, `CORE/frozen_conclusion.md`, `CORE/falsifications.md` and `CORE/model_boundary.md` (C132 kept; C2022 under its flag). The R17 edit to `SPECULATIVE/engineered_substrate_triad.md` was not made: that file carries uncommitted changes outside this bookkeeping. No lock tag: the pre-registration was committed (503cb23e) before any entropy figure was computed. The status lines below are as recorded at the run.
+
 **Status:** RUN COMPLETE 2026-12-10. The write-up was revised after the lean-expert results check (`results/audit/lean_results_check.md`): the locked reading stands, and the must-fixes R5–R7 and should-fixes R3, R4, R9–R11, R15 and R17 are applied. Bookkeeping is not done. C2015 decision: option (b), demote to Tier 3 (decided 2026-12-10 under the user's delegation; see the last section).
 
 **Records:**

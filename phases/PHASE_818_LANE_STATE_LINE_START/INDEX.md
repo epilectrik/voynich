@@ -2,6 +2,7 @@
 
 **Status:** STOPPED AT DESIGN (2026-12-13), after the lean-expert design audit (`results/audit/lean_design_audit_v1.md`,
 D1–D12; verdict REVISE, four blocking items). Phase record only: no row, and no lock.
+- **Bookkeeping: COMPLETE (v7.50, 2026-12-13).** Recorded as a stopped phase; no constraint row.
 - **No B statistic.** No statistic relating line N's lane state to line N+1's start was computed on Currier B. The
   calibration, smoke and run were never executed.
 - The audit's checks used three kinds of data, all of which leave that question unscored:

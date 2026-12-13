@@ -1,5 +1,7 @@
 # PHASE_816 — Is Currier B a position-keyed carrier? (rank decoding with position keys)
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2120 (Tier 2), with PHASE_817's scope note. Scope notes on C2093, C2095 and C2091; STATUS_BRIEF §4 bullet (not PRESENT, no exclusion claim). Tier 0 unchanged. The status lines below are as recorded at the run.
+
 **Status:** RUN (2026-12-12). Written up after a lean-expert results check (`results/audit/lean_results_check.md`,
 F1–F15, nothing blocking, all adopted). Bookkeeping awaits the user's word.
 - **Lock.** Tag `phase816-lock` (49ce6366): pre-registration v1.4 with 69 input checksums and B's skeleton sha256.

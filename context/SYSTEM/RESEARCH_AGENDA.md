@@ -1,4 +1,4 @@
-# Research Agenda — open questions and the tests that would move them (v7.49, 2026-12-07)
+# Research Agenda — open questions and the tests that would move them (v7.50, 2026-12-13)
 
 **Companion to** `SYSTEM/STATUS_BRIEF.md` (what stands) and `SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` (review record).
 **Principle:** after ~760 phases on one corpus there is no untouched holdout. New channels are the only genuinely
@@ -66,7 +66,8 @@ text made to look meaningful? And, if it carries content, what content?
    - Word-level codebooks (PHASE_774):
      - excluded with one spelling per word, for plaintexts that repeat their phrases (C2091);
      - with two or more spellings per word, repeat statistics at B's size cannot see them (C2092). They remain open
-       for the discriminator panel.
+       for the discriminator panel; up to four random or page-profile-steered spellings per word are excluded for topical text by page association
+       (PHASE_809, C2114, below).
    - A cipher keyed by the previous word's ending (PHASE_775, C2093): no signature by rank decoding. The test is
      detection-only, so this is no exclusion.
      - Descriptively, B's local order is carried by the glyph edges; within ending contexts, neighbours' ranks are
@@ -96,6 +97,38 @@ text made to look meaningful? And, if it carries content, what content?
        gate decides); which added rule (line memory, paragraph
        palette, interior e-run rule, family alternation) accounts for each extra layer, one plant at a time, each
        a pre-registered phase; the C1435 and C1811/C1812 definition checks still stand.
+   - Word codes with several spellings per word (PHASE_809, C2114): cross-half page-pair association beyond a
+     glyph-feature register model is NOT DETECTED (bounded: k ≤ 4; unpowered at the B-matched k, 8 of 17 works).
+     Topical text under a code with up to four random or page-profile-steered spellings per word is excluded; at the
+     spelling counts matching B's page repeat rate (8–32) the locked test excludes nothing.
+     - **This statistic family is now unblinded on B** (the post hoc placement against coded runs was read). A rule of
+       the form "B below the 5th percentile of coded runs at the B-matched k" cannot now be tested blind on it.
+     - Open: more spellings, stem codes, spellings steered by registers on unmodelled features, homophone codes,
+       non-topical content, human improvisation (not tested), weaker forms of the boundary productions (moods, drift).
+   - A modified verbose cipher (PHASE_815, C2119): Naibbe GV1 tables with homophone choice steered by B-fitted
+     junction, zone, line-state and avoidance conventions, without nulls: NOT REPRODUCED (a placement label, not an
+     exclusion; D3 anticipated, D5 certified only by a control that builds it in, types and the single-occurrence
+     share never certified).
+     - Open: designs with one or three reserved nulls (did not pass fit verification under v2.2; untested, not shown
+       incapable); other conventions, units and table families; the WRAP layout; a deck instead of independent card
+       draws.
+   - Position-keyed carriers (PHASE_816, C2120): rank decoding keyed by zone and by slot band with the last slot is not
+     PRESENT at measured, not certified, sensitivity; the slot-band arm has no call.
+     - Open: tables that vary only token edges (invisible under EF-P); letter carriers at B's per-place type count;
+       carriers like the missed ones (O 0.036–0.092); homophonic, random and junction-steered tables beyond the power
+       map. Its Q2 (residual conditional entropy under one model) is exploratory, stays in the phase record, and is not a
+       capacity or payload bound.
+   - Running-word-count (running-key) carriers (PHASE_817, C2121): not PRESENT within paragraphs (P 5–40) and pages
+     (P 5–120); sensitive only to keys on every token counted exactly on H's word division.
+     - **Main open item for the carrier idea:** a running-key statistic tolerant of count slips (gap windows, or a count
+       re-synchronised at line starts). Without it the expected case, a key on the scribe's own division (η about
+       0.04), cannot be reached.
+     - Also open, each a new phase: the λ boundary between 0.5 and 1; P > 120 and the literal 383/384 cycle on the 25
+       pages long enough to hold it; carriers at P 2–4 with a pre-registered parity or period-2 test and its own
+       controls; running line-count keys, which need a null that does not fix line distance; halves by quire or hand;
+       B's placement among no-key controls as a registered descriptive; F's and H's z profiles compared.
+     - Any test aimed at P 68, at F's UF arm or at multiples of 4 would be partly unblinded and needs P fixed by an
+       argument made before seeing the result.
    - Resolves: which generating mechanisms can and cannot produce the measured grammar. C2082 is new here: neither
      Naibbe nor Timm reproduces it, so it may be the sharpest discriminator available.
 3. **Unit and transliteration invariance of the Tier-0 measurements.**
@@ -208,6 +241,27 @@ text made to look meaningful? And, if it carries content, what content?
        line), with uncertain spaces merged and position bands, before any constraint;
      - A's interior shortfall against the first glyph of the line above (PHASE_790 section 3) is a lead only;
      - the line-2 opening order (C2104) needs a powered test that includes p-headed paragraphs.
+   - Line-start dependence (PHASE_811–814, C2115–C2118):
+     - in B paragraph interiors a line's first glyph depends on the line above's beyond the avoidance, directionally;
+       nothing two lines back. Seven rival generator ensembles as configured do not reproduce it (C2116); Timm &
+       Schinner's released generator does not in its released settings but does, on G2/ASYM z, with the start above
+       offered at every line start (a stress setting, not a published form; C2117), so the dependence is not evidence against copy-and-modify generation with aligned
+       starts; beneath the first glyph B lacks the likeness copies at the released copier's count would leave
+       (C2118, GLYPH-LEVEL, anticipated);
+     - next (PHASE_811): telling a message from other ordered processes with adjacent-line memory needs a test with a
+       pre-registered lag-2 or longer-range criterion, or an external channel (the lag-2 placement is post hoc; mapped
+       streams outside the planted form, such as homophonic, syllabic or reduced alphabets, are untouched); lag 3 is
+       not tested;
+     - next (PHASE_812–813): generators with line-start memory; Naibbe's WRAP layout and its other variants; other
+       grille fits; Timm & Schinner's published description as such; other morphers, seed lines and layouts for the
+       released generator; whether the dependence and the avoidance are independent measures. A cell-pattern test
+       would need its own pre-registration (a locked statistic, a calibration on B-derived plants, stated power), and
+       it could not re-decide PHASE_813's implication;
+     - next (PHASE_814): fewer copies, heavier rewriting (kin 0.60 read GLYPH-LEVEL in 0.090 of worlds), copies from
+       other words of the line above or from further up, and copies that coin words B does not use are not covered;
+       where C2102's likeness lies is not addressed;
+     - no copy count, share or rate for B is to be inferred from any of these, and no mechanism, message or
+       operational reading is supported.
    - Pending:
      - the blind scan check of 100 minim groups (PHASE_770 section 14, human-coded), before any minim-dial claim;
      - the floor ("every hand drifts") as its own phase: one hand, known page order, 60 or more pages, 3,000 or more
@@ -238,17 +292,24 @@ text made to look meaningful? And, if it carries content, what content?
     PHASE_798 re-ran the 28 line-sort rows in numeric order: most verdicts held; C1400 and C963 were demoted;
     C1403, C1200 and C1341 moved.
   - Owed: locked re-tests of the rows whose conclusion fails or reverses on PHASE_797's reconstructions (C993, C1214,
-    C1257, C1295, C763/C764, C485/C487, C1007–C1009, C1292, C1311, C1384, C1160/C1167/C1168, C420, C1580) and of
-    C1400 (demoted to Tier 3 in v7.49) with a proper null; C963 (demoted to Tier 3 in v7.49): its own statistic
-    under a lock with enough permutations for its α (script 08), and scripts 02 and 04–07 (C2112 measured a
-    different qo statistic).
+    C1257, C1295, C763/C764, C485/C487, C1007–C1009, C1292, C1311, C1384, C1160/C1167/C1168, C420, C1580);
+    C963 (demoted to Tier 3 in v7.49; sign-off 2026-12-09): its own statistic under a lock with enough permutations
+    for its α (script 08), and scripts 02 and 04–07 (C2112 measured a different qo statistic).
+  - C1400 (demoted to Tier 3 in v7.49; sign-off 2026-12-09): done, PHASE_808 (locked). The state clause is
+    UNRESOLVED and parser-dependent, with both estimates null; the −0.161 alternation is withdrawn (within its null).
+    It cannot be bounded on the deciding arm: 109 truly adjacent pairs under a null that keeps position classes
+    leave too little power, and P2 and P3 stay unbounded in both arms. State carry-over and page-level drift are not
+    separable here.
+  - C1785 (Tier 2, flagged v7.50): its residualised −0.093 uses the same folio-mean construction as the −0.161 of
+    C1400 (Tier 3). Re-test under a proper null, or demote.
   - Semantic faults recorded for some rows PHASE_797 called NOT AFFECTED (e.g. C677, C680, C681: trends inflated by
     merged placements, directions survive) are in its verdict files and are not flagged.
   - Not yet reviewed: 129 weakly linked rows with unflagged scripts; rows whose scripts were never flagged
     (semantic faults are invisible to the scan); C934's source and PARAGRAPH_STATE_COLLAPSE scripts 02 and 04–07.
-  - Library faults to fix in `scripts/voynich.py`: `BFolioDecoder.analyze_folio_lines` orders lettered line ids
-    last; `RecordAnalyzer` sorts Currier A records by line id as text; lines keyed by `(folio, line)` without
-    placement merge separate text blocks.
+  - Library faults in `scripts/voynich.py`: fixed in the v7.50 library (611bf55a, 2026-12-09).
+    `BFolioDecoder.analyze_folio_lines` ordered lettered line ids last; `RecordAnalyzer` sorted Currier A records by
+    line id as text; lines keyed by `(folio, line)` without placement merged separate text blocks. Lines are now keyed
+    by `token.line_key` and ordered by `token.line_seq`; registered results reproduce at their own commits.
 - **C932/C933 headers: done** (PHASE_807, C2113; C932 demoted v7.26). C933's te/pch/tch/lch MIDDLE set is not carried by paragraph
   first lines, and C933 returned to Tier 2 (human sign-off); C932 (demoted v7.26, still Tier 3) is carried by the
   folio's first line on the registered parser, a parser-dependent call. Open: whether te/lch/tch tokens also stand
@@ -266,6 +327,18 @@ text made to look meaningful? And, if it carries content, what content?
   measurements are not re-tested; C1260 [C1260 superseded by C2111, v7.48]'s carryover question is underpowered on this corpus.
 - **C763, C764 (f57v ring):** flagged in v7.47; re-measure on ZL before citing the period or the R1
   correspondence (PHASE_784).
+- **C2015 (demoted to Tier 3 in v7.50, PHASE_810) and the PHASE_691 language models.**
+  - Route back for C2015 (demoted): the §5.1 transformer re-run. Pre-register it with a fit gate: train the PHASE_691
+    architecture on each corpus until its validation cloze is at or below the n-gram's on the same positions, or
+    report that it cannot; then score glyph units (G0 and G2) on identical positions. It needs GPU training.
+  - Review flags OPEN, tiers unchanged: C2022 (its combined support cites C2015, now Tier 3; its own legs have no NL model fitted
+    the same way: the TinyLlama leg compares with code, the ByT5 leg compares real with shuffled Voynich) and C2016
+    (its NL curves come from the same transformers; an n-gram cloze re-test by line position is cheap).
+  - Descriptive, from PHASE_810: in glyph units, with the minim groups counted as glyphs, Voynich's per-glyph cloze
+    predictability is lower than in every one of six NL texts; abbreviated manuscript Latin is not in the NL set; why
+    the NL transformers fit worse (training length, capacity, the masking objective) is not diagnosed.
+  - Not done in v7.50: PHASE_810's R17 edit to `SPECULATIVE/engineered_substrate_triad.md` (mark the axis of
+    C2015, demoted, as not reproduced), held because that file carries uncommitted changes outside the bookkeeping.
 - **Residual unannotated citations of non-live constraints:** see `SYSTEM/REGISTRY_INTEGRITY_REPORT.md`, and regenerate
   after every registry change.
 - **Working rules not yet in place:** a test ledger (script hash, null, kill, outcome for every confirmatory test) and

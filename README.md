@@ -41,13 +41,15 @@ These are measurements, reproduced under controls and, where noted, on a second 
 |---|---|---|
 | Naibbe verbose homophonic cipher (Greshko 2025), as published | Excluded on all 64 variants (2 code versions × 4 plaintexts × 2 layouts × 2 spacing × 2 noise settings). B has boundary coupling, chance-level repetition and line-position vocabulary that Naibbe lacks, and less order information than the average of every variant | C2080; PHASE_757 |
 | Timm & Schinner self-citation generator | Excluded | C2077 |
-| Natural language written one token per word | Excluded on several independent grounds | C132, C2015, C2022 |
+| Natural language written one token per word | Excluded | C132, C2022 (C2015 demoted to Tier 3 in v7.50: its comparison models were unequally fitted, PHASE_810) |
 | Token ≈ word codes; atom-level polyalphabetic cipher; three published decipherments | Excluded | C1976, C2017 |
 | Tokens as coordinates read off a table (a "table walk") | No signature: adjacent words do not step through neighbouring cells | C2079; PHASE_760 |
 | A language written syllable by syllable (Chinese-style, or an invented syllabary), one spelling per syllable | Excluded on unit inventory: B has 5,141 types per 20,000 tokens; syllable-written Mandarin, Vietnamese, Lahu and syllabified European texts have 685–1,338 | C2085; PHASE_767 |
 
-Not yet tested: modified or coarser-unit ciphers (syllables written with spelling variation, word-level codebooks),
-the Rugg grille.
+Tested, not excluded: one modified Naibbe cipher (C2119, NOT REPRODUCED), position-keyed and running-word-count
+carriers (C2120, C2121, not PRESENT at measured sensitivity), the Rugg grille's fitted variants (C2096). Not yet
+tested: syllables written with spelling variation, word-level codebooks with more than four spellings per word,
+verbose ciphers with nulls or other modifications.
 
 ## Open hypotheses
 

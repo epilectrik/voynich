@@ -1,6 +1,6 @@
 # C1139: Dark Pipeline and Bridge Backbone Are Completely Disjoint
 
-**Tier:** 3 (was 2; demoted 2026-12-07, v7.49: a definitional identity, not a finding — see INDEX.md row)
+**Tier:** 3 (was 2; demoted 2026-12-07, v7.49: a definitional identity, not a finding — see INDEX.md row; human sign-off 2026-12-09, recorded v7.50: stays at Tier 3)
 
 > **Note (v7.49).** PHASE_802 (exploratory; 2026-12-07, v7.49): Tier 2 → 3. Disjoint by construction: C1140's partition of PP MIDDLEs (bridge, non-bridge matched, dark, phantom) is mutually exclusive, so 0/300 overlap is a definitional identity under the parser it was defined with, not a finding (as C115). The 'separate A->B channels' reading is withdrawn.
 **Status:** Active

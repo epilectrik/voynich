@@ -1,5 +1,7 @@
 # PHASE_813 — Does copy-and-modify generation with aligned starts reproduce Currier B's line-start dependence (PHASE_811)?
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2117 (Tier 2). The verbatim scope note on C2115; the cross-reference on C2116 with its not-tested list updated; the note on C2077. The line-start dependence is no longer cited for the Tier-0 negative clause or against copy-and-modify generation. Tier 0 unchanged. The status lines below are as recorded at the run.
+
 **Status:** RUN (2026-12-11). Written up after a lean-expert results check (`results/audit/lean_results_check.md`,
 findings 1–14, all adopted). Bookkeeping awaits the user's word.
 - **Lock.** Tag `phase813-lock` (afe9730a); lock amendment 1 at `phase813-lock2` (9fc91af1), with its correction

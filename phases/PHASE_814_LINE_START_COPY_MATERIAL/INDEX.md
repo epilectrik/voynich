@@ -1,5 +1,7 @@
 # PHASE_814 — Do the start pairs that carry Currier B's line-start link share word material with the line above, as copies would?
 
+**Bookkeeping:** COMPLETE (v7.50, 2026-12-13). Registered as C2118 (Tier 2; reading GLYPH-LEVEL, anticipated). Cross-references on C2115 and C2117; notes on C2102 and C2077. Tier 0 unchanged (no change was decided). The status lines below are as recorded at the run.
+
 **Status:** RUN (2026-12-11). Written up after a lean-expert results check (`results/audit/lean_results_check.md`,
 findings 1–13, all adopted). Bookkeeping awaits the user's word.
 - **Lock.** Tag `phase814-lock` (d2095811), pre-registration v3 after a lean-expert design audit (D1–D14, 2 blocking)

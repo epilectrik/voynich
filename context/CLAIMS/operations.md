@@ -106,7 +106,7 @@ Central Europe 1400-1550, N. Italy 1400-1470.
 **Source:** EXT-6
 
 ### C209 - Attentional Pacing UNDERDETERMINED
-**Tier:** 3 | **Status:** DEMOTED 2026-12-07 (v7.49, PHASE_802: an interpretive verdict on HT as a layer; see INDEX.md row)
+**Tier:** 3 | **Status:** DEMOTED 2026-12-07 (v7.49, PHASE_802: an interpretive verdict on HT as a layer; see INDEX.md row; human sign-off 2026-12-09, recorded v7.50: stays at Tier 3)
 4/8 tests favor attentional pacing interpretation (UNDERDETERMINED).
 **Source:** SID-05
 
@@ -126,7 +126,7 @@ Zero HT tokens near 17,984 hazard positions (vs 4,510 near random).
 **Source:** EXT-ECO-02
 
 ### C221 - Deliberate Skill Practice
-**Tier:** 3 | **Status:** DEMOTED 2026-12-07 (v7.49, PHASE_802: an interpretive verdict on HT as a layer; see INDEX.md row)
+**Tier:** 3 | **Status:** DEMOTED 2026-12-07 (v7.49, PHASE_802: an interpretive verdict on HT as a layer; see INDEX.md row; human sign-off 2026-12-09, recorded v7.50: stays at Tier 3)
 4/5 tests favor deliberate skill practice over random mark-making. (Tier 3 interpretation: dual-purpose attention + training mechanism.)
 **Source:** EXT-HF-01
 

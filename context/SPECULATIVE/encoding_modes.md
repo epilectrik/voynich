@@ -10,7 +10,7 @@
 
 **What survives:** The Voynich-internal observation (C2031) that Section B and matched-S have asymmetric sequential e-depth structure is real and Voynich-specific. [v7.25: rescoped — the asymmetry holds pooled but in no equal-length stratum (C2031, PHASE_755)] What dies is the operational interpretation "Section B alchemy is trajectory-encoded as a generic genre property." The structural asymmetry is Voynich-engineered, not a natural-language alchemy/pharmacy distinction.
 
-**See instead:** `engineered_substrate_triad.md` for the corrected framing — Voynich's section-divergent sequential structure (C2031/C2032) is part of a three-axis Voynich-vs-NL structural distinctness pattern alongside C2015 (compression) and C2022 (anti-NL char distribution), framed as engineered structural substrate rather than operational rhetoric.
+**See instead:** `engineered_substrate_triad.md` for the corrected framing — Voynich's section-divergent sequential structure (C2031/C2032) is part of a three-axis Voynich-vs-NL structural distinctness pattern alongside C2015 (compression; demoted to Tier 3 in v7.50, PHASE_810) and C2022 (anti-NL char distribution), framed as engineered structural substrate rather than operational rhetoric.
 
 ---
 

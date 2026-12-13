@@ -4,6 +4,8 @@
 **Class:** adversarial-external negative knowledge (rival from outside the prior; kill conditions
 pre-registered before generator construction; human-signed-off wording)
 
+> **Note (v7.50).** PHASE_813 (C2117): the authors' released code, run on Currier B's skeleton, does not reproduce PHASE_811's line-start dependence in its released settings; a stress setting with the start above offered at every line start does. This bears on neither K2 nor K4 and changes nothing here. PHASE_814 (C2118): at line starts only, B's interior first words are less alike beneath the first glyph than plants with copies of the start above at the released generator's aligned-copy count (B below all 1,000). It re-tests neither K2 nor K4, and adds no kill to this row. The Tier-0 negative clause rests on this row, not on the line-start dependence, which may not be cited in its support (PHASE_813).
+
 ## Statement
 
 Self-citation/copy-modify generation (Timm–Schinner class; uniform glyph kernel, 8 parameters

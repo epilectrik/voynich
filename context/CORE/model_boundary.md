@@ -52,16 +52,21 @@
 ## What the Manuscript DOES NOT Encode (Proven)
 
 > **Scope note (v7.25):** exclusions are scoped to what was tested (STATUS_BRIEF §4; `falsifications.md`).
-> Excluded: natural language written one token per word (C132, C2015, C2022); token ≈ word codes, atom-level
-> polyalphabetic ciphers and three published decipherments (C1976, C2017); the Naibbe verbose homophonic cipher as
-> published (C2080); Timm & Schinner copy-and-modify (C2077); a table walk over a coordinate lookup (C2079); plain
-> syllable writing with one spelling per syllable (C2085).
-> **Untested:** syllables written with spelling variation, word-level codebooks, modified verbose ciphers, the Rugg
-> grille. Excluding a rival is not evidence for the working interpretation.
+> Excluded: natural language written one token per word (C132, C2022; C2015 demoted to Tier 3 in v7.50, PHASE_810);
+> token ≈ word codes, atom-level polyalphabetic ciphers and three published decipherments (C1976, C2017); the Naibbe
+> verbose homophonic cipher as published (C2080); Timm & Schinner copy-and-modify (C2077); a table walk over a
+> coordinate lookup (C2079); plain syllable writing with one spelling per syllable (C2085); topical text under a word
+> code with up to four random or page-profile-steered spellings per word (C2114).
+> **Tested, not excluded:** a Naibbe-table cipher with B-fitted conventions (C2119, NOT REPRODUCED); position-keyed
+> and running-word-count carriers (C2120, C2121, not PRESENT at measured sensitivity; C2121 only for
+> keys on every token counted exactly on H's word division; no exclusion claim); the Rugg grille's fitted variants (C2096).
+> **Untested:** syllables written with spelling variation, word-level codebooks with more than four spellings per
+> word, verbose ciphers with nulls or other modifications, grilles with boundary or line-position rules. Excluding a
+> rival is not evidence for the working interpretation.
 
 | Claim | Status | Evidence |
 |-------|--------|----------|
-| **Language** | FALSIFIED (scoped: natural language written one token per word) | ~~Phase X.5: 0.19% reference rate~~ (tainted statistic, not relied on — C130/C131); now C132, C2015, C2022 |
+| **Language** | FALSIFIED (scoped: natural language written one token per word) | ~~Phase X.5: 0.19% reference rate~~ (tainted statistic, not relied on — C130/C131); now C132, C2022 (C2015 demoted to Tier 3 in v7.50, PHASE_810) |
 | **Cipher** | FALSIFIED (scoped to the tested classes — see note above) | Phase G: transforms DECREASE MI; C1976, C2017, C2080 |
 | **Glyph Semantics** | FALSIFIED | Phase 19: 0 identifier tokens [where the same "no identifier tokens" evidence is used against herbarium/taxonomy, SYSTEM/NEGATIVE_AUDIT.md Disposition 1 rates it SUSPECT (unstated threshold)] |
 | **Illustration-Dependent Logic** | FALSIFIED | Phase ILL: swap invariance p=1.0 |

@@ -1,4 +1,4 @@
-# Status Brief — what currently stands (v7.49, 2026-12-07)
+# Status Brief — what currently stands (v7.50, 2026-12-13)
 
 This page is the short, authoritative orientation to the current state of the model. Living documents written before
 the September 2026 review may still present withdrawn claims as structure; where they conflict with this brief, this
@@ -147,8 +147,28 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
   - The middle of the line shows nothing specific to the word overhead (C2105).
   - Separately, a paragraph's second line has its own first-glyph distribution (C2104): `d` in A (68 against 40),
     `o` in B (66 against 37), with `q` held to line 3 (descriptive). Secondary tests, low power, t and k heads only.
+  - **Which glyph follows which is structured** (C2115, PHASE_811; ZL, the same on H; T1 partly not blind). In
+    paragraph interiors a line's first glyph depends on the first glyph of the line above beyond the avoidance (a
+    within-paragraph permutation keeping each paragraph's same-start count): G2 z +6.38, directional (ASYM z +3.76;
+    +3.22 without the interior's end slots). Nothing is detected two lines back (G2L2 z −0.26). The largest cells,
+    `q`→`sh` and `q`→`ch`, were partly exposed before the lock. Currier A shows a lag-1 dependence too (descriptive,
+    largely not blind). Strength and direction do not distinguish a message from other ordered processes; no message
+    claim.
+  - Seven generator ensembles as configured (the Timm port, Naibbe GV1 stream, the minimal device, four grille
+    variants; none fitted to line starts) do not reproduce it: B's G2 is above all 6,995 members; on direction B is
+    outside six ensembles but not Naibbe's (C2116, PHASE_812). No exclusion is added.
+  - Timm & Schinner's released generator does not reproduce it in its released settings; with the start of the line
+    above offered at every line start (a stress setting, not a published form) it does, on G2/ASYM z (C2117,
+    PHASE_813). **The line-start dependence is not evidence against copy-and-modify generation with aligned starts,
+    and it is not cited for the Tier-0 negative clause, which rests on C2077.**
+  - Beneath the first glyph, B's interior start pairs with different first glyphs are no more alike than in a no-copy
+    version of B, and less alike than with copies of the start above at the released copier's count (B below all
+    1,000 plant members; reading GLYPH-LEVEL, anticipated; not blind in direction) (C2118, PHASE_814). Fewer copies,
+    heavier rewriting, copies from other words or further up, and copies that coin words B does not use are not
+    covered. GLYPH-LEVEL names a placement outcome, not a mechanism.
   - These are measurements of how line starts are arranged. Why the starts differ is not identified. The rows that
-    call consecutive lines independent (C1233, C1429) did not test the first glyph and are qualified there only.
+    call consecutive lines independent (C1233, C1429) did not test the first glyph or its dependence on the line
+    above, and are qualified there only.
 - **Diagram label sets of equal count share no cyclic order** (C2099, PHASE_783; ZL). Among the six 12-part sets of
   the f67–f68 foldouts no pair aligns under any rotation or reflection (NOT DETECTED, bounded: 6 of 12 identical
   forms in a pair without the sector texts would have been caught). The 8-part sets are unpowered. Different
@@ -223,16 +243,19 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
 | C1259's demotions of C932, C933, C965 ("not replicated", "Mode A artifact") | Reasons withdrawn v7.48: scrambled line order, a non-test p, a different variable, a different position unit; the originals replicate as measured (PHASE_796). v7.49: C933 back at Tier 2 (C2113, human sign-off); C932 is a first-line effect | C932, C965 Tier 3; C933 Tier 2 |
 | 49 classes as a discovered class structure; "49-class minimality confirmed"; the class clause of Tier 0 | Withdrawn v7.49: a Ward clustering of the 480 most frequent words with k at the end of the search loop; no natural class count; coverage ordinary (PHASE_802) | C121, C124 Tier 0 → 2 as a defined partition and a coverage measurement; C331 |
 | The human track as a separate layer (attentional pacing, skill practice, anticipatory compensation, causal decoupling, identification vocabulary, dual control); the dark pipeline as a separate A→B channel, "hyper-modulated" | Withdrawn v7.49: HT is a frequency cut and most HT row families are generic rare-word behaviour; the dark-pipeline rows are definition, construction, closure and sparsity (PHASE_802) | C209, C221, C1139, C1148 Tier 3; C341, C405, C459, C766, C796–C800, C1137, C1146 scope-noted |
-| Paragraph body lines are homogeneous (C963); paragraph state does not predict the next paragraph (C1400) | Demoted v7.49 on a named flaw (paragraphs built from line ids sorted as text): re-run in numeric order (PHASE_798), C1400's 0/8 becomes 3/8, and C963's support is not established (its flips are SEED-UNCERTAIN). C2112 measures body drift on a different statistic | C963, C1400 Tier 3 |
+| Paragraph body lines are homogeneous (C963); paragraph state does not predict the next paragraph (C1400) | Demoted v7.49 on a named flaw (paragraphs built from line ids sorted as text): re-run in numeric order (PHASE_798), C1400's 0/8 becomes 3/8, and C963's support is not established (its flips are SEED-UNCERTAIN). C2112 measures body drift on a different statistic. v7.50: C1400's locked re-test (PHASE_808) is UNRESOLVED, parser-dependent, with both estimates null; its −0.161 "alternation" lies within its own null and is withdrawn, and the numeric-order T6 positive does not survive a null that keeps folio composition. C1785's −0.093 uses the same folio-mean construction (flagged, not tested). The six v7.49 demotions (C209, C221, C963, C1139, C1148, C1400) stay at Tier 3 by human sign-off (2026-12-09) | C963, C1400 Tier 3; C1785 flagged |
+| C2015's "Voynich is about 2× more compressible at the character level than matched natural language" | Demoted v7.50 on a named flaw (PHASE_810, post hoc, a declared deviation from its §5.1): unequal fit of the comparison estimators. On C2015's own positions a smoothed n-gram beats the NL transformers by 0.44–0.49 bits per letter; on the best bounds EVA Voynich lies between English and Latin. Not a claim that Voynich is as predictable as natural language. Route back: a fit-gated transformer re-run. Review flags OPEN on C2022 and C2016 (tiers unchanged) | C2015 Tier 3; C2022, C2016 flagged |
 | Rows whose scripts carry a known fault (line ids sorted as text, wrong or missing columns, unfiltered tracks, nulls at the wrong level, labels built from the compared tokens) | Flagged v7.49, not demoted: PHASE_797 reviewed 225 rows selected by flags (91 AFFECTED); PHASE_798 re-ran the 28 line-sort rows in numeric order, and most verdicts held | flags in the INDEX.md rows |
 | Rows resting on the constructs above (registry cascade, v7.26) | 31 demoted to Tier 3; 67 scope-tagged at Tier 2 (they measure a defined set, e.g. the 17 zero pairs or 'ol' tokens, not a hazard or monitoring layer) | See CHANGELOG v7.26 |
 
 ## 4. Rivals excluded (negative knowledge, scoped)
-- Natural language written one token per word (C132, C2015, C2022). C130's "0.19% reference rate" is tainted and not
-  relied on.
+- Natural language written one token per word (C132, C2022; C2022 carries an open review flag, PHASE_810).
+  C2015 (character compression; demoted to Tier 3 in v7.50) was removed from this basis: unequal fit of the
+  comparison estimators (PHASE_810). C130's "0.19% reference rate" is tainted and not relied on.
 - Token ≈ word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017).
 - The Naibbe verbose homophonic cipher as published (C2080).
-- Timm & Schinner copy-and-modify (C2077).
+- Timm & Schinner copy-and-modify (C2077). The line-start dependence (C2115) is not evidence against copy-and-modify
+  generation with aligned starts (C2117) and is not part of this exclusion.
 - A table walk over a coordinate lookup (C2079).
 - **"B looks like a modern step notation":** not supported (C2083, PHASE_765).
   - On coupling, repetition and near-repetition, B is nearest to improvised gibberish, then constrained
@@ -317,10 +340,33 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
   look-alikes differ at the front of the word about as often as at the back (Q 1.12, BALANCED), like Currier A's
   herbal pages and gibberish; most real books lean to the back (Q > 1 in 40 of 44, median 1.58; 31 of 44 above
   B's interval), although by the call rule 26 of 44 also read BALANCED.
+- **Topical text under a word code with up to four random or page-profile-steered spellings per word:** excluded on
+  cross-half page-pair association (PHASE_809, C2114; bounded, unpowered at the B-matched k, 8 of 17 works). At the
+  spelling counts matching B's page repeat rate the locked test excludes nothing. Post hoc (descriptive), B lies
+  below nearly all coded runs at the top of B's band and within the lower 9–28% at its middle and bottom. Open: more
+  spellings, stem codes, spellings steered by registers on unmodelled features, homophone codes, non-topical content.
+- **A decipherable verbose homophonic cipher with scribal conventions: tested, NOT REPRODUCED, not excluded**
+  (C2119, PHASE_815). On the Naibbe GV1 tables (independent card draws, stream layout, H–F-matched noise), with the
+  homophone choice steered by junction, line-zone, line-state and line-start-avoidance conventions with B's own
+  tables and strengths fitted to B, without nulls, the cipher reaches its fitted targets by construction; B lies
+  outside all five variants on D3 (anticipated), D5 (certified only by a control that builds it in), types and the
+  single-occurrence type share (both never certified), and outside the pharmacy variant on D4. NOT REPRODUCED is a
+  placement label, not an exclusion. Designs with one or three reserved nulls did not pass fit verification and are
+  untested.
+- **Position-keyed word tables (Trithemius-style; zone, or slot band with the last slot):** tested, not PRESENT at
+  measured, not certified, sensitivity (word units, one spelling per place, aligned tables). The slot-band arm has no
+  call. Tables varying only token edges, letter carriers at B's per-place type count and running-index keys remain
+  outside the test (PHASE_816, C2120). Not PRESENT; no exclusion claim.
+- **Running-word-count keys:** tested at P 5–40 within paragraphs and P 5–120 within pages, not PRESENT, sensitive
+  only to keys on every token counted exactly on H's word division (PHASE_817, C2121). Untested: such keys with count
+  slips relative to H's word division (the expected case for a key on the scribe's division), keys on part of the
+  tokens, P < 5, P > 120 (the literal Polygraphia) and running line-count keys. Not PRESENT; no exclusion claim.
 - **Untested:** syllables written with spelling variation (including homophonic syllable codebooks), morpheme-sized
-  units, word-level codebooks with two or more spellings per word, modified verbose ciphers, grilles with boundary or
-  line-position rules, and improvisation in a practised script at book scale. Excluding a rival is not evidence for
-  the working interpretation. Not excluding one is not evidence that it generated B.
+  units, word-level codebooks with more than four spellings per word, verbose ciphers with nulls or other
+  modifications, grilles with boundary or line-position rules, position-keyed tables that vary only token edges,
+  running-word-count keys with count slips, on part of the tokens, at P < 5 or at P > 120, running line-count keys,
+  and improvisation in a practised script at book scale. Excluding a rival is not evidence for the working
+  interpretation. Not excluding one is not evidence that it generated B.
 
 ## 5. How to annotate a stale citation (for anyone editing living docs)
 - **The claim is still presented as structure:** rewrite the passage to state the current status in plain words and
