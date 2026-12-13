@@ -1,0 +1,4 @@
+C4 world N (none) seed 1: k 4 U_pool +0.070 U_w +0.073 [-0.013,+0.163]  D_rot -0.058 [-0.169,+0.060]
+C4 world N (none) seed 2: k 4 U_pool +0.159 U_w +0.168 [+0.069,+0.258]  D_rot +0.021 [-0.081,+0.124]
+C4 world P (planted) seed 1: k 4 U_pool -0.059 U_w -0.071 [-0.166,+0.022]  D_rot -0.246 [-0.369,-0.136]
+C4 world P (planted) seed 2: k 4 U_pool -0.088 U_w -0.068 [-0.150,+0.013]  D_rot -0.206 [-0.283,-0.127]

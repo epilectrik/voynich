@@ -1,356 +1,426 @@
-# PHASE_819 — Do the PHASE_691 language-model contrasts with natural language survive a fitted re-test? (C2016; C2022 leg 3)
+# PHASE_819 — Do the PHASE_691 language-model contrasts with natural language survive fitted, controlled re-tests? (C2016; C2022's NL-contrast clause)
 
-**Status:** PRE-REGISTRATION v1 (2026-12-13), draft for a lean-expert design audit. Not locked.
-- **Blindness.** No per-position bits of any real corpus and no ByT5 score of any real line have been computed by this
-  phase. The smokes (§9) scored within-line letter shuffles and synthetic strings only.
-- **Origin.** PHASE_810 (v7.50) demoted C2015 to Tier 3: the PHASE_691 transformers behind it fit the natural-language
-  (NL) corpora worse than Voynich (unequal fit). It left open review flags on C2016 and C2022. The C2016 flag reads "an
-  n-gram cloze re-test by line position is owed". This phase is that re-test, and a re-test of C2022's NL-contrast leg.
-- **Design.** Fixed by the user (2026-12-13). Points the draft thinks may be wrong are listed in §11, not changed.
+**Status:** PRE-REGISTRATION v2 (2026-12-13). Not locked. Answers the lean-expert design audit of v1
+(`results/audit/lean_design_audit_v1.md`, D1–D21, verdict REVISE; dispositions at the end). All of the audit is adopted;
+two points follow the coordinator's instruction where it differs from the audit text (D9, D5's option; see the table).
+- **v1 (commit 1257dcc6).** The draft audited, with its smoke outputs.
+- **v2 changes:**
+  - **Arm A.** The primary is D_rot, a within-line rotation null on C2016's own pooled statistic, with per-pair
+    difference intervals. Also new: the k grid extended, a totals-only fidelity check before any per-position scoring,
+    a like-for-like run on C2016's own lines, and NL texts labelled by unit type.
+  - **Arm B.** It now asks a new question, with three classes (plain NL, enciphered NL, Voynich), plain-NL positive
+    controls, a unit bootstrap, three within-shuffles per line and a rotation condition.
+  - **C2022's old evidence.** Its legs 2 and 3 are recorded as void whatever arm B finds (D2).
+  - **Calibration.** Five gates with pass rules written in advance; `run819.py` refuses to run unless all pass.
+- **Blindness.** Three things have not been computed on any real corpus or real line:
+  - per-position bits or a U level;
+  - a D_rot statistic;
+  - a ByT5 score.
+
+  The audit's checks and this phase's smokes used letter shuffles, rotations, enciphered letter shuffles and synthetic
+  text (§9). Two pre-lock gates touch real text but form only aggregates that are already known (§5):
+  - A1, totals-only fidelity;
+  - B2, G0 on PHASE_691's 100 sampler lines.
+- **Origin.** PHASE_810 (v7.50) demoted C2015 to Tier 3 for unequal fit and left open review flags on C2016 and
+  C2022. The design is the user's (2026-12-13), revised under the audit.
 
 ## 1. Question, origin and scope
 - **C2016 (Tier 2).** "Voynich position-conditional entropy U-shape externally distinct from natural language."
-  - **Measurement (PHASE_691.6, `three_lm_comparison.py`).** Masked character LMs, one per corpus. Each letter is
-    masked with only its line as context, over the first 300 test lines per corpus.
-  - **Position.** The letter's index among the line's letters (spaces excluded), with pos_frac = index / (L − 1),
-    in 10 bins.
-  - **U-signal.** Mean bits of bins 0 and 9 minus mean bits of bins 4 and 5: Voynich +0.281, Latin +0.091,
-    English −0.066.
-  - **NL "lines".** Sentence or clause chunks (split at `. ! ? ;` and newlines, 3–30 words), not physical lines.
-  - **The flaw.** The NL curves come from the transformers that PHASE_810 found 0.44–0.49 bits per letter above an
-    achievable bound on NL, while the Voynich figure was the better bound.
+  - **Measurement (PHASE_691.6).**
+    - Masked character LMs; each letter is masked with only its line as context (first 300 test lines).
+    - Position is the index among the line's letters, with pos_frac = index / (L − 1), in 10 bins.
+    - U = (bin 0 + bin 9)/2 − (bin 4 + bin 5)/2: Voynich +0.281, Latin +0.091, English −0.066.
+  - **The flaw.** The NL curves come from transformers that fit NL worse than Voynich (PHASE_810).
+  - **What U contains (D1).** U adds three things:
+    - (a) word-edge composition: bin 0 and bin 9 always hold word-edge letters;
+    - (b) context truncation at the line edges;
+    - (c) line-position vocabulary.
+
+    The claim ("position-conditional", "line architecture") is about (c). Audit C4: (a) and (b) alone give U of
+    +0.07 to +0.17 in a synthetic text with no position effect.
 - **C2022 (Tier 2).** "Voynich has substantial learnable structure that contradicts natural-language priors."
-  - Legs 1–2 (TinyLlama fine-tuning drop; ByT5 tells real from shuffled Voynich) make no NL comparison. They are not
-    re-tested.
-  - **Leg 3** carries the NL-contrast clause: ByT5-small bits per byte, real Voynich 6.96 against shuffled 6.65.
-  - **Its flaws:**
-    - n = 50;
-    - the "shuffled" lines are not the real lines reordered: they are fresh lines of 8–15 tokens drawn from the whole
-      corpus, while the real lines keep their own lengths;
-    - no NL text was shuffled as a control.
-- **Q-A (arm A).** With an estimator fitted to each corpus by its own validation selection (the best bound per corpus
-  within PHASE_810's grid), and C2016's line-bounded context, is Voynich's U-signal above every NL corpus's?
-- **Q-B (arm B).** With each line scored against the same line word-shuffled (paired: same words, same bytes), does
-  ByT5 find real Voynich order less expected than its shuffle while every NL text shows the reverse?
+  - **Leg 3.** ByT5-small, real 6.96 against "shuffled" 6.65 bits per byte (n = 50).
+  - **Leg 2.** 67% classifier accuracy: an in-sample optimal threshold on the same samples.
+  - **Leg 1.** TinyLlama fine-tuning drop.
+  - The NL-contrast clause rests on leg 3. Legs 1–2 make no NL comparison.
+- **Calibration fact (v1 smoke; shuffled data only; D2).** On within-line letter-shuffled sampler lines (no word order
+  and no letter order), PHASE_691's two samplers give "real" 7.86 against "shuffled" 7.38: +0.48, MWU p 0.0073, n 10
+  each. The samplers' differences alone reproduce the original's sign at a larger size:
+  - 5+ words against 8–15;
+  - 52 against 62 bytes;
+  - bpc falls with byte length, r −0.585 over the 70 smoke lines.
+
+  **This voids legs 2 and 3 (a broken baseline, null-driven) whatever arm B finds.** It is recorded at bookkeeping;
+  the tier decision on leg 2 is the user's.
+- **Q-A (arm A).** In each corpus fitted equally well, do Voynich's line edges cost more cloze bits than a within-line
+  word rotation of the same lines predicts (D_rot), by more than in each NL text?
+- **Q-B (arm B, a new question; it replaces leg 3).** Under ByT5, does real Voynich word order score worse than its own
+  shuffle, against plain NL (positive controls) and NL enciphered by a fixed letter substitution (familiarity
+  controls)?
 - **Not tested:**
-  - why Voynich lines are shaped as they are (C956, C357, C1430);
-  - C2016's interpretive clauses ("SPEC-WORK-CLOSE", "line-as-instruction-block"), which are readings, not
-    measurements;
-  - C2022 legs 1–2;
-  - a transformer re-run with a fit gate (the route back named for C2015).
+  - why lines are shaped as they are (C956, C357, C1430);
+  - C2016's interpretive clauses;
+  - C2022 leg 1 (no shuffled or equal-fit control; D20);
+  - a transformer re-run with a fit gate.
 
 ## 2. Data
-- **Arm A corpora.** PHASE_810's full-size set, from `phases/PHASE_810_GLYPH_UNIT_COMPRESSION/data/`.
-  - `build_corpora810.py` builds it deterministically. `data/` is present and not committed; `build_report.json` is
-    committed. Every file is checksummed at the lock.
-  - All text is lowercase a–z words; lines are kept as units.
+- **Arm A corpora.** PHASE_810's full-size set (`phases/PHASE_810_GLYPH_UNIT_COMPRESSION/data/`), built
+  deterministically by `build_corpora810.py` and checksummed at the lock. The text is lowercase a–z words, with lines
+  kept as units.
 
-  | Corpus | Role | Test lines / units | Letters per test line (p10 / p50 / p90) |
-  |---|---|---|---|
-  | VOY-ALL (EVA letters, G0) | primary | 445 / 21 folios | 10 / 38 / 62 |
-  | LAT-691 | NL | 400 / 20 blocks | 16 / 42 / 64 |
-  | ENG-691 | NL | 400 / 20 | 18 / 36 / 60 |
-  | LAT-EBEN | NL | 489 / 25 | 24 / 47 / 54 |
-  | LAT-PICC | NL | 460 / 23 | 17 / 42 / 69 |
-  | GER-BR1500 | NL | 540 / 27 | 15 / 31 / 38 |
-  | ITA-DANTE | NL | 500 / 25 | 24 / 28 / 31 |
-  | VOY-ALL__B | descriptive | 225 / 8 folios | 31 / 56 / 63 |
+  | Corpus | Unit type (D7) | Role | Test lines / units | Letters per test line (p10 / p50 / p90) |
+  |---|---|---|---|---|
+  | VOY-ALL (EVA, G0) | manuscript line: Currier A, B and AZC (rings and radii count) | primary | 445 / 21 folios | 10 / 38 / 62 |
+  | LAT-691 | clause chunk, PHASE_691's random line order | NL, structured | 400 / 20 blocks | 16 / 42 / 64 |
+  | ENG-691 | clause chunk, PHASE_691's random line order | NL, structured | 400 / 20 | 18 / 36 / 60 |
+  | ITA-DANTE | verse line | NL, structured | 500 / 25 | 24 / 28 / 31 |
+  | LAT-EBEN | print-line fragment (cut at the source's newlines and at `. ! ? ;`) | NL, arbitrary cut | 489 / 25 | 24 / 47 / 54 |
+  | LAT-PICC | print-line fragment | NL, arbitrary cut | 460 / 23 | 17 / 42 / 69 |
+  | GER-BR1500 | print-line fragment | NL, arbitrary cut | 540 / 27 | 15 / 31 / 38 |
+  | VOY-ALL__B | manuscript line, Currier B | direction check (§3.6), descriptive | 225 / 8 folios | 31 / 56 / 63 |
 
-- **Lines.**
-  - **VOY-ALL.** H track; labels, uncertain and empty words excluded; lines by `line_key` in transcript order. It
-    holds Currier A, Currier B and AZC text: rings and radii count as lines.
-  - **NL.** Chunks at `. ! ? ;` and newlines, 3–30 words.
-    - LAT-691 and ENG-691 are the PHASE_691 corpora: clause chunks, pooled in PHASE_691's random line order.
-    - The raw sources are also cut at the source's own newlines. Their "lines" are therefore mostly print-line
-      fragments (LAT-EBEN, LAT-PICC, GER-BR1500) or verse lines (ITA-DANTE).
-- **Splits.** PHASE_810's:
-  - Voynich uses the PHASE_691 folio split;
-  - NL uses blocks of 20 lines, assigned at random (seed 810) in VOY-ALL's word shares.
+  - **Splits.** PHASE_810's: Voynich uses the PHASE_691 folio split; NL uses blocks of 20 lines, seed 810.
+  - **Arbitrary cuts (D7).** The print-line cuts are arbitrary with respect to the text, so D_rot ≈ 0 is expected for
+    them. Exceeding them shows only that Voynich lines are not arbitrary cuts, which C956 and C357 already show: a
+    floor, not a discriminator. The three structured-unit texts are the discriminating comparisons. All six stay in
+    the call (conservative).
+- **Like-for-like (D8).** C2016's own scoring set, as in PHASE_810 R3 (`diag810_p691.load`,
+  `posthoc810_checks.first300`, both imported unedited):
+  - PHASE_691's Voynich, Latin and English corpus files;
+  - fitted on their train and validation files;
+  - scored on the first 300 test lines with PHASE_691's truncation and skip rules.
 - **Arm B lines.**
-  - **Eligible.** Test and validation lines with 5–30 words. VOY-ALL 683, LAT-691 623, ENG-691 662, LAT-EBEN 828,
-    LAT-PICC 693, GER-BR1500 792, ITA-DANTE 927.
-  - **Sample.** N = 300 per corpus without replacement, `random.Random(819300 + crc32(name) mod 100000)`.
-  - **Text.** The words joined by single spaces, as PHASE_691's samplers do.
-- **G0 lines.** PHASE_691's own samplers in `code_lm_probe.py`, imported unedited:
-  - `voynich_lines(50)`: lines of ≥ 5 tokens from PHASE_691's `corpus_test.jsonl`, seed 691;
-  - `shuffled_voynich(50)`: 8–15 tokens sampled from all PHASE_691 tokens, seed 691.
+  - **Eligible.** Test and validation lines with 5–30 words: VOY-ALL 683, VOY-ALL__B 419, LAT-691 623, ENG-691 662,
+    LAT-EBEN 828, LAT-PICC 693, GER-BR1500 792, ITA-DANTE 927.
+  - **Sample.** N = 300 per corpus, `random.Random(819300 + crc32(name) mod 100000)`.
+  - **Text.** The words joined by single spaces.
 
 ## 3. Arm A: statistic and call (`scripts/pos819.py`)
-1. **Estimator.** PHASE_810's `Cloze` class, imported from `entropy810.py` unedited.
-   - Fitted on train in G0 (EVA letters for Voynich, letters for NL).
-   - (k, β) chosen on validation by total bits over k 1–4 × β {0.25, 0.5, 1, 2, 4, 8, 16}, with entropy810.run's
-     construction and tie order. This is the fit gate: each corpus at its own best bound within PHASE_810's grid.
+1. **Estimator.** PHASE_810's `Cloze`, imported from `entropy810.py` unedited.
+   - Fitted on train in G0; (k, β) chosen on validation by total bits, with entropy810.run's construction and tie
+     order.
+   - **The k grid (D6).** It is the module global `entropy810.KMAX`, set in-process; no file is edited.
+     - The primary starts at KMAX 8. If the selected k equals the cap, the fit is redone with KMAX + 2, up to a
+       ceiling of 16.
+     - The chosen k, the final KMAX, and whether the ceiling binds are recorded for every fit.
+     - Pre-lock timing on rotated corpora (k only, no bits reported): with the grid open to 16, LAT-691 stops at 9,
+       GER-BR1500 at 7 and ITA-DANTE at 4.
+   - **Fidelity** stays at KMAX 4 (§3.8).
 2. **Context.**
-   - **Line-bounded (primary).** PHASE_810's own streams already end at the line: one stream per line, padded at both
-     edges, with spaces in the context. This is C2016's setting, and PHASE_810's class supports it as it stands.
-   - **Stream (descriptive).** A wrapper concatenates each folio's or block's line streams in order, with the
-     end-of-line units kept, so the context crosses line ends. (k, β) are re-selected on validation the same way.
-3. **Scored positions.** Every test-split letter, with PHASE_691's position rule:
-   - content letters only, spaces excluded;
-   - the 256-id truncation, and the skip of lines with fewer than 4 ids. Checked against PHASE_691's
-     `encode_for_eval` on 5,000 synthetic lines: no mismatch.
+   - **Line-bounded (primary).** PHASE_810's own streams, one per line.
+   - **Stream (descriptive).** Each folio's or block's lines concatenated. LAT-691 and ENG-691 are left out of it,
+     because their line order is random (D7).
+3. **Scored positions.** Every test-split letter, under PHASE_691's position rule (letters only, the 256-id
+   truncation, the skip below 4 ids; checked on 5,000 synthetic lines).
+   - Per-position bits are the Cloze recursion at each position, and they are checked against the line totals.
+4. **Statistic: D_rot (D1).**
+   - S_u = per-unit sums of bits and counts in PHASE_691's 10 pooled bins. U(S) = PHASE_691's
+     `u_shape_signal(buckets)`: copied verbatim, with an empty bin counting 0.0, and checked against the verbatim
+     function.
+   - **Rotations.** For r = 1..R (R = 10), every line of every split is rotated by k_ir ~ Uniform{0, …, n_i − 1}
+     words, with seed `default_rng((819500 + crc32(name) mod 100000, r))`. The rotated corpus is refitted and
+     reselected (KMAX rule) and its test lines scored: the same lines, the same L.
+   - **D_rot = U(Σ_u S_u) − (1/R) Σ_r U(Σ_u S^r_u).**
+   - **Why rotation.** It keeps each line's letters, length, word set and all but one junction, so (a), (b) and the
+     length mix cancel. Only which words occupy which positions is randomised. E[D_rot] = 0 with no line-position
+     vocabulary: the audit's C3 and C5 found 22 of 22 null intervals covering 0.
+   - **Interval.** 2,000 unit draws (test folios or blocks), the same draw applied to the real and the rotated terms;
+     percentile 95%. Seed `default_rng((819100 + crc32(name) mod 100000, context))`.
+5. **Beside it (descriptive, no call):**
+   - **U_pool(real).** C2016's figure re-run under an equal fit, with its interval.
+   - **The rotated term**, (1/R) Σ_r U(S^r): the size of (a) + (b).
+   - **D_rot in the U_w20 form.** A within-line contrast on lines with ≥ 20 scored letters (design audit C1).
+   - **The masked-junction variant (D9).** D_rot with, in each rotated line, the letters within K_r stream units
+     (letters and spaces) of the wrap-junction space excluded; K_r is that rotation's selected k.
+6. **Call (line context; D5).** Pair differences are draw by draw: VOY-ALL's draws minus each NL text's independent
+   draws.
+   - **SURVIVES** iff all of these hold:
+     - D_rot(VOY-ALL)'s interval lies above 0;
+     - all six pair-difference intervals, D_rot(VOY-ALL) − D_rot(NL), lie above 0;
+     - VOY-ALL__B agrees in direction (D17): D_rot(VOY-ALL__B) > 0 and above the largest NL point estimate. Its
+       interval is reported and flagged as under-covering (8 test folios; D15).
+   - **NOT REPRODUCED (opposite sign)** iff D_rot(VOY-ALL)'s interval lies below 0.
+   - **NOT REPRODUCED** iff, otherwise, D_rot(VOY-ALL)'s interval reaches 0, or D_rot(VOY-ALL) is at or below the
+     largest NL D_rot.
+   - **PARTIAL** otherwise. The failing pairs, or the VOY-ALL__B disagreement, are named.
 
-   Each position's bits are the Cloze recursion at that position (`Cloze.bits` on one position). Per line, they must
-   sum to `Cloze.bits` on the line.
-4. **Statistic.** PHASE_691's `buckets()` and `u_shape_signal()`, copied verbatim (they are nested in its `main()`):
-   - position bits pooled over lines, in 10 bins of pos_frac = index / max(1, L − 1);
-   - an empty bin counts as 0.0;
-   - U = (bin 0 + bin 9) / 2 − (bin 4 + bin 5) / 2.
-5. **Uncertainty.** A unit bootstrap over test folios (Voynich) or blocks (NL), as PHASE_810's `boot_ci`:
-   - 2,000 draws, with bins recomputed from pooled unit sums;
-   - percentile 95% intervals for U and for every bin;
-   - seed `default_rng((819100 + crc32(name) mod 100000, context))`.
-6. **Call (primary: line-bounded context; VOY-ALL against the six NL corpora).**
-   - **SURVIVES** iff Voynich's lower U bound exceeds every NL corpus's upper U bound.
-   - **NOT REPRODUCED** iff Voynich's U point estimate is at or below the largest NL point estimate.
-   - **PARTIAL** otherwise.
-7. **Null.** No permutation null enters the call. The comparison class is six NL texts measured the same way. Gate A
-   (§5) describes the instrument.
-8. **Implementation check, run first in the locked run (fidelity).**
-   - On each real corpus the wrapper must reproduce PHASE_810's G0 cloze fit in `entropy810.json`: (k, β), bits per
-     letter to 1e-9, and the number of test letters. These are whole-split aggregates, known before this phase.
-   - If any corpus fails, arm A is **DESCRIPTIVE** (no call).
-   - On shuffled corpora the same match against `entropy810.run` is checked before the lock (§5).
+   **Raw-U contrast (descriptive, the same rule on U_pool):** it **holds** iff all six pair differences U_pool(VOY-ALL)
+   − U_pool(NL) lie above 0.
+7. **Power (D5).**
+   - **Null spreads** (audit C5): the bootstrap SD of D_rot is 0.03–0.05 for VOY-ALL and 0.06–0.09 for NL. A pair
+     difference therefore has an SD of about 0.07–0.10.
+   - **What SURVIVES needs.** At the null, the largest of six NL values is about +0.08 to +0.10. SURVIVES needs
+     D_rot(VOY-ALL) of roughly 0.25 or more for even odds.
+   - **Detection of a planted effect** (audit C4). Planted line-initial vocabulary gave |D_rot| 0.21–0.25, with
+     intervals excluding 0 in a single synthetic corpus.
+   - K-fold cross-fitting was considered and declined (§11).
+8. **Fidelity (D10), totals only.**
+   - At KMAX 4 the wrapper forms no per-position bits. It must reproduce:
+     - PHASE_810's (k, β), bits per letter (to 1e-9) and test-letter count on all eight corpora (`entropy810.json`);
+     - PHASE_810 R3 on C2016's scoring set (`posthoc810_checks.json`).
+   - It runs pre-lock as gate A1, and again in the locked run before any per-position scoring. If it fails there,
+     arm A is not scored.
 
 ## 4. Arm B: statistic and call (`scripts/byt5_819.py`)
 1. **Model and scoring.**
-   - **Model.** `google/byt5-small`, Hugging Face commit 68377bdc18a2ffec8a0533fef03b1c513a4dd49d, from the local
-     cache. It was downloaded anonymously (token=False, telemetry off); 299,637,760 parameters, as PHASE_691.
-   - **Score.** PHASE_691's `compute_byt5_bpc`, imported from `byt5_probe.py` unedited:
-     - the source is one pad token;
-     - the line's bytes and EOS are the teacher-forced decoder labels;
-     - the score is the mean decoder cross-entropy, in bits per byte.
-   - One line per forward pass; max length 512 bytes (no line reaches it).
-2. **Device and precision.**
-   - CUDA if `torch.cuda.is_available()`, else CPU with 4 threads. Idle priority.
-   - **float32 everywhere.** PHASE_691 loaded float16 on CUDA. On CUDA, G0 is also run in float16 as a descriptive.
+   - **Model.** `google/byt5-small`, commit 68377bdc18a2ffec8a0533fef03b1c513a4dd49d, from the local cache. Every
+     snapshot file, weights included, is sha256-hashed at the lock (D19).
+   - **Score.** PHASE_691's `compute_byt5_bpc`, imported unedited: a single pad token as the source, the line as the
+     teacher-forced decoder target, bits per byte including EOS. One line per pass.
+   - **Precision and device.** float32. CUDA if available, else CPU with 4 threads.
+2. **Classes:**
+   - **Voynich:** VOY-ALL; VOY-ALL__B as a descriptive (D17).
+   - **Plain NL:** the six texts.
+   - **Enciphered NL (D3).** The same 300 lines and the same permutations under a fixed seeded derangement of a–z per
+     corpus (`random.Random(819800 + crc32(name) mod 100000)`), with word order and word boundaries kept.
 3. **Conditions per line.**
-   - **real**;
-   - **within (PRIMARY, paired).** The line's own words in a uniform random order (seeded). Identity permutations
-     are not re-drawn; the number of unchanged strings is recorded;
-   - **across (secondary).** The 300 lines' pooled words, shuffled and cut to each line's word count.
-4. **Statistic.**
-   - Per corpus, Δ_i = bpc(real_i) − bpc(within_i), and its mean.
-   - A 95% percentile bootstrap over lines: 5,000 draws, seed per corpus.
-   - A Wilcoxon signed-rank test: two-sided, scipy's default zero handling. Reported, not part of the call.
-5. **Instrument check G0, run first.**
-   - PHASE_691's comparison is re-run with its own samplers (`voynich_lines(50)`, `shuffled_voynich(50)`), in float32.
-   - **Passes** iff the real mean is within 0.2 of 6.96 **and** the shuffled mean is within 0.2 of 6.65 (references
-     6.9608 and 6.6491 from `byt5_probe.json`).
-   - **Also recorded:** the sign of the difference, the Mann–Whitney p, the mean bytes of each sample, and float16
-     on CUDA.
-   - If G0 fails, arm B is **DESCRIPTIVE**: every statistic is reported and no call is made.
-6. **Call (on Δ within).**
-   - **HOLDS** iff Voynich Δ > 0 with its interval excluding 0, **and** every NL corpus has Δ < 0 with its interval
-     excluding 0.
-   - **FAILS** iff Voynich's interval includes 0 or lies below it, **or** Voynich Δ is at or below the largest NL Δ.
-   - **PARTIAL** otherwise.
+   - **real**.
+   - **within (PRIMARY).** Three uniform word permutations of the line (D12). Δ_within = bpc(real) − the mean of the
+     three.
+   - **rot (descriptive; D13).** One rotation by k ~ U{1..n−1}: edge placement changes, junctions are kept.
+   - **across (descriptive; D16).** The pooled words, cut to the line's word count. It is not byte-matched.
+   - Enciphered NL gets real and within only.
+4. **Intervals (D12).** A unit (folio or block) bootstrap, 5,000 draws, for the call. Pair differences are draw by
+   draw from independent unit bootstraps. A line bootstrap and a Wilcoxon signed-rank test are reported, not used.
+5. **Positive controls (D14).** A plain-NL text passes iff its Δ_within interval lies below 0.
+   - A text that fails makes its own comparison uninformative.
+   - **At least 4 of 6 must pass for a call.**
+6. **Call.**
+   - **DESCRIPTIVE** iff fewer than 4 plain-NL controls pass.
+   - **FAILS** iff, otherwise, Voynich Δ_within's interval reaches 0 or lies below it, or Voynich Δ_within is at or
+     below the largest enciphered-NL Δ_within.
+   - **HOLDS** iff, otherwise, all six pair differences, Voynich − enciphered NL, lie above 0.
+   - **PARTIAL** otherwise; the unseparated texts are named.
+   - **Edge-placement flag (D13).** The HOLDS reading names the edge-placement route unless |Δ_rot(VOY)| <
+     0.5 × Δ_within(VOY).
 
-## 5. Gates (controls and synthetic strings only, before the lock; `scripts/cal819.py`)
-- **Gate A (descriptive of the instrument).**
-  - **Input.** The within-line letter shuffle of VOY-ALL and of ENG-691: full size, every split shuffled, word lengths
-    kept.
-  - **Measurement.** Fitted, selected and scored exactly as arm A's primary; U with its 95% unit-bootstrap interval.
-  - **Expectation.** U near 0. A large U on a corpus's own shuffle means the estimator has an edge artefact. Its size
-    is reported beside the call and nothing is subtracted.
-  - **Wrapper check, on the same shuffles.** The wrapper must reproduce `entropy810.run`'s own (k, β) and bits per
-    letter. Otherwise the code is fixed before the lock.
-- **Gate B (pass / fail).** A sanity set of synthetic strings, 5 per group:
-  - repeated-word strings (8–15 copies of one word);
-  - random a–z-and-space strings of 60–150 characters (as PHASE_691's `random_chars`);
-  - random printable-ASCII strings of 60–150 characters.
+## 5. Gates (before the lock; `scripts/cal819.py`; pass rules fixed here)
+`run819.py` refuses to run unless `cal819.json` is non-smoke and every gate passed. No gate is re-run with a new seed
+after a failure: a failure stops the phase for diagnosis and a logged revision.
 
-  **Passes** iff mean bpc is ordered repeated < random letters < random printable. If it fails, the phase stops for a
-  fix before the lock; `run819.py` refuses to start without a passed gate B in `cal819.json`.
-- **Also logged** (no bits): line-length distributions, arm B eligible counts, the environment and the device.
+| Gate | Data | Pass rule |
+|---|---|---|
+| **A1 fidelity** | the 8 PHASE_810 corpora and C2016's 3 scoring sets, real, **totals only** | every corpus at KMAX 4: (k, β) equal to the reference; \|bits per letter − reference\| ≤ 1e-9; test letters equal (`entropy810.json`; `posthoc810_checks.json` R3) |
+| **A2 rotation null** | rot0 = one within-line rotation of each of the 7 primary corpora (seed 819600) | D_rot(rot0) against 10 rotations of rot0 (seed 819700), refitted with the locked code: the Bonferroni interval (|D_rot| ≤ 2.69 × the paired unit-bootstrap sd; family-wise 0.05 over the 7 corpora) covers 0 **in all 7** (v2.1; the all-seven rule on 95% intervals would fail by chance about 30% of the time, §11 item 1). The 95% interval is reported as a descriptive. Only D_rot and its interval are formed |
+| **B1 sanity** | synthetic strings, 5 per group | mean bpc: repeated-word < random a–z < random printable ASCII |
+| **B2 G0** (D11) | PHASE_691's own samplers, `voynich_lines(50)` and `shuffled_voynich(50)`, float32 | \|mean − 6.9608\| ≤ 0.05 and \|SD − 0.5201\| ≤ 0.05 (real); \|mean − 6.6491\| ≤ 0.05 and \|SD − 0.3324\| ≤ 0.05 (shuffled). SD is numpy's population SD, as `byt5_probe.py`. Aggregates only. A pass establishes instrument identity only and is never evidence for the original contrast. float16 on CUDA: descriptive |
+| **B3 enciphered smoke** | 10 letter-shuffled lines of each NL corpus, enciphered | for every corpus: the key is a derangement of a–z; deciphering restores every string; byte counts are kept in every condition; every bpc is finite |
 
 ## 6. Expected outcome (written before any run)
 - **Arm A: SURVIVES expected** (the user's expectation).
-  - Voynich line edges carry their own vocabularies: C956 (192 of 334 tokens zone-exclusive, 2.72× shuffle) and
-    C357 (lines 3.3× more regular than random).
-  - C1430 (a token-information U at line boundaries) points the same way.
-  - A SURVIVES could be helped by line-length composition (§11 Q1).
-- **Arm B: no expectation.**
-  - The pairing removes the length and sampling difference behind 6.96 against 6.65.
-  - The smoke (§9) shows that difference alone gives a gap of the same sign on letter-shuffled lines.
-  - Whether ByT5 finds Voynich's real word order less expected than a shuffle is open.
+  - Voynich line edges carry their own vocabularies: C956 (192 of 334 tokens zone-exclusive, 2.72× shuffle) and C357.
+    Rotation moves those words off the edges.
+  - **Risk of a sign reversal (audit C4).** A distinct line-initial class can make edge letters *more* predictable,
+    since the line-start context identifies it. That outcome is pre-written as "opposite sign".
+- **Arm B: no expectation.** The original gap is explained by the samplers (§1). Whether ByT5 has an order preference
+  for Voynich beyond what it shows for enciphered NL is open.
 
 ## 7. Pre-written readings
-**Arm A**
-- **SURVIVES.**
-  > "With PHASE_810's cloze n-gram fitted to each corpus by its own validation selection and scored with line-bounded
-  > context, Voynich's line-position U-signal is U [CI], above all six NL texts (largest NL upper bound, corpus).
-  > C2016's contrast survives an equally fitted estimator."
+**Arm A** is read on two layers. The primary call speaks to C2016's line-position clause. The raw-U contrast, with the
+like-for-like run, speaks to C2016's figure.
 
-  - **Registry:** C2016 stays Tier 2 with a re-measurement note giving the values, the estimator, the NL set and the
-    gate A size.
-  - **Wording limits:**
-    - the note covers the measurement only, not C2016's interpretive clauses;
-    - the NL "lines" are clause chunks, print-line fragments or verse lines;
-    - the values are n-gram bits, not comparable with the transformer's.
-- **NOT REPRODUCED.**
-  > "With an equally fitted estimator, Voynich's U-signal (U [CI]) is at or below the largest NL value (U, corpus). The
-  > excess in C2016 came with NL curves from transformers that fit NL worse than Voynich (PHASE_810)."
+- **Layer 1, the D_rot call.**
+  - **SURVIVES.**
+    > "In every corpus fitted equally well (k chosen per corpus on an extended grid), Voynich's line edges cost more
+    > cloze bits than a within-line word rotation of the same lines predicts (D_rot [CI]). The excess is larger than in
+    > three structured-unit NL texts (LAT-691 and ENG-691 clause chunks, ITA-DANTE verse lines) and in three
+    > arbitrary-cut texts (print-line fragments), and Currier B alone agrees in direction."
 
-  - **Registry:** C2016 to Tier 3 on a named flaw (unequal fit), null-driven. Route back: a transformer re-run with a
-    fit gate.
-  - **Wording limits:**
-    - Voynich's own U and profile are recorded;
-    - never "Voynich lines have no U-shape";
-    - C1430 (token information, a different layer) is not touched.
-- **PARTIAL.**
-  > "Voynich's U-signal is above every NL point estimate, but its interval reaches the interval of [named NL texts]."
+    - **Registry:** C2016 stays Tier 2, restated to this measurement, with a re-measurement note: the values, the
+      estimator, the chosen k, the NL set by unit type, and the masked-junction result.
+    - **Masked variant.** If it does not also separate Voynich from all six (`masked_holds` false), the note adds:
+      "the excess depends partly on the letters next to the rotation's wrap junction (D9)".
+    - **Wording limits:**
+      - exceeding the arbitrary-cut texts is a floor;
+      - the interpretive clauses stay Tier 3.
+  - **PARTIAL.** A scope note on C2016 naming the unseparated texts (with unit type), or the Currier B disagreement;
+    no tier change.
+  - **NOT REPRODUCED.** The line-position clause goes to Tier 3 (null-driven):
+    > "Under an equal fit, the line-edge excess over a rotation of the same lines is not larger in Voynich than in
+    > natural language."
+  - **NOT REPRODUCED (opposite sign).** The line-position clause goes to Tier 3:
+    > "Voynich lines carry line-position structure that makes edge letters more predictable than a rotation predicts,
+    > not less; C2016's U-shape is not a line-position excess."
 
-  - **Registry:** a scope note on C2016 naming those texts; no tier change.
-- **DESCRIPTIVE (the fidelity check failed).**
-  - The wrapper did not reproduce PHASE_810's fit; no call.
-  - **Registry:** the C2016 flag stays OPEN with the descriptive figures attached; the failure is diagnosed first.
+    The opposite-sign result is recorded for follow-up and is not registered here.
+- **Layer 2, C2016's figure** (the raw-U contrast, read with the like-for-like run).
+  - **Raw U holds.** The figure stands as a Tier 2 measurement under an equal fit:
+    > "Voynich's line-edge letters cost more cloze bits, relative to mid-line letters, than NL's."
+  - **Raw U holds and layer 1 is NOT REPRODUCED: "U holds, D_rot does not".**
+    > "C2016's U-shape figure holds under an equal fit, but it is carried by word edges and context (what a rotation
+    > keeps), not by line-position vocabulary."
 
-**Arm B**
+    C2016 is restated to the figure; its "position-conditional / line architecture" clause goes to Tier 3.
+  - **Raw U does not hold.** The cause is read from the like-for-like run:
+    - **"Not reproduced on C2016's own corpora"** (on its own lines, U_pool(VOY-691) ≤ the larger of LAT-691-orig and
+      ENG-691-orig): **the estimator.** The figure goes to Tier 3 on the named flaw, unequal fit (null-driven). Route
+      back: a transformer re-run with a fit gate.
+    - **"Reproduced on C2016's own corpora"** (both pair intervals above 0): **only against the new NL texts, not the
+      estimator.** The figure goes to Tier 3 on its comparison class: the contrast does not extend to four more NL
+      texts. "Unequal fit" is not cited.
+    - **"Unresolved"** (otherwise): Tier 3, with the cause not attributed.
+- **If both layers fail,** C2016 goes to Tier 3 as a whole.
+
+**Arm B.**
+- **Under every outcome** (D2):
+  - Leg 3's 6.96 against 6.65 and leg 2's 67% are recorded as void (§1): a broken baseline, shown on shuffled data
+    by this phase's v1 smoke.
+  - Leg 3's evidence is replaced by the paired measurement.
+  - The tier decision on leg 2 is the user's.
+  - No reading keeps C2022 on the old legs. C2022's core is at most leg 1, which has no shuffled or equal-fit
+    control (D20).
 - **HOLDS.**
-  > "Under ByT5-small, real Voynich lines cost more bits per byte than the same lines with their words shuffled
-  > (Δ [CI], n 300), while six NL texts cost fewer than their shuffles (Δ range)."
+  > "Under ByT5-small, real Voynich lines cost more bits per byte than the same lines word-shuffled (Δ [CI], n 300).
+  > The excess is larger than for every NL text enciphered by letter substitution (pair intervals) and opposite to
+  > plain NL (k of 6 positive controls)."
 
-  - **Registry:** C2022 kept with a scope note.
-  - **Wording limits:**
-    - the contrast is relative to ByT5's pretrained priors and its out-of-design scoring (§11 Q8);
-    - it is not a fitted model of Voynich;
-    - never "alien to natural language" or "constructed notation" on this leg alone.
+  - **Registry:** the NL-contrast clause rests on this measurement alone, restated: "real Voynich word order is less
+    expected than its own shuffle under ByT5's pretrained priors, unlike plain NL and unlike letter-substituted NL".
+    It becomes Tier 2 at bookkeeping with the user's word.
+  - **Edge-placement route.** If the flag (§4.6) is set, add: "the excess may come from which words stand at the line
+    edges (the rotation shows a comparable Δ), not from word junctions".
+  - **Wording limits:** never "alien to natural language" or "constructed notation".
+- **PARTIAL.** Voynich Δ exceeds every enciphered-NL point estimate but is not separated from [named].
+  - **Registry:** the NL-contrast clause goes to Tier 3. The old evidence is void, and the new measurement does not
+    separate Voynich from letter-substituted NL. The result is recorded as the route back (more lines).
 - **FAILS.**
-  - C2022 is restated to its supported core, legs 1–2: "Voynich has substantial learnable structure". The
-    NL-contrast clause is demoted to Tier 3 (named flaws: unpaired, length-mismatched samples; no NL control).
-  - **Rival-exclusion documents** (at bookkeeping, as PHASE_810 did for C2015): C2022 is removed from the basis of
-    "natural language written one token per word: excluded" in STATUS_BRIEF §4, `CORE/frozen_conclusion.md`,
-    `CORE/falsifications.md` and `CORE/model_boundary.md`. C132 remains.
-  - **Wording limit:** never "Voynich is natural language"; this leg simply no longer separates it.
-- **PARTIAL** (Voynich Δ > 0 and above every NL Δ, but at least one NL text without a clear reverse effect).
-  - **Registry:** a scope note on C2022 naming those texts; no tier change.
-- **DESCRIPTIVE (G0 failed).**
-  - The instrument does not reproduce PHASE_691's numbers. The paired results are reported descriptively.
-  - **Registry:** the C2022 flag stays OPEN with them attached.
+  - **Voynich within the enciphered range.**
+    > "ByT5 shows no order preference for text it cannot read; this leg cannot separate Voynich from enciphered NL."
+  - **Voynich Δ < 0 with its interval below 0.**
+    > "ByT5 prefers Voynich's real order, as for readable text; the clause is contradicted."
+  - **Registry:** the NL-contrast clause goes to Tier 3 on that ground (null-driven). C2022 is restated to at most
+    leg 1.
+  - **Rival-exclusion documents** (at bookkeeping): C2022 is removed from the basis of "natural language written one
+    token per word: excluded" in STATUS_BRIEF §4, `CORE/frozen_conclusion.md`, `CORE/falsifications.md` and
+    `CORE/model_boundary.md`. C132 remains.
+- **DESCRIPTIVE (fewer than 4 of 6 positive controls).**
+  > "ByT5's scoring shows no order sensitivity on enough NL texts; no call."
+
+  - **Registry:** the NL-contrast clause goes to Tier 3 ("untested by a sensitive instrument"; the old evidence is
+    void). C2022 is restated to at most leg 1, and the rival-exclusion documents are changed as under FAILS.
 
 **Both arms.**
-- Neither arm bears on the Tier-0 sentence.
+- Neither bears on the Tier-0 sentence.
 - Registry changes are applied at bookkeeping with the user's word.
 
 ## 8. Locked descriptives (same run; no call)
 - **Arm A:**
-  - per-bin profiles with intervals for every corpus;
-  - the stream-context run for every corpus;
-  - VOY-ALL__B (line and stream context);
-  - line-length distributions in words and letters, test and all splits;
-  - (k, β), bits per letter, positions and units per corpus.
+  - per corpus: U_pool, the rotated term, the bins with intervals, D_masked, D_rot(w20), k / β / KMAX for the real fit
+    and for each rotation;
+  - the stream-context D_rot (VOY-ALL, VOY-ALL__B, LAT-EBEN, LAT-PICC, GER-BR1500, ITA-DANTE);
+  - the like-for-like U_pool (line bootstrap, because the PHASE_691 NL test lines share one folio id) against C2016's
+    +0.281 / +0.091 / −0.066;
+  - line lengths in words and letters.
 - **Arm B:**
-  - Δ against the across-line shuffle for every corpus;
-  - bpc levels per condition;
+  - Δ_rot and Δ_across for every corpus (Δ_across is not byte-matched);
+  - plain-NL pair differences;
+  - VOY-ALL__B;
+  - bpc levels;
   - per-line records;
-  - G0's Mann–Whitney p, the bytes of each sample, the sign of the difference, and float16 on CUDA.
+  - line-bootstrap intervals and Wilcoxon p.
 
 ## 9. Exposure
 - **Known before this phase:**
-  - C2016's figures (U +0.281 / +0.091 / −0.066; Voynich bins 0, 4–5 and 9 at 1.055, 0.804 and 1.154);
-  - C2022's figures, and `byt5_probe.json` in full (real 6.961, shuffled 6.649, char-permuted 7.451, Latin prose
-    5.264, English prose 5.027, random 7.172);
-  - PHASE_810's whole-split cloze figures and (k, β) per corpus, and its R3 like-for-like totals.
-- **Computed by this phase before the lock:**
-  - line counts and lengths (words, letters) per corpus, and arm B's eligible counts;
-  - the position rule's check on synthetic lines;
-  - a CPU timing on synthetic strings;
-  - the smokes, on within-line letter shuffles (a quarter of the units for arm A; 10 lines per corpus for arm B):
-    - **cal819 smoke, gate A.** VOY-ALL shuffle U +0.055 [+0.010, +0.174]; ENG-691 +0.024 [−0.093, +0.149]; k 1,
-      β 16 for both; wrapper = entropy810.run on both.
-    - **cal819 smoke, gate B.** 3.534 < 7.162 < 10.354.
-    - **run819 smoke, arm A** (another shuffle seed). Shuffled VOY-ALL U +0.149 [+0.106, +0.276]; the six NL
-      shuffles −0.090 to +0.063.
-    - **run819 smoke, G0** (on the samplers' lines, letter-shuffled, 10 each). "Real" 7.86 against "shuffled" 7.38;
-      mean bytes 52 against 62; float16 within 0.01 of float32.
-    - **run819 smoke, arm B Δ (within).** Between −0.18 and +0.02 on n = 10.
-- **Not computed:**
-  - per-position bits of any real corpus;
-  - any ByT5 score of a real line, G0 included. G0 scores PHASE_691's real lines, so it runs only in the locked run.
+  - C2016's and C2022's figures, and `byt5_probe.json` in full;
+  - PHASE_810's whole-split cloze figures, its (k, β) per corpus and its R3 totals.
+- **Computed before the lock, by the audit** (letter shuffles, rotations, synthetic text; U levels of rotated or
+  word-shuffled corpora not printed):
+  - **C1, letter shuffles, full size, 3 seeds (D4).**
+    - VOY-ALL U_pool −0.017 / −0.028 / −0.012; NL −0.030 to +0.073; VOY-ALL__B −0.027 to +0.034.
+    - In VOY-ALL, r(log L, mean bits) is +0.25 to +0.28. The v1 smoke's +0.149 (and +0.055) was a 6-unit bootstrap
+      artefact.
+  - **C2, synthetic length slope.** U_pool moves by at most +0.02.
+  - **C3 and C5, rotation nulls.** 22 of 22 intervals cover 0. Null bootstrap SD: VOY-ALL 0.03–0.05, NL 0.06–0.09.
+  - **C4, synthetic world.** U +0.07 to +0.17 with no position effect; D_rot −0.06 and +0.02 there; a planted effect
+    gave −0.25 and −0.21 (detected).
+- **Computed before the lock, by this phase:**
+  - line counts and lengths, and eligible counts;
+  - the position-rule check;
+  - CPU timing on synthetic strings;
+  - fit timing and selected k on rotated corpora (no bits reported);
+  - **v1 smokes** (letter shuffles): the G0 calibration fact (§1), and arm B Δ −0.18 to +0.02 at n 10;
+  - **v2 smokes** (letter-shuffled quarter corpora; R 2; 10 lines per corpus):
+    - gate code paths all ran; A1 matched entropy810.run; A2 covered 0 in 7 of 7; B1 3.53 < 7.16 < 10.35; B3 passed;
+      B2 failed, as expected on letter-shuffled lines;
+    - **arm A:** D_rot on shuffled VOY-ALL +0.143 [+0.066, +0.299] and VOY-ALL__B +0.334 [+0.074, +0.678], on 6 and 7
+      units. This is the D15 under-coverage again; at full size the audit found 22 of 22 null intervals covering 0;
+    - **arm B:** 1 of 6 plain-NL controls passed on unreadable shuffled text, so the call was DESCRIPTIVE (the rule
+      working as intended).
+- **Pre-lock gates touching real text (aggregates only):**
+  - A1 forms totals already in PHASE_810's records;
+  - B2 forms G0's means and SDs on PHASE_691's 100 sampler lines (D11, D18). No Δ is computed.
+- **Not computed before the lock:**
+  - per-position bits, U or D_rot of any real corpus;
+  - any ByT5 score of the arm B lines.
 
 ## 10. Procedure
-1. Design audit (lean-expert) of this draft and the scripts.
-2. Calibration (`cal819.py`): gates A and B. Any revision is logged.
-3. Smoke (`PHASE819_SMOKE=1 run819.py`).
-4. Lock: `run819.py --write-checksums`, commit, then tag `phase819-lock`. The checksum file covers:
+1. Confirmation pass (lean-expert) on v2.
+2. Calibration (`cal819.py`): gates A1, A2, B1, B2 and B3. A failure leads to a logged revision, not a reseed.
+3. Smoke: `PHASE819_SMOKE=1 run819.py`. Any non-empty value selects the smoke; "0" does too, harmlessly, because the
+   smoke writes separate files.
+4. Lock: `run819.py --write-checksums`, commit, tag `phase819-lock`. The checksum file covers:
    - the scripts, this file and `cal819.json`;
-   - PHASE_810's eight corpora, `build_report.json`, `entropy810.py`, `entropy810.json` and `build_corpora810.py`;
-   - PHASE_691's `byt5_probe.py`, `code_lm_probe.py`, `corpus_{train,val,test}.jsonl` and `byt5_probe.json`;
-   - an environment line: Python, numpy, scipy, torch and transformers versions, and the model commit.
-
-   `run819.py` refuses to run if the tag, the checksum file or a passed gate B is missing, or if any checksum differs.
-5. One run (`run819.py`). It refuses to start if `run819.json` or `run819_log.txt` exists. Raw results are committed,
-   then a lean results check, then the write-up.
+   - PHASE_810's eight corpora, `build_report.json`, `entropy810.py` / `.json`, `build_corpora810.py`,
+     `diag810_p691.py`, `posthoc810_checks.py` / `.json`;
+   - PHASE_691's `byt5_probe.py`, `code_lm_probe.py`, its Voynich, Latin and English corpus files and
+     `byt5_probe.json`;
+   - the environment line, and the sha256 of every cached model file.
+5. One run (`run819.py`), then the raw results are committed, then a lean results check, then the write-up.
 
 **Interpreter.** `C:\Users\epilectrik\AppData\Local\Programs\Python\Python311\python.exe` (Python 3.11.4, torch
-2.2.1+cu121, transformers 4.31.0, numpy 1.26.3, scipy 1.12.0). It is the only install with transformers: the default
-pyenv Python and `.venv_gpu` lack it.
+2.2.1+cu121, transformers 4.31.0, numpy 1.26.3, scipy 1.12.0). It is the only install with transformers.
 
-**Runtime and memory** (per-line and per-fit costs measured on the smokes at Idle priority; totals extrapolated):
-- **Arm A.** 13 s for all 16 fits on a quarter of the units, so about 1–2 minutes at full size.
-- **Arm B on CUDA.** 24 ms per line (210 smoke lines in 5 s), so about 3 minutes for 6,300 lines plus G0 (100 lines in
-  float32, 100 in float16) and two model loads.
-- **Arm B on CPU.** 270 ms per line (synthetic strings of about 65 bytes), so about 30 minutes.
-- **Peak memory.** Host RSS 3.3 GB on CUDA (2.7 GB on CPU); GPU 1.2 GB allocated.
+**Runtime and memory** (per-fit and per-string costs measured; totals extrapolated):
+- **Costs.** A full-size fit takes about 5.5 s at KMAX 8 and about 13 s when it must extend to 10. ByT5 takes 25 ms per
+  string on CUDA and 270 ms on CPU.
+- **`cal819.py`.** About 13–15 minutes, almost all of it gate A2 (77 fits).
+- **`run819.py`, arm A.** About 20–25 minutes: 88 primary fits, 66 stream fits, the like-for-like run and fidelity.
+- **`run819.py`, arm B.** About 9–10 minutes for 21,600 strings on CUDA (about 100 minutes on CPU).
+- **Peak memory.** About 3.3 GB host (the CUDA context) and 1.2 GB GPU. Arm A fits peak below 1.2 GB.
 
 **Interruptions.**
 - `run819.py` writes `run819.partial.json` after every corpus, and `run819.json` atomically after each call and at the
   end.
-- If a run is cut off, its log and JSON are kept as `run819_cutoff_log.txt` and `run819_cutoff.json`. The run is
+- If a run is cut off, its log and JSON are kept as `run819_cutoff_log.txt` and `run819_cutoff.json`; the run is
   repeated once with the same inputs and seeds, and both records are committed.
 
-## 11. Open design questions (for the audit; nothing here has been changed in the design)
-1. **Line-length composition can move U with no positional effect.**
-   - **Mechanism.** Every line puts its first and last letters in bins 0 and 9. Lines of 2–5, 7 or 9 letters put
-     nothing in bin 4. If bits per letter differ by line length (composition), U moves.
-   - **Why it matters here.** VOY-ALL has many short lines: AZC rings and radii, with a test p10 of 10 letters against
-     15–24 for NL.
-   - **Smoke hint.** The smoke edge bins hold 470 and 479 positions against 398–435 elsewhere, and two letter
-     shuffles of a quarter of VOY-ALL gave U +0.055 and +0.149, against −0.090 to +0.063 for the NL shuffles. At that
-     size the noise is about ±0.07, so this is a hint, not a measurement; gate A measures it at full size.
-   - **The gap.** The design subtracts nothing, so a SURVIVES could rest partly on composition × length. C2016 pooled
-     the same way.
-   - **Options:**
-     - call on U(real) − U(own letter shuffle);
-     - restrict to a common line-length band (for example ≥ 20 letters);
-     - make VOY-ALL__B co-primary (B lines 31–67 letters);
-     - fixed-weight length strata.
-2. **Gate A cannot see the context-truncation artefact.**
-   - A letter shuffle removes context dependence, so the cloze selects k = 1 (smoke) and the edges lose nothing.
-   - On real text, line-bounded edges lose the context each corpus uses (k 2 for Voynich, 4 for NL), so the artefact
-     scales with each corpus's context use.
-   - A within-line **word** shuffle control would keep within-word dependence and remove line-position vocabulary.
-3. **The k grid binds for NL.**
-   - PHASE_810 chose k = 4, the grid maximum, for all six NL corpora; an extended grid chose 6 for LAT-691 and
-     ENG-691 (PHASE_810 R2, R10). The NL fits are therefore not at their best bound.
-   - A larger k helps interior letters more than edge letters, so the cap plausibly lowers NL U: a bias toward
-     SURVIVES.
-   - A descriptive with KMAX 6 (set in the wrapper's process, no file edited) would size it.
-4. **What an NL line is.**
-   - The corpora use clause chunks, print-line fragments and verse lines; a Voynich line is a physical line.
-   - LAT-691 and ENG-691 are in PHASE_691's random line order: their stream-context descriptive is not meaningful, and
-     their blocks are random line sets.
-5. **The intervals carry test-sampling variance only**, not training or selection variance (PHASE_810 R1).
-   - VOY-ALL__B has 8 test folios.
-   - Gate A has no threshold and no consequence ("near 0" is undefined).
-6. **G0's rule.**
-   - Both levels within 0.2 allows the difference to range from −0.09 to +0.71, or change sign. Should the same sign
-     be required as well?
-   - The smoke shows the samplers' length mismatch alone gives a gap of the same sign on letter-shuffled lines.
-   - PHASE_691's transformers version is unrecorded; G0's registered instrument is float32.
-7. **Wilcoxon is reported but not used in the call.**
-   - Six NL comparisons, no correction.
-   - HOLDS needs all six NL texts to be clearly negative. ITA-DANTE lines are short (35 bytes in the smoke).
-8. **`compute_byt5_bpc` is not a masked LM, although its docstring says so.**
-   - It is ByT5's decoder scoring the line from a single pad token. That is out of design for a span-corruption
-     model, and the mean includes EOS.
-   - It is C2022's instrument and is kept. Δ measures order preference under a pretrained NL prior, not Voynich's own
-     structure.
-9. **Text form.**
-   - The NL lines are lowercase a–z without punctuation (PHASE_691's NL prose samples kept both).
-   - The form is symmetric across conditions, but the levels are not comparable with 5.26 and 5.03.
-10. **The fidelity check sits inside the locked run** (§3.8).
-    - A failure would come after the real per-position bits exist.
-    - A pre-lock check on the real corpora would compute only known aggregates, but it would also compute per-position
-      bits in memory, which §9 excludes.
+## 11. Remaining open questions (for the confirmation pass)
+1. **Gate A2's all-seven rule.** With seven independent 95% intervals, the chance of at least one exclusion at the
+   null is up to about 30%; the audit's 22 of 22 suggests the intervals run conservative. A failure stops the phase
+   for diagnosis. Options: allow one exclusion, or use 99.3% intervals for the gate.
+2. **Masked-junction variant.** It is descriptive here, per the coordinator; audit D9 asked for SURVIVES under both.
+   The SURVIVES reading states the masked result either way.
+3. **The KMAX ceiling of 16** could bind on some fit. It is recorded per fit, with no rule beyond that.
+4. **VOY-ALL__B's 8 test folios.** Its interval under-covers (v2 smoke). Its role is direction only.
+5. **K-fold cross-fitting (D5, optional): declined before calibration.** It would replace PHASE_810's split and fit
+   gate, fidelity would cover only the original split, and it multiplies arm A's fits by 5. Power is stated in §3.7
+   instead.
+6. **Arm B details.** The within permutations are not derangements, and identical strings are counted. The enciphered
+   texts keep word-pattern structure by design: same structure, unfamiliar surface.
+7. **HOLDS would make a new measurement the clause's sole basis.** It is a model-relative measurement, not a
+   mechanism. Its Tier 2 status is applied only with the user's word.
+
+## Design audit of v1: disposition (`results/audit/lean_design_audit_v1.md`)
+| Item | Severity | Disposition |
+|---|---|---|
+| D1 U does not measure line position | BLOCKING | Adopted: D_rot primary (R 10, pooled bins, paired unit bootstrap), raw U / rotated term / U_w20 beside it, the masked variant, gate A2, the split reading pre-written (§3.4–3.6, §5, §7) |
+| D2 arm B readings keep void evidence | BLOCKING | Adopted: legs 2–3 void under every outcome as a calibration fact; Q-B is a new question; no reading keeps C2022 on the old legs; core at most leg 1 (§1, §7) |
+| D3 no familiarity control | BLOCKING | Adopted: enciphered NL (fixed seeded derangement, same lines and permutations); the call is against it; three classes (§4) |
+| D4 length-mix worry not borne out | SHOULD-FIX | Adopted: C1 recorded (§9); the v1 §11 Q1 threat dropped |
+| D5 power; interval separation | SHOULD-FIX | Adopted: per-pair difference intervals; power statement (§3.7). Cross-fitting declined (§11 Q5) |
+| D6 k grid binds | SHOULD-FIX | Adopted: KMAX 8, +2 while capped, ceiling 16, recorded per fit; fidelity at 4 |
+| D7 arbitrary-cut NL | SHOULD-FIX | Adopted: unit-type table; readings name both groups; stream descriptive drops LAT-691 and ENG-691 |
+| D8 NOT REPRODUCED cause | SHOULD-FIX | Adopted: like-for-like descriptive; three pre-written cause readings; "unequal fit" only in the first |
+| D9 wrap junction | SHOULD-FIX | Adopted as a descriptive, per the coordinator; the SURVIVES note states it; the audit's "required under both" is §11 Q2 |
+| D10 fidelity after per-position bits | SHOULD-FIX | Adopted: totals-only mode; pre-lock gate A1; repeated first in the run; arm A not scored on failure |
+| D11 G0 rule | SHOULD-FIX | Adopted: ±0.05 on means and SDs, pre-lock (B2), aggregates only, identity only |
+| D12 arm B clustering | SHOULD-FIX | Adopted: unit bootstrap for the call; 3 within-shuffles averaged; line bootstrap descriptive |
+| D13 edge placement | SHOULD-FIX | Adopted: rotation condition; HOLDS names the route unless \|Δ_rot\| < 0.5 Δ_within |
+| D14 NL Δ < 0 not guaranteed | SHOULD-FIX | Adopted: positive controls; at least 4 of 6 for a call |
+| D15 test-sampling variance only | NOTE | Recorded; VOY-ALL__B flagged; seen again in the v2 smoke |
+| D16 across-line not byte-matched | NOTE | Recorded in §4.3 and §8 |
+| D17 VOY-ALL mixes A, B, AZC | NOTE | Adopted: VOY-ALL__B direction required for SURVIVES; added to arm B as a descriptive |
+| D18 exposure and procedure | NOTE | Adopted: gates pre-lock; C1 taken from the audit's full-size run (k = 1 there, unaffected by the KMAX rule) |
+| D19 code review | NOTE | Adopted: model files sha256 in the checksums; SMOKE trigger documented |
+| D20 outside scope (leg 1) | NOTE | In the readings |
+| D21 scored lines | NOTE | Tied by the like-for-like run (D8) |

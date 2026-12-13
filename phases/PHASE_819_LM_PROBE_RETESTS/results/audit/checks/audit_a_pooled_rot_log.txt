@@ -1,0 +1,8 @@
+C5 VOY-ALL     rot0 seed 3: D_pool -0.0450 [-0.1075,+0.0093] boot sd 0.0297
+C5 VOY-ALL     rot0 seed 4: D_pool -0.0278 [-0.1258,+0.0631] boot sd 0.0491
+C5 LAT-691     rot0 seed 3: D_pool +0.0331 [-0.1501,+0.1927] boot sd 0.0867
+C5 LAT-691     rot0 seed 4: D_pool +0.0025 [-0.1679,+0.1617] boot sd 0.0855
+C5 ITA-DANTE   rot0 seed 3: D_pool +0.0358 [-0.0847,+0.1506] boot sd 0.0610
+C5 ITA-DANTE   rot0 seed 4: D_pool +0.0335 [-0.0793,+0.1555] boot sd 0.0619
+C5 GER-BR1500  rot0 seed 3: D_pool +0.0859 [-0.0936,+0.2607] boot sd 0.0911
+C5 GER-BR1500  rot0 seed 4: D_pool -0.0514 [-0.2206,+0.1185] boot sd 0.0874

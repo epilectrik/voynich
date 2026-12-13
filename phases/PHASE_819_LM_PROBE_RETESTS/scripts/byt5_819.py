@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
-"""PHASE_819 arm B (C2022 leg 3): ByT5-small bits per byte on real lines against the same lines word-shuffled
-(PRE_REGISTRATION §4, §5).
+"""PHASE_819 arm B, v2: does real Voynich word order score worse than its own shuffle under ByT5-small, against plain
+NL (positive controls) and enciphered NL (familiarity controls)? (PRE_REGISTRATION §4, §5)
 
 Library only (no work at import; torch, transformers and the PHASE_691 modules are imported inside functions).
-- Scoring: PHASE_691's compute_byt5_bpc (phases/PHASE_691_VOYNICH_CHARLM/scripts/byt5_probe.py, imported unedited):
-  the source is a single pad token, the line is the teacher-forced decoder target, and the score is the mean decoder
-  cross-entropy over the line's bytes and EOS, in bits. One line per forward pass, as PHASE_691.
-- Model: google/byt5-small from the local Hugging Face cache (downloaded anonymously if absent: token=False, telemetry
-  off). CUDA if available, else CPU with 4 threads. float32 (PHASE_691 loaded float16 on CUDA).
-- G0 uses PHASE_691's own samplers (code_lm_probe.voynich_lines, shuffled_voynich).
+- Scoring: PHASE_691's compute_byt5_bpc (byt5_probe.py, imported unedited): a single pad token as the source, the line
+  as the teacher-forced decoder target, mean decoder cross-entropy over the line's bytes and EOS, in bits. One line per
+  forward pass. Model google/byt5-small from the local cache (downloaded anonymously if absent), float32; CUDA if
+  available, else CPU with 4 threads.
+- Conditions per line: real; within (3 uniform word permutations of the line, averaged: PRIMARY); rotation (one
+  non-identity rotation: edge placement changes, junctions kept; descriptive); across (pooled words cut to the line's
+  word count; descriptive, not byte-matched). Enciphered NL: the same lines and permutations under a fixed seeded
+  derangement of a-z per corpus (real and within only).
+- Intervals: unit (folio or block) bootstrap for the call; line bootstrap and Wilcoxon descriptive.
+- G0 (pre-lock, cal819): PHASE_691's own samplers (code_lm_probe.voynich_lines, shuffled_voynich); aggregates only.
 """
+import hashlib
 import os
 import random
+import string
 import sys
 import time
 import zlib
@@ -26,6 +32,7 @@ P691 = ROOT / 'phases' / 'PHASE_691_VOYNICH_CHARLM'
 P691S = P691 / 'scripts'
 P691_INPUTS = [P691S / 'byt5_probe.py', P691S / 'code_lm_probe.py'] + \
     [P691 / 'data' / f'corpus_{s}.jsonl' for s in ('train', 'val', 'test')] + \
+    [P691 / 'data' / d / f'corpus_{s}.jsonl' for d in ('lang_latin', 'lang_english') for s in ('train', 'val', 'test')] + \
     [P691 / 'results' / 'predictions' / 'byt5_probe.json']
 
 MODEL = 'google/byt5-small'
@@ -33,12 +40,19 @@ DTYPE = 'float32'
 MAX_LENGTH = 512
 N_B = 300
 MINW, MAXW = 5, 30
+N_WITHIN = 3
 NBOOT_B = 5000
+MIN_POS_CONTROLS = 4
 SEED_B = 819_300
 SEED_SANITY = 819_400
+SEED_CIPHER = 819_800
+SEED_ENC_SMOKE = 819_850
 G0_N = 50
-G0_REF = {'real': 6.96077815118911, 'shuffled': 6.649133480247079}  # PHASE_691 byt5_probe.json (C2022: 6.96, 6.65)
-G0_TOL = 0.2
+# PHASE_691 byt5_probe.json (C2022: 6.96, 6.65); SDs are numpy's population SD, as byt5_probe.py computes them
+G0_REF = {'real_mean': 6.96077815118911, 'shuffled_mean': 6.649133480247079,
+          'real_sd': 0.5201458902651995, 'shuffled_sd': 0.33243882642247835}
+G0_TOL = 0.05
+LETTERS = string.ascii_lowercase
 
 _P691 = None
 
@@ -70,14 +84,36 @@ def setup_device():
     return 'cpu'
 
 
-def model_commit():
-    """Commit hash of the cached google/byt5-small snapshot (refs/main), or None."""
+def _snapshot_dir():
     try:
         from huggingface_hub.constants import HF_HUB_CACHE
-        p = Path(HF_HUB_CACHE) / ('models--' + MODEL.replace('/', '--')) / 'refs' / 'main'
-        return p.read_text().strip() if p.exists() else None
+        base = Path(HF_HUB_CACHE) / ('models--' + MODEL.replace('/', '--'))
+        ref = base / 'refs' / 'main'
+        if not ref.exists():
+            return None, None
+        commit = ref.read_text().strip()
+        return commit, base / 'snapshots' / commit
     except Exception:
-        return None
+        return None, None
+
+
+def model_commit():
+    return _snapshot_dir()[0]
+
+
+def model_files_sha256():
+    """sha256 of every file in the cached snapshot (weights included; design audit D19)."""
+    commit, snap = _snapshot_dir()
+    if snap is None or not snap.exists():
+        return {}
+    out = {}
+    for p in sorted(snap.iterdir()):
+        h = hashlib.sha256()
+        with open(p.resolve(), 'rb') as f:
+            for chunk in iter(lambda: f.read(1 << 22), b''):
+                h.update(chunk)
+        out[p.name] = h.hexdigest()
+    return out
 
 
 def env_fingerprint():
@@ -119,18 +155,37 @@ def score_texts(model, tok, texts, device, log=None, label=''):
         bpc, n = BP.compute_byt5_bpc(model, tok, t, device, MAX_LENGTH)
         out.append(bpc)
         ns.append(n)
-        if log and (i + 1) % 100 == 0:
+        if log and (i + 1) % 300 == 0:
             log(f"    {label} {i + 1}/{len(texts)} ({time.time() - t0:.0f} s)")
     return out, ns, time.time() - t0
 
 
 def letter_shuffle_text(text, rng):
-    """Within-line letter shuffle of a space-separated line (word lengths kept)."""
+    """Within-line letter shuffle of a space-separated line (word lengths kept): smoke data."""
     words = text.split(' ')
     letters = [c for w in words for c in w]
     rng.shuffle(letters)
     it = iter(letters)
     return ' '.join(''.join(next(it) for _ in w) for w in words)
+
+
+def cipher_for(name, seed=SEED_CIPHER):
+    """A fixed seeded derangement of a-z (no letter maps to itself) for one corpus."""
+    rng = random.Random(name_seed(seed, name))
+    while True:
+        p = list(LETTERS)
+        rng.shuffle(p)
+        if all(a != b for a, b in zip(LETTERS, p)):
+            return dict(zip(LETTERS, p))
+
+
+def encipher(text, key):
+    return ''.join(key.get(c, c) for c in text)
+
+
+def decipher(text, key):
+    inv = {v: k for k, v in key.items()}
+    return ''.join(inv.get(c, c) for c in text)
 
 
 def eligible(lines):
@@ -146,13 +201,18 @@ def sample_lines(lines, n, seed):
 
 
 def add_conditions(sample, seed):
-    """within: the line's own words in a uniform random order (PRIMARY; same bytes). across: the pooled words of the
-    sample, shuffled and cut to each line's word count (secondary)."""
+    """within: N_WITHIN uniform permutations of the line's words (identity not re-drawn). rot: one rotation by
+    k ~ U{1..n-1}. across: the pooled words, shuffled and cut to each line's word count."""
     rng = random.Random(seed)
     for s in sample:
-        w = list(s['words'])
-        rng.shuffle(w)
-        s['within'] = w
+        ws = []
+        for _ in range(N_WITHIN):
+            w = list(s['words'])
+            rng.shuffle(w)
+            ws.append(w)
+        s['within'] = ws
+        k = rng.randint(1, len(s['words']) - 1)
+        s['rot'] = s['words'][k:] + s['words'][:k]
     pool = [w for s in sample for w in s['words']]
     rng.shuffle(pool)
     pos = 0
@@ -163,56 +223,127 @@ def add_conditions(sample, seed):
     return sample
 
 
-def delta_stats(d, rng, nboot=NBOOT_B):
+def boot_stats(d, units, rng, nboot=NBOOT_B):
+    """Mean of d with a unit bootstrap (the call's interval: line-weighted mean of resampled units), a line bootstrap
+    and a Wilcoxon signed-rank test (descriptive). Returns (stats, unit-bootstrap draws)."""
     from scipy.stats import wilcoxon
     d = np.asarray(d, dtype=float)
-    draws = rng.integers(0, len(d), size=(nboot, len(d)))
-    m = d[draws].mean(axis=1)
+    uu = sorted(set(units))
+    ix = {u: i for i, u in enumerate(uu)}
+    S = np.zeros((len(uu), 2))
+    for u, x in zip(units, d):
+        S[ix[u]] += (x, 1.0)
+    du = rng.integers(0, len(uu), size=(nboot, len(uu)))
+    D = S[du].sum(axis=1)
+    mu = D[:, 0] / D[:, 1]
+    dl = rng.integers(0, len(d), size=(nboot, len(d)))
+    ml = d[dl].mean(axis=1)
     try:
         w = wilcoxon(d)
-        wp, ws = float(w.pvalue), float(w.statistic)
+        wp = float(w.pvalue)
     except ValueError:
-        wp = ws = None
-    return {'mean': float(d.mean()), 'ci': [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))],
-            'sd': float(d.std(ddof=1)) if len(d) > 1 else None, 'n': int(len(d)), 'n_pos': int((d > 0).sum()),
-            'n_neg': int((d < 0).sum()), 'n_zero': int((d == 0).sum()), 'wilcoxon_p': wp, 'wilcoxon_stat': ws,
-            'nboot': nboot}
+        wp = None
+    return ({'mean': float(d.mean()), 'ci_unit': [float(np.percentile(mu, 2.5)), float(np.percentile(mu, 97.5))],
+             'ci_line': [float(np.percentile(ml, 2.5)), float(np.percentile(ml, 97.5))], 'units': len(uu),
+             'n': int(len(d)), 'n_pos': int((d > 0).sum()), 'n_neg': int((d < 0).sum()), 'n_zero': int((d == 0).sum()),
+             'wilcoxon_p': wp, 'nboot': nboot}, mu)
 
 
-def run_corpus(model, tok, device, name, lines, n=N_B, seed=SEED_B, log=print):
+def run_corpus(model, tok, device, name, lines, n=N_B, seed=SEED_B, enciphered=False, log=print):
+    """Score one corpus (and, for NL, its enciphered form on the same lines and permutations)."""
     sample, n_el = sample_lines(lines, n, name_seed(seed, name))
     add_conditions(sample, name_seed(seed + 1, name))
-    texts = {c: [' '.join(s[c]) for s in sample] for c in ('words', 'within', 'across')}
-    sc = {}
-    secs = 0.0
-    for c in ('words', 'within', 'across'):
-        b, nb, t = score_texts(model, tok, texts[c], device, log, f'{name} {c}')
-        sc[c] = (b, nb)
+    units = [s['unit'] for s in sample]
+    texts = {'real': [' '.join(s['words']) for s in sample], 'rot': [' '.join(s['rot']) for s in sample],
+             'across': [' '.join(s['across']) for s in sample]}
+    for j in range(N_WITHIN):
+        texts[f'within{j}'] = [' '.join(s['within'][j]) for s in sample]
+    key = cipher_for(name) if enciphered else None
+    if enciphered:
+        for c in ['real'] + [f'within{j}' for j in range(N_WITHIN)]:
+            texts['enc_' + c] = [encipher(t, key) for t in texts[c]]
+    sc, secs = {}, 0.0
+    for c, tx in texts.items():
+        b, nb, t = score_texts(model, tok, tx, device, log, f'{name} {c}')
+        sc[c] = (np.array(b, dtype=float), nb)
         secs += t
-    real, wit, acr = (np.array(sc[c][0], dtype=float) for c in ('words', 'within', 'across'))
-    if sc['words'][1] != sc['within'][1]:
-        raise AssertionError('within-line shuffle changed byte counts')
+    for c in [f'within{j}' for j in range(N_WITHIN)] + ['rot']:
+        if sc[c][1] != sc['real'][1]:
+            raise AssertionError(f'{c} changed byte counts')
+    real = sc['real'][0]
+    within = np.mean([sc[f'within{j}'][0] for j in range(N_WITHIN)], axis=0)
     rng = np.random.default_rng(name_seed(seed + 2, name))
-    res = {'corpus': name, 'n_eligible': n_el, 'n': len(sample),
-           'within_identical_strings': int(sum(texts['words'][i] == texts['within'][i] for i in range(len(sample)))),
-           'bpc_real_mean': float(real.mean()), 'bpc_within_mean': float(wit.mean()), 'bpc_across_mean': float(acr.mean()),
-           'bytes_mean': float(np.mean(sc['words'][1])), 'words_mean': float(np.mean([len(s['words']) for s in sample])),
-           'delta_within': delta_stats(real - wit, rng), 'delta_across': delta_stats(real - acr, rng),
-           'seconds': secs, 'passes': 3 * len(sample),
-           'lines': [{'idx': s['idx'], 'unit': s['unit'], 'n_words': len(s['words']), 'n_bytes': sc['words'][1][i],
-                      'bpc_real': sc['words'][0][i], 'bpc_within': sc['within'][0][i], 'bpc_across': sc['across'][0][i]}
-                     for i, s in enumerate(sample)]}
-    dw, da = res['delta_within'], res['delta_across']
-    log(f"  {name:<11s} n {res['n']} (of {n_el})  bpc real {res['bpc_real_mean']:.3f} within {res['bpc_within_mean']:.3f} "
-        f"across {res['bpc_across_mean']:.3f}  delta(within) {dw['mean']:+.3f} [{dw['ci'][0]:+.3f}, {dw['ci'][1]:+.3f}] "
-        f"Wilcoxon p {dw['wilcoxon_p']}  delta(across) {da['mean']:+.3f}  ({secs:.0f} s)")
-    return res
+    res = {'corpus': name, 'n_eligible': n_el, 'n': len(sample), 'units': len(set(units)),
+           'within_identical_strings': int(sum(texts['real'][i] == texts[f'within{j}'][i]
+                                               for i in range(len(sample)) for j in range(N_WITHIN))),
+           'bpc_real_mean': float(real.mean()), 'bpc_within_mean': float(within.mean()),
+           'bpc_rot_mean': float(sc['rot'][0].mean()), 'bpc_across_mean': float(sc['across'][0].mean()),
+           'bytes_mean': float(np.mean(sc['real'][1])), 'words_mean': float(np.mean([len(s['words']) for s in sample])),
+           'seconds': secs, 'passes': sum(len(v) for v in texts.values())}
+    boots = {}
+    res['delta_within'], boots['within'] = boot_stats(real - within, units, rng)
+    res['delta_rot'], boots['rot'] = boot_stats(real - sc['rot'][0], units, rng)
+    res['delta_across'], boots['across'] = boot_stats(real - sc['across'][0], units, rng)
+    if enciphered:
+        er = sc['enc_real'][0]
+        ew = np.mean([sc[f'enc_within{j}'][0] for j in range(N_WITHIN)], axis=0)
+        res['enc_bpc_real_mean'] = float(er.mean())
+        res['enc_bpc_within_mean'] = float(ew.mean())
+        res['enc_delta_within'], boots['enc_within'] = boot_stats(er - ew, units, rng)
+        res['cipher'] = ''.join(key[c] for c in LETTERS)
+    res['lines'] = [{'idx': s['idx'], 'unit': s['unit'], 'n_words': len(s['words']), 'n_bytes': sc['real'][1][i],
+                     'bpc_real': float(real[i]), 'bpc_within': [float(sc[f'within{j}'][0][i]) for j in range(N_WITHIN)],
+                     'bpc_rot': float(sc['rot'][0][i]), 'bpc_across': float(sc['across'][0][i]),
+                     **({'enc_bpc_real': float(sc['enc_real'][0][i]),
+                         'enc_bpc_within': [float(sc[f'enc_within{j}'][0][i]) for j in range(N_WITHIN)]}
+                        if enciphered else {})}
+                    for i, s in enumerate(sample)]
+    dw = res['delta_within']
+    log(f"  {name:<11s} n {res['n']} ({res['units']} units)  delta(within) {dw['mean']:+.3f} "
+        f"[{dw['ci_unit'][0]:+.3f}, {dw['ci_unit'][1]:+.3f}]  delta(rot) {res['delta_rot']['mean']:+.3f}  "
+        f"delta(across) {res['delta_across']['mean']:+.3f}"
+        + (f"  enciphered delta(within) {res['enc_delta_within']['mean']:+.3f} "
+           f"[{res['enc_delta_within']['ci_unit'][0]:+.3f}, {res['enc_delta_within']['ci_unit'][1]:+.3f}]"
+           if enciphered else '') + f"  ({secs:.0f} s)")
+    return res, boots
+
+
+def _pair(a, b, ab, bb):
+    d = np.asarray(ab) - np.asarray(bb)
+    return {'diff': float(a - b), 'ci': [float(np.percentile(d, 2.5)), float(np.percentile(d, 97.5))]}
+
+
+def call_b(res, boots, nl_names, voy='VOY-ALL'):
+    """PRE_REGISTRATION §4.6. res/boots: corpus -> run_corpus outputs (NL corpora scored with enciphered=True)."""
+    v = res[voy]['delta_within']
+    pos = {n: bool(res[n]['delta_within']['ci_unit'][1] < 0) for n in nl_names}
+    n_pos = sum(pos.values())
+    enc = {n: res[n]['enc_delta_within'] for n in nl_names}
+    enc_max = max(nl_names, key=lambda n: enc[n]['mean'])
+    pairs_enc = {n: _pair(v['mean'], enc[n]['mean'], boots[voy]['within'], boots[n]['enc_within']) for n in nl_names}
+    pairs_nl = {n: _pair(v['mean'], res[n]['delta_within']['mean'], boots[voy]['within'], boots[n]['within'])
+                for n in nl_names}
+    if n_pos < MIN_POS_CONTROLS:
+        call = 'DESCRIPTIVE (positive controls)'
+    elif v['ci_unit'][0] <= 0 or v['mean'] <= enc[enc_max]['mean']:
+        call = 'FAILS'
+    elif all(p['ci'][0] > 0 for p in pairs_enc.values()):
+        call = 'HOLDS'
+    else:
+        call = 'PARTIAL'
+    dr = res[voy]['delta_rot']['mean']
+    return {'call': call, 'positive_controls': pos, 'n_positive_controls': n_pos, 'min_positive_controls':
+            MIN_POS_CONTROLS, 'voynich_delta': v['mean'], 'voynich_ci_unit': v['ci_unit'],
+            'voynich_below_zero': bool(v['ci_unit'][1] < 0), 'enc_max_delta': enc[enc_max]['mean'],
+            'enc_max_corpus': enc_max, 'pairs_vs_enciphered': pairs_enc,
+            'pairs_not_separated': sorted(n for n, p in pairs_enc.items() if p['ci'][0] <= 0),
+            'pairs_vs_plain_nl': pairs_nl, 'voynich_delta_rot': dr,
+            'edge_placement_route_named': bool(not abs(dr) < 0.5 * v['mean']) if v['mean'] > 0 else None}
 
 
 def g0(model, tok, device, n=G0_N, transform_seed=None, log=print):
-    """Instrument check: PHASE_691's own Voynich comparison with its own samplers. transform_seed (smoke only) letter-
-    shuffles every sampled line first, so no real line is scored."""
-    from scipy.stats import mannwhitneyu
+    """Gate B2: PHASE_691's comparison with its own samplers; aggregates only (means, SDs, n; no line values).
+    transform_seed (smoke only) letter-shuffles every sampled line first, so no real line is scored."""
     _, CP = p691()
     real, shuf = CP.voynich_lines(n), CP.shuffled_voynich(n)
     if transform_seed is not None:
@@ -221,40 +352,22 @@ def g0(model, tok, device, n=G0_N, transform_seed=None, log=print):
         shuf = [letter_shuffle_text(t, rng) for t in shuf]
     br, _, t1 = score_texts(model, tok, real, device)
     bs, _, t2 = score_texts(model, tok, shuf, device)
-    br = [x for x in br if x is not None]
-    bs = [x for x in bs if x is not None]
-    mr, ms = float(np.mean(br)), float(np.mean(bs))
-    res = {'n': n, 'real_mean': mr, 'shuffled_mean': ms, 'difference': mr - ms,
-           'ref': G0_REF, 'tol': G0_TOL, 'abs_err_real': abs(mr - G0_REF['real']),
-           'abs_err_shuffled': abs(ms - G0_REF['shuffled']),
-           'passes': bool(abs(mr - G0_REF['real']) <= G0_TOL and abs(ms - G0_REF['shuffled']) <= G0_TOL),
-           'same_sign_difference': bool((mr - ms) * (G0_REF['real'] - G0_REF['shuffled']) > 0),
-           'mannwhitney_p': float(mannwhitneyu(br, bs, alternative='two-sided').pvalue),
-           'real_bytes_mean': float(np.mean([len(t.encode()) for t in real])),
-           'shuffled_bytes_mean': float(np.mean([len(t.encode()) for t in shuf])),
-           'seconds': t1 + t2, 'passes_count': len(real) + len(shuf), 'smoke_transform': transform_seed is not None}
+    br = np.array([x for x in br if x is not None])
+    bs = np.array([x for x in bs if x is not None])
+    agg = {'real_mean': float(br.mean()), 'shuffled_mean': float(bs.mean()), 'real_sd': float(np.std(br)),
+           'shuffled_sd': float(np.std(bs))}
+    err = {k: abs(agg[k] - G0_REF[k]) for k in agg}
+    res = {'n_real': int(len(br)), 'n_shuffled': int(len(bs)), **agg, 'ref': G0_REF, 'tol': G0_TOL, 'abs_err': err,
+           'passes': bool(all(e <= G0_TOL for e in err.values())), 'seconds': t1 + t2,
+           'smoke_transform': transform_seed is not None}
     log(f"  G0 ({'letter-shuffled sampler lines: smoke' if transform_seed is not None else 'PHASE_691 samplers'}): "
-        f"real {mr:.3f} (ref {G0_REF['real']:.2f}), shuffled {ms:.3f} (ref {G0_REF['shuffled']:.2f}), difference "
-        f"{mr - ms:+.3f}; within {G0_TOL}: {res['passes']}; MWU p {res['mannwhitney_p']:.4f}; bytes "
-        f"{res['real_bytes_mean']:.0f} vs {res['shuffled_bytes_mean']:.0f}")
+        f"means {agg['real_mean']:.3f} / {agg['shuffled_mean']:.3f} (ref 6.961 / 6.649), SDs {agg['real_sd']:.3f} / "
+        f"{agg['shuffled_sd']:.3f} (ref 0.520 / 0.332); all within {G0_TOL}: {res['passes']}")
     return res
 
 
-def call_b(res, nl_names, voy='VOY-ALL'):
-    """PRE_REGISTRATION §4.6 on delta_within."""
-    v = res[voy]['delta_within']
-    nl = {n: res[n]['delta_within'] for n in nl_names}
-    nl_max = max(nl, key=lambda n: nl[n]['mean'])
-    holds = v['mean'] > 0 and v['ci'][0] > 0 and all(d['mean'] < 0 and d['ci'][1] < 0 for d in nl.values())
-    fails = v['ci'][0] <= 0 or v['mean'] <= nl[nl_max]['mean']
-    return {'call': 'HOLDS' if holds else ('FAILS' if fails else 'PARTIAL'),
-            'voynich_delta': v['mean'], 'voynich_ci': v['ci'], 'nl_max_delta': nl[nl_max]['mean'],
-            'nl_max_corpus': nl_max, 'nl_not_below_zero': sorted(n for n, d in nl.items() if not d['ci'][1] < 0),
-            'nl_delta': {n: d['mean'] for n, d in nl.items()}, 'nl_ci': {n: d['ci'] for n, d in nl.items()}}
-
-
 def sanity_set(seed=SEED_SANITY, n_per=5):
-    """Gate B strings (synthetic; no corpus text): repeated-word strings, random a-z-and-space strings (as PHASE_691's
+    """Gate B1 strings (synthetic; no corpus text): repeated-word strings, random a-z-and-space strings (as PHASE_691's
     random_chars), random printable-ASCII strings. Expected order of mean bpc: repeated < letters < printable."""
     rng = random.Random(seed)
     words = ['water', 'stone', 'herba', 'ignis', 'salt', 'oleum', 'fire', 'aqua']
@@ -271,10 +384,37 @@ def gate_sanity(model, tok, device, n_per=5, log=print):
         b, nb, t = score_texts(model, tok, texts, device)
         out[g] = {'mean': float(np.mean(b)), 'values': b, 'bytes': nb, 'seconds': t}
     m = [out[g]['mean'] for g in ('repeated_word', 'random_letters', 'random_printable')]
-    out['order_ok'] = bool(m[0] < m[1] < m[2])
-    log(f"  gate B sanity: repeated-word {m[0]:.3f} < random letters {m[1]:.3f} < random printable {m[2]:.3f}: "
-        f"{out['order_ok']}")
+    out['passes'] = bool(m[0] < m[1] < m[2])
+    log(f"  gate B1 sanity: repeated-word {m[0]:.3f} < random letters {m[1]:.3f} < random printable {m[2]:.3f}: "
+        f"{out['passes']}")
     return out
+
+
+def gate_enciphered_smoke(model, tok, device, corpora, n=10, log=print):
+    """Gate B3: the enciphered-control pipeline on letter-shuffled lines of each NL corpus (corpora: name -> lines).
+    Passes iff, for every corpus, the key is a derangement of a-z, deciphering restores every string, enciphered
+    strings keep the plain byte counts in every condition, and every bpc is finite."""
+    out = {}
+    for name, lines in corpora.items():
+        rng = random.Random(name_seed(SEED_ENC_SMOKE, name))
+        sample, _ = sample_lines(lines, n, name_seed(SEED_ENC_SMOKE + 1, name))
+        for s in sample:
+            s['words'] = letter_shuffle_text(' '.join(s['words']), rng).split(' ')
+        add_conditions(sample, name_seed(SEED_ENC_SMOKE + 2, name))
+        key = cipher_for(name)
+        plain = [' '.join(s['words']) for s in sample] + [' '.join(w) for s in sample for w in s['within']]
+        enc = [encipher(t, key) for t in plain]
+        b, nb, t = score_texts(model, tok, enc, device)
+        checks = {'derangement': bool(sorted(key) == list(LETTERS) and sorted(key.values()) == list(LETTERS)
+                                      and all(k != v for k, v in key.items())),
+                  'round_trip': bool(all(decipher(e, key) == p for e, p in zip(enc, plain))),
+                  'bytes_kept': bool(nb == [len(p.encode()) for p in plain]),
+                  'finite': bool(all(x is not None and np.isfinite(x) for x in b))}
+        out[name] = {**checks, 'passes': bool(all(checks.values())), 'strings': len(enc), 'seconds': t}
+    out_all = bool(all(v['passes'] for v in out.values()))
+    log(f"  gate B3 enciphered-control smoke (letter-shuffled lines, {n} per corpus): "
+        + ', '.join(f"{k} {'ok' if v['passes'] else 'FAIL'}" for k, v in out.items()) + f" -> {out_all}")
+    return {'corpora': out, 'passes': out_all}
 
 
 def mem_snapshot():
@@ -299,4 +439,3 @@ def release_memory():
         import torch
         if torch.cuda.is_available():
             torch.cuda.empty_cache()
-
