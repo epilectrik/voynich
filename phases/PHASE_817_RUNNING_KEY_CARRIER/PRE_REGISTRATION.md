@@ -1,8 +1,16 @@
 # PHASE_817 — Does a Currier B token depend on its running word count? (a running-key carrier test)
 
 **Status:** PRE-REGISTRATION v2 (2026-12-13). Answers the lean-expert design audit of v1
-(`results/audit/lean_design_audit_v1.md`, D1–D17; dispositions at the end). Not locked.
+(`results/audit/lean_design_audit_v1.md`, D1–D17; dispositions at the end).
 - **v1 (commit a7e53d40).** The draft audited.
+- **v2 pre-lock changes (2026-12-13),** after S0, the design and certification roles and the lean-expert confirmation
+  pass (`results/audit/lean_confirmation_pass.md`):
+  - readings tightened: §6 not-PRESENT replaced with the measured sensitivity (B2), UF-only reworded (B3), parity clause
+    added (N3);
+  - §7 item 7 implemented as registered, with H's paragraph layout on F's lines (B1);
+  - §7 item 8 added, and B's parity rank added to item 3;
+  - the run817 JSON is written after the calls (§9).
+  - No rule, threshold, statistic, null or control changed. No statistic of B in its own order has been computed.
 - **Blindness.** Currier B's token order has not been scored by any statistic of this phase. The audit's checks used B's
   skeleton, the transcribers' word counts per line and synthetic tokens only (§8).
 - **Compute hold.** During the audit, a coordinator's hold arrived (2026-12-13, about 01:01). The audit's loop ran three
@@ -201,6 +209,12 @@ ranges.
   > "In H's word division, same-type pairs of Currier B fall at gaps that are multiples of P̂ more often than the
   > intervening-length null allows (z, p, τ_T) and more than the certified no-key controls do (named)."
 
+  - **Parity clause** (confirmation pass N3). Sometimes the z profile is raised on all even P (or all odd P) rather
+    than at P̂ and its multiples and divisors. Then the excess is a gap-parity effect: a period-2 alternation, or its
+    opposite. P̂ is not read as a period (§7 items 2–3).
+    - The parity contrast is mean z on odd P minus mean z on even P.
+    - Its reference is the 178 certification NEG / CROSS runs: UP mean −0.04, sd 0.68, range −1.77 to +1.77; UF mean
+      −0.02, sd 0.45, range −1.42 to +1.15.
   - A running-key carrier makes this signal. Running-count habits without a message make it too:
     - fixed-lag copying in running text;
     - a cycle that does not reset at line breaks;
@@ -209,21 +223,39 @@ ranges.
     - the skeleton's length coupling, unless §7's decompositions exclude it.
   - So PRESENT is not a message, not a decipherment and not a cipher. Any mechanism reading is echo-class and needs the
     user's sign-off.
-- **PRESENT on UF only.**
-  > "The excess lives in pairs across paragraphs of a page (P̂ descriptive): a count, or a habit, continuous across
-  > paragraph breaks."
+- **PRESENT on UF only** (confirmation pass B3).
+  > "Same-type pairs within pages fall at gaps that are multiples of P̂ more often than the intervening-length null
+  > allows (z, p, τ_T) and more than the certified no-key controls do (named). The within-paragraph arm (P 5–40) does
+  > not detect it."
 
-  The same non-message clause applies, and UP's not-PRESENT is stated with it.
-- **not PRESENT (arm X).**
-  > "At the sensitivity of §5 (certified or measured, with the H–F-matched point and the smallest λ detected), same-type
-  > pairs in B are not concentrated at multiples of any P in the arm's range beyond the null and the τ_T floor."
+  - The excess lies in one of two places, and §7 item 8 says which; neither is read without it:
+    - in pairs across paragraphs of a page: a count, or a habit, continuous across paragraph breaks;
+    - in pairs within paragraphs at P̂ > 40, which UP's range does not cover.
+  - The same non-message clause applies, and UP's not-PRESENT is stated with it.
+- **not PRESENT (arm X)** (confirmation pass B2; the §5 rule and the S2 label are unchanged).
+  > "Same-type pairs in B are not concentrated at multiples of any P in the arm's range beyond the intervening-length
+  > null and the τ_T floor. The test is sensitive to a running key only when every token is keyed and the count is
+  > kept exactly on H's word division."
 
-  - Never "B is not a carrier", "no payload" or "no message".
-  - Outside the test:
-    - frequency-balanced homophonic tables;
-    - keys written on a division that differs from H's beyond the measured η;
-    - λ below the measured boundary (keys that mark only some tokens, e.g. one per line, behave as small λ);
-    - P < 5, including a period-2 alternation continuing across line breaks;
+  - **Measured sensitivity.** These counts are class / random carriers, design and certification roles pooled. §5 S2
+    labels the certification role "certified", with UP 26/30 and UF 16/18.
+    - UP (paragraph restarts, every token keyed, no slip): 39/40 at P 5–24, 3/6 at P 32, 1/4 at P 40.
+    - UF (page or global restarts, every token keyed, no slip): 24/25 at P 12–96, 3/5 at P 120. Paragraph-restart keys
+      are UP's case; UF detected 13/50 of them.
+  - **Not detected:**
+    - count slips at word boundaries: η 0.01 (UP 0/4, UF 0/4), η 0.02 (UP 1/4, UF 0/4) and η 0.04 (0/4 each). η 0.04 is
+      about the H–F disagreement on words per line (29% of B lines);
+    - line-start slips: ε 0.05 and 0.1 (UP 1/4 each), ε 0.2 and 0.3 (0/4);
+    - keys on part of the tokens: λ 0.2–0.5 at every η (0/96 runs per arm). The λ boundary lies between 0.5 and 1 and
+      is not resolved. Keys that mark only some tokens (e.g. one per line) behave as small λ;
+    - frequency-balanced tables (0/4 per arm).
+  - **What a negative does not cover.** A not-PRESENT says nothing about a running key whose count, as the scribe kept
+    it, departs from H's word division at about one word boundary in a hundred or more. Given the H–F disagreement,
+    that is the expected case for a key written on the scribe's own division.
+  - Never "B is not a carrier", "no running key", "no payload" or "no message".
+  - Outside the test (no carrier run):
+    - P < 5. Not measured, rather than invisible: a key at P 2–4 would raise z at its multiples in range, and a period-2
+      alternation across line breaks would raise every even P;
     - P > 40 with paragraph restarts, and P > 120, which includes the literal Polygraphia;
     - counts restarting at every line (PHASE_816);
     - running line-count keys (invisible by construction: IL fixes line distance);
@@ -234,7 +266,9 @@ ranges.
 ## 7. Locked descriptives on B (same run; no call)
 1. **Profile.** The z(P) profile of each arm, P̂, and the observed / null-mean A at P̂.
 2. **Harmonics and divisors.** z at 2P̂ and 3P̂ (when in range), and at the divisors of P̂ that are ≥ 5 (D13).
-3. **Parity.** Mean z on even P and on odd P, and the two-sided minimum z with its P.
+3. **Parity.** Mean z on even P and on odd P, and the two-sided minimum z with its P. Also B's rank on the parity
+   contrast (mean z on odd P minus mean z on even P) among the 178 certification NEG / CROSS runs (confirmation pass
+   N3).
 4. **Decomposition of D(P̂)** (R 2,000, D10):
    - by pair kind: same slot from the line start, last slot to last slot, other;
    - by line distance: 2, 3, ≥ 4;
@@ -244,6 +278,11 @@ ranges.
 6. **Folio halves** (by order of first appearance, as in PHASE_816): T, p and P̂ per half (R 2,000).
 7. **Transcriber F's transcription** (D1), scored the same way (R 2,000): T, p, P̂. It is a second view of B, declared
    here before the lock.
+   - F's rows carry no paragraph marks. F's lines therefore take the paragraph layout of H's lines, matched by line key
+     (confirmation pass B1); F's word division and uncertain words are kept.
+   - An F line with no H key stays in the preceding paragraph. The log gives the counts.
+8. **UF split at P̂** (R 2,000; confirmation pass B3): z of D(P̂) over UF's same-paragraph pairs and over its
+   cross-paragraph pairs, under the chosen strata.
 
 ## 8. Exposure and blindness
 - **Skeleton and marginals.** B's skeleton (positions, line lengths, paragraph and line classes) fed the code checks
@@ -279,8 +318,10 @@ seeded per draw or per control, so a repeat computes the same numbers.
   R, the spec list). A restart with an identical guard resumes and appends to the log with a "resumed" line; a
   different guard starts afresh. `cal817_<role>.json` is written only when every control has finished, and
   `certify817.py` refuses a file whose runs differ from the spec list.
-- `run817.py` (the locked run) writes its JSON only at the end. If it is cut off, the partial log is kept as
-  `run817_cutoff_log.txt` and the run is repeated once with the same inputs and seeds; both logs are committed.
+- `run817.py` (the locked run) writes its JSON atomically right after the calls, then again at the end with the
+  descriptives (confirmation pass, optional item under B1). If it is cut off, the partial log and any JSON are kept as
+  `run817_cutoff_log.txt` and `run817_cutoff.json`. The run is then repeated once with the same inputs and seeds, and
+  both records are committed.
 
 ## Design audit of v1: disposition (`results/audit/lean_design_audit_v1.md`)
 | Item | Severity | Disposition |
@@ -302,3 +343,19 @@ seeded per draw or per control, so a repeat computes the same numbers.
 | D15 code review | NOTE | Fixed: b_marginals cache keyed by skeleton; free-slot docstring; scramble movability; run817 and certify817 written (to the confirmation pass); skeleton and plaintext declarations (§3) |
 | D16 exposure | NOTE | Adopted (§8) |
 | D17 procedure | NOTE | Revision log and cap (§5); every fix made before the first design run |
+
+## Confirmation pass: disposition (`results/audit/lean_confirmation_pass.md`; checks in `results/audit/checks/confirmation/`)
+| Item | Severity | Disposition |
+|---|---|---|
+| B1 F transcription without paragraphs; F path never smoked | BLOCKING | Fixed: F lines take H's paragraph layout by line key (§7 item 7). The smoke now scores a within-folio shuffle of F |
+| B2 not-PRESENT wording overstates sensitivity | BLOCKING | Replaced with the measured sensitivity (§6); pooled counts recomputed independently from `cal817_design.json` and `cal817_cert.json` |
+| B3 UF-only wording attributes the excess | BLOCKING | Reworded (§6); §7 item 8 (UF split) added |
+| N1 log opened before the lock checks | NON-BLOCKING | Fixed: lock checks run before the log is opened |
+| N2 extra consistency checks | NON-BLOCKING | Added: certification role, τ_T, R and strata of every certification row |
+| N3 parity clause and reference | NON-BLOCKING | Added (§6, §7 item 3) |
+| N4 P < 5 wording | NON-BLOCKING | Folded into §6 |
+| N5 provenance and resume-guard coverage | NON-BLOCKING | Recorded for the write-up; no resume occurred (one start per role, 0 carried) |
+| N6 "repeated once" not enforced in code | NON-BLOCKING | Recorded; any rename is reported in the write-up |
+| N7 any non-empty PHASE817_SMOKE selects the smoke | NON-BLOCKING | Recorded (fails safe) |
+| Optional: JSON after the calls | NON-BLOCKING | Adopted (§9) |
+| NOTES (definitional choices, τ_T, other-strata τ_T, smoke exposure) | NOTE | For the write-up |

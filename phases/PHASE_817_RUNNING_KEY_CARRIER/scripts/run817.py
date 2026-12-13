@@ -9,9 +9,13 @@ DESCRIPTIVE if the arm failed S1.
 Locked descriptives (no call; §7): the z(P) profile, P_hat, observed / null-mean A at P_hat; harmonics (2 P_hat, 3 P_hat)
 and divisors (>= 5) of P_hat; mean z on even and on odd P and the two-sided minimum z; D(P_hat) decomposed by pair kind,
 line distance, without the 5 most paired types and with 1 / (m - 1) weights (R 2000); the other strata's profile (R 2000);
-folio halves (R 2000); the same statistic on transcriber F's transcription (R 2000).
-Writes results/run817.json and results/run817_log.txt. --write-checksums writes the lock checksums. PHASE817_SMOKE=1 scores
-a within-folio token shuffle of B instead of B (pipeline check before the lock; no statistic of B) and skips the F run.
+folio halves (R 2000); the same statistic on transcriber F's transcription with H's paragraph layout (R 2000); the
+parity contrast and its rank among the certification NEG / CROSS runs; the UF split at P_hat into same-paragraph and
+cross-paragraph pairs (R 2000). (Confirmation pass B1, B3, N1-N3.)
+Writes results/run817.json (atomically, after the calls and again at the end) and results/run817_log.txt; the lock checks
+run before the log is opened. --write-checksums writes the lock checksums. Any non-empty PHASE817_SMOKE scores a
+within-folio token shuffle of B instead of B, and of F instead of F (pipeline check before the lock; no statistic of B
+or F in its own order).
 """
 import hashlib
 import json
@@ -105,13 +109,19 @@ def smoke_shuffle(sk, seed):
     return out
 
 
-def f_skeleton():
+def f_skeleton(sk_h):
     """Transcriber F's P-text of the Currier B folios, built as PHASE_816's skeleton (lines by line_key in transcript
-    order, uncertain words as blockers, line type H if the line holds a paragraph-initial token)."""
+    order, uncertain words as blockers). F's rows carry no paragraph marks, so F's lines take the paragraph layout of
+    H's lines, matched by line key (confirmation pass B1); an F line with no H key stays in the preceding paragraph.
+    Returns (lines, groups, folios, info)."""
+    import gen816 as GN
+    import rk817 as RK
     if str(ROOT) not in sys.path:
         sys.path.insert(0, str(ROOT))
     from scripts.voynich import Transcript
-    lines, fol, head = {}, {}, set()
+    _, par_h, _ = RK.layout(sk_h['lines'], GN.ef_groups(sk_h))
+    hpar = {k: int(par_h[i]) for i, k in enumerate(sk_h['keys'])}
+    lines, fol = {}, {}
     for t in Transcript().currier_b(h_only=False, exclude_uncertain=False):
         if t.transcriber != 'F' or not (t.placement and t.placement.startswith('P')):
             continue
@@ -121,10 +131,67 @@ def f_skeleton():
         k = t.line_key
         lines.setdefault(k, []).append(None if t.is_uncertain else w)
         fol[k] = t.folio
-        if t.par_initial:
-            head.add(k)
     keys = list(lines)
-    return [lines[k] for k in keys], [f'{fol[k]}|{"H" if k in head else "B"}' for k in keys]
+    groups, prev_f, prev_p, n_nokey = [], None, None, 0
+    for k in keys:
+        p = hpar.get(k)
+        if p is None:
+            p, n_nokey = prev_p, n_nokey + 1
+        opens = fol[k] != prev_f or p != prev_p
+        groups.append(f'{fol[k]}|{"H" if opens else "B"}')
+        prev_f, prev_p = fol[k], p
+    h_open = {k for i, k in enumerate(sk_h['keys']) if i == 0 or par_h[i] != par_h[i - 1]}
+    info = {'lines': len(keys), 'lines_with_H_key': sum(k in hpar for k in keys), 'lines_without_H_key': n_nokey,
+            'H_paragraph_openings_present_in_F': len(h_open & set(keys)), 'H_paragraph_openings': len(h_open),
+            'F_paragraphs': sum(g.endswith('|H') for g in groups)}
+    return [lines[k] for k in keys], groups, [fol[k] for k in keys], info
+
+
+def uf_split(B, P, R, seed, strata):
+    """§7 item 8: z of D(P) over UF's same-paragraph pairs and over its cross-paragraph pairs (rk817 kernels; rk817 is
+    not edited)."""
+    import rk817 as RK
+    L, ka, kb, base = B['L'], B['ka'], B['kb'], B['base']
+    st_idx, st_ptr = B[f'st_idx_{strata}'], B[f'st_ptr_{strata}']
+    W = {'same_paragraph': B['same_par'].astype(np.float64), 'cross_paragraph': (~B['same_par']).astype(np.float64)}
+    gmax = B['gmax']
+    gaps = np.zeros(ka.shape[0], np.int64)
+    RK._gaps(L, ka, kb, base, gaps)
+    obs = {k: RK._count_at(gaps, w, P, gmax) for k, w in W.items()}
+    nul = {k: np.zeros(R) for k in W}
+    Lam = np.zeros_like(L)
+    seeds = np.random.default_rng(seed).integers(0, 2**31 - 1, size=R).astype(np.int64)
+    for r in range(R):
+        RK._permute_lengths(L, st_idx, st_ptr, Lam, seeds, r)
+        RK._gaps(Lam, ka, kb, base, gaps)
+        for k, w in W.items():
+            nul[k][r] = RK._count_at(gaps, w, P, gmax)
+    out = {}
+    for k in W:
+        sd = nul[k].std(ddof=1)
+        out[k] = {'D_obs': float(obs[k]), 'D_null_mean': float(nul[k].mean()),
+                  'z': float((obs[k] - nul[k].mean()) / sd) if sd > 0 else 0.0, 'pairs': float(W[k].sum())}
+    return out
+
+
+def parity_contrast(z, lo):
+    z = np.asarray(z)
+    Ps = np.arange(lo, lo + len(z))
+    return float(z[Ps % 2 == 1].mean() - z[Ps % 2 == 0].mean())
+
+
+def parity_reference(arm):
+    """Parity contrasts of the certification NEG / CROSS runs (§6 parity clause, §7 item 3)."""
+    import rk817 as RK
+    rows = json.loads((OUT / 'cal817_cert.json').read_text(encoding='utf-8'))
+    lo = RK.P_RANGE[arm][0]
+    return [parity_contrast(r['res'][arm]['z'], lo) for r in rows.values() if r['kind'] in ('NEG', 'CROSS')]
+
+
+def atomic_json(path, obj):
+    tmp = path.with_name(path.name + '.tmp')
+    tmp.write_text(json.dumps(obj, indent=1, default=float), encoding='utf-8')
+    os.replace(tmp, path)
 
 
 def call(e, arm, cert, tau):
@@ -156,16 +223,10 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     if not SMOKE and ((OUT / f'{stem}.json').exists() or (OUT / f'{stem}_log.txt').exists()):
         raise SystemExit('a locked run already exists: the confirmatory run is run once')
-    fh = open(OUT / f'{stem}_log.txt', 'w', encoding='utf-8')
-
-    def log(msg):
-        print(msg, flush=True)
-        fh.write(msg + '\n')
-        fh.flush()
     t0 = time.time()
     res = {'R': R_B, 'seed': SEED, 'smoke': SMOKE, 'provenance': provenance()}
     pv = res['provenance']
-    if not SMOKE:
+    if not SMOKE:                       # lock checks before the log file exists (confirmation pass N1)
         if not pv['lock_tag']:
             raise SystemExit(f'tag {LOCK_TAG} not found: the locked run needs the lock')
         if not pv['checksum_file_present']:
@@ -183,7 +244,19 @@ def main():
     strata, tau = sz['strata'], sz['tau_T']
     if strata != cert['strata']:
         raise SystemExit('the certification used another strata than S0 chose')
+    if cert.get('role') != 'cert' or cert['tau_T'] != tau:            # confirmation pass N2
+        raise SystemExit('the verdict file is not the certification role, or its tau_T differs from S0')
+    bad = [k for k, v in json.loads((OUT / 'cal817_cert.json').read_text(encoding='utf-8')).items()
+           if v['status'] != 'ok' or any(v['res'][a]['R'] != 4000 or v['res'][a]['strata'] != strata for a in RK.ARMS)]
+    if bad:
+        raise SystemExit(f'certification rows with another R or strata: {bad[:3]}')
     other = 'page' if strata == 'paragraph' else 'paragraph'
+    fh = open(OUT / f'{stem}_log.txt', 'w', encoding='utf-8')
+
+    def log(msg):
+        print(msg, flush=True)
+        fh.write(msg + '\n')
+        fh.flush()
     sk = GN.b_skeleton()
     if not SMOKE and skeleton_sha(sk) != pv['locked_skeleton_sha256']:
         raise SystemExit('B skeleton differs from the one at the lock')
@@ -207,16 +280,30 @@ def main():
         e['divisors_z'] = {str(d): float(z[d - lo]) for d in range(lo, Ph) if Ph % d == 0}
         e['mean_z_even'], e['mean_z_odd'] = float(z[Ps % 2 == 0].mean()), float(z[Ps % 2 == 1].mean())
         e['min_z'], e['P_min_z'] = float(z.min()), int(Ps[z.argmin()])
+        ref = parity_reference(a)
+        e['parity_contrast'] = parity_contrast(e['z'], lo)
+        e['parity_rank_among_cert_neg_cross'] = {'n_controls': len(ref),
+                                                 'n_controls_at_or_above': int(sum(v >= e['parity_contrast'] for v in ref)),
+                                                 'n_controls_at_or_below': int(sum(v <= e['parity_contrast'] for v in ref))}
         c = {'call': call(e, a, cert, tau), 'S2': cert['arms'][a]['S2']}
         res['calls'][a] = c
         log(f"{a}: T {e['T']:+.3f} (tau_T {tau[a]:.2f}) p {e['p']:.5f} P_hat {Ph} A_obs/A_null at P_hat "
             f"{e['A_obs_at_P_hat']:.0f}/{e['A_null_at_P_hat']:.1f} (o/e {e['oe_at_P_hat']:.3f}); pairs {e['pairs']}; "
             f"harmonics {e['harmonics_z']}; divisors {e['divisors_z']}; mean z even {e['mean_z_even']:+.3f} odd "
-            f"{e['mean_z_odd']:+.3f}; min z {e['min_z']:+.2f} at P {e['P_min_z']}; zero-sd P {e['n_P_zero_sd']}")
+            f"{e['mean_z_odd']:+.3f}; min z {e['min_z']:+.2f} at P {e['P_min_z']}; zero-sd P {e['n_P_zero_sd']}; "
+            f"parity contrast (odd - even) {e['parity_contrast']:+.3f}, controls at or above / at or below "
+            f"{e['parity_rank_among_cert_neg_cross']['n_controls_at_or_above']} / "
+            f"{e['parity_rank_among_cert_neg_cross']['n_controls_at_or_below']} of {len(ref)}")
         log(f"{a} z(P), P {lo}..{hi}: " + ' '.join(f'{lo + i}:{v:+.2f}' for i, v in enumerate(e['z'])))
     log('CALLS: ' + '; '.join(f"{a} {c['call']} (S2 {c['S2']['sensitivity']} {c['S2']['n_detected']}/"
                               f"{c['S2']['n_in_scope']}; HF point {c['S2']['HF_point_lam1_eta0.04']}; smallest lambda "
                               f"{c['S2']['smallest_lambda_ge_0.8']})" for a, c in res['calls'].items()))
+    res['runtime_calls_s'] = time.time() - t0
+    atomic_json(OUT / f'{stem}.json', res)      # the calls are on disk before any descriptive (§9 Interruptions)
+    res['uf_split'] = uf_split(B, r['UF']['P_hat'], R=R_DESC, seed=SEED + 50, strata=strata)
+    log(f"UF split at P {r['UF']['P_hat']} (descriptive, §7 item 8): " + '; '.join(
+        f"{k} z {v['z']:+.2f} (D obs {v['D_obs']:.1f}, null mean {v['D_null_mean']:.1f}, pairs {v['pairs']:.0f})"
+        for k, v in res['uf_split'].items()))
     res['decomposition'] = {}
     for a in RK.ARMS:
         dec = RK.decompose(B, r[a]['P_hat'], a, R=R_DESC, seed=SEED + 20, strata=strata)
@@ -240,17 +327,17 @@ def main():
         res['halves'][h] = {a: {k: rh[a][k] for k in ('T', 'p', 'P_hat', 'pairs', 'oe_at_P_hat')} for a in RK.ARMS}
         log(f"half {h} (descriptive): " + '; '.join(f"{a} T {v['T']:+.2f} p {v['p']:.4f} P_hat {v['P_hat']} pairs "
                                                      f"{v['pairs']}" for a, v in res['halves'][h].items()))
-    if not SMOKE:
-        fl, fg = f_skeleton()
-        rf = RK.score(RK.build(fl, fg), R=R_DESC, seed=SEED + 40, strata=strata)
-        res['F_transcription'] = {'lines': len(fl), 'certain': sum(w is not None for ln in fl for w in ln),
-                                  **{a: {k: rf[a][k] for k in ('T', 'p', 'P_hat', 'pairs', 'oe_at_P_hat')}
-                                     for a in RK.ARMS}}
-        log(f"F transcription (descriptive): {res['F_transcription']}")
+    fl, fg, ff, finfo = f_skeleton(sk)
+    if SMOKE:                                   # smoke: F's tokens shuffled within folio (no statistic of F)
+        fl = smoke_shuffle({'lines': fl, 'folios': ff}, SEED + 2)
+    rf = RK.score(RK.build(fl, fg), R=R_DESC, seed=SEED + 40, strata=strata)
+    res['F_transcription'] = {**finfo, 'certain': sum(w is not None for ln in fl for w in ln), 'smoke_shuffle': SMOKE,
+                              **{a: {k: rf[a][k] for k in ('T', 'p', 'P_hat', 'pairs', 'oe_at_P_hat')}
+                                 for a in RK.ARMS}}
+    log(f"F transcription{' (SMOKE: within-folio shuffle of F)' if SMOKE else ''} (descriptive): "
+        f"{res['F_transcription']}")
     res['runtime_s'] = time.time() - t0
-    tmp = OUT / f'{stem}.json.tmp'
-    tmp.write_text(json.dumps(res, indent=1, default=float), encoding='utf-8')
-    os.replace(tmp, OUT / f'{stem}.json')
+    atomic_json(OUT / f'{stem}.json', res)
     log(f"runtime {res['runtime_s']:.0f} s")
 
 
