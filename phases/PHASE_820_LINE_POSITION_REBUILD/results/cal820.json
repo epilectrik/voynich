@@ -1,0 +1,424 @@
+{
+ "smoke": false,
+ "environment": "python 3.11.4; numpy 1.26.3",
+ "python": "C:\\Users\\epilectrik\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+ "rules": {
+  "G1_corpora": "data/: 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 lock, GER-BR1500 differing; repaired GER-BR1500 = PHASE_810 lines + recorded moves (765 lines, 65 test, none emptied; same count, units, splits); marked-only likewise (23 lines); data_ref = PHASE_810 file; rotation offsets aligned on unchanged-count lines; manifest matches; re-drawn pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
+  "G2_rotation_null": "|D_rot(rot0)| <= 2.69 x paired unit-bootstrap sd, repaired GER-BR1500 (PHASE_819 A2 code)",
+  "G3_fidelity": "PHASE_819 A1 (totals only, KMAX 4) exact on the 7 unchanged corpora and the 3 R3 sets",
+  "G4_quality": "precision sample complete (50, matching the seeded draw, every row judged); recall, precision, residual estimate and Voynich descriptive recorded"
+ },
+ "gates": {
+  "G1_corpora": {
+   "passes": true,
+   "rule": "data/: 7 unchanged corpora sha256-identical to PHASE_810 data/ and PHASE_819 lock, GER-BR1500 differing; repaired GER-BR1500 = PHASE_810 lines + recorded moves (765 lines, 65 test, none emptied; same count, units, splits); marked-only likewise (23 lines); data_ref = PHASE_810 file; rotation offsets aligned on unchanged-count lines; manifest matches; re-drawn pattern == '[\\\\-\u00ac=]\\\\s*\\\\n\\\\s*'",
+   "seconds": 0.769289493560791,
+   "identity": {
+    "VOY-ALL": {
+     "sha256": "9f738007e0896c44d9eb7991d3926bae43643363f3b9cb0c9397425411855d89",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "VOY-ALL__B": {
+     "sha256": "6e367f45d416e833566ab03b231e3606be133a3b107ecde14720a07d7c6be8c2",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "LAT-691": {
+     "sha256": "83f9f565a2fe5d76f70b3258d2aa7ab0ef2ab6117484ca05d9aa6c4105caef4a",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "ENG-691": {
+     "sha256": "e7f3d58c987a7036b237e9f2d41ee019edafb34da9ea6280cfe296174b83c54a",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "LAT-EBEN": {
+     "sha256": "527e81ad696e12440b03651f26dfbcc28805322c75ee69cab010a2a5c3d18364",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "LAT-PICC": {
+     "sha256": "457c1f8afa4f1dd5f956b0c97654e7ff3da5596216cd1d117a1a6f08ac66fdd6",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "ITA-DANTE": {
+     "sha256": "48c83303353a0a247ce3a3d9670f4994fa534d70833ee39eefaa368bb84d22b2",
+     "identical_to_810": true,
+     "identical_to_819_lock": true
+    },
+    "GER-BR1500": {
+     "sha256": "38c908f27a06e6eb5e2c8f103575add92c9c8327d9caf594d612143851cbc5b4",
+     "identical_to_810": false,
+     "identical_to_819_lock": false
+    }
+   },
+   "inplace": {
+    "ok": true,
+    "full": {
+     "same_count_units_splits": true,
+     "line_count": 5809,
+     "replay_equals_file": true,
+     "replay_mismatches": 0,
+     "lines_changed": 765,
+     "test_lines_changed": 65,
+     "emptied": 0,
+     "record_lines_changed": 765
+    },
+    "marked": {
+     "same_count_units_splits": true,
+     "line_count": 5809,
+     "replay_equals_file": true,
+     "replay_mismatches": 0,
+     "lines_changed": 23,
+     "test_lines_changed": 6,
+     "emptied": 0,
+     "record_lines_changed": 23
+    },
+    "reference_is_810_file": true
+   },
+   "offsets": {
+    "ok": true,
+    "lines_checked": 59576,
+    "mismatches": 0,
+    "seeds": 11
+   },
+   "manifest": {
+    "ok": true,
+    "files": 25,
+    "mismatched": []
+   },
+   "pattern": "[\\-\u00ac=]\\s*\\n\\s*"
+  },
+  "G2_rotation_null": {
+   "passes": false,
+   "rule": "|D_rot(rot0)| <= 2.69 x paired unit-bootstrap sd, repaired GER-BR1500 (PHASE_819 A2 code)",
+   "seconds": 83.7180860042572,
+   "corpora": {
+    "GER-BR1500": {
+     "corpus": "GER-BR1500",
+     "context": "line",
+     "unit_type": "print-line fragment",
+     "R": 10,
+     "D_rot": -0.17640077190656442,
+     "D_rot_ci": [
+      -0.3039561616193802,
+      -0.06502917943921277
+     ],
+     "D_rot_boot_sd": 0.06114370044207596,
+     "K": 8,
+     "beta": 4,
+     "kmax": 10,
+     "kmax_ceiling_binds": false,
+     "rotations_k_beta_kmax_ceiling": [
+      [
+       8,
+       4,
+       10,
+       false
+      ],
+      [
+       8,
+       4,
+       10,
+       false
+      ],
+      [
+       7,
+       4,
+       8,
+       false
+      ],
+      [
+       7,
+       4,
+       8,
+       false
+      ],
+      [
+       7,
+       4,
+       8,
+       false
+      ],
+      [
+       7,
+       4,
+       8,
+       false
+      ],
+      [
+       8,
+       4,
+       10,
+       false
+      ],
+      [
+       7,
+       4,
+       8,
+       false
+      ],
+      [
+       8,
+       4,
+       10,
+       false
+      ],
+      [
+       7,
+       4,
+       8,
+       false
+      ]
+     ],
+     "units": 27,
+     "positions": 16073,
+     "lines_scored": 540,
+     "lines_skipped_691": 0,
+     "lines_truncated_691": 0,
+     "nboot": 2000,
+     "covers_0_95": false,
+     "bonf_half_width": 0.16447655418918433,
+     "covers_0": false,
+     "half_width_820": 0.16447655418918433,
+     "covers_0_820": false
+    }
+   }
+  },
+  "G3_fidelity": {
+   "passes": true,
+   "rule": "PHASE_819 A1 (totals only, KMAX 4) exact on the 7 unchanged corpora and the 3 R3 sets",
+   "seconds": 17.802183151245117,
+   "vs_entropy810": {
+    "VOY-ALL": {
+     "ok": true,
+     "K": 2,
+     "beta": 8,
+     "bits": 0.9835446902497728,
+     "test_letters": 17221,
+     "ref_K": 2,
+     "ref_beta": 8,
+     "ref_bits": 0.9835446902497728,
+     "ref_test_letters": 17221,
+     "abs_diff": 0.0
+    },
+    "VOY-ALL__B": {
+     "ok": true,
+     "K": 2,
+     "beta": 8,
+     "bits": 0.915197384532348,
+     "test_letters": 11675,
+     "ref_K": 2,
+     "ref_beta": 8,
+     "ref_bits": 0.915197384532348,
+     "ref_test_letters": 11675,
+     "abs_diff": 0.0
+    },
+    "LAT-691": {
+     "ok": true,
+     "K": 4,
+     "beta": 2,
+     "bits": 1.274430146360712,
+     "test_letters": 16842,
+     "ref_K": 4,
+     "ref_beta": 2,
+     "ref_bits": 1.274430146360712,
+     "ref_test_letters": 16842,
+     "abs_diff": 0.0
+    },
+    "ENG-691": {
+     "ok": true,
+     "K": 4,
+     "beta": 1,
+     "bits": 0.8832618797493463,
+     "test_letters": 15314,
+     "ref_K": 4,
+     "ref_beta": 1,
+     "ref_bits": 0.8832618797493463,
+     "ref_test_letters": 15314,
+     "abs_diff": 0.0
+    },
+    "LAT-EBEN": {
+     "ok": true,
+     "K": 4,
+     "beta": 2,
+     "bits": 0.9690125024655619,
+     "test_letters": 20862,
+     "ref_K": 4,
+     "ref_beta": 2,
+     "ref_bits": 0.9690125024655619,
+     "ref_test_letters": 20862,
+     "abs_diff": 0.0
+    },
+    "LAT-PICC": {
+     "ok": true,
+     "K": 4,
+     "beta": 2,
+     "bits": 1.2227553500017736,
+     "test_letters": 19691,
+     "ref_K": 4,
+     "ref_beta": 2,
+     "ref_bits": 1.2227553500017736,
+     "ref_test_letters": 19691,
+     "abs_diff": 0.0
+    },
+    "ITA-DANTE": {
+     "ok": true,
+     "K": 4,
+     "beta": 2,
+     "bits": 1.2524377774093574,
+     "test_letters": 13731,
+     "ref_K": 4,
+     "ref_beta": 2,
+     "ref_bits": 1.2524377774093574,
+     "ref_test_letters": 13731,
+     "abs_diff": 0.0
+    }
+   },
+   "vs_R3": {
+    "VOY-691": {
+     "ok": true,
+     "K": 2,
+     "beta": 8,
+     "bits": 1.011647007147549,
+     "test_letters": 11792,
+     "ref_K": 2,
+     "ref_beta": 8,
+     "ref_bits": 1.011647007147538,
+     "ref_test_letters": 11792,
+     "abs_diff": 1.0880185641326534e-14
+    },
+    "LAT-691-orig": {
+     "ok": true,
+     "K": 4,
+     "beta": 2,
+     "bits": 1.2674181553580757,
+     "test_letters": 12804,
+     "ref_K": 4,
+     "ref_beta": 2,
+     "ref_bits": 1.267418155358076,
+     "ref_test_letters": 12804,
+     "abs_diff": 2.220446049250313e-16
+    },
+    "ENG-691-orig": {
+     "ok": true,
+     "K": 4,
+     "beta": 2,
+     "bits": 0.9088808164000906,
+     "test_letters": 11453,
+     "ref_K": 4,
+     "ref_beta": 2,
+     "ref_bits": 0.9088808164000908,
+     "ref_test_letters": 11453,
+     "abs_diff": 2.220446049250313e-16
+    }
+   }
+  },
+  "G4_quality": {
+   "passes": true,
+   "rule": "precision sample complete (50, matching the seeded draw, every row judged); recall, precision, residual estimate and Voynich descriptive recorded",
+   "seconds": 4.230904817581177,
+   "quality": {
+    "complete": true,
+    "recall_by_corpus": {
+     "LAT-EBEN": {
+      "recovered": 0,
+      "marked": 0,
+      "recall": null,
+      "by_mark": {}
+     },
+     "LAT-PICC": {
+      "recovered": 1480,
+      "marked": 4384,
+      "recall": 0.3375912408759124,
+      "by_mark": {
+       "-": [
+        1480,
+        4384
+       ]
+      }
+     },
+     "GER-BR1500": {
+      "recovered": 378,
+      "marked": 907,
+      "recall": 0.41675854465270123,
+      "by_mark": {
+       "=": [
+        195,
+        459
+       ],
+       "-": [
+        183,
+        448
+       ]
+      }
+     },
+     "ITA-DANTE": {
+      "recovered": 0,
+      "marked": 1,
+      "recall": 0.0,
+      "by_mark": {
+       "-": [
+        0,
+        1
+       ]
+      }
+     }
+    },
+    "flags_by_corpus": {
+     "LAT-EBEN": {
+      "unmarked_flagged": 1,
+      "unmarked_candidates": 13227
+     },
+     "LAT-PICC": {
+      "unmarked_flagged": 0,
+      "unmarked_candidates": 13431
+     },
+     "GER-BR1500": {
+      "unmarked_flagged": 1762,
+      "unmarked_candidates": 19518
+     },
+     "ITA-DANTE": {
+      "unmarked_flagged": 0,
+      "unmarked_candidates": 5096
+     }
+    },
+    "precision_strict": 0.98,
+    "precision_inclusive": 1.0,
+    "precision_counts": {
+     "breaks": 49,
+     "probable": 1,
+     "not_breaks": 0,
+     "n": 50
+    },
+    "residual_estimate_in_window": {
+     "flagged_in_window": 432,
+     "precision": 0.98,
+     "recall": 0.41675854465270123,
+     "true_breaks_repaired_est": 423.36,
+     "residual_est": 592.48,
+     "test_share_of_changed_lines": 0.08496732026143791
+    },
+    "voynich_descriptive": {
+     "observed": 0,
+     "pairs": 4675,
+     "null_mean": 0.199,
+     "null_sd": 0.42139835853569313,
+     "null_p_ge_observed": 1.0,
+     "n_null": 1000
+    }
+   }
+  }
+ },
+ "pos819_matches_phase819_lock": true,
+ "data_dir": "phases/PHASE_820_LINE_POSITION_REBUILD/data",
+ "all_passed": false,
+ "memory": {
+  "rss_mb": 73.9,
+  "peak_rss_mb": 816.6
+ },
+ "runtime_s": 106.5334107875824
+}
