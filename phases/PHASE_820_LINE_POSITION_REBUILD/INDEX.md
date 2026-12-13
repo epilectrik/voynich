@@ -3,6 +3,7 @@
 **Status:** STOPPED AT CALIBRATION (2026-12-13). Gate G2 failed and `run820.py` refuses without every gate passing.
 There is no lock and no locked run. PHASE_819's arm A call (PARTIAL) and its consequence (C2016 Tier 3) stand.
 Phase record only.
+**Bookkeeping:** COMPLETE (v7.51, 2026-12-13). No row and no tier change. Findings (1)–(3) entered as a scope sentence on C2016 (after its PHASE_819 annotation); route back recorded in RESEARCH_AGENDA (debts) and STATUS_BRIEF §3. Calibration runtime 107 s (peak RSS 0.8 GB), single process, Idle priority.
 - **Origin.** PHASE_819's results check (E1) found that PHASE_810's corpus build never rejoined GER-BR1500's `=`
   line-end hyphens. GER-BR1500 was the only NL text that Voynich's line-position measure (D_rot) did not separate
   from. The user asked for the corrected re-test (2026-12-13).
@@ -37,7 +38,7 @@ measure is not a fragment artefact of this kind.
 **3. The instrument's rotation null fails on GER-BR1500 (G2).**
 - **The rule.** D_rot of a rotated copy, scored against 10 further rotations, should be about 0 with |D_rot| ≤ 2.69 ×
   the paired unit-bootstrap sd.
-- **Repaired GER-BR1500:** D_rot(rot0) −0.176, with a half-width of 0.165, so |z| ≈ 2.88. **FAIL.**
+- **Repaired GER-BR1500:** D_rot(rot0) −0.176, with a half-width of 0.164 (corrected from 0.165 at bookkeeping; stored 0.16448), so |z| ≈ 2.88. **FAIL.**
 - **Unrepaired, in PHASE_819:** −0.137 (|z| 1.93). It passed there only under the Bonferroni rule (v2.1), and its 95%
   interval had excluded 0. The two draws share seeds and 87% of lines, so they are not independent.
 - **The other six corpora (PHASE_819's gate):** rotation nulls from −0.069 to +0.102, all covering 0.

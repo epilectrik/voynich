@@ -1,5 +1,7 @@
 # PHASE_819 — Fit-gated re-tests of C2016 (line-position U-shape) and C2022 (NL contrast)
 
+**Bookkeeping:** COMPLETE (v7.51, 2026-12-13). No constraint row. C2016 Tier 2 → 3 as a whole (the §4 annotation, plus the PHASE_820 scope sentence); C2022 restated to items (1)–(2) and Tier 2 → 3 (the §6 annotation). The two user decisions were made under the user's delegation: (1) item (3)'s classifier part is void inside the annotation, not a separate retraction; (2) the restated C2022 goes to Tier 3 (no control: a floor, not a discriminator). Both PHASE_810 flags closed. C2022 removed from the NL-exclusion basis in every rival-exclusion document; C173 scope note; pointers on C2032, C2033, C2036, C2055 and C119. Results check N6: C132, now the exclusion's only basis, has no independent measurement stated, so it carries a review flag (tier unchanged; RESEARCH_AGENDA Tier A 1d). Runtime: 2,392 s (arm A 1,760 s CPU; arm B 631 s GPU). The status lines and the "Registry decision" section below are as recorded at the write-up, before these bookkeeping decisions. Bookkeeping check: `results/audit/v751_bookkeeping_check.md` (3 required, 9 recommended; all applied)
+
 **Status:** RUN (2026-12-13). Written up after a lean-expert results check (`results/audit/lean_results_check.md`:
 one inherited ERROR, E1; WORDING and NOTE items adopted). Bookkeeping awaits the user's word.
 - **Lock.** Tag `phase819-lock` (639d7068), pre-registration v2.2. The steps before the lock:

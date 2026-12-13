@@ -4,6 +4,40 @@
 
 ---
 
+## Version 7.51 (2026-12-13) — PHASE_819–820: C2016 and C2022 demoted to Tier 3; C132 flagged as the natural-language exclusion's only basis
+
+### Summary
+Bookkeeping for PHASE_819 (locked fit-gated re-tests of the two rows PHASE_810 flagged) and PHASE_820 (the corrected GER-BR1500 re-test, stopped at calibration). PHASE_819 was pre-registered after a lean-expert design audit, calibrated (all five gates), confirmed, smoked on shuffled and enciphered data only, locked (`phase819-lock`, 639d7068) and run once; its write-up followed a lean-expert results check (one inherited error, E1: PHASE_810's corpus build never rejoined GER-BR1500's `=` line-end hyphens). The registry texts below are the results check's (§4, §6), with the two decisions it left to the user made under the user's delegation ("do the bookkeeping and proceed as you see fit", 2026-12-13). PHASE_820 adds a scope sentence to C2016 and no tier change. A lean-expert check of this bookkeeping (`phases/PHASE_819_LM_PROBE_RETESTS/results/audit/v751_bookkeeping_check.md`: 3 required, 9 recommended) was applied before commit: it added the narrower measured exclusions (C2091, C2114) to the C132 flag, corrected the stated basis of the C2022 tier decision (a named flaw, not a null), and fixed a rounding (half-width 0.164) and several scope qualifiers.
+
+**No Tier-0 change.** C956 and C357 (line position) are untouched; neither arm bears on the Tier-0 sentence.
+
+**C2016 Tier 2 → 3 as a whole** (pre-registered consequence table, cell PARTIAL × raw U does not hold). Under an equal fit (PHASE_810's smoothed n-gram cloze, fitted and selected on each corpus's own validation lines), Voynich's line-position excess D_rot is +0.303 [+0.195, +0.382]: larger than in five of six NL texts, not larger than GER-BR1500 print-line fragments (+0.259; difference +0.044 [−0.140, +0.214]). The row's own figure (raw U) does not hold; on its own lines Voynich (+0.329) is not above Latin (+0.364) under the equal fit, though it is above English (−0.089). Named flaw: unequal fit of the comparison estimators (null-driven). PHASE_820: GER-BR1500's source holds about 2,200 line-end word breaks not rejoined by PHASE_810's build (459 marked with =, 1,762 detected unmarked), most unmarked; after repair (precision 49/50, recall 0.42 on marked breaks) the instrument's rotation null fails on it (−0.176 against a half-width of 0.164), so it is uninformative; the same rule flags no line-split words in Voynich (0 of 4,675 line pairs, against 0.2 by chance; descriptive). PHASE_820 did not drop GER-BR1500 (an asymmetric update) and stopped at its gate.
+
+**C2022 restated and Tier 2 → 3.** Item (3) is void (PHASE_691's two samplers give 7.86 against 7.38 on letter-shuffled lines, a larger gap than the claimed 6.96 against 6.65); the NL-contrast clause is untested by a sensitive instrument (ByT5-small passed 2 of 6 plain-NL positive controls; arm B DESCRIPTIVE). Decisions at bookkeeping: (1) item (3)'s classifier part is recorded as void inside the annotation, not as a separate retraction (the whole item rests on one broken baseline, and the row keeps the struck text); (2) the restated row, TinyLlama items (1)–(2), goes to Tier 3, not Tier 2 as the results check's default: a fine-tuning drop with no shuffled-text or NL control is a floor, not a discriminator, and the row's only registered use was the NL contrast. Route back: the same fine-tuning with shuffled-Voynich, NL and enciphered-NL controls. Item (3)'s void is null-driven (the letter-shuffled smoke); the Tier 3 of items (1)–(2) rests on a named flaw (floor vs discriminator: no control), not on a null, and was decided under the user's delegation; no opposite is claimed.
+
+**C132 review flag (OPEN; tier unchanged).** The results check (N6) asked what C132's stated basis is. With C2022 removed, C132 is the only registry basis for "natural language written one token per word: excluded", and none is stated for it: CORE/falsifications listed X.5's tainted 0.19%, C2015 and C2022 as the basis, and NEGATIVE_AUDIT's fallback C2055 compares Voynich with its own 5-gram, with no NL comparator. The exclusion stands as recorded, flagged; it is no longer described as resting on several independent grounds. Route: a pre-registered NL-contrast test (RESEARCH_AGENDA Tier A 1d). Removing a basis is not evidence for natural language.
+
+| Row | Phase | Statement | Verdict |
+|---|---|---|---|
+| C2016 | 819, 820 | Line-position entropy U-shape externally distinct from NL, re-measured under an equal fit | PARTIAL (D_rot separates Voynich from 5 of 6 NL texts, not GER-BR1500); raw U does not hold → Tier 3 as a whole; GER-BR1500 uninformative (PHASE_820) |
+| C2022 | 819 | Pretrained-probe evidence that Voynich contradicts NL priors | item (3) void; NL contrast DESCRIPTIVE (no call) → restated to TinyLlama items (1)–(2), Tier 3 |
+| C132 | — | Language encoding CLOSED (the NL exclusion) | review flag OPEN; tier unchanged |
+
+**Limits.** D_rot is not a registered finding (no pre-written reading registers it); it is the route back. GER-BR1500's own D_rot (+0.259) has no identified cause; the line-end fragments are a recorded fault, and PHASE_820 could not test them because the instrument's null fails on that text. PHASE_810's GER-BR1500 compression figures were built from the same lines; their effect on C2015's demotion is not assessed. ByT5-small's failure on plain NL is specific to PHASE_691's scoring mode and lowercase, unpunctuated lines. `SPECULATIVE/engineered_substrate_triad.md` carries uncommitted changes outside this bookkeeping and was left untouched: PHASE_810's R17 edit is still not made, and its 11 C2022 citations, like its 11 C2015 citations, are unannotated (the only open drift in the registry integrity report, with the untracked `TERMINOLOGY/ATOM_RELATIONAL_DEFINITIONS.md`).
+
+### Changes
+| Item | Change |
+|---|---|
+| Registry | C2016 Tier 2 → 3 (PHASE_819 annotation, PHASE_820 scope sentence, PHASE_810 flag closed, data fields); C2022 restated, Tier 2 → 3 (annotation, old text struck, PHASE_810 flag closed, ByT5 data marked void); C132 review flag; pointers on C2032, C2033, C2036, C2055 and C119; the v7.50 flag line marked closed; findings summary section for PHASE_819–820 |
+| Claim files | C173 (organization.md): C2022 removed from its NL list, C132 flagged; tier0_core.md (the C131 audit text) |
+| Rival-exclusion documents | C2022 removed from the natural-language basis and C132's flag noted: STATUS_BRIEF §4, CORE/frozen_conclusion.md, CORE/falsifications.md (three places), CORE/model_boundary.md (two), MODEL_CONTEXT (two), CLAUDE_INDEX (two), CRAZY_EXPERT_STANCE, README, WHAT_WE_CLAIM; status notes beside the other C2022 citations (PROJECT_SYNTHESIS, SPECULATIVE/encoding_modes.md, MAPS/phase_index.md) |
+| Living documents | STATUS_BRIEF §3 (C2016, C2022 rows; the C2015 row's flag sentence), §4; RESEARCH_AGENDA (Tier A 1d, the NL-exclusion test; debts: flags closed, C2016 and C2022 routes back, PHASE_810's GER-BR1500 figures); CLAUDE.md, CLAUDE_INDEX and README counts |
+| Phase records | PHASE_819 COMPLETE (registered v7.51); PHASE_820 stopped at calibration, phase record only; PHASE_810 INDEX notes the inherited build fault |
+| Not done | the fit-gated transformer re-run; a whole-word-line NL re-test of D_rot; a sensitive order probe; fine-tuning controls for C2022; the NL-exclusion test (1d); the PHASE_810 edit to engineered_substrate_triad.md |
+- Live: 1,919 (T0 0, T1 38, T2 1,700, T3 177, T4 4); 820 phases (PHASE_819–820 phase records without rows).
+
+---
+
 ## Version 7.50 (2026-12-13) — PHASE_808–817 registered: C2114–C2121 (the line-start dependence and its generators; code, cipher and carrier rivals); C2015 demoted; the six v7.49 demotions signed off
 
 ### Summary

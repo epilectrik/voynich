@@ -1,4 +1,4 @@
-# Research Agenda — open questions and the tests that would move them (v7.50, 2026-12-13)
+# Research Agenda — open questions and the tests that would move them (v7.51, 2026-12-13)
 
 **Companion to** `SYSTEM/STATUS_BRIEF.md` (what stands) and `SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` (review record).
 **Principle:** after ~760 phases on one corpus there is no untouched holdout. New channels are the only genuinely
@@ -59,6 +59,16 @@ text made to look meaningful? And, if it carries content, what content?
 1c. **Token-unit (syllable) test.** Done: PHASE_767, C2085 — plain syllable writing EXCLUDED on unit inventory.
     - B has 5,141 types per 20,000 tokens; syllable-written controls 685–1,338; k* > 16 spellings per syllable.
     - Open: syllables written with spelling variation, morpheme-sized units (item 2).
+1d. **Re-establish the natural-language exclusion (C132; review flag, v7.51).** Since PHASE_819 demoted C2022 (Tier 3), the
+    exclusion of "natural language written one token per word" rests on C132 alone, a closure label with no
+    independent measurement stated for it (its documented legs were X.5's tainted 0.19%, C2015 and C2022, both demoted to Tier 3; none still stands).
+    - What: a pre-registered contrast between Currier B and NL texts written one word per token, on statistics fixed
+      before looking (candidates: the Tier-0 line-position, boundary-coupling and line-start statistics, measured with
+      the same estimator on every corpus), with NL comparators whose lines hold whole words and plain-NL positive
+      controls that must pass first (the PHASE_819–820 lessons).
+    - Already measured, narrower cases not stated as C132's basis: C2091 (one spelling per word, phrase-repeating
+      text) and C2114 (topical text, up to four spellings per word, k = 1 included). A rescope starts from these.
+    - Resolves: either a measured basis for the exclusion, or its rescoping. Removing a basis is not evidence for NL.
 2. **The untested rival generators.**
    - What: the Rugg grille (done: PHASE_778, C2096, below), a word-level codebook, a syllable codebook with spelling variation
      (one spelling per syllable is excluded, C2085) and a modified verbose cipher, each through the PHASE_757
@@ -331,9 +341,20 @@ text made to look meaningful? And, if it carries content, what content?
   - Route back for C2015 (demoted): the §5.1 transformer re-run. Pre-register it with a fit gate: train the PHASE_691
     architecture on each corpus until its validation cloze is at or below the n-gram's on the same positions, or
     report that it cannot; then score glyph units (G0 and G2) on identical positions. It needs GPU training.
-  - Review flags OPEN, tiers unchanged: C2022 (its combined support cites C2015, now Tier 3; its own legs have no NL model fitted
-    the same way: the TinyLlama leg compares with code, the ByT5 leg compares real with shuffled Voynich) and C2016
-    (its NL curves come from the same transformers; an n-gram cloze re-test by line position is cheap).
+  - Review flags on C2022 and C2016: CLOSED by PHASE_819 (v7.51); both rows Tier 3.
+    - C2016 (line-position U-shape; demoted to Tier 3): under an equal fit Voynich's line-position excess (D_rot +0.303) exceeds five of
+      six NL texts; the sixth, GER-BR1500, whose source holds about 2,200 line-end word breaks not rejoined by
+      PHASE_810's build, fails the instrument's own rotation null after repair (PHASE_820, stopped at calibration;
+      unrepaired, it passed PHASE_819's Bonferroni gate at |z| 1.93, though its 95% interval excluded 0). Route back: re-run the locked D_rot
+      statistic against NL comparators whose lines hold whole words and on which the rotation null holds (a print
+      or manuscript transcribed line by line with complete hyphenation marking); for the figure, the fit-gated
+      transformer re-run above.
+    - C2022 (restated to its TinyLlama items, no control; demoted to Tier 3): route back is the same fine-tuning on shuffled Voynich
+      and on NL and enciphered-NL controls. Its NL-contrast clause needs a sensitive order probe: cased and
+      punctuated NL, a masked or span-corruption scoring mode matched to ByT5's pretraining, and plain-NL positive
+      controls that pass (PHASE_819's passed 2 of 6).
+    - PHASE_810's GER-BR1500 compression figures were built from the same fragment-laden lines (PHASE_819 E1,
+      PHASE_820); their effect on C2015's demotion is not assessed (C2015 was demoted on other grounds).
   - Descriptive, from PHASE_810: in glyph units, with the minim groups counted as glyphs, Voynich's per-glyph cloze
     predictability is lower than in every one of six NL texts; abbreviated manuscript Latin is not in the NL set; why
     the NL transformers fit worse (training length, capacity, the masking objective) is not diagnosed.

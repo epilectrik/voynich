@@ -111,9 +111,11 @@ convergence as dynamics (C1401–C1403 — the 57.8% STATE-C figure stays as a m
 
 - **NOT a translation** — no token has a demonstrated equivalent in any language. (C171, demoted to Tier 3: nothing has
   been recovered from internal structure alone; recovery needs an external channel — see `SYSTEM/RESEARCH_AGENDA.md`.)
-- **NOT natural language written one token per word** (C132, C2022, the latter under an open review flag; the old "0.19%
-  reference rate" is tainted and not relied on). C2015 (demoted to Tier 3 in v7.50) was removed from this basis:
-  unequal fit of the comparison estimators (PHASE_810).
+- **NOT natural language written one token per word** (C132; the old "0.19% reference rate" is tainted and not relied
+  on). C2015 (demoted to Tier 3 in v7.50) was removed from this basis: unequal fit of the comparison estimators
+  (PHASE_810). C2022 (demoted to Tier 3 in v7.51) was removed: its ByT5 evidence is void and its replacement test made no call
+  (PHASE_819). C132 now carries the exclusion alone and is under an open review flag: no independent measurement is
+  stated for it (STATUS_BRIEF §4).
 - **NOT a cipher of the classes tested** (token ≈ word codes; atom-level polyalphabetic C1976; three published decipherments
   C2017; the Naibbe verbose homophonic cipher as published, C2080). Other sub-lexical designs remain untested. Excluding a
   rival is not evidence for the working interpretation.

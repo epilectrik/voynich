@@ -19,7 +19,7 @@ These hypotheses have been **explicitly tested and rejected**. Each has document
 
 | Rival | Scope of the exclusion | Registry |
 |---|---|---|
-| Natural language | Written one token per word. C130's "0.19% reference rate" is tainted and not relied on. C2015 removed from this basis in v7.50 (demoted to Tier 3: unequal fit of the comparison estimators, PHASE_810); C2022 carries an open review flag | C132, C2022 |
+| Natural language | Written one token per word. C130's "0.19% reference rate" is tainted and not relied on. C2015 removed from this basis in v7.50 (demoted to Tier 3: unequal fit of the comparison estimators, PHASE_810); C2022 removed in v7.51 (PHASE_819: its ByT5 evidence void; the replacement test made no call). C132 is under an open review flag (v7.51): no independent measurement is stated for it | C132 |
 | Word code, several spellings | Topical text written as a word code with up to four random or page-profile-steered spellings per word (herbal, recipe, regimen and treatise works in five languages; assuming topical content); codes at B-matched spelling counts (8–32) not excluded | C2114 |
 | Word codes / ciphers | Token ≈ word codes, atom-level polyalphabetic ciphers, three published decipherments | C1976, C2017 |
 | Naibbe cipher | Greshko's verbose homophonic substitution cipher **as published** (all 64 declared variants excluded); other verbose/homophonic designs untested | C2080 |
@@ -37,7 +37,7 @@ Excluding a rival is not evidence for the working interpretation (STATUS_BRIEF �
 
 ### Language Encoding
 **Status:** FALSIFIED (scoped: natural language written one token per word)
-**Evidence:** ~~Phase X.5 found 0.19% reference rate~~ — tainted statistic, not relied on (X.5 is the C131-retracted phase; NEGATIVE_AUDIT Disposition 1). Current basis: C132, C2022 (C2015 demoted to Tier 3 in v7.50, PHASE_810).
+**Evidence:** ~~Phase X.5 found 0.19% reference rate~~ — tainted statistic, not relied on (X.5 is the C131-retracted phase; NEGATIVE_AUDIT Disposition 1). Current basis: C132 (C2015 demoted to Tier 3 in v7.50, PHASE_810; C2022 removed in v7.51, PHASE_819). C132 is under an open review flag (v7.51): with X.5's figure tainted and C2015 and C2022 removed, no independent measurement is stated for it; a pre-registered NL-contrast test is owed (RESEARCH_AGENDA).
 **Meaning:** Tokens do not behave like the words of a natural language written one token per word. [Scope 2026-09-28: absence of reference is not established — C171 is demoted to Tier 3, plain syllable writing is excluded on unit inventory (C2085), and syllables written with spelling variation and word-level codebooks are untested (STATUS_BRIEF §4).]
 
 ### Cipher Encoding
@@ -73,7 +73,7 @@ beginnings and endings). **This is a FORMAT claim only.** It does NOT eliminate 
 |-------|----------|-------|
 | Fire degree predicts PP signature | Material class conflation, p>0.05 | PP_MULTICLASS_TEST |
 | Bayesian posteriors valid for PP prediction | 0.9x enrichment in Bayesian-only records | PP_DILUTION_TEST |
-| Text encodes language | 0.19% reference rate (tainted, not relied on — C130/C131; see C132, C2022; C2015 demoted to Tier 3 in v7.50) | X.5 |
+| Text encodes language | 0.19% reference rate (tainted, not relied on — C130/C131; see C132, under review since v7.51; C2015 demoted to Tier 3 in v7.50; C2022 removed in v7.51) | X.5 |
 | Tokens have translatable meanings | 0 identifier tokens | 19 |
 | Illustrations are instructional | Swap invariance p=1.0 | ILL |
 | Illustrations organize constraints | 8/8 tests failed | ILL-TOP-1 |

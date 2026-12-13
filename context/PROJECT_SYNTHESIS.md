@@ -16,18 +16,18 @@ This synthesis is consolidation, not new claims. Every claim cites underlying co
 
 *Restated 2026-09-28 and again 2026-12-07 (v7.49, human sign-off: the 49-class clause and the folio-vocabulary clause dropped, line-start avoidance added; PHASE_802). The 2026-09-28 sentence began "Currier B is written in a single, compact token grammar: 49 classes covering 69.5% of its tokens". The former sentence ("…a family of closed-loop, kernel-centric control programs designed to maintain a system within a narrow viability regime, governed by a single shared grammar.") is now the Tier-3 working interpretation; see CORE/frozen_conclusion.md.*
 
-*(Historical, 2026-05: "This is the load-bearing framework conclusion that survives all internal-data testing through PHASE_701. The substrate is operational notation, not natural language; the content is control-flow specifications, not narrative or descriptive text.")* **Current status:** the substrate is not natural language written one token per word (C132, C2022; C2015 demoted to Tier 3 in v7.50, PHASE_810). Reading the content as procedural notation (a family of programs for a process) is the Tier-3 working interpretation; no current measurement distinguishes it from other constrained notations, and the control-program supports (kernel, closed loop, hazard avoidance, convergence) are withdrawn (C089 superseded by C2082; C171 demoted to Tier 3; STATUS_BRIEF §1, §3).
+*(Historical, 2026-05: "This is the load-bearing framework conclusion that survives all internal-data testing through PHASE_701. The substrate is operational notation, not natural language; the content is control-flow specifications, not narrative or descriptive text.")* **Current status:** the substrate is not natural language written one token per word (C132, under a review flag since v7.51; C2015 demoted to Tier 3 in v7.50, PHASE_810; C2022 removed in v7.51, PHASE_819). Reading the content as procedural notation (a family of programs for a process) is the Tier-3 working interpretation; no current measurement distinguishes it from other constrained notations, and the control-program supports (kernel, closed loop, hazard avoidance, convergence) are withdrawn (C089 superseded by C2082; C171 demoted to Tier 3; STATUS_BRIEF §1, §3).
 
 ---
 
 ## 2. The Engineered Substrate Quintet
 
-Voynich Currier B is structurally distinct from natural language at five independent measurement axes:
+Voynich Currier B is structurally distinct from natural language at five independent measurement axes [v7.51: of the five, C2015 and C2022 are Tier 3, C2032 is rescoped as length-confounded, C2036 excludes one alternative and C2035 is a null; this framing is historical]:
 
 | Axis | Constraint | Finding |
 |------|-----------|---------|
 | **Information density** | C2015 [demoted to Tier 3 in v7.50: not reproduced on the best available bounds; unequal fit of the comparison estimators, PHASE_810] | ~2× more compressible than NL Latin at char level (historical figure) |
-| **Surface statistics** | C2022 | Anti-NL character distribution + Markov plateau at higher-order |
+| **Surface statistics** | C2022 [restated and demoted to Tier 3 in v7.51: its ByT5 evidence void, PHASE_819] | Anti-NL character distribution + Markov plateau at higher-order (historical) |
 | **Sequential grammar** | C2032 | Stem-class lag2/lag1 = ±0.66 (Section B period-2, matched-S sustained); absent from NL Latin (Codicillus +0.05, Mesue −0.17) **[rescoped PHASE_755: length-confounded — a Section B alternation not shown to be a section property independent of paragraph length; r21 is a noise-floor ratio (report D); NL comparison units are Latin words, not letters]** |
 | **Lexical inventory** | C2036 | Closed-lexicon hypothesis falsified — MIDDLE inventory 1,302 vs. 80-150 hypothesized for Chinese-character-style closed lexicon (a Tier-1 exclusion of one alternative, not a positive substrate measurement) |
 | **Folio-aggregate similarity** | C2035 | Mantel null on token-set vs Latin-content similarity (ρ=+0.12, p=0.14) — operational-class match does NOT propagate to lexical overlap |
@@ -44,7 +44,7 @@ Eight medieval alternative-class structural hypotheses have been tested and fals
 
 | Class | Test method | Falsification source |
 |-------|------------|---------------------|
-| Natural language Latin | Multiple corpora at multiple decomposition levels | C2015 + C2022 + C2032 (the C2032 leg is rescoped as length-confounded, PHASE_755; C2015 demoted to Tier 3 in v7.50, PHASE_810; the current exclusion rests on C132, C2022) |
+| Natural language Latin | Multiple corpora at multiple decomposition levels | C2015 + C2022 + C2032 (the C2032 leg is rescoped as length-confounded, PHASE_755; C2015 demoted to Tier 3 in v7.50, PHASE_810; C2022 restated and demoted to Tier 3 in v7.51, PHASE_819; the current exclusion rests on C132, under a review flag) |
 | Polyalphabetic cipher | Atom bigram stability across PREFIX contexts | C1976 |
 | Closed-lexicon NL | MIDDLE inventory size vs hypothesized 80-150 | C2036 |
 | Mensural notation (period-2 music) | Cross-language autocorrelation comparison | C2032 |
@@ -214,7 +214,7 @@ Documented `feedback_three_mechanism_demotion_trifecta_2026_05_16` (now extended
 
 **Promotion discipline:** Tier 3 → Tier 2 for mechanism claims now requires BOTH Voynich-internal discriminating test pass AND external-corpus validation, not just one. Most operational interpretations don't survive both gates.
 
-**Measurement-level structural facts survive.** Substrate-distinctness measurements (C2015, C2022, C2032, C2036, C2039; C2015 since demoted to Tier 3, v7.50, PHASE_810; C2032 since rescoped as length-confounded, PHASE_755; C2036 is a Tier-1 exclusion) at the substrate level remain Tier 2 because they don't claim operational mechanism — they claim measurable structural distinctness from named alternatives.
+**Measurement-level structural facts survive.** Substrate-distinctness measurements (C2015, C2022, C2032, C2036, C2039; C2015 since demoted to Tier 3, v7.50, PHASE_810; C2022 since restated and demoted to Tier 3, v7.51, PHASE_819; C2032 since rescoped as length-confounded, PHASE_755; C2036 is a Tier-1 exclusion) at the substrate level (C2032 and C2039 Tier 2; C2036 Tier 1; C2015 and C2022 now Tier 3) don't claim operational mechanism — they claim measurable structural distinctness from named alternatives.
 
 ---
 
@@ -299,7 +299,7 @@ Key project-discipline lessons documented in `~/.claude/projects/.../memory/`:
 
 **The Voynich Manuscript project has established:**
 
-- A robust substrate-distinctness framework (5 independent measurement axes confirming Voynich is structurally distinct from natural language) [scoped v7.25: C2032 rescoped as length-confounded (PHASE_755); the current NL exclusion rests on C132, C2022; C2015 demoted to Tier 3 in v7.50, PHASE_810]
+- A robust substrate-distinctness framework (5 independent measurement axes confirming Voynich is structurally distinct from natural language) [v7.51: historical framing; C2015 and C2022 are Tier 3] [scoped v7.25: C2032 rescoped as length-confounded (PHASE_755); the current NL exclusion rests on C132, under a review flag since v7.51; C2022 restated and demoted to Tier 3 in v7.51, PHASE_819; C2015 demoted to Tier 3 in v7.50, PHASE_810]
 - An operational-class identification with Pseudo-Lull Testamentum recipe family (cold reads + computational matching) **[Withdrawn v7.24/7.25 — historical; see SYSTEM/STATUS_BRIEF.md §3: no correspondence signal (PHASE_762); cold reads C1971–C1975 demoted to Tier 3; matcher generic (C2052)]**
 - A historical synthesis pointing to Visconti Milan court production by a German-trained physician (architectural + textual + paleographic + linguistic indicators converging) [its "textual" leg — the Testamentum identification — is withdrawn (PHASE_762)]
 - A documented mechanism-demotion pattern showing operational-specificity reliably fails internal+external discrimination
@@ -351,7 +351,7 @@ For external citation of this synthesis (research notes, expert consultation, et
 
 *[Historical citation block (v6.71). Since superseded in part: the Testamentum operational-class match (C1971) is demoted to Tier 3 and the chapter↔folio correspondence withdrawn (PHASE_762, C2052); C2032 is rescoped as length-confounded (PHASE_755); the Tier-0 statement was restated on 2026-09-28. For current status cite SYSTEM/STATUS_BRIEF.md.]*
 
-> Voynich Manuscript Project synthesis as of 2026-05-18, v6.71, 2035 validated constraints. Substrate-distinctness established at 5 measurement axes (C2015, C2022, C2032, C2036, C2035) [C2015 since demoted to Tier 3, v7.50]. Operational-class match to Pseudo-Lull Testamentum recipe family (C1971, 15 folios) [since demoted to Tier 3]. Production context: Visconti Milan court alchemy operation ~1415-1445, German-trained physician master + 4-scribe workshop (Davis 2020 paleography). Transmission via Rauwolf (Italian collecting 1560-63) → Widemann (Augsburg 1599) → Rudolf II. Eight alternative-class hypotheses falsified (NL, polyalphabetic, closed-lexicon, mensural, computus Metonic, solar dominical, lunaria, Lullian wheels). No decode established. Operational-specificity mechanism claims reliably fail external grounding (mechanism-demotion quartet+ documented).
+> Voynich Manuscript Project synthesis as of 2026-05-18, v6.71, 2035 validated constraints. Substrate-distinctness established at 5 measurement axes (C2015, C2022, C2032, C2036, C2035) [C2015 since demoted to Tier 3, v7.50; C2022 restated and demoted to Tier 3, v7.51]. Operational-class match to Pseudo-Lull Testamentum recipe family (C1971, 15 folios) [since demoted to Tier 3]. Production context: Visconti Milan court alchemy operation ~1415-1445, German-trained physician master + 4-scribe workshop (Davis 2020 paleography). Transmission via Rauwolf (Italian collecting 1560-63) → Widemann (Augsburg 1599) → Rudolf II. Eight alternative-class hypotheses falsified (NL, polyalphabetic, closed-lexicon, mensural, computus Metonic, solar dominical, lunaria, Lullian wheels). No decode established. Operational-specificity mechanism claims reliably fail external grounding (mechanism-demotion quartet+ documented).
 
 ---
 
