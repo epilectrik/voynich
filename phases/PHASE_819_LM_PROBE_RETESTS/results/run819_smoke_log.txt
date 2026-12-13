@@ -1,0 +1,51 @@
+SMOKE: within-line letter shuffles of every corpus; arm A on a quarter of the units; no real line is scored  (git 058098ccd99e2ecb03588ec08285f2ec237ae4b5, lock None)
+ARM A (C2016): cloze n-gram, line-bounded context, PHASE_691 U-signal
+  VOY-ALL     k 1 beta 16   bits/letter 3.956  U +0.149 [+0.106, +0.276]  bins 4.02 3.91 3.92 4.01 3.89 3.86 4.00 4.02 3.90 4.03  (4274 positions, 6 units)
+  LAT-691     k 1 beta 16   bits/letter 4.157  U -0.024 [-0.116, +0.068]  bins 4.13 4.26 4.17 4.15 4.13 4.13 4.25 4.12 4.15 4.09  (3911 positions, 5 units)
+  ENG-691     k 1 beta 16   bits/letter 4.281  U +0.060 [-0.024, +0.146]  bins 4.34 4.23 4.21 4.25 4.41 4.14 4.31 4.28 4.29 4.34  (3759 positions, 5 units)
+  LAT-EBEN    k 1 beta 16   bits/letter 4.135  U +0.029 [-0.059, +0.106]  bins 4.07 4.16 4.23 4.15 4.08 4.08 4.23 4.13 4.08 4.15  (5461 positions, 7 units)
+  LAT-PICC    k 1 beta 16   bits/letter 4.147  U +0.026 [-0.089, +0.142]  bins 4.23 4.11 4.13 4.16 4.17 4.18 4.07 4.11 4.13 4.18  (5532 positions, 6 units)
+  GER-BR1500  k 1 beta 16   bits/letter 4.291  U +0.063 [-0.038, +0.158]  bins 4.32 4.31 4.24 4.33 4.27 4.26 4.19 4.29 4.34 4.34  (4070 positions, 7 units)
+  ITA-DANTE   k 1 beta 16   bits/letter 4.120  U -0.090 [-0.212, +0.011]  bins 4.03 4.03 4.20 4.08 4.14 4.15 4.17 4.16 4.16 4.08  (3874 positions, 7 units)
+  VOY-ALL__B  k 1 beta 16   bits/letter 3.977  U +0.170 [+0.011, +0.379]  bins 4.12 4.12 3.94 4.05 3.88 3.88 3.97 3.92 3.91 3.98  (1070 positions, 2 units)
+  fidelity to PHASE_810's G0 fit (k, beta, bits/letter, test letters): None
+  CALL A: PARTIAL [CALL]  Voynich U +0.149 [+0.106, +0.276]; NL max point +0.063 (GER-BR1500); NL max upper +0.158; NL intervals reaching Voynich's lower bound: ['ENG-691', 'GER-BR1500', 'LAT-PICC']
+  descriptive: stream context
+  VOY-ALL     stream k 1 beta 16   bits/letter 3.957  U +0.153 [+0.109, +0.285]
+  LAT-691     stream k 1 beta 16   bits/letter 4.157  U -0.022 [-0.115, +0.070]
+  ENG-691     stream k 1 beta 16   bits/letter 4.282  U +0.064 [-0.019, +0.150]
+  LAT-EBEN    stream k 1 beta 16   bits/letter 4.135  U +0.031 [-0.062, +0.108]
+  LAT-PICC    stream k 1 beta 16   bits/letter 4.148  U +0.028 [-0.087, +0.143]
+  GER-BR1500  stream k 1 beta 16   bits/letter 4.290  U +0.060 [-0.033, +0.156]
+  ITA-DANTE   stream k 1 beta 16   bits/letter 4.120  U -0.088 [-0.212, +0.012]
+  VOY-ALL__B  stream k 1 beta 16   bits/letter 3.974  U +0.155 [-0.001, +0.359]
+  line length (letters, test) VOY-ALL     p10 10 p50 38 p90 62 max 186
+  line length (letters, test) LAT-691     p10 16 p50 42 p90 64 max 89
+  line length (letters, test) ENG-691     p10 18 p50 36 p90 60 max 128
+  line length (letters, test) LAT-EBEN    p10 24 p50 47 p90 54 max 62
+  line length (letters, test) LAT-PICC    p10 17 p50 42 p90 69 max 185
+  line length (letters, test) GER-BR1500  p10 15 p50 31 p90 38 max 129
+  line length (letters, test) ITA-DANTE   p10 24 p50 28 p90 31 max 35
+  line length (letters, test) VOY-ALL__B  p10 31 p50 56 p90 63 max 67
+  arm A 13 s; memory {'rss_mb': 400.2, 'peak_rss_mb': 429.2, 'cuda_peak_alloc_mb': 0.0, 'cuda_peak_reserved_mb': 0.0}
+ARM B (C2022 leg 3): ByT5-small bits per byte, real against within-line word shuffle
+  model {'model': 'google/byt5-small', 'commit': '68377bdc18a2ffec8a0533fef03b1c513a4dd49d', 'dtype': 'float32', 'device': 'cuda', 'source': 'cache', 'n_params': 299637760}
+  G0 (letter-shuffled sampler lines: smoke): real 7.862 (ref 6.96), shuffled 7.381 (ref 6.65), difference +0.481; within 0.2: False; MWU p 0.0073; bytes 52 vs 62
+  VOY-ALL     n 10 (of 683)  bpc real 7.678 within 7.662 across 7.555  delta(within) +0.016 [-0.070, +0.106] Wilcoxon p 1.0  delta(across) +0.123  (1 s)
+  LAT-691     n 10 (of 623)  bpc real 7.226 within 7.218 across 7.164  delta(within) +0.008 [-0.095, +0.096] Wilcoxon p 0.76953125  delta(across) +0.062  (1 s)
+  ENG-691     n 10 (of 662)  bpc real 7.212 within 7.343 across 7.262  delta(within) -0.130 [-0.267, -0.006] Wilcoxon p 0.083984375  delta(across) -0.049  (1 s)
+  LAT-EBEN    n 10 (of 828)  bpc real 7.132 within 7.194 across 7.223  delta(within) -0.062 [-0.140, +0.019] Wilcoxon p 0.193359375  delta(across) -0.091  (1 s)
+  LAT-PICC    n 10 (of 693)  bpc real 6.989 within 6.999 across 7.096  delta(within) -0.010 [-0.097, +0.090] Wilcoxon p 0.76953125  delta(across) -0.108  (1 s)
+  GER-BR1500  n 10 (of 792)  bpc real 7.285 within 7.296 across 7.422  delta(within) -0.011 [-0.166, +0.145] Wilcoxon p 0.921875  delta(across) -0.138  (1 s)
+  ITA-DANTE   n 10 (of 927)  bpc real 7.506 within 7.684 across 7.775  delta(within) -0.178 [-0.360, +0.005] Wilcoxon p 0.10546875  delta(across) -0.269  (1 s)
+  CALL B: FAILS [DESCRIPTIVE (G0 failed) [smoke: G0 on letter-shuffled lines, not a check]]  Voynich delta +0.016 [-0.070, +0.106]; NL max delta +0.008 (LAT-691); NL corpora whose interval is not below 0: ['GER-BR1500', 'ITA-DANTE', 'LAT-691', 'LAT-EBEN', 'LAT-PICC']
+  descriptive: across-line delta VOY-ALL     +0.123 [-0.108, +0.353]
+  descriptive: across-line delta LAT-691     +0.062 [-0.125, +0.271]
+  descriptive: across-line delta ENG-691     -0.049 [-0.303, +0.193]
+  descriptive: across-line delta LAT-EBEN    -0.091 [-0.377, +0.151]
+  descriptive: across-line delta LAT-PICC    -0.108 [-0.375, +0.174]
+  descriptive: across-line delta GER-BR1500  -0.138 [-0.624, +0.306]
+  descriptive: across-line delta ITA-DANTE   -0.269 [-0.696, +0.086]
+  G0 (letter-shuffled sampler lines: smoke): real 7.852 (ref 6.96), shuffled 7.371 (ref 6.65), difference +0.481; within 0.2: False; MWU p 0.0073; bytes 52 vs 62
+  arm B 26 s (210 scored lines in 5 s); memory {'rss_mb': 2289.5, 'peak_rss_mb': 3273.9, 'cuda_peak_alloc_mb': 1169.9, 'cuda_peak_reserved_mb': 1266.0}
+runtime 39 s

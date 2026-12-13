@@ -1,0 +1,17 @@
+PHASE_819 gates (SMOKE); python 3.11.4; numpy 1.26.3; scipy 1.12.0; torch 2.2.1+cu121; transformers 4.31.0; model google/byt5-small@68377bdc18a2ffec8a0533fef03b1c513a4dd49d
+  VOY-ALL     test lines 445: words/line p50 8; letters/line p10 10 p50 38 p90 62; arm B eligible (test+val, 5-30 words) 683
+  LAT-691     test lines 400: words/line p50 9; letters/line p10 16 p50 42 p90 64; arm B eligible (test+val, 5-30 words) 623
+  ENG-691     test lines 400: words/line p50 8; letters/line p10 18 p50 36 p90 60; arm B eligible (test+val, 5-30 words) 662
+  LAT-EBEN    test lines 489: words/line p50 7; letters/line p10 24 p50 47 p90 54; arm B eligible (test+val, 5-30 words) 828
+  LAT-PICC    test lines 460: words/line p50 7; letters/line p10 17 p50 42 p90 69; arm B eligible (test+val, 5-30 words) 693
+  GER-BR1500  test lines 540: words/line p50 6; letters/line p10 15 p50 31 p90 38; arm B eligible (test+val, 5-30 words) 792
+  ITA-DANTE   test lines 500: words/line p50 7; letters/line p10 24 p50 28 p90 31; arm B eligible (test+val, 5-30 words) 927
+  VOY-ALL__B  test lines 225: words/line p50 10; letters/line p10 31 p50 56 p90 63
+GATE A: within-line letter shuffle (U should be near 0; any edge artefact is reported, not subtracted)
+  gate A VOY-ALL letter shuffle: k 1 beta 16 bits/letter 3.972  U +0.055 [+0.010, +0.174]  (4274 positions, 6 units)  wrapper = entropy810.run: True
+  gate A ENG-691 letter shuffle: k 1 beta 16 bits/letter 4.285  U +0.024 [-0.093, +0.149]  (3759 positions, 5 units)  wrapper = entropy810.run: True
+  wrapper reproduces entropy810.run on the shuffles: True (7 s)
+GATE B: ByT5 sanity order
+  model {'model': 'google/byt5-small', 'commit': '68377bdc18a2ffec8a0533fef03b1c513a4dd49d', 'dtype': 'float32', 'device': 'cuda', 'source': 'cache', 'n_params': 299637760}
+  gate B sanity: repeated-word 3.534 < random letters 7.162 < random printable 10.354: True
+runtime 18 s; memory {'rss_mb': 3164.0, 'peak_rss_mb': 3164.0, 'cuda_peak_alloc_mb': 1169.9, 'cuda_peak_reserved_mb': 1264.0}
