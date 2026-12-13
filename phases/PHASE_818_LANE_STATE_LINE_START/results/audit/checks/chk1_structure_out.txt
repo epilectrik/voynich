@@ -1,0 +1,11 @@
+pairs 1382 X defined 1347 eligible 352 strata 768
+X-defined pairs alone in their stratum 489 of 1347
+eligible pairs in strata where X can change (CPT over X-defined): 188 of 352
+eligible pairs in strata where X can change (CPT over eligible pairs only): 115
+mean share of the stratum X pool contributed by non-eligible pairs (over eligible pairs): 0.328
+null SW mean 164.47 sd 5.540; P(two draws tie) 0.051; implied mean p under H0 ~ 0.526
+null sd in switch points: 1.57; excess for z=2.33: 3.67 points
+G1-style (150 draws, R 400): mean p 0.521; p<=0.01 0.000; p<=0.05 0.033
+palette control: P(X of line N is line N's own tail) 0.160; P(it is line N+1's own tail) 0.161
+drift control: P(X of line N is line N's own tail) 0.301; P(it is line N+1's own tail) 0.501
+body lines per paragraph: mean 5.83; paragraphs 286; with 3 body lines 89

@@ -1,0 +1,29 @@
+(a) coded design (X last lane word, folio x S x pos, X-defined pool): beta -> detection, realised excess
+    beta 0.30 (switch OR 1.35): detection 0.23  excess +2.99 points
+    beta 0.46 (switch OR 1.58): detection 0.50  excess +4.00 points
+    beta 0.60 (switch OR 1.82): detection 0.78  excess +5.20 points
+    beta 0.80 (switch OR 2.23): detection 1.00  excess +7.09 points
+    beta 1.00 (switch OR 2.72): detection 1.00  excess +8.06 points
+    beta 1.30 (switch OR 3.67): detection 1.00  excess +10.43 points
+(b) gap-0 variant (X = last word if lane), X-defined pool
+    strata page x S x pos: eligible 87  beta 0.46: detection 0.07  excess +3.27 points
+    strata page x S x pos: eligible 87  beta 0.80: detection 0.35  excess +6.26 points
+    strata page x S x pos: eligible 87  beta 1.30: detection 0.72  excess +9.41 points
+    strata sect x S x pos: eligible 87  beta 0.46: detection 0.20  excess +7.44 points
+    strata sect x S x pos: eligible 87  beta 0.80: detection 0.57  excess +11.61 points
+    strata sect x S x pos: eligible 87  beta 1.30: detection 1.00  excess +18.79 points
+(c) starts of lines 3..n (the next lines of body pairs):
+    all                        1382
+    lane word (coded)          354
+    dressed ch/sh: d+sh        49
+    dressed ch/sh: y+ch        44
+    dressed ch/sh: d+ch        40
+    dressed ch/sh: y+sh        32
+    dressed ch/sh: t+ch        31
+    dressed ch/sh: p+ch        18
+    dressed ch/sh: l+ch        16
+    dressed ch/sh: s+sh        13
+    dressed ch/sh: l+sh        11
+    dressed ch/sh: t+sh        8
+    dressed ch/sh: s+ch        7
+    dressed ch/sh: o+sh        3

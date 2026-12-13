@@ -1,6 +1,8 @@
 # PHASE_818 — Does the lane state at the end of a line predict how the next line starts?
 
-**Status:** PRE-REGISTRATION v1 (2026-12-13), draft for a lean-expert design audit. Not locked.
+**Status:** PRE-REGISTRATION v1 (2026-12-13), draft for a lean-expert design audit. Not locked. **STOPPED AT DESIGN**
+after the audit (D1: within lines the lanes switch only between adjacent words, so X as defined is blind to the
+hypothesis; the junction-only test has 7–20% power at lane strength). See `INDEX.md`. Nothing below was run on B.
 - **Blindness.** No statistic relating line N's lane state to line N+1's start has been computed on Currier B by this
   phase. `scripts/count818.py` gives marginal and eligibility counts only (§8).
 

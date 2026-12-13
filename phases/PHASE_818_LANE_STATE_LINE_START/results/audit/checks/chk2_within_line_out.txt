@@ -1,0 +1,32 @@
+(a) yardstick as coded: share 0.599 null 0.448 excess +15.02 points z +18.49 pairs 2957
+(b) consecutive lane words by gap:
+    gap 0: pairs 2957 share 0.599 null 0.486 excess +11.31 points; OR 1.58
+    gap 1: pairs 1056 share 0.447 null 0.480 excess -3.31 points; OR 0.88
+    gap 2: pairs 471 share 0.444 null 0.478 excess -3.44 points; OR 0.87
+    gap 3+: pairs 390 share 0.405 null 0.469 excess -6.40 points; OR 0.77
+(b) consecutive lane words by gap (word 1 excluded):
+    gap 0: pairs 2742 share 0.600 null 0.484 excess +11.53 points; OR 1.59
+    gap 1: pairs 973 share 0.435 null 0.478 excess -4.33 points; OR 0.84
+    gap 2: pairs 430 share 0.449 null 0.469 excess -2.01 points; OR 0.92
+    gap 3+: pairs 349 share 0.393 null 0.455 excess -6.23 points; OR 0.77
+(c) words after line N's last lane word (X-lines, n=1347): 0: 0.246, 1: 0.292, 2: 0.183, 3+: 0.280
+(d) within-line: start unit -> share of X = q (last lane word after word 1) / X1st = q (first lane word after word 1)
+    d     n  292  X=q 0.421   X1st=q 0.284
+    q     n  267  X=q 0.483   X1st=q 0.371
+    y     n  265  X=q 0.362   X1st=q 0.340
+    s     n  252  X=q 0.452   X1st=q 0.258
+    o     n  174  X=q 0.391   X1st=q 0.356
+    t     n  112  X=q 0.375   X1st=q 0.357
+    sh    n   71  X=q 0.366   X1st=q 0.394
+    l     n   51  X=q 0.373   X1st=q 0.353
+    ch    n   47  X=q 0.383   X1st=q 0.447
+    p     n   40  X=q 0.525   X1st=q 0.350
+(e) X family and own start family by the line's own length (words)
+    L  0- 7: lines  394  X=q 0.353 (n 346)  start lane 0.218, start=q among lane starts 0.698 (n 86)
+    L  8- 9: lines  387  X=q 0.472 (n 381)  start lane 0.266, start=q among lane starts 0.699 (n 103)
+    L 10-11: lines  544  X=q 0.456 (n 540)  start lane 0.232, start=q among lane starts 0.730 (n 126)
+    L 12-99: lines  343  X=q 0.358 (n 338)  start lane 0.216, start=q among lane starts 0.608 (n 74)
+(f) X = q by word 1's first three units, within first unit q / ch / sh (groups with n >= 15)
+    q   qok      n  179  X=q 0.475
+    q   qot      n   31  X=q 0.548
+    q   qol      n   22  X=q 0.409
