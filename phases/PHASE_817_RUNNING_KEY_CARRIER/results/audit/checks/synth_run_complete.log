@@ -1,0 +1,18 @@
+slot first draw 2.9 s; pairs {'UP': 10634, 'UF': 71605}
+slot UP: n 30 p<=.05 0.100 p<=.01 0.000 p<=.0025 0.000 | mean z -0.003 sd(z) 1.011 | even +0.032 odd -0.038 | max mean z +0.58 at P 35 | min -0.50 at P 36 | 28 s
+slot UF: n 30 p<=.05 0.033 p<=.01 0.000 p<=.0025 0.000 | mean z -0.000 sd(z) 0.989 | even -0.024 odd +0.023 | max mean z +0.74 at P 51 | min -0.67 at P 50 | 28 s
+iid first draw 3.7 s; pairs {'UP': 15268, 'UF': 110318}
+iid UP: n 30 p<=.05 0.033 p<=.01 0.000 p<=.0025 0.000 | mean z -0.008 sd(z) 1.002 | even -0.091 odd +0.076 | max mean z +0.42 at P 21 | min -0.53 at P 40 | 45 s
+iid UF: n 30 p<=.05 0.067 p<=.01 0.000 p<=.0025 0.000 | mean z +0.003 sd(z) 1.053 | even -0.020 odd +0.026 | max mean z +0.49 at P 49 | min -0.39 at P 46 | 45 s
+palette first draw 3.3 s; pairs {'UP': 28090, 'UF': 86337}
+palette UP: n 30 p<=.05 0.067 p<=.01 0.033 p<=.0025 0.000 | mean z +0.002 sd(z) 0.977 | even +0.026 odd -0.022 | max mean z +0.35 at P 35 | min -0.40 at P 17 | 29 s
+palette UF: n 30 p<=.05 0.133 p<=.01 0.067 p<=.0025 0.000 | mean z -0.000 sd(z) 0.985 | even +0.048 odd -0.049 | max mean z +0.46 at P 37 | min -0.48 at P 65 | 29 s
+lenvocab first draw 3.1 s; pairs {'UP': 22875, 'UF': 158332}
+lenvocab UP: n 30 p<=.05 0.133 p<=.01 0.067 p<=.0025 0.000 | mean z +0.005 sd(z) 1.042 | even +0.007 odd +0.004 | max mean z +0.45 at P 37 | min -0.39 at P 36 | 30 s
+lenvocab UF: n 30 p<=.05 0.000 p<=.01 0.000 p<=.0025 0.000 | mean z +0.000 sd(z) 1.024 | even +0.034 odd -0.033 | max mean z +0.65 at P 90 | min -0.55 at P 89 | 30 s
+edge first draw 3.5 s; pairs {'UP': 14388, 'UF': 97308}
+edge UP: n 30 p<=.05 0.000 p<=.01 0.000 p<=.0025 0.000 | mean z +0.008 sd(z) 1.017 | even +0.057 odd -0.040 | max mean z +0.55 at P 20 | min -0.49 at P 9 | 40 s
+edge UF: n 30 p<=.05 0.033 p<=.01 0.000 p<=.0025 0.000 | mean z +0.002 sd(z) 0.986 | even +0.065 odd -0.061 | max mean z +0.49 at P 80 | min -0.53 at P 81 | 40 s
+palslot first draw 2.7 s; pairs {'UP': 17318, 'UF': 63214}
+palslot UP: n 30 p<=.05 0.067 p<=.01 0.033 p<=.0025 0.000 | mean z +0.004 sd(z) 0.942 | even +0.046 odd -0.039 | max mean z +0.29 at P 38 | min -0.27 at P 29 | 24 s
+palslot UF: n 30 p<=.05 0.067 p<=.01 0.000 p<=.0025 0.000 | mean z -0.001 sd(z) 1.009 | even +0.071 odd -0.073 | max mean z +0.53 at P 16 | min -0.59 at P 15 | 24 s

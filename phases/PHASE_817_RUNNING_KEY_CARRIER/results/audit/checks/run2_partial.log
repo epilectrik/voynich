@@ -1,0 +1,28 @@
+I-I consecutive equal length: obs 0.2587
+  null page x class: equal 0.2032 sd 0.0109; corr(own L_a, intervening L_a+1) null mean +0.477 sd 0.018
+  null paragraph x class: equal 0.2369 sd 0.0104; corr(own L_a, intervening L_a+1) null mean +0.681 sd 0.013
+corr(own L_a, intervening L_a+1), observed +0.726 (n 1400)
+interior lines in paragraph x I strata of size >= 2: 0.911
+transcribers with B P-text lines: {'H': 2321, 'C': 1067, 'F': 2271, 'U': 272, 'G': 342, 'V': 719, 'J': 12, 'I': 1, 'T': 565, 'D': 7}
+F: lines in common 2270; word count differs from H on 0.294 of lines; |diff| 0/1/2/3+ [1602, 537, 93, 38]; mean diff -0.041
+C: lines in common 1067; word count differs from H on 0.371 of lines; |diff| 0/1/2/3+ [671, 318, 58, 20]; mean diff -0.322
+V: lines in common 719; word count differs from H on 0.403 of lines; |diff| 0/1/2/3+ [429, 202, 69, 19]; mean diff +0.519
+T: lines in common 565; word count differs from H on 0.407 of lines; |diff| 0/1/2/3+ [335, 181, 35, 14]; mean diff -0.439
+G: lines in common 342; word count differs from H on 0.325 of lines; |diff| 0/1/2/3+ [231, 90, 17, 4]; mean diff +0.053
+U: lines in common 271; word count differs from H on 0.336 of lines; |diff| 0/1/2/3+ [180, 75, 11, 5]; mean diff +0.155
+key05 first draw 3.6 s; pairs {'UP': 14274, 'UF': 103286}
+key05 UP: n 20 p<=.05 0.050 p<=.01 0.050 p<=.0025 0.000 | mean z -0.004 sd(z) 1.012 | even -0.034 odd +0.026 | max mean z +0.36 at P 11 | min -0.26 at P 12 | 31 s
+key05 UF: n 20 p<=.05 0.000 p<=.01 0.000 p<=.0025 0.000 | mean z -0.000 sd(z) 1.005 | even +0.088 odd -0.089 | max mean z +0.45 at P 96 | min -0.64 at P 89 | 31 s
+PAR key05 UP: n 20 p<=.05 0.050 p<=.01 0.000 | mean z -0.001 sd(z) 1.019 | even -0.013 odd +0.012 | max mean z +0.26 at P 33 | min -0.19 at P 35 | 34 s
+PAR key05 UF: n 20 p<=.05 0.000 p<=.01 0.000 | mean z -0.002 sd(z) 0.995 | even +0.030 odd -0.034 | max mean z +0.51 at P 48 | min -0.54 at P 47 | 34 s
+key10 first draw 3.6 s; pairs {'UP': 13873, 'UF': 95827}
+key10 UP: n 20 p<=.05 0.050 p<=.01 0.050 p<=.0025 0.000 | mean z +0.006 sd(z) 0.939 | even +0.072 odd -0.061 | max mean z +0.67 at P 30 | min -0.49 at P 31 | 32 s
+key10 UF: n 20 p<=.05 0.050 p<=.01 0.000 p<=.0025 0.000 | mean z +0.000 sd(z) 1.011 | even -0.023 odd +0.024 | max mean z +0.56 at P 55 | min -0.40 at P 56 | 32 s
+PAR key10 UP: n 20 p<=.05 0.050 p<=.01 0.000 | mean z +0.006 sd(z) 0.948 | even +0.137 odd -0.126 | max mean z +0.62 at P 24 | min -0.53 at P 23 | 32 s
+PAR key10 UF: n 20 p<=.05 0.150 p<=.01 0.050 | mean z -0.001 sd(z) 1.004 | even -0.000 odd -0.002 | max mean z +0.48 at P 107 | min -0.52 at P 106 | 32 s
+PAR slot UP: n 30 p<=.05 0.100 p<=.01 0.000 | mean z -0.004 sd(z) 1.023 | even -0.061 odd +0.054 | max mean z +0.65 at P 32 | min -0.55 at P 24 | 31 s
+PAR slot UF: n 30 p<=.05 0.100 p<=.01 0.067 | mean z -0.001 sd(z) 0.992 | even +0.063 odd -0.065 | max mean z +0.82 at P 64 | min -0.73 at P 63 | 31 s
+PAR palette UP: n 30 p<=.05 0.067 p<=.01 0.033 | mean z +0.003 sd(z) 1.004 | even +0.000 odd +0.007 | max mean z +0.38 at P 14 | min -0.38 at P 36 | 32 s
+PAR palette UF: n 30 p<=.05 0.067 p<=.01 0.000 | mean z -0.001 sd(z) 0.995 | even +0.052 odd -0.054 | max mean z +0.45 at P 66 | min -0.56 at P 65 | 32 s
+PAR lenvocab UP: n 30 p<=.05 0.067 p<=.01 0.033 | mean z +0.008 sd(z) 1.009 | even -0.006 odd +0.022 | max mean z +0.41 at P 23 | min -0.41 at P 36 | 32 s
+PAR lenvocab UF: n 30 p<=.05 0.133 p<=.01 0.000 | mean z +0.001 sd(z) 1.017 | even +0.069 odd -0.067 | max mean z +0.52 at P 90 | min -0.53 at P 79 | 32 s

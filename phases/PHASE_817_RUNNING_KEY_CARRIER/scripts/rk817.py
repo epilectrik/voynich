@@ -15,10 +15,13 @@ where L counts every word of the line, uncertain ones included (they hold a coun
     D(P)  = A(P) - (A(P - 1) + A(P + 1)) / 2           (neighbour contrast: smooth gap structure cancels)
 
 Null (intervening-length resampling, IL). Every token, line, slot, line distance and own line length stays where it is;
-only the lengths of the lines between the two tokens are redrawn: line lengths are permuted within page x line class
-(F first line of a paragraph, L last line of a paragraph of two or more lines, I interior), and each pair's gap is
-recomputed with the permuted lengths in place of the intervening lines' own. Under a running key the exact intervening
-count decides whether two tokens share a table; without one, nothing in a pair's tokens sees the lines between them.
+only the lengths of the lines between the two tokens are redrawn: line lengths are permuted within strata (page x line
+class, or paragraph x line class; F first line of a paragraph, L last line of a paragraph of two or more lines, I
+interior), and each pair's gap is recomputed with the permuted lengths in place of the intervening lines' own. The null
+assumes that, given each token's own line and slot, its identity is independent of how the intervening lengths are
+arranged. Under a running key the exact intervening count decides whether two tokens share a table. B's skeleton couples
+a line's length to its neighbours' (design audit D3); the paragraph strata keep more of that coupling than the page
+strata.
 
     z(P) = (D_obs(P) - mean_r D_r(P)) / sd_r D_r(P),   T = max over the arm's P range of z(P)
     p    = (1 + #{r : T_r >= T_obs}) / (R + 1)          (T_r: each replicate's own maximum, same mean and sd)
@@ -74,11 +77,13 @@ def build(lines, groups):
             if w is None:
                 continue
             occ.setdefault((int(pg[i]), w), []).append((i, s))
-    ka, kb, base, same_par = [], [], [], []
-    for (_, _w), lst in occ.items():
+    ka, kb, base, same_par, sa_, sb_, tid, mcount = [], [], [], [], [], [], [], []
+    types = {}
+    for (_, w), lst in occ.items():
         m = len(lst)
         if m < 2:
             continue
+        t = types.setdefault(w, len(types))
         for x in range(m):
             a, sa = lst[x]
             for y in range(x + 1, m):
@@ -89,20 +94,28 @@ def build(lines, groups):
                 kb.append(b)
                 base.append(L[a] - sa + sb)
                 same_par.append(par[a] == par[b])
+                sa_.append(sa)
+                sb_.append(sb)
+                tid.append(t)
+                mcount.append(m)
     ka = np.array(ka, np.int64)
     kb = np.array(kb, np.int64)
-    base = np.array(base, np.int64)
-    same_par = np.array(same_par, np.bool_)
-    # permutation strata: page x class
-    strata = {}
-    for i in range(len(lines)):
-        strata.setdefault((int(pg[i]), int(cls[i])), []).append(i)
-    st_idx = np.concatenate([np.array(v, np.int64) for v in strata.values()]) if strata else np.zeros(0, np.int64)
-    st_ptr = np.zeros(len(strata) + 1, np.int64)
-    st_ptr[1:] = np.cumsum([len(v) for v in strata.values()])
+    out = {'L': L, 'ka': ka, 'kb': kb, 'base': np.array(base, np.int64), 'same_par': np.array(same_par, np.bool_),
+           'sa': np.array(sa_, np.int64), 'sb': np.array(sb_, np.int64), 'tid': np.array(tid, np.int64),
+           'm': np.array(mcount, np.int64), 'type_names': list(types),
+           'n_lines': len(lines), 'pg': pg, 'par': par, 'cls': cls}
+    # permutation strata: page x class (v1) and paragraph x class (design audit D3)
+    for name, unit in (('page', pg), ('paragraph', par)):
+        strata = {}
+        for i in range(len(lines)):
+            strata.setdefault((int(unit[i]), int(cls[i])), []).append(i)
+        st_idx = np.concatenate([np.array(v, np.int64) for v in strata.values()]) if strata else np.zeros(0, np.int64)
+        st_ptr = np.zeros(len(strata) + 1, np.int64)
+        st_ptr[1:] = np.cumsum([len(v) for v in strata.values()])
+        out[f'st_idx_{name}'], out[f'st_ptr_{name}'] = st_idx, st_ptr
     pages_tok = np.bincount(pg, weights=L).astype(np.int64)
-    return {'L': L, 'ka': ka, 'kb': kb, 'base': base, 'same_par': same_par, 'st_idx': st_idx, 'st_ptr': st_ptr,
-            'gmax': int(pages_tok.max()) + 2, 'n_lines': len(lines), 'pg': pg, 'par': par, 'cls': cls}
+    out['gmax'] = int(pages_tok.max()) + 2
+    return out
 
 
 @njit(cache=False)
@@ -158,9 +171,10 @@ def _permute_lengths(L, st_idx, st_ptr, Lam, seed_arr, r):
             Lam[st_idx[lo + t]] = L[st_idx[lo + perm[t]]]
 
 
-def score(B, R=4000, seed=817, arms=ARMS, keep_null=False):
+def score(B, R=4000, seed=817, arms=ARMS, keep_null=False, strata='page'):
     """Observed and null D(P) per arm; z, T, p, argmax, and A / null-mean A at the argmax."""
     L, ka, kb, base = B['L'], B['ka'], B['kb'], B['base']
+    st_idx, st_ptr = B[f'st_idx_{strata}'], B[f'st_ptr_{strata}']
     masks = {'UP': B['same_par'], 'UF': np.ones(ka.shape[0], np.bool_)}
     gmax = B['gmax']
     gaps = np.zeros(ka.shape[0], np.int64)
@@ -175,7 +189,7 @@ def score(B, R=4000, seed=817, arms=ARMS, keep_null=False):
     Lam = np.zeros_like(L)
     seeds = np.random.default_rng(seed).integers(0, 2**31 - 1, size=R).astype(np.int64)
     for r in range(R):
-        _permute_lengths(L, B['st_idx'], B['st_ptr'], Lam, seeds, r)
+        _permute_lengths(L, st_idx, st_ptr, Lam, seeds, r)
         _gaps(Lam, ka, kb, base, gaps)
         for a in arms:
             lo, hi = P_RANGE[a]
@@ -198,7 +212,70 @@ def score(B, R=4000, seed=817, arms=ARMS, keep_null=False):
                   'z': [float(x) for x in z], 'pairs': int(masks[a].sum()),
                   'A_obs_at_P_hat': float(Aobs[pbest]), 'A_null_at_P_hat': float(An[pbest]),
                   'oe_at_P_hat': float(Aobs[pbest] / An[pbest]) if An[pbest] > 0 else float('nan'),
-                  'n_P_zero_sd': int((~ok).sum()), 'R': R}
+                  'n_P_zero_sd': int((~ok).sum()), 'R': R, 'strata': strata}
         if keep_null:
             out[a]['T_null'] = [float(x) for x in Tr]
+    return out
+
+
+@njit(cache=False)
+def _count_at(gaps, w, P, gmax):
+    """Weighted pair count at gaps that are multiples of P, P - 1 and P + 1 -> D(P)."""
+    a0 = 0.0
+    am = 0.0
+    ap = 0.0
+    for j in range(gaps.shape[0]):
+        g = gaps[j]
+        if w[j] == 0.0 or g > gmax or g <= 0:
+            continue
+        if g % P == 0:
+            a0 += w[j]
+        if g % (P - 1) == 0:
+            am += w[j]
+        if g % (P + 1) == 0:
+            ap += w[j]
+    return a0 - 0.5 * (am + ap)
+
+
+def decompose(B, P, arm, R=2000, seed=818, strata='page'):
+    """Locked descriptives at one period (design audit D10): z of D(P) for subsets and weightings of the arm's pairs.
+    Subsets: pair kind (same slot from the line start; last slot to last slot; other), line distance (2, 3, >= 4),
+    without the 5 most paired types; weighting: 1 / (m - 1) per pair (m = the type's tokens on the page)."""
+    L, ka, kb, base = B['L'], B['ka'], B['kb'], B['base']
+    st_idx, st_ptr = B[f'st_idx_{strata}'], B[f'st_ptr_{strata}']
+    arm_m = B['same_par'] if arm == 'UP' else np.ones(ka.shape[0], np.bool_)
+    last_a = B['sa'] == L[ka] - 1
+    last_b = B['sb'] == L[kb] - 1
+    same_slot = B['sa'] == B['sb']
+    ll = last_a & last_b
+    d = kb - ka
+    tid = B['tid']
+    cnt = np.bincount(tid[arm_m], minlength=len(B['type_names'])) if arm_m.any() else np.zeros(1, np.int64)
+    top5 = set(np.argsort(-cnt)[:5].tolist())
+    in_top = np.array([t in top5 for t in tid], np.bool_)
+    W = {'all': arm_m, 'same_slot': arm_m & same_slot & ~ll, 'last_last': arm_m & ll, 'other': arm_m & ~same_slot & ~ll,
+         'd2': arm_m & (d == 2), 'd3': arm_m & (d == 3), 'd4plus': arm_m & (d >= 4), 'no_top5': arm_m & ~in_top}
+    W = {k: v.astype(np.float64) for k, v in W.items()}
+    W['inv_m1'] = arm_m * (1.0 / np.maximum(B['m'] - 1, 1))
+    gmax = B['gmax']
+    gaps = np.zeros(ka.shape[0], np.int64)
+    _gaps(L, ka, kb, base, gaps)
+    obs = {k: _count_at(gaps, w, P, gmax) for k, w in W.items()}
+    nul = {k: np.zeros(R) for k in W}
+    Lam = np.zeros_like(L)
+    seeds = np.random.default_rng(seed).integers(0, 2**31 - 1, size=R).astype(np.int64)
+    for r in range(R):
+        _permute_lengths(L, st_idx, st_ptr, Lam, seeds, r)
+        _gaps(Lam, ka, kb, base, gaps)
+        for k, w in W.items():
+            nul[k][r] = _count_at(gaps, w, P, gmax)
+    out = {}
+    for k in W:
+        sd = nul[k].std(ddof=1)
+        out[k] = {'D_obs': float(obs[k]), 'D_null_mean': float(nul[k].mean()), 'z': float((obs[k] - nul[k].mean()) / sd)
+                  if sd > 0 else 0.0, 'pairs': float(W[k].sum())}
+    out['top5_types'] = [B['type_names'][t] for t in sorted(top5)]
+    out['share_of_excess_top5'] = (float((obs['all'] - nul['all'].mean() - (obs['no_top5'] - nul['no_top5'].mean()))
+                                         / (obs['all'] - nul['all'].mean()))
+                                   if obs['all'] != nul['all'].mean() else None)
     return out

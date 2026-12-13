@@ -1,145 +1,293 @@
 # PHASE_817 — Does a Currier B token depend on its running word count? (a running-key carrier test)
 
-**Status:** PRE-REGISTRATION v1 (2026-12-13), draft for the lean-expert design audit. Not locked. Currier B's token
-order has not been scored by any statistic of this phase.
+**Status:** PRE-REGISTRATION v2 (2026-12-13). Answers the lean-expert design audit of v1
+(`results/audit/lean_design_audit_v1.md`, D1–D17; dispositions at the end). Not locked.
+- **v1 (commit a7e53d40).** The draft audited.
+- **Blindness.** Currier B's token order has not been scored by any statistic of this phase. The audit's checks used B's
+  skeleton, the transcribers' word counts per line and synthetic tokens only (§8).
+- **Compute hold.** During the audit, a coordinator's hold arrived (2026-12-13, about 01:01). The audit's loop ran three
+  more synthetic checks between about 01:03 and 01:07, which the audit records in E4b. They held no B token.
 
 ## 1. Question, origin and scope
-- **Origin.** The user's carrier-wave idea (PHASE_816, 2026-12-11): a rule system with a payload modulated on its free
-  choices, after Trithemius's *Polygraphia*. PHASE_816 tested tables keyed by the word's place in the line and found
-  them not PRESENT at measured sensitivity. Its own limits named the scheme closest to Trithemius as untested: a table
-  chosen by a **running count** that does not restart at every line. In the *Polygraphia* (Book I, the "Ave Maria"
-  tables) each message letter is written as a word from the next table in a fixed cycle; the table changes with every
-  word, whatever the line. The user asked for this test on 2026-12-13 ("yeah set up 817").
-- **Signature.** If table c = (running word count) mod P, two occurrences of one type share a table more often than
-  chance, so same-type pairs fall at gaps that are multiples of P more often than chance. The gap between two tokens
-  in lines a < b is (L_a − s) + Σ_{a<k<b} L_k + s': it depends on the exact lengths of the lines between them. Nothing
-  else in B's known structure (place in the line, C956/C357; boundary coupling, C1212/C1563; line-start dependence,
-  PHASE_811; folio vocabulary, C531/C1790; drift, C2112) is known to see those intervening counts.
-- **Q (confirmatory).** Are B's same-type pairs concentrated at multiples of a period P, beyond what the
-  intervening-length null allows? Two arms: within paragraphs (UP, P 5–40) and within pages (UF, P 5–120).
+- **Origin.** This is the user's carrier-wave idea, as in PHASE_816: a rule system with a payload modulated on its free
+  choices, after Trithemius's *Polygraphia*.
+  - PHASE_816 tested tables keyed by place in the line and found them not PRESENT at measured sensitivity.
+  - Its limits named, as untested, a table chosen by a running count that does not restart at every line.
+  - The user asked for this test on 2026-12-13 ("yeah set up 817").
+- **The historical scheme and what is tested.** In the *Polygraphia*, Book I (the "Ave Maria" tables), each message
+  letter is written as a word from the next column in a fixed sequence of 24-word columns.
+  - Book I has 383 columns by Hermes's count (CEUR-WS Vol-3313, paper 7), or 384, the commonly cited figure. Not checked
+    against the 1518 print.
+  - That cycle is longer than any page of B (median 290 positions), so the literal scheme is invisible to a within-page
+    statistic.
+  - This phase tests short-cycle analogues: P 5–40 within paragraphs and P 5–120 within pages (design audit D11).
+- **Signature.** Let table c = (running word count) mod P. Two occurrences of one type then share a table more often
+  than chance, so same-type pairs fall at gaps that are multiples of P more often than chance.
+  - For tokens in lines a < b, the gap is (L_a − s) + Σ_{a<k<b} L_k + s'. It depends on the exact lengths of the lines
+    between them.
+  - B's skeleton couples line lengths: neighbouring lines are serially correlated, and a pair's own line length
+    predicts the length between them (audit E1, E2).
+  - A token whose identity depends on its own line or paragraph is therefore associated with the intervening count
+    through the skeleton. The null below is built and checked for that (§2, §5 S0; D3).
+- **Q (confirmatory).** Are B's same-type pairs concentrated at multiples of a period P, beyond the intervening-length
+  null and beyond the certified no-key controls? Two arms: within paragraphs (UP, P 5–40) and within pages (UF, P 5–120).
 
-**Scoped out at design, without a test (no new B measurement):**
-- **Disjoint tables** (each type in one table, P ≥ 2) forbid same-type pairs at any gap not a multiple of P within a
-  counting unit, gap 1 included. B's identical adjacent repeats are at chance (C2085, log O/E +0.03; C2083's P2), and
-  most adjacent pairs lie in one line, so this form would need an error process that makes chance-level adjacent
-  repeats. It is not tested; the carriers below let a type sit in many tables.
-- **Trithemius's tabula recta** (a progressive shift of each letter by its running index; *Polygraphia* V) works on
-  letters inside words. Applied to EVA glyphs it would flatten B's glyph statistics, which are strongly structured
-  (C1212, C2082). Not tested.
-- **Place keys** (the count restarts at every line) are PHASE_816's test.
+**Scoped out at design (no new B measurement):**
+- **Disjoint tables, at strong keying (λ near 1).** Each type sits in one table, with P ≥ 2.
+  - Within a counting unit, this forbids same-type pairs at any gap that is not a multiple of P, gap 1 included.
+  - B's identical adjacent repeats are at chance (C2085, log O/E +0.03; C2083's P2), and most adjacent pairs lie in one
+    line, so strong disjoint keying is excluded.
+  - Weak disjoint keying (most slots free) is not tested (design audit D6).
+- **Trithemius's tabula recta at the letter level.** A running shift of each letter by its index works inside words.
+  It is outside a word-count statistic and is not tested.
+  - A full-cycle shift flattens the glyph unigram distribution and every per-position glyph distribution. B's are
+    strongly non-uniform.
+  - A **word-level** shift (every glyph of word n shifted by n mod N) makes type identity depend on n mod N. That is a
+    table form with N tables, and it is inside this test for N in 5–120 (design audit D5).
+- **Place keys** (the count restarts at every line) were PHASE_816's test.
 
 ## 2. Statistic and null (`scripts/rk817.py`)
-- **Units and layout.** B's P-text skeleton as in PHASE_816 (H track, P placement; uncertain words are blockers that
-  still hold a count position; lines keyed by line_key in transcript order; 2,321 lines, 21,632 positions, 21,610
-  certain). A paragraph opens at a line holding a paragraph-initial token or at a page change. Line classes: F (first
-  line of a paragraph), L (last line of a paragraph of two or more lines), I (interior).
-- **Pairs.** Same-type pairs of certain tokens (exact string) in the same unit, in lines **at least two apart**. Pairs in
-  one line or in adjacent lines have no intervening line: their gap is the same in every null replicate, so they
-  cancel from z exactly and are left out.
-- **H(g)** = pairs at gap g; **A(P)** = Σ_{m≥1} H(mP); **D(P)** = A(P) − ½(A(P−1) + A(P+1)) (neighbour contrast;
-  smooth gap structure, from drift, burstiness or line-length regularity, cancels to first order).
-- **Null IL (intervening-length resampling).** Each replicate permutes line lengths within page × line class and
-  recomputes every pair's gap with the permuted lengths in place of the intervening lines' own lengths. The pair set,
-  each token's line and slot, the pair's line distance and its own line lengths stay fixed. Under a running key the
-  exact intervening count decides whether two tokens share a table; without one, nothing in a pair's two tokens sees
-  the lines between them.
-- **z(P)** = (D_obs(P) − mean_r D_r(P)) / sd_r D_r(P); **T** = max_P z(P) over the arm's range; **p** = (1 + #{r : T_r ≥
-  T_obs}) / (R + 1), with each replicate's own maximum T_r scored against the same mean and sd. One-sided.
-- **R.** 2,000 in the design calibration, 4,000 in the certification and on B.
-- **Code checks already run (synthetic tokens in B's skeleton, before any control or B run).**
-  - 600 i.i.d. Zipf draws, R 400: per-P z has mean within ±0.15 and sd 0.98; per-P rates at the 5%, 1% and 0.1% levels
-    are 5.1–5.2%, 1.0–1.1% and 0.11–0.12%.
-  - The max-T p runs slightly hot: p ≤ 0.05 in 5.3% (UP) and 6.2% (UF); p ≤ 0.2 in 22.8% and 24.2%; p ≤ 0.01 in 1.5%
-    and 1.3%. Likely cause: the observed layout is the only consistent one, so the null's cross-P dependence differs
-    from the observed's. Hence α below is set at half the family rate, and the size rule S1 is checked on controls.
-  - Planted keys are found (P = 24 tables: z 50–150), and a frequency-balanced class carrier is not (§3).
+- **Units and layout.** B's P-text skeleton as in PHASE_816:
+  - H track, P placement;
+  - uncertain words are blockers that still hold a count position;
+  - lines are keyed by line_key, in transcript order;
+  - 2,321 lines, 21,632 positions, 21,610 certain.
+
+  A paragraph opens at a line holding a paragraph-initial token, or at a page change. Line classes: F (first line of a
+  paragraph), L (last line of a paragraph of two or more lines), I (interior).
+- **Pairs.** Same-type pairs of certain tokens (exact string) in the same unit, in lines **at least two apart**.
+  - Pairs in one line or in adjacent lines have no intervening line. Their gap is identical in every replicate, so
+    they cancel from z exactly and are left out.
+  - All power therefore comes from pairs at least two lines apart. A and the o/e exclude the other pairs on both sides
+    (D12).
+- **Definitions.**
+  - **H(g)** = pairs at gap g;
+  - **A(P)** = Σ_{m≥1} H(mP);
+  - **D(P)** = A(P) − ½(A(P−1) + A(P+1)). This neighbour contrast cancels smooth gap structure (drift, burstiness,
+    line-length regularity) to first order.
+- **Null IL (intervening-length resampling).** Each replicate permutes line lengths within strata and recomputes every
+  pair's gap with the permuted lengths in place of the intervening lines' own. The pair set, each token's line and
+  slot, the pair's line distance and its own line lengths stay fixed.
+  - **Strata:** page × class or paragraph × class, chosen by S0's rule (§5) before any control is scored.
+  - **Assumption:** given each token's own line and slot, its identity is independent of how the intervening lengths
+    are arranged.
+  - The paragraph strata keep more of the skeleton's length coupling: corr(own L, intervening L) is +0.73 observed,
+    +0.48 under page strata and +0.68 under paragraph strata (D3).
+- **z(P)** = (D_obs(P) − mean_r D_r(P)) / sd_r D_r(P).
+- **T** = max_P z(P) over the arm's range.
+- **p** = (1 + #{r : T_r ≥ T_obs}) / (R + 1), with each replicate's own maximum T_r scored against the same mean and sd.
+  One-sided.
+- **τ_T** (S0, §5): an absolute floor on T, because the replicate p runs slightly hot.
+- **R.** 2,000 in the design calibration; 4,000 in the certification and on B.
+- **Code checks already run (synthetic tokens in B's skeleton; no control, no B).**
+  - **600 i.i.d. Zipf draws (R 400).** Per-P z has mean within ±0.15 and sd 0.98. Per-P rates at the 5%, 1% and 0.1%
+    levels are 5.1–5.2%, 1.0–1.1% and 0.11–0.12%.
+  - **Max-T p.** p ≤ 0.05 in 5.3% (UP) and 6.2% (UF); p ≤ 0.2 in 22.8% and 24.2%; p ≤ 0.01 in 1.5% and 1.3%.
+  - **Design audit E4 (six generators with slot-, edge-, palette- and line-length-dependent vocabulary, much stronger
+    per type than B's; 30 draws each, R 200, page strata).** p ≤ 0.05 in 6.1% and p ≤ 0.01 in 1.7% of arm-runs. No
+    per-P bias, and no even/odd artefact.
+  - **E4b (paragraph strata, three of the generators).** 8.9% and 2.2%, against 7.8% and 2.8% under page strata.
+  - **E5.** Weak keys (λ 0.05 and 0.10 at P 24) are not detected.
 
 ## 3. Controls (`scripts/gen817.py`, `scripts/cal817.py`; Currier B is never scored)
-All controls are laid into B's skeleton unless they bring their own (texts, PHASE_779's MIN-D, PHASE_812's skeleton for
-PHASE_813's Timm members).
+All controls are laid into B's skeleton unless they bring their own:
+- texts;
+- PHASE_779's MIN-D;
+- PHASE_775's (folio, line) skeleton for M1 and the Timm port (11 merged line keys, declared);
+- PHASE_812's skeleton for PHASE_813's Timm members.
 
-**POS: running-key carriers** (`gen817.running_key`). Hidden units: a plaintext's letters, one per certain slot
-(PHASE_816's letter stream). A counter runs over every word position and restarts at each paragraph, at each page, or
-never; slot table c = n mod P.
-- **class / random** (the carrier wave): each table hashes B's vocabulary into 26 letter classes at random; a slot with
-  letter u takes a token from B's list at its exact slot, restricted to the types its table puts in class u, with B's
-  place counts as weights. Type frequencies are modulated by the table (by 26·f(u)); place structure is B's own.
-- **class / balanced** (declared blind spot): classes filled so each letter class carries B mass in proportion to the
-  letter's frequency. Type frequencies do not depend on the table; expected not detected.
-- **table** (Polygraphia-like): each table holds 26 letters × h distinct words drawn from B's global list by frequency;
+**POS: running-key letter carriers** (`gen817.running_key`).
+- **Units.** Hidden units are a plaintext's letters, one per certain slot (PHASE_816's letter stream). A counter runs
+  over every word position and restarts at each paragraph, at each page, or never. The slot table is c = n mod P.
+- **class / random** (the carrier wave). Each table hashes B's vocabulary into 26 letter classes at random. A slot with
+  letter u takes a token from B's list at its exact slot, restricted to class u under its table, with B's place counts
+  as weights. Type frequency is modulated by the table, by 26·f(u); the place structure is B's own.
+- **class / balanced** (the declared blind spot). Each letter class carries B mass in proportion to the letter's
+  frequency, so type frequencies do not depend on the table. It is expected not to be detected.
+  - Equal type marginals per table are invisible to any same-type pair statistic, except through plaintext repetition.
+  - This is the form an encoder imitating a natural surface would most likely produce (D9).
+- **table** (Polygraphia-like). Each table holds 26 letters × h distinct words drawn from B's global list by frequency;
   no place structure. h ∈ {1, 8, 32}.
-- **Strength and noise:** free slots (λ = 0.5, 0.75: a token from B's place list, the counter still advances); counter
-  slips (ε = 0.02, 0.05, 0.1 per line: ±1 for the rest of the unit, a model of a scribe's slip or of a segmentation
-  difference between scribe and transcription).
-- **No-message running keys (expected PRESENT):** class/random with an i.i.d. letter stream at the plaintext's letter
-  frequencies; a **lag-k copier** (a habit3 stream in which each certain token is, with probability ρ = 0.1, replaced
-  by the token k = 24 positions earlier in the running count). They show that PRESENT is a running-count dependence,
-  not a message.
-- **Periods and restarts.** UP-scope: paragraph restart, P ∈ {5, 8, 12, 24, 40} (design) and {6, 10, 16, 24, 32}
-  (certification). UF-scope: page or global restart, P ∈ {24, 60, 96} and {48, 80, 120}.
+- **Counter noise (D1).** These model the scribe's count measured through H's word division.
+  - Boundary slips: at each word boundary, with probability η the count shifts by ±1 for the rest of the unit;
+    η ∈ {0.01, 0.02, 0.04}. η 0.04 is about the H–F disagreement on words per line (29% of B lines; audit E3).
+  - Line-start slips: ε ∈ {0.02, 0.05, 0.1, 0.2, 0.3}.
+- **Keyed fraction (D2).** λ ∈ {0.2, 0.3, 0.4, 0.5} crossed with η ∈ {0, 0.02, 0.04}. Each slot is free with probability
+  1 − λ (a token from B's place list; the letter is dropped; the counter still advances).
+- **Periods and restarts.**
 
-**CROSS: message present, no running key** (expected not PRESENT): PHASE_816's place-keyed carriers (letters, KI / KB /
-KZ, h 1 and 8; words, KI / KB, h 1); PHASE_775's K1 / K2 keyed ciphers and the plain codebook; Naibbe GV1; PHASE_815's
-cipher in real order (full and junction-only steering).
+  | Arm scope | Restart | Design P | Certification P |
+  |---|---|---|---|
+  | UP | paragraph | 5, 8, 12, 24, 40 | 6, 10, 16, 24, 32 |
+  | UF | page | 24, 60, 96 | 48, 80, 120 |
+  | UF | global | 24, 96 | 48, 120 |
 
-**NEG: no message** (expected not PRESENT): PHASE_816's NEG set (habit chains habit3, habit3b, habit3_sec, habit2,
-habit; M1; the Timm port; position chains of orders 1 and 2 keyed KI / KB / KBL; line-register plants; MIN-D R2L,
-R2L+H, R2Lmemo, R2Lw; MIN-D with the P1 line-memory, P2 paragraph-palette, P10 per-line hapax, P7 and P11 plants at
-B-matched and stronger strength; PHASE_815's cipher with shuffled letters; place scrambles at section × line type and
-folio level; Aberdeen, Brunschwig 1500, gibberish and Seraphinianus with their own line breaks), plus **Timm &
-Schinner's own generator** from PHASE_813's stored members (ts_page, ts_position, ts_align100; five members each:
-self-citation, the strongest copying negatives available).
+  - **λ × η grid:** at P 24 (paragraph restart) and P 80 (page restart).
+  - **Restart × arm (D7 f):** page and global restarts at P 12 (design) and P 16 (certification).
+- **POSNM: running-count dependence without a message (expected PRESENT).**
+  - class / random with an i.i.d. letter stream;
+  - a lag-k copier: a habit3 stream with each certain token replaced, with probability 0.1, by the token 24 positions
+    earlier in the running count;
+  - constant-length records: every 12th running position from a five-type record-initial vocabulary (D7 d).
 
-**Roles.** Design (plaintext ranges and seeds as PHASE_816's design role, letters only) and certification (disjoint
-ranges, fresh seeds). The run refuses overlapping ranges and records provenance.
+**CROSS: message present, no running key** (expected not PRESENT):
+- PHASE_816's place-keyed carriers: letters keyed KI, KB or KZ (h 1 and 8), and words keyed KI or KB (h 1);
+- PHASE_775's K1 and K2 keyed ciphers and the plain codebook;
+- Naibbe GV1;
+- PHASE_815's cipher in real order, with full and with junction-only steering.
+
+**NEG: no message** (expected not PRESENT).
+- **PHASE_816's NEG set:**
+  - habit chains; M1; the Timm port;
+  - position chains of orders 1 and 2, keyed KI, KB or KBL;
+  - line-register plants;
+  - MIN-D variants, and MIN-D with the P1, P2, P10, P7 and P11 plants;
+  - PHASE_815's cipher with shuffled letters;
+  - four texts with their own line breaks.
+- **Timm & Schinner's own generator:** PHASE_813's stored members (ts_page, ts_position, ts_align100; five each).
+- **New in v2 (D7):**
+  - **length chain:** cross-fitted, by own line-length bin × KIL place × line class;
+  - **paragraph register by mean line length:** cross-fitted, by register × KIL place;
+  - **scrambles that keep the last slot:** (section × line type, KIL), (folio, KIL) and (folio, line-length bin, KIL).
+    A scramble whose movable share is under 0.9 is dropped from S1, and listed.
+- **B-like families, 10 draws each per role:** MIN-D R2L, poschain order 2 KBL, register KBL, the length chain and the
+  paragraph register.
+
+**Roles.** Design and certification use disjoint plaintext ranges and fresh seeds, and the run refuses overlapping
+ranges.
+- The four letter texts appear in both roles, at disjoint ranges.
+- Naibbe and PHASE_815's cipher use the same plaintexts in both roles, so their certification runs are not independent
+  of the design (declared).
 
 ## 4. Calls (`scripts/run817.py`)
-- **α = 0.0025 per arm** (family 0.005, Bonferroni over UP and UF; half the family rate because of §2's mild max-T
-  inflation).
-- **PRESENT** on an arm if p ≤ α. Otherwise **not PRESENT**, at the sensitivity of §5.
-- An arm whose certification fails S1 is **DESCRIPTIVE** (no call).
+- **α = 0.0025 per arm** (family 0.005, Bonferroni over UP and UF; UF contains UP's pairs, so this is conservative).
+- **PRESENT** on an arm if p ≤ α **and** T ≥ τ_T, and the arm passed S1.
+- **not PRESENT** otherwise, if the arm passed S1. Its sensitivity is stated per §5.
+- **DESCRIPTIVE** (no call) if the arm failed S1.
 
-## 5. Certification (criteria fixed here, before any control is scored)
-- **S1 (size), per arm.** Over the certification's NEG and CROSS runs: at most 2 runs with p ≤ α; at most 10% with p ≤
-  0.05; and no family (unit name) with two runs at p ≤ 0.01. If S1 fails in the design role, the null or statistic is
-  revised and the design role re-run before the certification; if it fails in the certification, the arm is
-  DESCRIPTIVE.
-- **S2 (sensitivity), per arm.** In-scope class: class / random letter carriers with λ = 1, ε = 0, P in the arm's range,
-  restart matching the arm (UP: paragraph; UF: page or global). Detection rate ≥ 0.8 → sensitivity **certified** for
-  that class; otherwise **measured** (the rate is stated). The power map (table form, λ, ε, h, balanced) is reported for
-  each arm.
-- **S3 (specificity of the no-message running keys).** Not a gate; recorded as the expected PRESENT that makes the
-  reading's non-message clause necessary.
+## 5. Gates and certification (rules fixed here, before any control is scored)
+- **S0, the size gate and the strata choice** (`scripts/size817.py`; synthetic tokens in B's skeleton only).
+  1. **Draws.** 350 draws for each of audit E4's six generators (2,100 draws) and 20 draws for each weak key (λ 0.2,
+     0.3, 0.4 at P 24). R 400, scored under both strata.
+  2. **Size.** A strata passes if, pooled over generators and arms, p ≤ 0.05 holds in ≤ 7.5% and p ≤ 0.01 in ≤ 2.5% of
+     arm-runs.
+  3. **Choice.** Among passing strata, the one with more UP detections on the weak keys; a tie goes to paragraph ×
+     class. If neither passes, the phase stops for a redesign.
+  4. **Floor.** τ_T per arm = max(99.75th percentile of T over the size draws, Gaussian Bonferroni z*: 3.81 UP, 4.09 UF).
+
+  The other strata is reported on B as a locked descriptive (§7).
+- **S1 (size on controls), per arm, over the NEG and CROSS runs.**
+  - At most 2 detections (p ≤ α and T ≥ τ_T).
+  - At most 4 runs with p ≤ 0.01.
+  - At most 10% of runs with p ≤ 0.05.
+  - No family with two runs at p ≤ 0.01.
+  - Each B-like family (10 draws) has at most 3 runs at p ≤ 0.05.
+
+  A failure in the design role leads to a logged design revision; at most two revisions are allowed, and the
+  certification role is untouched by them. A failure in the certification makes the arm DESCRIPTIVE.
+- **S2 (sensitivity), per arm.**
+  - **In-scope class:** class / random letter carriers with λ 1, η 0, ε 0, P in the arm's range, and restart paragraph
+    (UP) or page / global (UF).
+  - **Certified** if the detection rate is ≥ 0.8; otherwise **measured**, with the rate stated.
+  - **Also stated:**
+    - the H–F-matched point (λ 1, η 0.04);
+    - the smallest λ detected in ≥ 80% of runs, at η 0 and at η 0.04 (P 24 paragraph for UP, P 80 page for UF);
+    - the restart × arm table;
+    - the full power map.
+- **S3.** The POSNM detections, recorded. They make the reading's non-message clause necessary.
 
 ## 6. Pre-written readings
-- **PRESENT (arm X, P̂ descriptive).** "Token identity in Currier B depends on the exact running word count across line
-  breaks within paragraphs (UP) / pages (UF): same-type pairs fall at gaps that are multiples of P̂ more often than the
-  intervening-length null allows (z, p). A running-key carrier makes this signal; so does a running-count habit
-  without a message (fixed-lag copying in running text, a cycle that does not reset at line breaks), so PRESENT is not
-  a message, not a decipherment and not a cipher." Follow-ups (harmonics, folio halves, sections) are descriptive; any
-  mechanism reading is echo-class and needs the user's sign-off.
-- **not PRESENT (arm X).** "At the sensitivity of §5 (certified or measured), same-type pairs in B are not concentrated
-  at multiples of any P in the arm's range beyond the null." Never "B is not a carrier", "no payload" or "no message".
-  Outside the test: frequency-balanced homophonic tables; counters that slip often (power by ε); P outside 5–40
-  (paragraph restart) or 5–120 (page restart); counts restarting at every line (PHASE_816); keys on glyph counts;
-  nulls that do not advance the counter; word-level running keys; disjoint tables (§1, scoped out).
+- **PRESENT on UP (or on both arms), P̂ descriptive.**
+  > "In H's word division, same-type pairs of Currier B fall at gaps that are multiples of P̂ more often than the
+  > intervening-length null allows (z, p, τ_T) and more than the certified no-key controls do (named)."
+
+  - A running-key carrier makes this signal. Running-count habits without a message make it too:
+    - fixed-lag copying in running text;
+    - a cycle that does not reset at line breaks;
+    - formulaic records of near-constant word count with recurring record-initial words;
+    - re-lineation from an exemplar whose lines held a regular word count;
+    - the skeleton's length coupling, unless §7's decompositions exclude it.
+  - So PRESENT is not a message, not a decipherment and not a cipher. Any mechanism reading is echo-class and needs the
+    user's sign-off.
+- **PRESENT on UF only.**
+  > "The excess lives in pairs across paragraphs of a page (P̂ descriptive): a count, or a habit, continuous across
+  > paragraph breaks."
+
+  The same non-message clause applies, and UP's not-PRESENT is stated with it.
+- **not PRESENT (arm X).**
+  > "At the sensitivity of §5 (certified or measured, with the H–F-matched point and the smallest λ detected), same-type
+  > pairs in B are not concentrated at multiples of any P in the arm's range beyond the null and the τ_T floor."
+
+  - Never "B is not a carrier", "no payload" or "no message".
+  - Outside the test:
+    - frequency-balanced homophonic tables;
+    - keys written on a division that differs from H's beyond the measured η;
+    - λ below the measured boundary (keys that mark only some tokens, e.g. one per line, behave as small λ);
+    - P < 5, including a period-2 alternation continuing across line breaks;
+    - P > 40 with paragraph restarts, and P > 120, which includes the literal Polygraphia;
+    - counts restarting at every line (PHASE_816);
+    - running line-count keys (invisible by construction: IL fixes line distance);
+    - keys on glyphs, syllables or other units;
+    - nulls that do not advance the counter;
+    - disjoint tables at strong keying (§1, scoped out by C2085).
 
 ## 7. Locked descriptives on B (same run; no call)
-- The z(P) profile of each arm, P̂, and the observed / null-mean A at P̂.
-- Harmonics: z at 2P̂ and 3P̂ (when in range).
-- Folio halves (by order of first appearance, as PHASE_816): T and P̂ per half.
-- The pair counts per arm.
+1. **Profile.** The z(P) profile of each arm, P̂, and the observed / null-mean A at P̂.
+2. **Harmonics and divisors.** z at 2P̂ and 3P̂ (when in range), and at the divisors of P̂ that are ≥ 5 (D13).
+3. **Parity.** Mean z on even P and on odd P, and the two-sided minimum z with its P.
+4. **Decomposition of D(P̂)** (R 2,000, D10):
+   - by pair kind: same slot from the line start, last slot to last slot, other;
+   - by line distance: 2, 3, ≥ 4;
+   - without the five most paired types, and the top five's share of the excess;
+   - with per-pair weights 1/(m − 1), where m is the type's tokens on the page.
+5. **The other strata's profile** (R 2,000): T, p, P̂, and the correlation of the z profiles.
+6. **Folio halves** (by order of first appearance, as in PHASE_816): T, p and P̂ per half (R 2,000).
+7. **Transcriber F's transcription** (D1), scored the same way (R 2,000): T, p, P̂. It is a second view of B, declared
+   here before the lock.
 
 ## 8. Exposure and blindness
-- B's skeleton (positions, line lengths, paragraph and line classes) was used for the code checks of §2 and for the
-  carriers (§3), as in PHASE_816. B's per-place and global token counts feed the carriers (a position marginal, the
-  exposure class of PHASES 775 and 816).
-- No pair, gap or periodicity statistic has been computed on B's tokens. Known B facts used at design: C2085's
-  adjacent-repeat rate (registered), B's skeleton sizes (paragraph median 37 positions, 4 lines; page median 290).
+- **Skeleton and marginals.** B's skeleton (positions, line lengths, paragraph and line classes) fed the code checks
+  and the carriers. B's per-place and global token counts feed the carriers: a position marginal, the exposure class of
+  PHASES 775 and 816.
+- **Design-stage facts (audit E1–E3).** These are skeleton and word-count properties, with no token identities:
+  - 462 paragraphs; F/L/I classes 462/459/1,400 lines;
+  - line length mean 9.32, sd 2.48;
+  - residual line length, lag-1 correlation within paragraphs 0.38 (interior lines 0.52);
+  - corr(own L, intervening L) +0.73;
+  - H–F word count disagreement on 29.4% of lines.
+- **Synthetic results.** E4, E4b and E5 (§2).
+- **Known B facts used at design:**
+  - C2085's adjacent-repeat rate (registered);
+  - B's skeleton sizes;
+  - C2101's D2 (nothing detected two or three lines back for line-initial glyphs, bounded), which touches same-slot
+    pairs at line distances 2–3 (D16).
+- **Not computed.** No pair, gap or periodicity statistic has been computed on B's tokens.
 
 ## 9. Procedure
-1. Lean-expert design audit of this v1 (`results/audit/lean_design_audit_v1.md`); fixes before any control is scored.
-2. Design calibration (`cal817.py design`); S1 checked; revise and re-run if it fails.
-3. Certification (`cal817.py cert`); S1 and S2 applied mechanically (`certify817.py`).
-4. Confirmation pass (lean-expert), smoke, lock (tag `phase817-lock`, input checksums).
-5. One run on B (`run817.py`), raw results committed, lean results check, write-up.
+1. S0 (`size817.py`), after the coordinator's hold is cleared.
+2. Design calibration (`cal817.py design`), then the design tables (`certify817.py design`). If S1 fails, a logged
+   revision follows (at most two).
+3. Certification (`cal817.py cert`); `certify817.py cert` applies S1 and S2 mechanically.
+4. Confirmation pass (lean-expert), smoke (`PHASE817_SMOKE=1 run817.py`), lock (tag `phase817-lock`, input checksums).
+5. One run on B (`run817.py`). Raw results are committed, then a lean results check, then the write-up.
+
+## Design audit of v1: disposition (`results/audit/lean_design_audit_v1.md`)
+| Item | Severity | Disposition |
+|---|---|---|
+| D1 counter noise misses the transcription's word division | BLOCKING | Adopted. η grid {0.01, 0.02, 0.04}; ε to 0.3; H–F point in S2 and §6; F-transcription descriptive in §7 |
+| D2 power falls as λ², no boundary | SHOULD-FIX | Adopted. λ {0.2–0.5} × η {0, 0.02, 0.04} at P 24 / P 80; smallest λ ≥ 0.8 stated |
+| D3 null premise false as worded | SHOULD-FIX | Adopted. §1–§2 reworded; both strata, chosen by S0's rule; D7 controls; other strata a §7 descriptive |
+| D4 max-T inflation unmeasured; S1 weak | SHOULD-FIX | Adopted. S0 gate (2,100 draws) and τ_T floor; S1 tightened (p ≤ 0.01 ≤ 4; B-like families × 10) |
+| D5 tabula-recta reasoning | SHOULD-FIX | Adopted (§1) |
+| D6 disjoint-table wording | NOTE | Adopted (§1) |
+| D7 missing controls | SHOULD-FIX | Adopted: length chain, paragraph register by length, KIL scrambles with movability rule, record POSNM, η / ε / λ grids, restart × arm table |
+| D8 PRESENT wording | SHOULD-FIX | Adopted (§6), with the UF-only wording |
+| D9 not-PRESENT scope | SHOULD-FIX | Adopted (§6) |
+| D10 artefact descriptives | SHOULD-FIX | Adopted (§7 items 3–7) |
+| D11 literal Polygraphia outside the arms | SHOULD-FIX | Adopted (§1). Column count: Hermes 383 / commonly 384; not checked against the 1518 print |
+| D12 excluded pairs | NOTE | Consequences stated (§2) |
+| D13 neighbour contrast; harmonics | NOTE | Divisors added (§7) |
+| D14 arms and multiple testing | NOTE | Noted (§4) |
+| D15 code review | NOTE | Fixed: b_marginals cache keyed by skeleton; free-slot docstring; scramble movability; run817 and certify817 written (to the confirmation pass); skeleton and plaintext declarations (§3) |
+| D16 exposure | NOTE | Adopted (§8) |
+| D17 procedure | NOTE | Revision log and cap (§5); every fix made before the first design run |

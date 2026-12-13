@@ -3,15 +3,19 @@
 fresh seeds). Statistic and null: rk817 (arms UP, UF). Controls: gen817 (running-key carriers, the lag copier, Timm's
 own generator) and PHASE_816's NEG / CROSS generators.
 
-Expected outcomes (written before the first design run):
+Expected outcomes (written before the first design run; v2 after the lean-expert design audit D1-D17):
   POS  class / random letter carriers: PRESENT on UP for paragraph restarts with P in 5-40 (weaker at P 5 and 40, where
        pairs are few or the neighbour contrast is shared); on UF for page / global restarts, P up to 120; UF weaker than
        UP for paragraph restarts (cross-paragraph pairs are noise). table carriers: stronger (h 1, 8), weaker at h 32.
-       lambda 0.5: weaker; eps 0.1: mostly missed (the counter is misaligned after a slip). balanced: not detected.
-       No-message keys (iid letters, lag copier at k 24): PRESENT (a running-count dependence without a message).
+       lambda: power falls about as lambda^2 (detected at 0.4-0.5, missed near 0.2); boundary noise eta 0.04 (about the
+       H-F disagreement) weakens strongly; eps 0.2-0.3 mostly missed. Page / global restarts at P <= 40 are detected on UP
+       too (within-paragraph gaps do not depend on the restart). balanced: not detected.
+       No-message keys (iid letters, lag copier at k 24, constant-length records at k 12): PRESENT (a running-count
+       dependence without a message).
   CROSS place-keyed carriers, K1 / K2 ciphers, codebook, Naibbe, PHASE_815's cipher: not PRESENT.
-  NEG  habit chains, M1, Timm port, position chains, registers, MIN-D and its plants, shuffled cipher, scrambles,
-       texts, Timm's own generator: not PRESENT; p roughly uniform (slightly hot, rk817 code checks).
+  NEG  habit chains, M1, Timm port, position chains, registers, MIN-D and its plants, shuffled cipher, KIL scrambles,
+       texts, Timm's own generator, the length chain and the paragraph register by length (design audit D7): not PRESENT;
+       p roughly uniform (slightly hot, rk817 code checks).
 Writes results/cal817_<role>.json, _log.txt and _provenance.json. R = 2000 (design) / 4000 (cert).
 """
 import json
@@ -29,12 +33,15 @@ sys.path.insert(1, str(HERE.parents[1] / 'PHASE_816_POSITION_KEYED_CARRIER' / 's
 OUT = HERE.parent / 'results'
 WORKERS = 4
 R_ROLE = {'design': 2000, 'cert': 4000}
+STRATA_FILE = OUT / 'size817.json'            # S0 / strata choice (size817.py), read by every run
+BLIKE = 10                                     # draws per B-like NEG family in each role (design audit D4)
 L_DESIGN = [('NT_la', 150_000), ('LAT_mesue', 200_000), ('ITA_dante', 21_610), ('LAT_sismel', 65_000)]
 L_CERT = [('NT_la', 160_000), ('LAT_mesue', 230_000), ('LAT_rupescissa', 25_000), ('LAT_sismel', 75_000),
           ('NT_de', 0), ('NT_en', 0), ('TUR_nt', 0), ('NT_es', 0), ('NT_it', 0)]
 W_CROSS = {'design': [('NT_la', 0), ('LAT_mesue', 0)], 'cert': [('NT_la', 2), ('LAT_mesue', 2)]}
 P_UP = {'design': (5, 8, 12, 24, 40), 'cert': (6, 10, 16, 24, 32)}
 P_UF = {'design': (24, 60, 96), 'cert': (48, 80, 120)}
+P_CONF = {'design': 12, 'cert': 16}            # page / global restarts at a P inside UP's range (restart x arm, D7 f)
 
 
 def specs(role):
@@ -49,6 +56,7 @@ def specs(role):
         kw.setdefault('h', 1)
         kw.setdefault('lam', 1.0)
         kw.setdefault('eps', 0.0)
+        kw.setdefault('eta', 0.0)
         kw['seed'] = base + 1000 * len(S)
         kw['role'] = role
         S.append(kw)
@@ -63,11 +71,17 @@ def specs(role):
     for P in ((24, 96) if role == 'design' else (48, 120)):
         add(kind='POS', unit='rk', pt=Lt[0][0], seg=Lt[0][1], P=P, restart='global')
     for pt, off in Lt[:2]:
+        for rs in ('folio', 'global'):
+            add(kind='POS', unit='rk', pt=pt, seg=off, P=P_CONF[role], restart=rs)
         add(kind='POS', unit='rk', pt=pt, seg=off, P=24, balance='balanced')
-        for lam in (0.5, 0.75):
-            add(kind='POS', unit='rk', pt=pt, seg=off, P=24, lam=lam)
-        for eps in (0.02, 0.05, 0.1):
+        for eps in (0.02, 0.05, 0.1, 0.2, 0.3):
             add(kind='POS', unit='rk', pt=pt, seg=off, P=24, eps=eps)
+        for P, rs in ((24, 'paragraph'), (80, 'folio')):
+            for eta in (0.01, 0.02, 0.04):
+                add(kind='POS', unit='rk', pt=pt, seg=off, P=P, restart=rs, eta=eta)
+            for lam in (0.2, 0.3, 0.4, 0.5):
+                for eta in (0.0, 0.02, 0.04):
+                    add(kind='POS', unit='rk', pt=pt, seg=off, P=P, restart=rs, lam=lam, eta=eta)
     for h in (1, 8, 32):
         for P in (12, 24):
             add(kind='POS', unit='rk', pt=Lt[1][0], seg=Lt[1][1], P=P, form='table', h=h)
@@ -76,6 +90,7 @@ def specs(role):
     for j in range(2):
         add(kind='POSNM', unit='rk_iid', pt=Lt[j][0], seg=Lt[j][1], P=24)
         add(kind='POSNM', unit='lagcopy', pt=None, seg=j, P=24)
+        add(kind='POSNM', unit='record', pt=None, seg=j, P=12)
     # CROSS: message present, no running key
     for key in ('KI', 'KB', 'KZ'):
         for h in (1, 8):
@@ -98,13 +113,16 @@ def specs(role):
             add(kind='NEG', unit=fam, pt=None, seg=j)
     for key in ('KI', 'KB', 'KBL'):
         for order in (1, 2):
-            for j in range(2):
+            for j in range(BLIKE if (key, order) == ('KBL', 2) else 2):
                 add(kind='NEG', unit=f'poschain{order}', key=key, pt=None, seg=j)
-        for j in range(2):
+        for j in range(BLIKE if key == 'KBL' else 2):
             add(kind='NEG', unit='register', key=key, pt=None, seg=j)
     for var in ('R2L', 'R2L+H', 'R2Lmemo', 'R2Lw'):
-        for j in range(2):
+        for j in range(BLIKE if var == 'R2L' else 2):
             add(kind='NEG', unit='mind', key=var, pt=None, seg=j)
+    for fam in ('lenchain', 'parreglen'):
+        for j in range(BLIKE):
+            add(kind='NEG', unit=fam, pt=None, seg=j)
     for plant, lams in (('P7', (0.15, 0.5)), ('P11', (0.2, 0.5)), ('P1', (2.0, 4.0)), ('P2', (70.0, 20.0)),
                         ('P10', (0.35, 0.5))):
         for lam in lams:
@@ -113,7 +131,7 @@ def specs(role):
     for fit in ('A/P-REC', 'A/P-NH'):
         for j in range(2):
             add(kind='NEG', unit='cipher815_shuffled', pt=fit, seg=j)
-    for level in ('section_type', 'folio'):
+    for level in ('section_type', 'folio', 'folio_len'):
         for j in range(3):
             add(kind='NEG', unit='scramble', key=level, pt=None, seg=j)
     for txt in ('aberdeen', 'brunschwig1500', 'gibberish', 'seraphinianus'):
@@ -139,9 +157,15 @@ def make_lines(sp):
         if u == 'rk_iid':
             st = GE.iid_letters(st, seed + 3)
         lines = GE.running_key(st, sk, sp['P'], seed, form=sp['form'], balance=sp['balance'], restart=sp['restart'],
-                               h=sp['h'], lam=sp['lam'], eps=sp['eps'])
+                               h=sp['h'], lam=sp['lam'], eps=sp['eps'], eta=sp['eta'])
     elif u == 'lagcopy':
         lines = GE.lag_copier(sk, seed, k=sp['P'], rho=0.1)
+    elif u == 'record':
+        lines = GE.record_posnm(sk, seed, k=sp['P'])
+    elif u == 'lenchain':
+        lines = GE.length_chain(sk, seed)
+    elif u == 'parreglen':
+        lines = GE.par_register_len(sk, seed)
     elif u == 'place_letters':
         st, end = GE.letters_for(sp['pt'], sk, sp['seg'])
         info['range'] = f'words {sp["seg"]}-{end}'
@@ -172,7 +196,7 @@ def make_lines(sp):
     elif u == 'register':
         lines = GN.line_register(sk, seed, key=sp['key'], stats={})
     elif u == 'scramble':
-        lines = GN.place_scramble(sk, seed, level=sp['key'])
+        lines, info['movable'] = GE.scramble817(sk, seed, sp['key'])
     elif u == 'timm813':
         lines, groups, info['member_seed'] = GE.timm813(sp['pt'], sp['seg'])
     else:
@@ -191,14 +215,15 @@ def run_one(sp):
     import rk817 as RK
     t0 = time.time()
     try:
+        strata = json.loads(STRATA_FILE.read_text(encoding='utf-8'))['strata']
         lines, groups, info = make_lines(sp)
-        res = RK.score(RK.build(lines, groups), R=R_ROLE[sp['role']], seed=sp['seed'] + 5)
+        res = RK.score(RK.build(lines, groups), R=R_ROLE[sp['role']], seed=sp['seed'] + 5, strata=strata)
         info['types'] = len({w for ln in lines for w in ln if w is not None})
         status = 'ok'
     except Exception as ex:                                       # noqa: BLE001
         res, info, status = None, {}, f'error: {ex!r}'
     name = '|'.join(str(sp.get(k)) for k in ('kind', 'unit', 'pt', 'seg', 'P', 'form', 'balance', 'restart', 'h',
-                                            'lam', 'eps', 'key', 'plant', 'mlam'))
+                                            'lam', 'eps', 'eta', 'key', 'plant', 'mlam'))
     return name, {**sp, **info, 'status': status, 'res': res, 'runtime_s': time.time() - t0}
 
 
@@ -241,6 +266,11 @@ def provenance():
 def main():
     role = sys.argv[1] if len(sys.argv) > 1 else 'design'
     assert role in ('design', 'cert')
+    sz = json.loads(STRATA_FILE.read_text(encoding='utf-8'))
+    if not sz.get('strata'):
+        raise SystemExit('S0 chose no strata (size817.json): the design stops for a redesign')
+    if role == 'cert':
+        assert (OUT / 'design817_tables.json').exists(), 'certification follows the design role and its tables'
     OUT.mkdir(parents=True, exist_ok=True)
     fh = open(OUT / f'cal817_{role}_log.txt', 'w', encoding='utf-8')
 
@@ -259,7 +289,8 @@ def main():
     prov = provenance()
     (OUT / f'cal817_{role}_provenance.json').write_text(json.dumps({'provenance': prov, 'ranges': ranges}, indent=1),
                                                         encoding='utf-8')
-    log(f'{role}: {len(S)} runs, R {R_ROLE[role]}; HEAD {prov["git_head"]}; dirty inputs {prov["dirty_inputs"]}')
+    log(f'{role}: {len(S)} runs, R {R_ROLE[role]}, strata {sz["strata"]}, tau_T {sz["tau_T"]}; HEAD '
+        f'{prov["git_head"]}; dirty inputs {prov["dirty_inputs"]}')
     rows = {}
     with mp.Pool(WORKERS, maxtasksperchild=10) as pool:
         for name, r in pool.imap_unordered(run_one, S):

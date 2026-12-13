@@ -4,8 +4,10 @@ message-without-running-key controls of PHASES 812-816 (NEG, CROSS). Currier B's
 
 Running-key carrier (POS). Hidden units: a plaintext's letters, one per certain slot of B's skeleton (gen816's letter
 stream). A counter n runs over every word position (uncertain ones included) and restarts at each paragraph, at each
-page, or never; the table of a slot is c = n mod P. With slip rate eps, at each line start the counter slips by +1 or -1
-(equal odds) with probability eps, for the rest of the restart unit.
+page, or never; the table of a slot is c = n mod P. Counter noise (the scribe's count against H's word division, design audit
+D1): at each line start inside a restart unit the counter slips by +1 or -1 (equal odds) with probability eps, and at each
+word boundary (between consecutive positions of a line, and at line starts) with probability eta; a slip lasts for the
+rest of the restart unit. eta 0.04 is about the H-F disagreement on words per line (29% of B lines).
   form 'class' (the carrier wave on B's own choices): each column c hashes B's vocabulary into the 26 letter classes;
       a slot with letter u takes a token from B's list at its place (exact slot, KI), restricted to the types that
       column c puts in class u, with B's place counts as weights (fallback: B's global list, same restriction).
@@ -15,8 +17,8 @@ page, or never; the table of a slot is c = n mod P. With slip rate eps, at each 
   form 'table' (Polygraphia's Ave Maria tables): each column is a table of 26 letters x h distinct words drawn from
       B's global list by frequency without replacement; a slot takes table_c[u] (one of the h at random). No place
       structure.
-  lam < 1: each certain slot is free with probability 1 - lam (a token from B's place list, no key, no letter used);
-      the counter still advances.
+  lam < 1: each certain slot is free with probability 1 - lam (a token from B's place list, no key; the slot's letter
+      is dropped); the counter still advances.
 Nothing is run at import.
 """
 from __future__ import annotations
@@ -68,8 +70,9 @@ _MARG = {}
 def b_marginals(sk):
     """B's vocabulary (global frequency order), global counts and per-slot (KI) counts as index arrays. A position
     marginal, the exposure class of PHASE_775/816's lists."""
-    if 'm' in _MARG:
-        return _MARG['m']
+    ck = id(sk)
+    if ck in _MARG:
+        return _MARG[ck]
     glob = Counter(w for ln in sk['lines'] for w in ln if w is not None)
     vocab = [t for t, _ in sorted(glob.items(), key=lambda x: (-x[1], x[0]))]
     vi = {t: i for i, t in enumerate(vocab)}
@@ -80,12 +83,12 @@ def b_marginals(sk):
             if w is not None:
                 by.setdefault(GN.place_of(ln, p, 'KI'), Counter())[vi[w]] += 1
     place = {c: (np.array(list(v.keys()), np.int64), np.array(list(v.values()), float)) for c, v in by.items()}
-    _MARG['m'] = (vocab, gc, place)
-    return _MARG['m']
+    _MARG[ck] = (vocab, gc, place)
+    return _MARG[ck]
 
 
 # ------------------------------------------------------------------ the running counter
-def counters(sk, restart, P, eps, rng):
+def counters(sk, restart, P, eps, rng, eta=0.0):
     """Column of every word position (list of lists aligned with sk['lines'])."""
     groups = groups_of(sk)
     page = [g.rsplit('|', 1)[0] for g in groups]
@@ -99,7 +102,14 @@ def counters(sk, restart, P, eps, rng):
             n = 0
         elif eps > 0 and rng.random() < eps and i > 0 and not new_page:
             n += 1 if rng.random() < 0.5 else -1
-        out.append([(n + p) % P for p in range(len(ln))])
+        cols = []
+        for p in range(len(ln)):
+            # a boundary-level slip before this position (none before a unit's first position)
+            if eta > 0 and not (p == 0 and (i == 0 or new_page or (restart == 'paragraph' and head[i]))) \
+                    and rng.random() < eta:
+                n += 1 if rng.random() < 0.5 else -1
+            cols.append((n + p) % P)
+        out.append(cols)
         n += len(ln)
         prev = page[i]
     return out
@@ -126,7 +136,8 @@ def balanced_hash(gc, lfreq, rng):
 
 
 # ------------------------------------------------------------------ the carrier
-def running_key(stream, sk, P, seed, form='class', balance='random', restart='paragraph', h=1, lam=1.0, eps=0.0):
+def running_key(stream, sk, P, seed, form='class', balance='random', restart='paragraph', h=1, lam=1.0, eps=0.0,
+                eta=0.0):
     rng = np.random.default_rng(seed)
     n_slots = sum(1 for ln in sk['lines'] for w in ln if w is not None)
     assert len(stream) == n_slots, (len(stream), n_slots)
@@ -134,7 +145,7 @@ def running_key(stream, sk, P, seed, form='class', balance='random', restart='pa
     vocab, gc, place = b_marginals(sk)
     V = len(vocab)
     lf = np.bincount([LIDX[u] for u in stream], minlength=26).astype(float)
-    col = counters(sk, restart, P, eps, rng)
+    col = counters(sk, restart, P, eps, rng, eta=eta)
     hashes, tables = {}, {}
 
     def hash_of(c):
@@ -211,6 +222,166 @@ def lag_copier(sk, seed, k=24, rho=0.1):
             run.append(w)
         out.append(cur)
         prev = page[i]
+    return out
+
+
+def _lenbin(L):
+    return 0 if L <= 7 else (1 if L <= 9 else (2 if L <= 11 else 3))
+
+
+def _line_classes(sk):
+    groups = groups_of(sk)
+    page = [g.rsplit('|', 1)[0] for g in groups]
+    head = [g.rsplit('|', 1)[1] == 'H' for g in groups]
+    n = len(sk['lines'])
+    par, pid = [], -1
+    for i in range(n):
+        if i == 0 or page[i] != page[i - 1] or head[i]:
+            pid += 1
+        par.append(pid)
+    cls = []
+    for i in range(n):
+        first = i == 0 or par[i - 1] != par[i]
+        last = i == n - 1 or par[i + 1] != par[i]
+        cls.append('F' if first else ('L' if last else 'I'))
+    return par, cls
+
+
+def _draw(cnt, rng):
+    ws, n = zip(*cnt.items())
+    n = np.array(n, dtype=float)
+    return ws[int(np.searchsorted(np.cumsum(n), rng.random() * n.sum(), side='right'))]
+
+
+def length_chain(sk, seed, min_ctx=5):
+    """D7 (a), no message: each certain token drawn from the other folio half's tokens sharing (own line-length bin, KIL
+    place, line class), backing off to (KIL place, line class), then KIL place, then the half's global list. Line-length-
+    dependent vocabulary with B's own autocorrelated line lengths; no order, no key."""
+    rng = np.random.default_rng(seed)
+    half = GN._halves(sk)
+    _, cls = _line_classes(sk)
+    c3, c2, c1 = [dict() for _ in range(2)], [dict() for _ in range(2)], [dict() for _ in range(2)]
+    c0 = [Counter(), Counter()]
+    for i, (ln, h) in enumerate(zip(sk['lines'], half)):
+        lb = _lenbin(len(ln))
+        for p, w in enumerate(ln):
+            if w is None:
+                continue
+            pl = GN.place_of(ln, p, 'KIL')
+            c3[h].setdefault((lb, pl, cls[i]), Counter())[w] += 1
+            c2[h].setdefault((pl, cls[i]), Counter())[w] += 1
+            c1[h].setdefault(pl, Counter())[w] += 1
+            c0[h][w] += 1
+    out = []
+    for i, (ln, h) in enumerate(zip(sk['lines'], half)):
+        s_ = 1 - h
+        lb = _lenbin(len(ln))
+        cur = []
+        for p, w in enumerate(ln):
+            if w is None:
+                cur.append(None)
+                continue
+            pl = GN.place_of(ln, p, 'KIL')
+            for cnt in (c3[s_].get((lb, pl, cls[i])), c2[s_].get((pl, cls[i])), c1[s_].get(pl), c0[s_]):
+                if cnt and sum(cnt.values()) >= min_ctx:
+                    break
+            cur.append(_draw(cnt, rng))
+        out.append(cur)
+    return out
+
+
+def par_register_len(sk, seed, bins=4, min_ctx=5):
+    """D7 (b), no message: each paragraph gets a register, the quantile bin (cut points from the other folio half's
+    paragraphs) of its mean line length; tokens drawn from the other half's tokens sharing (register, KIL place),
+    backing off to KIL place. Paragraph-level vocabulary tied to paragraph line length; no order, no key."""
+    rng = np.random.default_rng(seed)
+    half = GN._halves(sk)
+    par, _ = _line_classes(sk)
+    plen = {}
+    for i, ln in enumerate(sk['lines']):
+        plen.setdefault(par[i], []).append(len(ln))
+    pmean = {k: float(np.mean(v)) for k, v in plen.items()}
+    phalf = {par[i]: half[i] for i in range(len(par))}
+    cuts = {h: np.quantile([pmean[k] for k in pmean if phalf[k] == h], np.linspace(0, 1, bins + 1)[1:-1])
+            for h in (0, 1)}
+
+    def reg(k, h):
+        return int(np.searchsorted(cuts[h], pmean[k], side='right'))
+    cr, c1 = [dict(), dict()], [dict(), dict()]
+    for i, (ln, h) in enumerate(zip(sk['lines'], half)):
+        r = reg(par[i], h)
+        for p, w in enumerate(ln):
+            if w is None:
+                continue
+            pl = GN.place_of(ln, p, 'KIL')
+            cr[h].setdefault((r, pl), Counter())[w] += 1
+            c1[h].setdefault(pl, Counter())[w] += 1
+    out = []
+    for i, (ln, h) in enumerate(zip(sk['lines'], half)):
+        s_ = 1 - h
+        r = reg(par[i], s_)
+        cur = []
+        for p, w in enumerate(ln):
+            if w is None:
+                cur.append(None)
+                continue
+            pl = GN.place_of(ln, p, 'KIL')
+            cnt = cr[s_].get((r, pl))
+            if not cnt or sum(cnt.values()) < min_ctx:
+                cnt = c1[s_].get(pl)
+            cur.append(_draw(cnt, rng))
+        out.append(cur)
+    return out
+
+
+def scramble817(sk, seed, level):
+    """D7 (c), no message: B's tokens permuted among positions sharing a cell that keeps the last slot (KIL place):
+    level 'section_type' (section x line type, KIL), 'folio' (folio, KIL) or 'folio_len' (folio, own line-length bin,
+    KIL). Returns (lines, movable share): tokens in cells of size 1 stay where they are (B's own token in place)."""
+    rng = np.random.default_rng(seed)
+    cells = {}
+    for li, ln in enumerate(sk['lines']):
+        if level == 'section_type':
+            g = (sk['sections'][li], sk['types'][li])
+        elif level == 'folio':
+            g = sk['folios'][li]
+        else:
+            g = (sk['folios'][li], _lenbin(len(ln)))
+        for p, w in enumerate(ln):
+            if w is not None:
+                cells.setdefault((g, GN.place_of(ln, p, 'KIL')), []).append((li, p))
+    out = [list(ln) for ln in sk['lines']]
+    movable = sum(len(v) for v in cells.values() if len(v) >= 2)
+    total = sum(len(v) for v in cells.values())
+    for pos in cells.values():
+        toks = [sk['lines'][li][p] for li, p in pos]
+        for (li, p), j in zip(pos, rng.permutation(len(toks))):
+            out[li][p] = toks[j]
+    return out, movable / total
+
+
+def record_posnm(sk, seed, k=12, n_init=5):
+    """D7 (d), no message, expected PRESENT: a habit3 stream in which every k-th running position of a paragraph (n = 0,
+    k, 2k, ...) holds a token from a small record-initial vocabulary (n_init types drawn from B's 200 most frequent):
+    formulaic records of constant word count, laid through line breaks."""
+    rng = np.random.default_rng(seed)
+    base = G.HR.habit3_lines(sk, seed + 1)
+    vocab, gc, _ = b_marginals(sk)
+    init = [vocab[i] for i in rng.choice(200, size=n_init, replace=False)]
+    groups = groups_of(sk)
+    page = [g.rsplit('|', 1)[0] for g in groups]
+    head = [g.rsplit('|', 1)[1] == 'H' for g in groups]
+    out, n = [], 0
+    for i, ln in enumerate(base):
+        if i == 0 or page[i] != page[i - 1] or head[i]:
+            n = 0
+        cur = []
+        for w in ln:
+            if w is not None and n % k == 0:
+                w = init[int(rng.integers(n_init))]
+            cur.append(w)
+            n += 1
+        out.append(cur)
     return out
 
 
