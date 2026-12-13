@@ -1,8 +1,8 @@
 # Post hoc audit check: G2 and ASYM without pairs whose upper line starts with q (and without q on either side).
 import sys
 import numpy as np
-sys.path.insert(0, r'C:/Users/EPILEC~1/AppData/Local/Temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad')
-from a1 import build, Q, L6
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))  # was the session scratchpad (gone)
+from rc811_a1 import build, Q, L6
 paras = L6.load_zl()
 d, lines, meta = build(paras, 'B')
 seqs = d['seqs']; q = {v: k for k, v in d['names'].items()}['q']

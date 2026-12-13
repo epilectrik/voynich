@@ -1,9 +1,9 @@
 # Post hoc audit checks (lean-expert results check), PHASE_811, part 3. Descriptive only.
 import sys
 import numpy as np
-sys.path.insert(0, r'C:/Users/EPILEC~1/AppData/Local/Temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad')
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))  # was the session scratchpad (gone)
 sys.path.insert(0, r'C:/git/epilectrik/voynich/phases/PHASE_811_LINE_START_SEQUENCE/scripts')
-from a1 import build, Q, L6
+from rc811_a1 import build, Q, L6
 paras = L6.load_zl()
 d, lines, meta = build(paras, 'B')
 seqs = d['seqs']; K = d['K']; lab = d['table_labels']

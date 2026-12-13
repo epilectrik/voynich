@@ -295,3 +295,5 @@ that a ratio ≥ 0.66 says nothing about features outside the expanded model.
 - This audit can clear rigor, nulls, denominators and bookkeeping. It cannot clear the DETECTED reading's fit to
   content; if the expert-advisor's verdict on the reading diverges from this one, interpretation, not the statistics,
   is carrying it.
+
+Note (2026-12-13): the session scratchpad was removed after a PC restart. The scripts cited above were copied unchanged into the repo: `scripts/audit/` (diag_a.py, diag_b.py, diag_c.py, diag_works.py, combo_check.py), with their logs in `results/audit/diag/`.

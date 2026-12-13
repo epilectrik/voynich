@@ -1,0 +1,8 @@
+HI REGX R=5 kappa=0.25 s0                     V5hd obs +0.209 null +0.126 (0.034) z  +2.44 (324s)
+HI AR-T kappa=0.25 rho=0.9 order=bound s0     V5hd obs +0.060 null -0.007 (0.034) z  +1.96 (412s)
+HI AR-T kappa=0.25 rho=0.9 order=bound s1     V5hd obs -0.039 null -0.006 (0.036) z  -0.92 (415s)
+HI G2 kappa=0.25 s1                           V5hd obs +0.023 null +0.002 (0.034) z  +0.61 (443s)
+HI G2 kappa=0.25 s3                           V5hd obs +0.053 null -0.008 (0.034) z  +1.81 (446s)
+HC CB-S k=4 treasure_pore_men_1526            V5hd obs +0.150 null +0.006 (0.031) z  +4.72 (483s)
+HC CB-S k=4 hildegard_physica                 V5hd obs +0.125 null -0.001 (0.038) z  +3.31 (583s)
+HC CB-S k=16 brunschwig_1512_v                V5hd obs +0.069 null -0.001 (0.036) z  +1.94 (694s)

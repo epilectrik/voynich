@@ -2,8 +2,8 @@
 # the marginal so that its lag-1 strength is near B's; what does lag 2 look like then? Descriptive only.
 import sys, time
 import numpy as np
-sys.path.insert(0, r'C:/Users/EPILEC~1/AppData/Local/Temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad')
-from a1 import build, Q, L6
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))  # was the session scratchpad (gone)
+from rc811_a1 import build, Q, L6
 try:
     import psutil; psutil.Process().nice(psutil.IDLE_PRIORITY_CLASS)
 except Exception:

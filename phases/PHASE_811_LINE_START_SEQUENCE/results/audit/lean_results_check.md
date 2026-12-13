@@ -448,3 +448,5 @@ Alternatively, drop the bullet.
 - **C5 table.** All values. The 6–20% range = 300/4,666 to 300/1,504.
 - **Calibration figures quoted.** G2 size 0.010–0.020; ASYM 0.055 under C0c ^3.
 - **Runtimes.** 1,147 s, 29 s, and about 218 s (sum of the family times).
+
+Note (2026-12-13): the session scratchpad was removed after a PC restart. The audit scripts cited above are in the repo at `scripts/audit/`: rc811_a1.py to rc811_a8.py (a1.py to a8.py; imports repointed from the scratchpad to their own folder) and acc811.py, acc811b.py, acc811c.py, h0prime811.py, mapfair811.py (copied unchanged).

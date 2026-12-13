@@ -2,9 +2,9 @@
 import sys
 from collections import Counter
 import numpy as np
-sys.path.insert(0, r'C:/Users/EPILEC~1/AppData/Local/Temp/claude/157221c08219ed8f/07456414-9a20-4b3e-a016-e12d400193fc/scratchpad')
-from a1 import build, Q, L6
-from a2 import seqs, d, lines, meta, idx, D, T, E, ends, DE, startT, tab, KE, K, lab, zs, R
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))  # was the session scratchpad (gone)
+from rc811_a1 import build, Q, L6
+from rc811_a2 import seqs, d, lines, meta, idx, D, T, E, ends, DE, startT, tab, KE, K, lab, zs, R
 import json
 r = json.load(open(r'C:/git/epilectrik/voynich/phases/PHASE_811_LINE_START_SEQUENCE/results/run811.json'))
 O = np.array(r['ZL_B']['tables']['obs']); Ex = np.array(r['ZL_B']['tables']['exp_null_mean'])
