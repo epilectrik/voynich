@@ -246,9 +246,10 @@ ranges.
     - count slips at word boundaries: η 0.01 (UP 0/4, UF 0/4), η 0.02 (UP 1/4, UF 0/4) and η 0.04 (0/4 each). η 0.04 is
       about the H–F disagreement on words per line (29% of B lines);
     - line-start slips: ε 0.05 and 0.1 (UP 1/4 each), ε 0.2 and 0.3 (0/4);
-    - keys on part of the tokens: λ 0.2–0.5 at every η (0/96 runs per arm). The λ boundary lies between 0.5 and 1 and
+    - keys on part of the tokens: λ 0.2–0.5 at every η (0/48 per arm at its own grid point: P 24 with paragraph restarts for UP, P 80 with
+      page restarts for UF; 4 λ × 3 η × 4 runs). The λ boundary lies between 0.5 and 1 and
       is not resolved. Keys that mark only some tokens (e.g. one per line) behave as small λ;
-    - frequency-balanced tables (0/4 per arm).
+    - frequency-balanced tables (UP 0/4, P 24 with paragraph restarts; UF not tested in its scope).
   - **What a negative does not cover.** A not-PRESENT says nothing about a running key whose count, as the scribe kept
     it, departs from H's word division at about one word boundary in a hundred or more. Given the H–F disagreement,
     that is the expected case for a key written on the scribe's own division.
@@ -359,3 +360,4 @@ seeded per draw or per control, so a repeat computes the same numbers.
 | N7 any non-empty PHASE817_SMOKE selects the smoke | NON-BLOCKING | Recorded (fails safe) |
 | Optional: JSON after the calls | NON-BLOCKING | Adopted (§9) |
 | NOTES (definitional choices, τ_T, other-strata τ_T, smoke exposure) | NOTE | For the write-up |
+| Addendum (re-check of the fixes, c31b52e0): λ denominator; balanced scope | Wording | Fixed (§6): 0/48 per arm at its own grid point; balanced UP 0/4, UF not tested in its scope. Verdict after the edits: READY TO LOCK |

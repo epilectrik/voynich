@@ -294,3 +294,50 @@ UF-only wording; §7 item 8 recommended).**
      registered, item 8 added; no rule or threshold changed.
   2. Re-run `PHASE817_SMOKE=1 run817.py`; it must now complete the F path.
   3. Write `--write-checksums`, commit, and tag `phase817-lock`.
+
+---
+
+## Addendum (2026-12-13): verification of commit c31b52e0
+
+**Scope.**
+- I read `git diff b96b4876 c31b52e0` for `PRE_REGISTRATION.md` and `scripts/run817.py`.
+- I read the new smoke log and JSON, and compared them with `run817_smoke_v1.json`.
+- Same limits as before: read-only, no statistic of B or F in their own order, no commit. My one new check counts the
+  λ < 1 runs from the stored control results (scratchpad `lamcount.py`, Idle, single process).
+
+**Implemented correctly.**
+- **B1.** `f_skeleton(sk_h)` (`run817.py:112`) gives F's lines H's paragraph layout by line key. An F line with no H key
+  inherits the preceding paragraph. The smoke now scores a within-folio shuffle of F under the chosen strata.
+  - Counts: 2,271 lines; 2,270 with an H key; 1 without.
+  - 455 of H's 462 paragraph openings are present in F (462 includes the one page-start paragraph), giving 455 F
+    paragraphs. The 7 absent openings therefore belong to paragraphs with no line in F (F covers 79 of the 80 folios).
+- **B3.** `uf_split` (`run817.py:150`) uses only the rk817 kernels, so `rk817.py` is unedited. Its same-paragraph and
+  cross-paragraph pairs (4,310 + 19,568 in the smoke) sum to UF's 23,878. Seed SEED + 50, R 2,000, chosen strata. The
+  §6 UF-only wording and §7 item 8 are as proposed.
+- **N1.** The lock checks and the N2 checks run before the log is opened (`run817.py:229–254`).
+- **N2.** Present (`run817.py:247–252`).
+- **N3.** The parity clause and reference match my numbers. The rank is logged as controls at or above and at or below.
+- **Early JSON (§9).**
+  - The calls are written atomically before any descriptive (`run817.py:302`) and again at the end (`:340`).
+  - The run-once guard covers the JSON and the log.
+  - The §9 note now names `run817_cutoff.json`.
+- **Smoke.** The calls and every arm's T, p and z profile are identical to smoke v1.
+- **B2.** All pooled counts match mine except the denominator below.
+
+**To fix before the lock** (wording only; no code change and no smoke re-run; write the checksums after the edit, since
+`PRE_REGISTRATION.md` is a checksummed input):
+1. **`PRE_REGISTRATION.md:249`: "0/96 runs per arm" doubles the denominator.**
+   - Each arm's 96 runs include the 48 at the other arm's grid point, which that arm is not built to see:
+     - a P 80 page key lies outside UP's range;
+     - a P 24 paragraph-restart key is UP's case, not UF's (UF detects paragraph-restart keys 13/50).
+   - Replace with: "λ 0.2–0.5 at every η (0/48 per arm at its own grid point: P 24 with paragraph restarts for UP, P 80
+     with page restarts for UF; 4 λ × 3 η × 4 runs)". Verified: 0/48 and 0/96 on each arm.
+2. **`PRE_REGISTRATION.md:251`: "frequency-balanced tables (0/4 per arm)".** This is my own wording error from B2. The
+   balanced carriers are P 24 with paragraph restarts only, so UF's 0/4 lies outside UF's scope.
+   - Replace with: "frequency-balanced tables (UP 0/4, P 24 with paragraph restarts; UF not tested in its scope)".
+
+**NOTE (no fix needed).** The skeleton-checksum check (`run817.py:262`) still runs after the log is opened. In practice
+it cannot fire on its own, because the transcript and `gen816.py` are already checksummed by the earlier lock checks.
+
+**Verdict: FIX FIRST (items 1 and 2, two one-line edits in `PRE_REGISTRATION.md`), then write the checksums, commit and
+tag. With those edits: READY TO LOCK.**

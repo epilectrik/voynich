@@ -1,0 +1,32 @@
+{
+ "files": {
+  "data/transcriptions/interlinear_full_words.txt": "13c9441d8cd1f6883b3b8f47aa88df84d8c5a6ef30606734e5665e98a2671915",
+  "phases/PHASE_756_C957_JOINT_NULL/scripts/c957_joint_null_n5.py": "af54843ca7e66349a751c5cfd31c65f2e76837b7b828464cdcf13ea2fc8cb0fc",
+  "phases/PHASE_757_NAIBBE_RIVAL_PANEL/scripts/naibbe_harness.py": "440baf0a0e433682848236250f82c014adb664cafb36c18247245868407321c3",
+  "phases/PHASE_764_HUMAN_GIBBERISH_CONTROL/scripts/g764.py": "4d6d3579c38596d1c5618fbbc2e6d3201b3459f68c9cf65cbffc3fd8da59bab9",
+  "phases/PHASE_767_TOKEN_UNIT_TEST/scripts/syllabify.py": "6bbbbe03171ef0e2d6a80e25ca7784368bc8cc5090c21277012e1f437df516a0",
+  "phases/PHASE_767_TOKEN_UNIT_TEST/scripts/tu767.py": "dc4a3cd6fc92fcbd0eb21d46a2be0bc989607c0c449ceb7591028664b46a36b9",
+  "phases/PHASE_768_HIDDEN_REPEATS/scripts/hr768.py": "3a970ab26dde1e140dd8820dcc7828539d9ce8b87451590d2cc8da1491f9897b",
+  "phases/PHASE_768_HIDDEN_REPEATS/scripts/hr768v2.py": "612314ac50be0dccf9a1674ed8a53d507a024177fc693aeacb1693b8ba0051e8",
+  "phases/PHASE_774_VARIANT_MERGE/scripts/ef774.py": "381547bcce38d3d9abec44dc1038c4fc803128ca76df86eda90f7a3e956c1f14",
+  "phases/PHASE_774_VARIANT_MERGE/scripts/gen774.py": "0ff638588e02aa5769a7bf2fcacda4d0d29871f72d2cbfd6b70ad91ef53274dd",
+  "phases/PHASE_775_BOUNDARY_KEY/scripts/gen775.py": "fdbcfc905339be481e13e8d1f5267645863e2945373aa33aefba45addd5b49ab",
+  "phases/PHASE_775_BOUNDARY_KEY/scripts/key775.py": "65188debe30b79320790f81b75935bf00d6d6c184a014430164a554a541df6e9",
+  "phases/PHASE_816_POSITION_KEYED_CARRIER/scripts/gen816.py": "609fbb9d88d283de2103471b53d9b810ec67cd220eab5d2d5f2e4afac81fd114",
+  "phases/PHASE_816_POSITION_KEYED_CARRIER/scripts/key816.py": "cbb1ac1f85fc40a071c54640632c7e8db5a65dd3cfe03a233d6901a32cddb778",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/PRE_REGISTRATION.md": "662bdb169bb697c61400ad322859996b69904a0593e26b50eaa9222dc8d10ae6",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/results/cal817_cert.json": "4e6fe1533b5f6dc6e8ebef637e5245bd322f6fb3d48f187f399cd5d436fa7be7",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/results/cal817_design.json": "7daef114710c0167e1e124dc4ad48c34492e2ec9acdfe92102b0f95f11340b03",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/results/cert817_verdict.json": "6468139cc5d80f74403512da3751df3d6bad05b2a3367f63ec30148cbb7d3e32",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/results/design817_tables.json": "adefe8efe7e9c8aac142eccc38aa01b5f6127c8015ce018b0df4ac8358a10c44",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/results/size817.json": "395a4d676a572b65fbdda6f3aa409d7d672c463e9864113ef6cd6b7ce5c162c6",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/scripts/cal817.py": "f0b122fee4dbaea7443c7ebe95cd406102b4631b9537b4e90f27cc2eab233d4d",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/scripts/certify817.py": "e91cdd70fb410f4672b7c0cd0c5daca16990f02ce9bc1649f7c86cc00134f473",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/scripts/gen817.py": "1ecb3d06b9c0f0c8f52444458aa66cba72cc8b5b8aa7ad3b6af67351c45c448a",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/scripts/rk817.py": "e1c312658c0d4f0c546f400d32912a17a5f7cb308b87fdedc54c75550180aa1b",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/scripts/run817.py": "98ee7dbd99f2134433b9bdd71c3aa3de91f36f5debd071210b2188e4bad3b3af",
+  "phases/PHASE_817_RUNNING_KEY_CARRIER/scripts/size817.py": "175b2b8257db87012c2ed439dd638101b52bdc4a485c82cd4cf884302607026a",
+  "scripts/voynich.py": "9d807cb42cab5ffa7c918e0beff0f4e3c7ae98e060d6d755605515dba328a84e"
+ },
+ "skeleton_sha256": "c64086f5429e4d965abc1d248ae373a74c7e49de6fddc6bcf363b9d29541110e"
+}
