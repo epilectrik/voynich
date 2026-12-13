@@ -1,87 +1,144 @@
 # PHASE_821: scoping a measured basis for the natural-language exclusion (C132)
 
-**Status:** SCOPING (2026-12-13). Not a pre-registration. No Currier B statistic is computed in this phase until a
+**Status:** SCOPING v2 (2026-12-13), revised after the lean-expert scoping audit (`results/audit/lean_scoping_audit.md`,
+REVISE SCOPE; findings 1–8 adopted). Not a pre-registration. No Currier B statistic is computed until a
 pre-registration is locked. Origin: the v7.51 review flag on C132 and RESEARCH_AGENDA Tier A item 1d. Started under
-the user's "proceed as you see fit" (2026-12-13).
+the user's "proceed as you see fit" (2026-12-13). v1 is in git history (b89b207a).
 
-## 1. The claim, and what is already covered
+## 1. The rival, and the open part
 - **Rival R_NL.** Currier B is a natural language written one token per word, with one fixed spelling per word, in an
-  invented script. Equivalently: any one-to-one map from the words of an NL text to tokens. This includes a
-  letter-level simple substitution that keeps word spaces.
-- **Registry today.** C132 ("Language encoding CLOSED", Tier 1) is the only stated basis, and it states no measurement
-  (v7.51 flag).
-- **Measured, narrower exclusions** (not stated as C132's basis):
-  - C2091: a one-spelling-per-word code of a plaintext with P5 ≥ 8 (8 or more repeated 5-word windows in B's
-    skeleton). B has 0.
-  - C2114: topical text as a word code with up to four B-like spellings per word, k = 1 included.
-- **The open part.** NL with a fixed spelling and low phrase repetition (P5 < 8), and non-topical NL.
-- **Invariance.** A one-to-one word map preserves every word-level statistic: frequencies, repetition, the dependence of
-  word identity on line position, repeats of line-first words. A letter substitution also preserves letter-level
-  statistics up to relabelling, but not the unit inventory: B's units (EVA glyphs or glyph groups) need not correspond
-  to letters. So the primary statistics should be word-level (unit-free). Unit-level statistics (first glyph by line
-  zone, boundary coupling) are secondary and need unit-sensitivity variants (PHASE_782's "not like for like").
+  invented script. That is any one-to-one map from an NL text's written words to tokens, including a deterministic
+  letter or verbose substitution that keeps word spaces.
+- **"Word" is the written form in the most diplomatic layer available.** Abbreviated and full forms are different
+  words, because a real scribe's own variation belongs to the rival. A rival defined on normalised forms would be
+  weaker and easier to exclude.
+- **Layout classes.** Run-on prose, and line-unit texts (one verse, entry, item or formula per line: verse, lists,
+  glossaries, recipe and charter collections). Line-unit NL is the NL class most like B's line organisation (C357,
+  C956). Every text's layout is classified from metadata before anything is computed. The pre-registration either puts
+  line-unit texts in the decisive panel or limits the exclusion to run-on layouts and names line-unit NL as open.
+- **What the existing rows cover:**
+  - C2091: P5 ≥ 8 (8 or more repeated 5-word windows in B's skeleton). The repeat count is unchanged by any one-to-one
+    word map, so for R_NL the row needs no particular map.
+  - C2114: topical text with up to four spellings per word, in herbal, recipe, regimen and treatise works in Latin,
+    German, English, French and Spanish, and only where it had detection power.
+- **The open part** is P5 < 8 AND (non-topical, OR topical outside C2114's genres and languages, OR topical below its
+  power). C2091's P5 rule is applied first. The decisive panel is the subset with P5 < 8, so the new test covers what
+  is left rather than re-excluding what C2091 already covers.
 
-## 2. Candidate discriminators and what is already known (B is not blind on any of them)
-| Statistic | B | NL values known | Source |
-|---|---|---|---|
-| First unit × line zone, excess MI per 30-line chunk | 0.234 bits | Brunschwig 1500 print 0.042–0.048; Aberdeen Bestiary (MS, c. 1200) 0.007; both drop lines with words broken across an edge; not like for like | PHASE_782 (descriptive) |
-| The same statistic for the Codex Seraphinianus (pseudo-script, OCR) | — | 0.097 (OCR noise of unknown direction) | PHASE_782 |
-| Word identity × line zone (word-level analogue) | not computed | none | — |
-| Line-start avoidance (consecutive lines' first units) | B ratio 0.67 within section and position class (Currier A 0.39) | none | C2101–C2103 |
-| Boundary coupling S1 (last unit × next first unit) | 0.164 | Gaskell & Bowern meaningful texts, artificial line wraps: AUC B vs meaningful 0.775 | PHASE_764, PHASE_782 |
-| Within-line rotation contrast D_rot | +0.303 | 5 of 6 NL texts lower; GER-BR1500 uninformative (null fails) | PHASE_819–820 |
-| Repeated 5-token windows | 0 | P5 ≥ 8 in all tested phrase-repeating plaintexts | C2091 |
+## 2. The decisive statistic (proposal, from the audit)
+- **G_edge:** the held-out gain, in bits per token, for predicting that a token is line-initial, and separately
+  line-final.
+  - **Model:** logit P(edge | type, L) = logit(1/L) + β_type, with β ridge-shrunk. The L offset absorbs differences in
+    line length between corpora.
+  - **Vocabulary:** the types covering a fixed share X of tokens (for example 60%) keep their identity. All others are
+    pooled into frequency bands (1, 2–4, 5+). Type identities and bands are unchanged by any one-to-one word map, so for
+    R_NL the statistic needs no particular map.
+  - **Estimation:** fit on half the pages, score on the other half, swap and average.
+  - **Null:** within-line permutation of the scored lines, which keeps the words and L. Report G minus the null mean. A
+    per-corpus gate requires the null to be centred at 0 (the PHASE_819–820 lesson).
+  - **Line filters, identical for B and NL:**
+    - L ≥ 5, or a common window;
+    - paragraph-first and paragraph-last lines dropped (in B, gallows openers and p/f forms, C864 and C1788; in NL,
+      initials, rubrics and short last lines);
+    - labels, rubrics and lines interrupted by initials or drawings dropped (B's `<->`, C2089).
+  - **Size:** a fixed number N of analysable tokens per corpus, with a page-block bootstrap at the same N for B and every
+    text.
+  - **One code path for B and NL**, with no corpus-specific tuning (PHASE_810).
+- **Descriptive only:**
+  - Unit-level statistics: first unit × zone (PHASE_782), boundary coupling, D_rot. A word map can move a word's
+    position information into its first glyph, so they cannot decide for R_NL. Coupling is in any case level with the
+    top of the NL range (C2108: B's raw J +0.183, Tagalog New Testament +0.181).
+  - Line-start avoidance. It already has NL anchors: C2101 gives Aberdeen 1.16 and Brunschwig 1500 0.95, and C2105
+    records Brunschwig's descriptive avoidance of the same first letter overhead (z −5.1).
+  - The merged variant (allograph and abbreviation classes merged on the NL side). It removes NL's own line
+    conventions and would make exclusion easier, so it can never decide.
 
-- **Not blind.** B's values are known for every candidate. The comparator panel must be new: NL texts not yet measured
-  on the statistic, with the decision rule fixed on NL alone before B is placed.
-- **The leading candidate** is line-position dependence (B's value is 5× the one print and 30× the one manuscript
-  measured). That ordering is descriptive and rests on two anchors.
+## 3. NL sources of line-position dependence, and how the design keeps them
+- **The mechanisms:**
+  1. No-split wrapping to a margin, which selects short words at line end. B splits no words (PHASE_820), so under R_NL
+     its writer used exactly this convention.
+  2. Line-end abbreviation and suspension (compare B's line-final -m, C1486, C1435).
+  3. Line-end fillers.
+  4. Line-initial capitals and paragraph marks.
+  5. For line-start avoidance: avoiding stacks of the same first word or letter.
+- **How the design keeps them:**
+  - The decisive comparison uses the unmerged, unexpanded diplomatic NL.
+  - Each text records, before computation: whether its layer expands abbreviations; its line-end split rate; whether its
+    line breaks are the manuscript's or an edition's; its language, hand and genre.
+  - Panel minimums are set for manuscripts with a near-zero split rate and unexpanded abbreviations.
+- **Mechanism ceiling (descriptive):** re-wrap NL with greedy no-split wrapping to a fixed width, with and without
+  abbreviating line-final words to fit. This shows how much dependence mechanisms 1 and 2 produce by themselves.
 
-## 3. Corpus requirement
-- **NL with original line breaks** (the scribe's or printer's), and whole words at line edges: hyphenation marked
-  completely, or breaks known so they can be rejoined without dropping lines. Dropping lines with broken words selects
-  on line-end behaviour (PHASE_782's anchors kept 38% of Aberdeen lines). PHASE_820 showed that a print with unmarked
-  breaks makes the instrument's null fail.
-- **Manuscripts as well as prints.** The relevant rival is a scribe writing NL by hand, with abbreviations, line-end
-  fillers and decorated line-initial letters. These are line-position conventions that could raise a line-position
-  statistic. Diplomatic transcriptions that keep abbreviations and letter forms are needed.
-- **Breadth.** Several languages and genres (herbal, recipe, medical, narrative, legal), at B's size or larger.
-- **Candidate sources** (to verify: licences, line-break encoding, completeness of break marking):
-  - **ReM** (Referenzkorpus Mittelhochdeutsch, 1050–1350): manuscripts, a diplomatic layer that conserves original word
-    boundaries, page and line location per token. TEI/JSON on Zenodo; CC BY-SA 4.0 stated for v1.0.
-  - **Menota** (Old Norse manuscripts): diplomatic and facsimile levels, line-begin milestones in the XML.
-  - **Deutsches Textarchiv** (German prints, mostly 1600–1900): TEI DTABf with line breaks. Hyphenation encoding and
-    licence (CC BY-SA vs CC BY-NC) to be checked per text.
-  - **Local:** Aberdeen Bestiary (Latin MS; line-break model for quires G–I; transcription not licensed, local only);
-    Brunschwig 1500 (print; unmarked breaks, PHASE_820's repair has recall 0.42; probably unusable as a primary
-    comparator); Dante (verse lines are semantic units, a separate class).
+## 4. Panel, decision rule, feasibility gate
+- **Composition minimums:**
+  - at least 20 texts, 6 languages and 12 independent manuscript hands;
+  - at most 3 texts per language or hand cluster;
+  - at least 3 genre classes;
+  - compilations or miscellanies included (B is a compilation);
+  - layout classified for every text.
+- **"Outside" requires both conditions:**
+  - (a) B's lower 2.5% bound (matched-N bootstrap) is above the upper 97.5% bound of the highest NL text;
+  - (b) B is above the 99% upper prediction bound for a new text in a new language, under a hierarchical model (text
+    within language) on log G.
+- **Blocking rule.** Any NL text that passes its null and reaches B blocks re-establishment for its class (C2108's
+  Tagalog precedent). No text is trimmed except by a rule computed on its null alone. Every computed text is reported.
+- **Feasibility gate, before the lock.** If the scouted corpora cannot meet the minimums (original line breaks, word
+  breaks completely marked, unexpanded abbreviations), stop. C132 is then rescoped to C2091 + C2114, an outcome
+  accepted in advance.
 
-## 4. Threats the design must address
-1. **Line-position orthography in NL** (positional allographs, line-initial capitals, line-end abbreviations). If B's
-   line-position dependence is of this kind, it would also appear in a scribe's NL. The panel must contain such
-   manuscripts transcribed diplomatically, and a variant must merge known allograph and abbreviation classes.
-2. **Unit definition** for unit-level statistics (EVA glyph against letter). Word-level statistics are primary.
-3. **Not blind on B**, as declared. The NL panel is new, and the rule is calibrated on NL alone.
-4. **Same estimator, same chunking, every corpus** (PHASE_810 lesson). Chunk by lines and match the number of lines and
-   words per chunk.
-5. **Positive controls and an invariance check, before B:**
-   - an NL text recoded by a one-to-one word map must stay in the NL range (exact for word-level statistics);
-   - an NL text recoded with position-dependent spellings (a known positional code) must leave the range, to show
-     sensitivity.
-6. **Instrument nulls per corpus** (within-line permutation centred at 0 on every corpus; PHASE_819–820).
-7. **What each outcome means:**
-   - B outside the NL panel by the calibrated margin: the exclusion is re-established for NL with a fixed spelling and
-     the line conventions represented in the panel.
-   - B inside: the exclusion is rescoped to C2091 and C2114's cases. This is not evidence for NL.
+## 5. Non-blindness and freezing
+- **Declared known B values:**
+  - first unit × zone 0.234 (PHASE_782);
+  - line-start avoidance 0.65–0.67 (C2101, C2103);
+  - coupling (C2108);
+  - D_rot (C2016);
+  - token-level zone exclusivity (C956);
+  - the edge carriers (C803, C1417, C1486).
+  The edge zones were chosen knowing B is extreme there. The claim is placement on a chosen axis, not a discovery.
+- **Frozen before any NL statistic:**
+  - the corpus list, with inclusion applied from metadata only (hash committed);
+  - the layer used for each corpus;
+  - the filters and zones;
+  - X, the bands, the shrinkage and N;
+  - the bootstrap blocks;
+  - the margin and prediction-bound formulas;
+  - one decisive variant;
+  - the handling of null failures;
+  - the scope sentence for each outcome.
+- **After NL values are seen:** no text is added except under a replacement rule declared in advance.
+- **B is placed once, on a stated track.** For example: ZL with uncertain spaces merged is decisive, H is descriptive.
+  B is pooled; per-section results and Currier A are descriptive.
 
-## 5. What this phase cannot do
-- It cannot exclude NL with position-dependent spelling. That is a code or cipher class (C2114 covers up to four random
-  or page-steered spellings; Naibbe-type positional homophony is C2119's territory).
-- It cannot exclude languages or writing traditions outside the panel's typology. The scope sentence will name the
-  panel.
+## 6. Controls
+- **One-to-one-map invariance.** For G_edge this is a code check, exact by construction. The adversarial version (a map
+  that packs position information into the first glyph) shows that the unit-level statistics depend on the map.
+- **Positional-code sweep, on every panel text.**
+  - Each word gets one fixed line-initial variant and one fixed line-final variant, applied with probability
+    p ∈ {0.05, 0.1, 0.2, 0.4, 1.0}.
+  - Report the detection rate against p, and p80, the p detected 80% of the time; initial and final separately.
+  - A B-matched strength, from B's edge-form shares (C1417 articulated starts 0.164 against 0.023 mid-line; C1486), is
+    used for the power statement only.
+- **Floor check.** G_edge must rank line-unit NL above run-on prose; otherwise it is not measuring line organisation.
+- **Descriptive anchors:** the Gaskell–Bowern human gibberish, the Codex Seraphinianus (OCR caveat) and Currier A.
 
-## 6. Next steps
-1. A lean-expert scoping audit of this memo.
-2. Corpus scouting: download and verify ReM, Menota and DTA candidates. Light work (no B data), allowed under
-   coordinator holds.
-3. Pre-registration v1, a design audit, calibration on NL and controls only, a confirmation pass, then the lock.
+## 7. Outcomes, written now
+- **Outside:** the exclusion is re-established for R_NL in the layout classes and conventions the panel represents
+  (scope sentence names the panel), at Tier 2 as a measurement row; C132 is annotated with it.
+- **Inside, or feasibility gate failed:** C132 is restated to the union of C2091 and C2114, with its unscoped part at
+  Tier 3 and the open part named. This is not evidence for natural language.
+- **Blocked by a class:** re-established for the other classes; the blocking class is named as open.
+
+## 8. Corpora to scout (light work: metadata, licences, small samples; no B data)
+- **ReM** (Middle High German, 1050–1350), **ReF** (Early New High German, 1350–1650), **ReN** (Middle Low German):
+  diplomatic layers with page and line positions. Verify that "line" means the manuscript's, how word breaks are
+  marked, and whether abbreviations are kept. Classify layout (much MHG is verse).
+- **Menota** (Old Norse manuscripts): use the level that keeps abbreviations unexpanded (facsimile level, to verify).
+  Line-begin milestones should be manuscript lines. Separate skaldic verse from prose.
+- **DTA** (German prints, 1600–1900): original layer only. Drop catchwords, running heads and marginalia; check hyphen
+  marking. Breadth only, not the target rival.
+- **Other languages with line-by-line diplomatic transcriptions, to find:** Old Spanish (HSMS semi-paleographic
+  transcriptions), Greek documentary papyri (papyri.info, line-numbered, word breaks and abbreviations marked), Middle
+  Dutch (Corpus Gysseling), Latin and vernacular charters with encoded line breaks, Middle English and Old French
+  diplomatic editions, Hebrew or Arabic manuscripts if available.
+- **Local:** Aberdeen Bestiary (usable only with a complete word-break model); Brunschwig 1500 (not usable: repair
+  recall 0.42, null fails).

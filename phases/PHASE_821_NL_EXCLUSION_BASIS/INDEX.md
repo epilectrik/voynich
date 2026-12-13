@@ -1,6 +1,6 @@
 # PHASE_821 — A measured basis for the natural-language exclusion (C132)
 
-**Status:** SCOPING (2026-12-13). No pre-registration yet; no Currier B statistic computed.
+**Status:** SCOPING v2 (2026-12-13). No pre-registration yet; no Currier B statistic computed. The lean-expert scoping audit returned REVISE SCOPE (`results/audit/lean_scoping_audit.md`); v2 adopts its findings 1–8: the diplomatic written form as "word"; layout classes (line-unit NL); the decisive panel restricted to P5 < 8 (C2091 applied first); the held-out G_edge as the decisive statistic, with unit-level statistics, coupling and avoidance descriptive; the merged variant never decisive; panel minimums (20 texts, 6 languages, 12 hands), a two-part outside rule, a blocking rule and a feasibility gate whose failure means rescoping C132 to C2091 + C2114. Next: corpus scouting.
 - **Origin.** The v7.51 review flag on C132. With C2015 and C2022 demoted, C132 is the only registry basis for "natural
   language written one token per word: excluded", and no independent measurement is stated for it. RESEARCH_AGENDA Tier
   A item 1d.
@@ -10,4 +10,5 @@
   threats, outcomes).
 
 ## Files
-- `SCOPING.md`
+- `SCOPING.md` (v2; v1 at b89b207a)
+- `results/audit/lean_scoping_audit.md`
