@@ -249,3 +249,64 @@ B1–B5; then S1–S11; then re-run both smokes; then commit with the hashes.
   5 of 5 runs even at p = 0.4. The v2.1 rationale concerns (a) alone; (b) or the Ĝ conjunct may bind. Calibration will
   report this, and it removes nothing.
 - **N7.** The HSMS L texts keep some prose lines (judgement 6). Report the line counts per text at the freeze.
+
+---
+
+## Diff check (f0b1938f)
+
+**Verdict: one remaining blocker (D1, one line), then READY TO FREEZE.** I read `git diff 7b2d02fa f0b1938f` for this
+phase: PRE_REGISTRATION, INDEX, `g821`, `units821`, `cal821`, `run821` and the hash file. I computed nothing on NL or B.
+
+### BLOCKING items B1–B5
+- **B1: fixed.** `cal821` gates on the both arm only, and §6 says a failed code check (C1, C2, or C3 on the both arm)
+  stops the phase before B.
+- **B2: fixed.** `n_read()` is used in `draw_window`, `resample_half`, `n_tokens` and the per-replicate token logs, and
+  §4.4 defines analysable tokens as readable tokens everywhere.
+- **B3: fixed, option (a).** `units821._alt_edge` flags an alternative reading `[a:b]` in the first or last
+  '.'-delimited word, and sets `unreadable_edge`. §3 records this.
+- **B4: implemented as the alternative I offered, but that alternative has a hole (D1 below).**
+- **B5: fixed.** The P5 composition is in the §8 OUTSIDE row, and C132's restated scope now says "for text with
+  P5 < 8, the basis is verse only".
+
+### D1 (BLOCKING, my omission in the B4 alternative)
+- **The hole.** `fragile` compares every cell only with the R = 200 default cell.
+  - If the default cell itself differs from the decisive R = 1,000 label, the decisive label is registered without
+    "(fragile)", although no robustness cell reproduces it. That is exactly the near-threshold case.
+  - The mismatch is reported (`default_cell_matches_decisive`) but does not set the qualifier.
+- **Fix.**
+  - In `run821.descriptives`: `desc['fragile'] = any(v['label']['overall'] != lab['overall'] for v in grid.values())`.
+    Comparing with the decisive label is equivalent to "default ≠ decisive, or any cell ≠ default".
+  - In §7: "If any cell's label, the default cell's included, differs from the decisive label, the decisive label is
+    registered with '(fragile)'."
+  - R = 200 and the decisive seed arms can stay.
+
+### SHOULD and NOTE items
+All are applied or declared, except as listed below.
+
+- **S1, PYTHONHASHSEED: applied with `os.execv`. SHOULD (operational).**
+  - On Windows, `os.execv` starts a new process and the original exits at once with code 0. A caller (shell,
+    coordinator, Idle-priority launcher) then sees "finished, success" while the run is still going; guard refusals
+    and crashes show only in the child's output; and a priority change applied by PID hits the exited parent.
+  - Safer: `if sys.flags.hash_randomization: sys.exit('run with PYTHONHASHSEED=0')`, and launch with the variable set.
+    Alternatively, `subprocess.run([sys.executable] + sys.argv, env=...)` followed by `sys.exit(returncode)`.
+- **S2, integrity guards: applied.** Hash keys resolve as `data/built/...`, and `B_ZL.json` is gone.
+  - SHOULD: add `git diff --quiet phase821-freeze -- scripts PRE_REGISTRATION.md` to the guard in `cal821`. As it
+    stands, no guard catches a change made between the freeze and the lock, because `run821` checks only against the
+    lock tag.
+- **S5: applied.** The split-boundary variant uses `split_end`, and punctuation-kept is declared dropped in §1.
+  - SHOULD: §7's "NL variants" line still lists "punctuation kept"; strike it.
+- **N7: declared in §7 under "Other reports", but nothing produces it.** `run821` has no HSMS prose count, and
+  CORPUS_SPEC is unchanged. SHOULD: put the counts per text into CORPUS_SPEC at the freeze (counts only), or drop the
+  item from §7.
+- **S3, S6, S7, S9, S10, S11, N1, N3: applied as specified.** S7's alternates-admitted label picks up Penn 909 and
+  Bodmer 168 (status `decisive`, not in `decisive_final`).
+- **S8: applied in §2 of the pre-registration.** NOTE: CORPUS_SPEC §4 still lists ten judgement calls. Add the
+  eleventh (Syriac) there for completeness.
+- **S4: partly applied.** The window and the units available per half are logged; the distinct units actually drawn are
+  not. NOTE only.
+- **NOTE: the "143 lines" wording in §3 needs a clarification.** 143 B lines carry the flag. The retained set drops from
+  1,301 to 1,235 lines (66 lines), because many flagged lines were already dropped for other reasons. Reword to "143
+  lines flagged; 66 retained lines removed".
+- **NOTE: an `_alt_edge` edge case.** An alternative reading whose brackets span a '.' word separator would not be
+  detected at the edge. It is rare and conservative only in the sense of keeping a few lines.
+- **NOTE: housekeeping.** The old `results/run821_smoke.json` (pre-split format) is stale; delete it or ignore it.

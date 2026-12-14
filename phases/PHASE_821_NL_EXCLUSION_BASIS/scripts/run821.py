@@ -20,9 +20,8 @@ from pathlib import Path
 
 import numpy as np
 
-if sys.flags.hash_randomization and __name__ == '__main__':          # audit S1: hash seed actually fixed
-    os.environ['PYTHONHASHSEED'] = '0'
-    os.execv(sys.executable, [sys.executable] + sys.argv)
+if sys.flags.hash_randomization and __name__ == '__main__':          # audit S1: launch with PYTHONHASHSEED=0
+    sys.exit('refused: run with PYTHONHASHSEED=0')
 
 HERE = Path(__file__).resolve().parent
 PH = HERE.parent
@@ -396,7 +395,7 @@ def descriptives(smoke=False):
     default = grid['sd1.0_X0.6']['label']['overall']
     desc['robustness'] = grid
     desc['robustness_default_cell'] = default
-    desc['fragile'] = any(v['label']['overall'] != default for v in grid.values())
+    desc['fragile'] = any(v['label']['overall'] != lab['overall'] for v in grid.values())   # diff check D1
     desc['default_cell_matches_decisive'] = default == lab['overall']
     log(f"robustness: default cell {default}, decisive {lab['overall']}, fragile {desc['fragile']}")
     if smoke:

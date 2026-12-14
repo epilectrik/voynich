@@ -1,0 +1,33 @@
+[19:46:13] panel 12 texts, N 1500, R 60/30/40, smoke True
+[19:46:14] SYN0: G +0.0039 [-0.0315, +0.0286]  Gn +0.0072
+[19:46:15] SYN1: G +0.0033 [-0.0368, +0.0382]  Gn +0.0062
+[19:46:15] SYN2: G -0.0052 [-0.0325, +0.0332]  Gn -0.0097
+[19:46:16] SYN3: G +0.0033 [-0.0358, +0.0412]  Gn +0.0063
+[19:46:17] SYN4: G +0.0020 [-0.0359, +0.0499]  Gn +0.0037
+[19:46:18] SYN5: G -0.0007 [-0.0311, +0.0276]  Gn -0.0012
+[19:46:18] SYN6: G +0.0008 [-0.0292, +0.0290]  Gn +0.0015
+[19:46:19] SYN7: G +0.0047 [-0.0260, +0.0358]  Gn +0.0088
+[19:46:20] SYN8: G +0.0073 [-0.0338, +0.0543]  Gn +0.0133
+[19:46:21] SYN9: G +0.0007 [-0.0375, +0.0436]  Gn +0.0013
+[19:46:21] SYN10: G -0.0025 [-0.0462, +0.0216]  Gn -0.0048
+[19:46:22] SYN11: G -0.0027 [-0.0358, +0.0315]  Gn -0.0050
+[19:46:23] G: class bounds {'L': np.float64(0.031575854605585506), 'N': np.float64(0.029624953446912034)}; max U {'L': 0.04356091635327808, 'N': 0.054288389541202665}
+[19:46:23] Gn: class bounds {'L': np.float64(0.05868254899307805), 'N': np.float64(0.05499925100405903)}; max U {'L': 0.08106367814928218, 'N': 0.10058516734721008}
+[19:46:24] C1 True
+[19:46:26] C2 True
+[19:46:35] C3 SYN0: p80 init 1.0 fin 0.4 both 0.4
+[19:46:43] C3 SYN1: p80 init 1.0 fin 1.0 both 0.4
+[19:46:50] C3 SYN2: p80 init 1.0 fin 1.0 both 0.4
+[19:46:58] C3 SYN3: p80 init 1.0 fin 1.0 both 0.4
+[19:47:06] C3 SYN4: p80 init 1.0 fin 1.0 both 0.4
+[19:47:14] C3 SYN5: p80 init 0.4 fin 1.0 both 0.4
+[19:47:21] C3 SYN6: p80 init 1.0 fin 1.0 both 0.4
+[19:47:29] C3 SYN7: p80 init 1.0 fin 1.0 both 0.4
+[19:47:37] C3 SYN8: p80 init 1.0 fin 1.0 both 0.4
+[19:47:44] C3 SYN9: p80 init 1.0 fin 1.0 both 0.4
+[19:47:52] C3 SYN10: p80 init 1.0 fin 1.0 both 0.4
+[19:48:00] C3 SYN11: p80 init 1.0 fin 0.4 both 0.4
+[19:48:09] power class L host SYN3: {'p_B': {'labels': ['UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED'], 'outside_rate': 0.0}, '0.4': {'labels': ['OUTSIDE', 'UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED'], 'outside_rate': 0.2}}
+[19:48:18] power class N host SYN4: {'p_B': {'labels': ['UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED', 'UNRESOLVED'], 'outside_rate': 0.0}, '0.4': {'labels': ['UNRESOLVED', 'UNRESOLVED', 'OUTSIDE', 'UNRESOLVED', 'OUTSIDE'], 'outside_rate': 0.4}}
+[19:48:25] C4 median L +0.0016 vs pure run-on +0.0031: False
+[19:48:25] ALL GATES PASS False; runtime 132 s

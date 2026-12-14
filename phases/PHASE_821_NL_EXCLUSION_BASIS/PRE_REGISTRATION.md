@@ -183,7 +183,8 @@ plus lines beginning with a fragment. The value is recorded at the freeze.
 - **Interior unreadable tokens** count toward L, share one "unreadable" feature, and are not scored. `load_b` turns
   rare-glyph codes `@nnn;` into unreadable tokens, so lines with a rare-glyph edge token are dropped (conservative).
 - **B alternative readings (v2.3, audit B3).** A B line whose first or last word holds a ZL alternative reading
-  `[a:b]` is flagged as an uncertain edge and dropped, as uncertain edges are on the NL side (143 lines). Interior
+  `[a:b]` is flagged as an uncertain edge and dropped, as uncertain edges are on the NL side (143 lines flagged; 66
+  otherwise-retained lines removed). Interior
   alternative readings are resolved to the first reading, as in PHASE_782. After §3, B keeps 1,235 lines and 11,796
   analysable tokens.
 - **B track, decisive:** ZL Currier B paragraph text, P placement, uncertain spaces merged. Pages are folio sides in
@@ -299,14 +300,15 @@ For each class c ∈ {L, N}, on G_edge and on Ĝ_edge separately:
 - **Integrity (v2.3, audit S2).** `cal821.py` refuses unless `phase821-freeze` exists, no calibration output exists, and
   every built JSON matches `build821_hashes.json`. `run821.py` refuses unless `phase821-lock` exists, the calibration
   is non-smoke with every gate passed, no run output exists, ZL_official.txt and every built JSON match their hashes,
-  and the scripts and `cal821.json` are unchanged since the lock. Both re-launch with PYTHONHASHSEED=0.
+  and the scripts and `cal821.json` are unchanged since the lock; `cal821.py` also refuses if the scripts or this file
+  changed since the freeze. Both refuse unless launched with PYTHONHASHSEED=0.
 
 ## 7. Run (after `phase821-lock`): B placed once, then descriptives that cannot change the call
 - **B variants:** H; the ZL–H agreeing-edge lines; per section; Currier A.
 - **Components:** e_init and e_fin.
 - **Robustness:** prior SD 0.5, 1 and 2; X 0.5, 0.6 and 0.7, every cell at R = 200 with the decisive seed arms. If any
-  cell's label differs from the R = 200 default cell (SD 1, X 0.6), the decisive label is registered with "(fragile)";
-  whether the default cell matches the decisive label is reported (v2.3, audit B4).
+  cell's label, the default cell's (SD 1, X 0.6) included, differs from the decisive label, the decisive label is
+  registered with "(fragile)" (v2.3, audit B4 and diff check D1).
 - **Two invocations (v2.3, audit S3).** The decisive placement writes `run821_decisive.json` (guarded, run once); the
   descriptives are a second invocation that reads it and never recomputes B's decisive summary.
 - **Labels, descriptive (audit S7):** on the case-folded, fillers-dropped panel; with Penn 909 and Bodmer 168
@@ -316,10 +318,10 @@ For each class c ∈ {L, N}, on G_edge and on Ĝ_edge separately:
 - **Split variants:**
   - halves split by leaf instead of by side (C1977, C531);
   - pairwise matched N, with B at each text's own size (the audit's D1 alternative, not taken as decisive).
-- **NL variants:** fillers dropped; case-folded; punctuation kept; lines beside flagged split boundaries dropped.
+- **NL variants:** fillers dropped; case-folded; lines beside flagged split boundaries dropped (punctuation kept: dropped, v2.3). The HSMS prose-line counts item is dropped (audit N7; not produced by the build).
 - **Descriptive texts:** high-split texts with each split word assigned to its starting line; a greedy no-split re-wrap
   of high-split prose at fixed width, with and without abbreviating line-final words.
-- **Other reports:** the HSMS prose line counts per text (audit N7); P5 per text; types per N; interval widths and distinct pages per half; the PHASE_782 first-unit
+- **Other reports:** P5 per text; types per N; interval widths and distinct pages per half; the PHASE_782 first-unit
   statistic on the same lines; the in-period-only (14th–15th c.) ordering.
 
 ## 8. Outcomes and registry consequences (pre-written)

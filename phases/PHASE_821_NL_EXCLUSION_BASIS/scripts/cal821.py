@@ -15,9 +15,8 @@ from pathlib import Path
 
 import numpy as np
 
-if sys.flags.hash_randomization and __name__ == '__main__':          # S1: hash seed actually fixed
-    os.environ['PYTHONHASHSEED'] = '0'
-    os.execv(sys.executable, [sys.executable] + sys.argv)
+if sys.flags.hash_randomization and __name__ == '__main__':          # audit S1: launch with PYTHONHASHSEED=0
+    sys.exit('refused: run with PYTHONHASHSEED=0')
 
 HERE = Path(__file__).resolve().parent
 PH = HERE.parent
@@ -109,6 +108,9 @@ def freeze_guard():
         sys.exit('refused: tag phase821-freeze not found')
     if (RES / 'cal821.json').exists() or (RES / 'cal821_log.txt').exists():
         sys.exit('refused: calibration outputs exist (run once)')
+    if subprocess.run(['git', 'diff', '--quiet', 'phase821-freeze', '--', str(HERE), str(PH / 'PRE_REGISTRATION.md')],
+                      cwd=ROOT).returncode != 0:
+        sys.exit('refused: scripts or PRE_REGISTRATION.md changed since phase821-freeze')
     h = json.loads((RES / 'build821_hashes.json').read_text(encoding='utf-8'))
     bad = [k for k, v in h['built_json'].items() if hashlib.sha256((PH / k.split('PHASE_821_NL_EXCLUSION_BASIS/')[-1]
                                                                      if 'PHASE_821' in k else PH / k).read_bytes()).hexdigest() != v]

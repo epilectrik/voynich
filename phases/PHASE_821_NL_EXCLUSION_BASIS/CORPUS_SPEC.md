@@ -662,3 +662,6 @@ Sources: the edition's introduction at vds.mvn.huygens.knaw.nl (robots.txt empty
 8. **Veckinchusen duplicate exemplars and letter 26:** excluded.
 9. **Hartebok Hand 2:** limited to its noted pages.
 10. **F069 line-number gaps:** treated as zone ends.
+11. **Syriac (ÖNB Cod. Syr. 1) word division:** passes on documentary silence (spaces from a Kraken pre-transcription
+    corrected by participants, in a connected script). Added at the confirmation pass (PRE_REGISTRATION v2.3 §2); class
+    N and C4 depend on it.
