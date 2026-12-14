@@ -59,8 +59,8 @@ the pre-registered gate. (PHASE_752, PHASE_759)
 - **Natural language written one token per word:** excluded only in two measured cases: text that repeats phrases,
   written one spelling per word (C2091), and topical text in a word code with up to four spellings per word
   (C2114). The general claim (C132) moved to Tier 3 in v7.52: its earlier evidence did not hold up (C2015 and C2022
-  were demoted in v7.50 and v7.51), and a pre-registered test (PHASE_821) stopped at calibration without measuring
-  Voynich. This is not evidence that the text is natural language. **Token ≈ word codes, atom-level
+  were demoted in v7.50 and v7.51), and two pre-registered tests (PHASE_821 and its redesign PHASE_822) stopped at
+  calibration without measuring Voynich. This is not evidence that the text is natural language. **Token ≈ word codes, atom-level
   polyalphabetic cipher, three published decipherments:** excluded (C1976, C2017).
 - **Tokens produced by walking a table of coordinates:** no signature (C2079).
 - **"Forbidden transitions":** the token-level zero bigrams reduce to line composition, positional zones and boundary

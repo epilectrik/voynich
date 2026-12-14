@@ -1,4 +1,4 @@
-# Research Agenda — open questions and the tests that would move them (v7.52, 2026-12-13)
+# Research Agenda — open questions and the tests that would move them (v7.53, 2026-12-14)
 
 **Companion to** `SYSTEM/STATUS_BRIEF.md` (what stands) and `SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` (review record).
 **Principle:** after ~760 phases on one corpus there is no untouched holdout. New channels are the only genuinely
@@ -59,8 +59,10 @@ text made to look meaningful? And, if it carries content, what content?
 1c. **Token-unit (syllable) test.** Done: PHASE_767, C2085 — plain syllable writing EXCLUDED on unit inventory.
     - B has 5,141 types per 20,000 tokens; syllable-written controls 685–1,338; k* > 16 spellings per syllable.
     - Open: syllables written with spelling variation, morpheme-sized units (item 2).
-1d. **Re-establish the natural-language exclusion.** Attempted as PHASE_821, which **stopped at calibration**
-    (v7.52). C132 was demoted to Tier 3: natural language written one token per word is excluded by measurement only
+1d. **Re-establish the natural-language exclusion.** Attempted as PHASE_821 and its redesign PHASE_822, which
+    **both stopped at calibration** (v7.52, v7.53). **Parked** (v7.53): not queued for a third design.
+    This is a scheduling decision, not a finding: the stop is specific to the frozen design, and whether a design with
+    other choices could call is untested. C132 was demoted to Tier 3: natural language written one token per word is excluded by measurement only
     in the cases of C2091 (phrase-repeating text, one spelling per word) and C2114 (topical text, word code with up to
     four spellings per word).
     - **What PHASE_821 found, descriptive and NL only.** On its word-level line-edge statistic (G_edge) the 20 NL
@@ -75,6 +77,32 @@ text made to look meaningful? And, if it carries content, what content?
       - a rule with measured power against the observed NL bar;
       - the plant re-specified as a sensitivity report;
       - NL comparators with low phrase repetition in prose, which the panel lacked.
+    - **PHASE_822 (the redesign, v7.53)** was designed to meet those four needs. It used an empirical-Bayes type-level
+      edge gain (G_EB), a rule to be selected by measured power on plants (none qualified), the plant as a power
+      measurement rather than a code check, and a split-marked run-on class (11 texts, 7 with P5 < 8). The code checks, the floor check and own-class leave-one-out size all passed. But no class
+      reached full-label power 0.80, even at p = 1.0, so no class was callable; B was not placed.
+    - **Why PHASE_822 stopped** (post hoc, NL only; results check `phases/PHASE_822_NL_EXCLUSION_REDESIGN/results/audit/
+      lean_results_check.md`). Frozen design choices bound together, unranked:
+      - the pooled bound model's between-language variance, mostly convention-dependent on the 18 texts with a
+        case-folded, fillers-dropped variant (τ̂² 0.0169 with case kept, 0.0032 folded; case and fillers not separated);
+      - shared variance components, which set the split-marked run-on class's (S's) bound (0.239) from verse's spread
+        (fitted on S alone it would be 0.078; descriptive, size not checked);
+      - for R1 and R2′ in L and N, z against two high window-spread texts (Hartebok, Runtinger);
+      - the P5 subset rule;
+      - a plant that adds little to some lower-half verse hosts.
+    - **Design facts for any successor (not a rescue).**
+      - case-folded comparators, given B's caseless script;
+      - class-specific or interaction variance components;
+      - a treatment of high window-spread texts in the z part;
+      - hosts beyond the lower half;
+      - a power pilot on held-out real texts before the freeze. In both phases a power expectation formed before the
+        freeze did not hold on real texts (PHASE_821's formal trigger was its failed code check).
+      - Any successor is NL-unblind on both G_edge and G_EB. It stays B-blind, since B was never placed.
+    - **Why parked.** The results check advises against queuing a successor as a rescue. A third line-edge design would
+      be NL-unblind on both statistics, so it would carry weight only if calibrated and size-checked on held-out real NL
+      texts outside the decisive panel. Some fixes have costs of their own: a more homogeneous panel narrows what an
+      OUTSIDE covers, and per-class variance components estimated from four or five languages risk size. C132 (demoted
+      to Tier 3 in v7.52) stays there, with its open part named.
     - **Removing a basis is not evidence for natural language.**
 2. **The untested rival generators.**
    - What: the Rugg grille (done: PHASE_778, C2096, below), a word-level codebook, a syllable codebook with spelling variation

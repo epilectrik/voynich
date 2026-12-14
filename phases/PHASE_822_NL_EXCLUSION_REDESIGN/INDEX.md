@@ -10,6 +10,9 @@ and `run822.py` refuses to run.
 - **Phase record only.** No registry row is proposed. C132 stays at Tier 3 as restated in v7.52. Every outcome §9
   pre-writes follows a placement; a calibration stop is not one of them, so nothing is registered (as in PHASE_821).
 - **Results check:** `results/audit/lean_results_check.md` (ACCEPT WITH EDITS; edits E1–E13 applied).
+- **Bookkeeping (v7.53, 2026-12-14, on the user's word).** C132 pointer and a findings section in the registry; the stop
+  added beside PHASE_821's in the rival-exclusion documents; RESEARCH_AGENDA Tier A 1d parked. No row, no tier change.
+  Runtime: calibration 2,652 s.
 - **Origin.** PHASE_821 stopped at calibration, and C132 was demoted to Tier 3 (v7.52). The user said "do it" to the
   redesign (2026-12-13).
 - **What changed from PHASE_821.**
@@ -179,5 +182,5 @@ only, not pre-registered).**
 - `results/`:
   - `build822_report.*`, `build822_hashes.json`, `freeze822_hashes.json`;
   - `cal822.json`, `cal822_log.txt`, `cal822_reps.jsonl.gz`, `diag822_power.json`;
-  - `audit/` (design audit, confirmation pass with diff check);
+  - `audit/` (design audit, confirmation pass with diff check, results check, v7.53 bookkeeping check);
   - `*_smoke*` (synthetic smokes only).

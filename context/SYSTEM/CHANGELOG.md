@@ -4,6 +4,62 @@
 
 ---
 
+## Version 7.53 (2026-12-14) — PHASE_822: the redesigned natural-language test stopped at calibration; no registry change
+
+### Summary
+PHASE_822 redesigned PHASE_821's test of "natural language written one token per word: excluded" (C132, Tier 3 since
+v7.52), on the user's "do it" (2026-12-13).
+- **The test.** A pre-registered empirical-Bayes type-level line-edge gain, G_EB. It predicts line-initial and
+  line-final position from word identity beyond line length, with every type shrunk toward zero, no identity cut-off,
+  a marginal likelihood, and a null that permutes each line's tokens before resampling, so duplicated lines stay paired.
+- **The decision rule** was selected from a nested menu (R1 ⊂ R2′ ⊂ R3′) by measured power on planted edge codes before
+  B. Size was controlled by leave-one-out (every NL text plays B) and a model-based consistency check.
+- **The panel:** three NL classes, 31 texts in 10 languages: 15 verse, 5 no-split run-on, and 11 run-on texts written
+  with marked line-end splits, rejoined, with a split-boundary sensitivity panel. N = 1,800.
+- **The design path:**
+  - design audit (REVISE, D1–D16);
+  - code implementation and amendments A1–A7;
+  - confirmation pass (FIX FIRST) and diff check (FREEZE);
+  - freeze at tag `phase822-freeze`.
+- **Calibration** (NL and plants only, 2,652 s, 4 workers at Idle) passed every code check (C1, C2, C5, C6, P1) and the
+  floor check C4. Own-class leave-one-out size was 0.
+- **But full-label power stayed below 0.80 in every class, even at p = 1.0** (verse 0, no-split run-on 0, split-marked
+  run-on 0.33). No class was callable, the feasibility gate failed, and **B was not placed** (no lock).
+- **Why** (post hoc, NL only; a lean-expert results check, ACCEPT WITH EDITS, applied). Frozen design choices bound
+  together, unranked:
+  - the pooled bound model's between-language variance, mostly convention-dependent on the 18 texts with a
+    case-folded, fillers-dropped variant (τ̂² 0.0169 with case kept, 0.0032 folded; case and fillers not separated);
+  - shared variance components setting the split-marked run-on class's (S's) bound from verse's spread;
+  - for R1 and R2′ in L and N, z against two high window-spread texts;
+  - the P5 subset rule;
+  - a plant that adds little to some lower-half verse hosts.
+- **Not a finding about natural language or about B.** No general claim about NL is drawn from this panel, and no
+  "method ceiling" is claimed.
+
+**Registry decision.** No new row; C132 unchanged at Tier 3, with a pointer. Every outcome the pre-registration wrote
+in advance follows a placement, so a calibration stop registers nothing (as in PHASE_821). RESEARCH_AGENDA Tier A 1d is
+parked (not queued as a rescue): a third line-edge design would be NL-unblind on both statistics and would need
+held-out real NL texts. Parking is not a finding that the exclusion cannot be established.
+
+**No Tier-0 change.**
+
+| Row | Phase | Statement | Verdict |
+|---|---|---|---|
+| C132 | 822 | Natural language written one token per word: excluded (general claim) | unchanged (Tier 3); pointer: the redesign stopped at calibration, B not placed |
+
+### Changes
+| Item | Change |
+|---|---|
+| Registry | C132 pointer; findings summary section for PHASE_822 |
+| Rival-exclusion documents | PHASE_822's stop added beside PHASE_821's in STATUS_BRIEF §3 and §4, CORE/frozen_conclusion.md, CORE/falsifications.md (table and Language Encoding section), CORE/model_boundary.md, CLAUDE_INDEX, README, WHAT_WE_CLAIM |
+| Living documents | RESEARCH_AGENDA Tier A 1d (PHASE_822's outcome, the binding design factors, design facts for any successor, parked); CLAUDE.md version and phase count; the CLAUDE.md agent-reload note (185d200e: agents reload from `.claude/agents/` without a restart) |
+| Phase records | PHASE_822 stopped at calibration, phase record only (pre-registration v2.2, class-S corpus build, calibration, post hoc diagnosis `scripts/post/diag822_power.py`, audits) |
+| Methodology | New feedback memory: a power pilot on held-out real texts before any freeze, with per-class variance components checked before pooling (in both PHASE_821 and PHASE_822 a power expectation formed before the freeze did not hold on real texts) |
+| Not done | C130 ("DSL hypothesis rejected (0.19% reference rate)", Tier 1, flagged v7.52) is still not re-examined |
+- Live: 1,919 (T0 0, T1 37, T2 1,700, T3 178, T4 4); 822 phases (PHASE_822 phase record without a row).
+
+---
+
 ## Version 7.52 (2026-12-13) — PHASE_821: the natural-language exclusion narrowed; C132 demoted to Tier 3
 
 ### Summary

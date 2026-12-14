@@ -1,6 +1,6 @@
 # Voynich Manuscript Analysis - Context Index
 
-**Version:** 7.52 | **Status:** characterization ACTIVE | **Constraints:** 1,919 live in the generated table (T0 0, T1 37, T2 1,700, T3 178, T4 4) | **Phases:** 821 (784, 790, 797, 798, 800–806, 808, 810, 818–821: phase records without rows) | **Date:** 2026-12-13
+**Version:** 7.53 | **Status:** characterization ACTIVE | **Constraints:** 1,919 live in the generated table (T0 0, T1 37, T2 1,700, T3 178, T4 4) | **Phases:** 822 (784, 790, 797, 798, 800–806, 808, 810, 818–822: phase records without rows) | **Date:** 2026-12-14
 
 *(Header previously read "Version 6.03 | FROZEN | 1907 constraints | 2026-03-29" — historical.)*
 
@@ -245,7 +245,7 @@ requires explicit authorization from the user.
 
 These approaches have been tested and rejected (tiers vary — check each number in `CONSTRAINT_TABLE.txt`; the current scoped list of excluded rivals is [SYSTEM/STATUS_BRIEF.md](SYSTEM/STATUS_BRIEF.md) §4):
 
-- **Language encoding** - natural language written one token per word is excluded only in two measured cases (C2091: phrase-repeating text with one spelling per word; C2114: topical text under a word code with up to four spellings per word). The general claim (C132) is Tier 3 since v7.52: its documented legs do not stand, and PHASE_821's pre-registered test stopped at calibration. The older "0.19% reference rate" figure (C130, Phase X.5) is tainted and not relied on.
+- **Language encoding** - natural language written one token per word is excluded only in two measured cases (C2091: phrase-repeating text with one spelling per word; C2114: topical text under a word code with up to four spellings per word). The general claim (C132) is Tier 3 since v7.52: its documented legs do not stand, and two pre-registered tests (PHASE_821 and its redesign PHASE_822) stopped at calibration without placing B. The older "0.19% reference rate" figure (C130, Phase X.5) is tainted and not relied on.
 - **Cipher encoding** - only the classes actually tested are excluded: token≈word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017), Timm & Schinner (C2077), the Naibbe cipher as published (C2080). The older blanket line "transforms decrease mutual information (Phase G)" is scoped: plain syllable writing is excluded on unit inventory (C2085); syllables written with spelling variation, word-level codebooks with more than four spellings per word (C2114) and verbose ciphers with nulls or other modifications (C2119: one modified form NOT REPRODUCED) are untested; the Rugg grille is tested (C2096).
 - **Glyph-level semantics** - 0 identifier tokens found (Phase 19)
 - **Illustration-dependent logic** - swap invariance p=1.0 (Phase ILL)
@@ -297,8 +297,8 @@ See [CORE/model_boundary.md](CORE/model_boundary.md) for complete boundary.
 
 | Category | Count |
 |----------|-------|
-| Live constraints (generated table, v7.52) | 1,919 (T0 0, T1 37, T2 1,700, T3 178, T4 4) |
-| Completed phases | 821 |
+| Live constraints (generated table, v7.53) | 1,919 (T0 0, T1 37, T2 1,700, T3 178, T4 4) |
+| Completed phases | 822 |
 | Folios enumerated | 83 |
 | Currier B tokens (H-track) | 23,243 (the legacy "75,248 instructions cataloged" appears to be a pre-H-filter count) |
 | Token types in grammar | 479 (the corrected C124 row counts 480) |

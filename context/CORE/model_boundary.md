@@ -66,7 +66,7 @@
 
 | Claim | Status | Evidence |
 |-------|--------|----------|
-| **Language** | NOT ESTABLISHED in general (C132 Tier 3 since v7.52); excluded in two measured cases | ~~Phase X.5: 0.19% reference rate~~ (tainted statistic, not relied on — C130/C131); measured exclusions C2091 (phrase-repeating text, one spelling per word) and C2114 (topical text, up to four spellings per word); PHASE_821 stopped at calibration (C2015 and C2022 Tier 3) |
+| **Language** | NOT ESTABLISHED in general (C132 Tier 3 since v7.52); excluded in two measured cases | ~~Phase X.5: 0.19% reference rate~~ (tainted statistic, not relied on — C130/C131); measured exclusions C2091 (phrase-repeating text, one spelling per word) and C2114 (topical text, up to four spellings per word); PHASE_821 and its redesign PHASE_822 stopped at calibration without placing B (C2015 and C2022 Tier 3) |
 | **Cipher** | FALSIFIED (scoped to the tested classes — see note above) | Phase G: transforms DECREASE MI; C1976, C2017, C2080 |
 | **Glyph Semantics** | FALSIFIED | Phase 19: 0 identifier tokens [where the same "no identifier tokens" evidence is used against herbarium/taxonomy, SYSTEM/NEGATIVE_AUDIT.md Disposition 1 rates it SUSPECT (unstated threshold)] |
 | **Illustration-Dependent Logic** | FALSIFIED | Phase ILL: swap invariance p=1.0 |

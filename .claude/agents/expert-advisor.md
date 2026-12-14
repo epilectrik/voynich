@@ -114,7 +114,7 @@ tables are quarantined — do not use for structural answers.
 
 ---
 
-**Generated:** 2026-12-13 21:14
+**Generated:** 2026-12-14 01:12
 **Version:** Tier 0 = measured core (restated 2026-09-28 and 2026-12-07); control-program reading Tier 3; structure mapped, referents unrecovered (0 registered constraints, 73 fits) [COMPACT]
 
 ---
@@ -129,14 +129,14 @@ tables are quarantined — do not use for structural answers.
 6. All Constraints
 7. All Explanatory Fits
 8. Tier 3-4 Interpretations
-9. Session Methodology Notes (74 feedback rules)
+9. Session Methodology Notes (75 feedback rules)
 10. Structural Contract Signatures (6 contracts)
 
 ---
 
 # Current Status Brief (read first; overrides older documents)
 
-# Status Brief — what currently stands (v7.52, 2026-12-13)
+# Status Brief — what currently stands (v7.53, 2026-12-14)
 
 This page is the short, authoritative orientation to the current state of the model. Living documents written before
 the September 2026 review may still present withdrawn claims as structure; where they conflict with this brief, this
@@ -385,7 +385,7 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
 | C2015's "Voynich is about 2× more compressible at the character level than matched natural language" | Demoted v7.50 on a named flaw (PHASE_810, post hoc, a declared deviation from its §5.1): unequal fit of the comparison estimators. On C2015's own positions a smoothed n-gram beats the NL transformers by 0.44–0.49 bits per letter; on the best bounds EVA Voynich lies between English and Latin. Not a claim that Voynich is as predictable as natural language. Route back: a fit-gated transformer re-run. PHASE_819 (v7.51): C2016 Tier 3 as a whole; C2022 restated to its TinyLlama items and at Tier 3 | C2015 Tier 3 |
 | C2016's "line-position entropy U-shape externally distinct from natural language" | Demoted v7.51 (PHASE_819, pre-registered and locked): under an equal fit, the line-position measure (D_rot) separates Voynich from five of six NL texts but not from GER-BR1500 print-line fragments, and the raw contrast is not reproduced against Latin on the row's own lines (unequal fit of the comparison estimators). PHASE_820: GER-BR1500's source holds about 2,200 line-end word breaks not rejoined by PHASE_810's build, most unmarked, and the corpus fails the instrument's own null check after repair, so it can neither confirm nor refute the contrast; the same lexical rule flags no line-split words in Voynich (0 of 4,675 line pairs, against 0.2 by chance; descriptive). Not a claim that Voynich lines lack position structure (C956, C357 stand). Routes back: the D_rot result against NL comparators with whole-word lines; a fit-gated transformer re-run | C2016 Tier 3 |
 | C2022's "learnable structure that contradicts natural-language priors" | Withdrawn v7.51 (PHASE_819): item 3 (ByT5 real 6.96 against shuffled 6.65; the 67% classifier) is void, a sampler artefact shown on letter-shuffled lines; the paired replacement made no call (ByT5-small passed 2 of 6 plain-NL positive controls). The remaining TinyLlama items have no control (a floor, not a discriminator) | C2022 restated to items 1–2, Tier 3 |
-| C132's "natural language written one token per word: excluded" as a general claim | Demoted v7.52: no stated measurement; its documented legs (X.5's tainted 0.19%, C2015, C2022) do not stand; PHASE_821's pre-registered word-level line-edge test against 20 NL manuscript texts stopped at calibration (a code check failed; B not placed). The exclusion holds by measurement only for phrase-repeating text written one spelling per word (C2091) and for topical text under a word code with up to four spellings per word (C2114) | C132 Tier 3; C2091, C2114 Tier 2 |
+| C132's "natural language written one token per word: excluded" as a general claim | Demoted v7.52: no stated measurement; its documented legs (X.5's tainted 0.19%, C2015, C2022) do not stand; PHASE_821's pre-registered word-level line-edge test against 20 NL manuscript texts stopped at calibration (a code check failed; B not placed), and so did its redesign PHASE_822 (v7.53: checks passed, but no class reached the pre-registered power; B not placed). The exclusion holds by measurement only for phrase-repeating text written one spelling per word (C2091) and for topical text under a word code with up to four spellings per word (C2114) | C132 Tier 3; C2091, C2114 Tier 2 |
 | Rows whose scripts carry a known fault (line ids sorted as text, wrong or missing columns, unfiltered tracks, nulls at the wrong level, labels built from the compared tokens) | Flagged v7.49, not demoted: PHASE_797 reviewed 225 rows selected by flags (91 AFFECTED); PHASE_798 re-ran the 28 line-sort rows in numeric order, and most verdicts held | flags in the INDEX.md rows |
 | Rows resting on the constructs above (registry cascade, v7.26) | 31 demoted to Tier 3; 67 scope-tagged at Tier 2 (they measure a defined set, e.g. the 17 zero pairs or 'ol' tokens, not a hazard or monitoring layer) | See CHANGELOG v7.26 |
 
@@ -393,8 +393,8 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
 - **Natural language written one token per word: excluded only in two measured cases**: a one-spelling-per-word
   rendering of phrase-repeating text (P5 ≥ 8; C2091), and topical text as a random or page-profile-steered word code
   with up to four spellings per word (C2114, k = 1 included). The general exclusion (C132) was demoted to Tier 3 in v7.52. Its documented legs do
-  not stand (X.5's 0.19% is tainted; C2015 and C2022 are Tier 3), and PHASE_821's pre-registered line-edge test
-  stopped at calibration without placing B. Open: NL with low phrase repetition that is non-topical or not written
+  not stand (X.5's 0.19% is tainted; C2015 and C2022 are Tier 3), and two pre-registered line-edge tests
+  (PHASE_821 and its redesign PHASE_822) stopped at calibration without placing B. Open: NL with low phrase repetition that is non-topical or not written
   as C2114's tested codes (e.g., ordinary stem-sharing orthography), and NL with more than four spellings per word
   or at the B-matched counts 8–32, where C2114 is unpowered. This is not evidence for natural language.
 - Token ≈ word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017).
@@ -530,7 +530,7 @@ to have (a kernel of core operators, closed-loop control, hazard avoidance, conv
 
 # Voynich Manuscript Analysis - Context Index
 
-**Version:** 7.52 | **Status:** characterization ACTIVE | **Constraints:** 1,919 live in the generated table (T0 0, T1 37, T2 1,700, T3 178, T4 4) | **Phases:** 821 (784, 790, 797, 798, 800–806, 808, 810, 818–821: phase records without rows) | **Date:** 2026-12-13
+**Version:** 7.53 | **Status:** characterization ACTIVE | **Constraints:** 1,919 live in the generated table (T0 0, T1 37, T2 1,700, T3 178, T4 4) | **Phases:** 822 (784, 790, 797, 798, 800–806, 808, 810, 818–822: phase records without rows) | **Date:** 2026-12-14
 
 *(Header previously read "Version 6.03 | FROZEN | 1907 constraints | 2026-03-29" — historical.)*
 
@@ -613,7 +613,7 @@ In A, tokens are **categorical entries**, not instructions:
 
 These approaches have been tested and rejected (tiers vary — check each number in `CONSTRAINT_TABLE.txt`; the current scoped list of excluded rivals is [SYSTEM/STATUS_BRIEF.md](SYSTEM/STATUS_BRIEF.md) §4):
 
-- **Language encoding** - natural language written one token per word is excluded only in two measured cases (C2091: phrase-repeating text with one spelling per word; C2114: topical text under a word code with up to four spellings per word). The general claim (C132) is Tier 3 since v7.52: its documented legs do not stand, and PHASE_821's pre-registered test stopped at calibration. The older "0.19% reference rate" figure (C130, Phase X.5) is tainted and not relied on.
+- **Language encoding** - natural language written one token per word is excluded only in two measured cases (C2091: phrase-repeating text with one spelling per word; C2114: topical text under a word code with up to four spellings per word). The general claim (C132) is Tier 3 since v7.52: its documented legs do not stand, and two pre-registered tests (PHASE_821 and its redesign PHASE_822) stopped at calibration without placing B. The older "0.19% reference rate" figure (C130, Phase X.5) is tainted and not relied on.
 - **Cipher encoding** - only the classes actually tested are excluded: token≈word codes, atom-level polyalphabetic ciphers, three published decipherments (C1976, C2017), Timm & Schinner (C2077), the Naibbe cipher as published (C2080). The older blanket line "transforms decrease mutual information (Phase G)" is scoped: plain syllable writing is excluded on unit inventory (C2085); syllables written with spelling variation, word-level codebooks with more than four spellings per word (C2114) and verbose ciphers with nulls or other modifications (C2119: one modified form NOT REPRODUCED) are untested; the Rugg grille is tested (C2096).
 - **Glyph-level semantics** - 0 identifier tokens found (Phase 19)
 - **Illustration-dependent logic** - swap invariance p=1.0 (Phase ILL)
@@ -663,8 +663,8 @@ These approaches have been tested and rejected (tiers vary — check each number
 
 | Category | Count |
 |----------|-------|
-| Live constraints (generated table, v7.52) | 1,919 (T0 0, T1 37, T2 1,700, T3 178, T4 4) |
-| Completed phases | 821 |
+| Live constraints (generated table, v7.53) | 1,919 (T0 0, T1 37, T2 1,700, T3 178, T4 4) |
+| Completed phases | 822 |
 | Folios enumerated | 83 |
 | Currier B tokens (H-track) | 23,243 (the legacy "75,248 instructions cataloged" appears to be a pre-H-filter count) |
 | Token types in grammar | 479 (the corrected C124 row counts 480) |
@@ -705,7 +705,7 @@ The manuscript comprises four structurally distinct systems sharing a **global m
 
 # Research Agenda (open questions and next tests)
 
-# Research Agenda — open questions and the tests that would move them (v7.52, 2026-12-13)
+# Research Agenda — open questions and the tests that would move them (v7.53, 2026-12-14)
 
 **Companion to** `SYSTEM/STATUS_BRIEF.md` (what stands) and `SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` (review record).
 **Principle:** after ~760 phases on one corpus there is no untouched holdout. New channels are the only genuinely
@@ -766,8 +766,10 @@ text made to look meaningful? And, if it carries content, what content?
 1c. **Token-unit (syllable) test.** Done: PHASE_767, C2085 — plain syllable writing EXCLUDED on unit inventory.
     - B has 5,141 types per 20,000 tokens; syllable-written controls 685–1,338; k* > 16 spellings per syllable.
     - Open: syllables written with spelling variation, morpheme-sized units (item 2).
-1d. **Re-establish the natural-language exclusion.** Attempted as PHASE_821, which **stopped at calibration**
-    (v7.52). C132 was demoted to Tier 3: natural language written one token per word is excluded by measurement only
+1d. **Re-establish the natural-language exclusion.** Attempted as PHASE_821 and its redesign PHASE_822, which
+    **both stopped at calibration** (v7.52, v7.53). **Parked** (v7.53): not queued for a third design.
+    This is a scheduling decision, not a finding: the stop is specific to the frozen design, and whether a design with
+    other choices could call is untested. C132 was demoted to Tier 3: natural language written one token per word is excluded by measurement only
     in the cases of C2091 (phrase-repeating text, one spelling per word) and C2114 (topical text, word code with up to
     four spellings per word).
     - **What PHASE_821 found, descriptive and NL only.** On its word-level line-edge statistic (G_edge) the 20 NL
@@ -782,6 +784,32 @@ text made to look meaningful? And, if it carries content, what content?
       - a rule with measured power against the observed NL bar;
       - the plant re-specified as a sensitivity report;
       - NL comparators with low phrase repetition in prose, which the panel lacked.
+    - **PHASE_822 (the redesign, v7.53)** was designed to meet those four needs. It used an empirical-Bayes type-level
+      edge gain (G_EB), a rule to be selected by measured power on plants (none qualified), the plant as a power
+      measurement rather than a code check, and a split-marked run-on class (11 texts, 7 with P5 < 8). The code checks, the floor check and own-class leave-one-out size all passed. But no class
+      reached full-label power 0.80, even at p = 1.0, so no class was callable; B was not placed.
+    - **Why PHASE_822 stopped** (post hoc, NL only; results check `phases/PHASE_822_NL_EXCLUSION_REDESIGN/results/audit/
+      lean_results_check.md`). Frozen design choices bound together, unranked:
+      - the pooled bound model's between-language variance, mostly convention-dependent on the 18 texts with a
+        case-folded, fillers-dropped variant (τ̂² 0.0169 with case kept, 0.0032 folded; case and fillers not separated);
+      - shared variance components, which set the split-marked run-on class's (S's) bound (0.239) from verse's spread
+        (fitted on S alone it would be 0.078; descriptive, size not checked);
+      - for R1 and R2′ in L and N, z against two high window-spread texts (Hartebok, Runtinger);
+      - the P5 subset rule;
+      - a plant that adds little to some lower-half verse hosts.
+    - **Design facts for any successor (not a rescue).**
+      - case-folded comparators, given B's caseless script;
+      - class-specific or interaction variance components;
+      - a treatment of high window-spread texts in the z part;
+      - hosts beyond the lower half;
+      - a power pilot on held-out real texts before the freeze. In both phases a power expectation formed before the
+        freeze did not hold on real texts (PHASE_821's formal trigger was its failed code check).
+      - Any successor is NL-unblind on both G_edge and G_EB. It stays B-blind, since B was never placed.
+    - **Why parked.** The results check advises against queuing a successor as a rescue. A third line-edge design would
+      be NL-unblind on both statistics, so it would carry weight only if calibrated and size-checked on held-out real NL
+      texts outside the decisive panel. Some fixes have costs of their own: a more homogeneous panel narrows what an
+      OUTSIDE covers, and per-class variance components estimated from four or five languages risk size. C132 (demoted
+      to Tier 3 in v7.52) stays there, with its open part named.
     - **Removing a basis is not evidence for natural language.**
 2. **The untested rival generators.**
    - What: the Rugg grille (done: PHASE_778, C2096, below), a word-level codebook, a syllable codebook with spelling variation
@@ -1510,7 +1538,7 @@ C110	**[Scope 2026-09-28 (v7.26): a count over the defined set of 17 zero pairs;
 C111	**[Scope 2026-09-28 (v7.26): a count over the 17 zero pairs (for 65% the reverse bigram is attested); not a directed prohibition: C783, cited here, is demoted, and the zeros reduce to composition, zones and boundary coupling (C2081), which is itself directional.]** 65% asymmetric (taxonomy-independent; corroborated by C783 all-17-directional, C627 0/17 reciprocal)	2	B
 C112	**[Scope 2026-09-28 (v7.26): a count over the 17 zero pairs relative to kernel-letter classes; both readings are withdrawn (hazard layer C783, C2081; kernel C089 → C2082).]** 59% distant from kernel (taxonomy-independent)	2	B
 C115	**[Tier-0 restatement 2026-09-28 (human sign-off): Tier 0 → 3. coverage by construction: the grammar has no unclassifiable type in its own vocabulary, but 30.5% of Currier B tokens (HT/UN) lie outside it (C124 as corrected, C566); "executable" is interpretive]** 0 non-executable tokens	3	B
-C119	**[Pointer (v7.52): the natural-language clause cites C132, which is Tier 3 since v7.52; natural language written token-by-word is excluded by measurement only in the cases of C2091 and C2114 (PHASE_821 stopped at calibration). This row's other clauses are unaffected]** **[Tier-0 restatement 2026-09-28 (human sign-off): Tier 0 → 2. negative knowledge only: no region reads as natural language written token-by-word or as a cipher of the tested classes (C132, C1976, C2017, C2077, C2080); "PURE_OPERATIONAL" is interpretive (C120)]** **[Scope 2026-09-28 (PHASE_757): verbose homophonic substitution — the Naibbe cipher as published (Greshko 2025; both code versions; Latin recipe, Latin pharmacy, Italian and Latin prose plaintexts; two layouts; two spacing and two noise settings) — tested and EXCLUDED as a generator of Currier B (C2080). This is a tested-and-excluded rival, not evidence for this constraint's positive reading; other verbose/homophonic designs remain untested]** 0 translation-eligible zones	2	B
+C119	**[Pointer (v7.52): the natural-language clause cites C132, which is Tier 3 since v7.52; natural language written token-by-word is excluded by measurement only in the cases of C2091 and C2114 (PHASE_821 stopped at calibration; its redesign PHASE_822 also stopped at calibration, v7.53). This row's other clauses are unaffected]** **[Tier-0 restatement 2026-09-28 (human sign-off): Tier 0 → 2. negative knowledge only: no region reads as natural language written token-by-word or as a cipher of the tested classes (C132, C1976, C2017, C2077, C2080); "PURE_OPERATIONAL" is interpretive (C120)]** **[Scope 2026-09-28 (PHASE_757): verbose homophonic substitution — the Naibbe cipher as published (Greshko 2025; both code versions; Latin recipe, Latin pharmacy, Italian and Latin prose plaintexts; two layouts; two spacing and two noise settings) — tested and EXCLUDED as a generator of Currier B (C2080). This is a tested-and-excluded rival, not evidence for this constraint's positive reading; other verbose/homophonic designs remain untested]** 0 translation-eligible zones	2	B
 C120	**[Scope (PHASE_778, 2026-10-02, C2096): table-and-grille generation, a non-semantic rival, is not excluded in its extended and steelman families (one fitted variant each); its published configuration's partial fits are excluded. Neither result is evidence for or against this constraint's positive reading.]** **[Tier-0 restatement 2026-09-28 (human sign-off): Tier 0 → 3. the positive verdict "operational control notation" is a working interpretation (support withdrawn: C089, C171); the negative parts are carried by C119 and the rival exclusions]** **[Scope 2026-09-28 (PHASE_757): verbose homophonic substitution — the Naibbe cipher as published (Greshko 2025; both code versions; Latin recipe, Latin pharmacy, Italian and Latin prose plaintexts; two layouts; two spacing and two noise settings) — tested and EXCLUDED as a generator of Currier B (C2080). This is a tested-and-excluded rival, not evidence for this constraint's positive reading; other verbose/homophonic designs remain untested]** PURE_OPERATIONAL verdict	3	B
 C121	**[Tier-0 restatement (2026-12-07, v7.49, human sign-off; PHASE_802, exploratory): Tier 0 → 2, restated as a defined partition, a tool and not a finding. The 49 classes are the Phase 20A Ward clustering of the manuscript's 480 most frequent words on hand-coded features (a first-two-letter operator code, frequency rank, length capped at 8, hand lists, a constant); no transition feature is used. k = 49 is the upper bound of the search loop: the between/within ratio can only rise along a Ward tree, so the last k tried always wins. The partition in use is the 2026-01-16 re-run, whose Phase 19A input fell back silently to a constant (ARI 0.60 to the 2025-12-31 original on the 459 shared types). C330's cross-validation is word-level and involves no classes; C331 finds no natural class count; held out, the classes carry about as much context information as their first-two-letter groups (chance-corrected R² excess +0.069 against +0.080). Rows that use the classes use a defined grouping]** **[Tier-0 restatement 2026-09-28 (human sign-off): Tier 0 (measurement): part of the restated conclusion]** 49 instruction equivalence classes (9.8x compression)	2	B
 C124	**[Tier-0 restatement (2026-12-07, v7.49, human sign-off; PHASE_802, exploratory): Tier 0 → 2, as a coverage measurement. The grammar's 480 types are the manuscript's 480 most frequent words (most_common(480) over the whole H track, all languages, labels included; the cut falls inside a tie at frequency 11), so 100% coverage of that vocabulary holds by construction. Its 69.5% of Currier B tokens is ordinary: B's own 480 most frequent types cover 0.717 of its paragraph text, against 0.518–0.947 (median 0.790; 5 of 25 below B) in real works of the same length (sampled from their start, which biases their coverage upward). '479' in older wording is 480]** **[Tier-0 restatement 2026-09-28 (human sign-off): Tier 0 (measurement), as corrected: 100% of the grammar's own 480-type vocabulary = 69.5% of Currier B tokens; the rest (HT/UN) is defined by exclusion (C566, C740)]** 100% grammar coverage	2	B
@@ -1518,7 +1546,7 @@ C126	0 contradictions across 8 families	2	B
 C129	Family differences = coverage artifacts	2	B
 C130	**[Review flag (v7.52; OPEN; tier unchanged): this row rests on Phase X.5's 0.19% reference rate, which every current document treats as tainted (X.5 is the C131-retracted phase; NEGATIVE_AUDIT Disposition 1). The DSL claim differs from C132's, so C132's demotion does not carry over automatically; the tier is to be decided at a later bookkeeping]** DSL hypothesis rejected (0.19% reference rate)	1	B
 C131	**[Pointer (v7.52): the support list below is historical; every leg is now Tier 3, tainted or rescoped (C130 flagged; C132 Tier 3 since v7.52; C2015, C2022 Tier 3; C2032 rescoped)]** **[RETRACTED 2026-05-19]** Originally claimed: "Role consistency LOW (23.8%, threshold >80%)" as falsification of DSL/language hypothesis from Phase X.5. **Audit findings (C131_AUDIT, 2026-05-19):** (1) The 23.8% value DOES NOT REPRODUCE on H-only-filtered current data — re-run yields 12.2%, a 2× discrepancy attributable to the pre-v2.42 transcriber filter bug (3.2× token inflation). (2) Observed 12.2% sits at within-line shuffle null mean (12.0%, std 0.0041, z=+0.69, effect size +0.3pp). The metric is at noise floor and does not discriminate Voynich from within-line-shuffled Voynich. (3) The ">80% = DSL signal" threshold was theoretical, never calibrated against any natural language corpus. The Phase X.5 source code literally contains `# DSL signal if role consistency > 0.8` followed by `# Adjusted threshold` set to 0.5 — even the original code adjusted the threshold post-hoc before producing the verdict. (4) Failure pattern matches C2027 retraction (registration-overclaim caught by discriminating control). The fully-random shuffle null does show +8.6σ (12.2% vs 10.5%) but that re-discovers C109 forbidden transitions and bigram structure already established elsewhere — it is not a token-role property. **Language-hypothesis falsification is independently and robustly supported by C130 (reference rate 0.19% vs 5% threshold = 26× separation, much stronger), C132 (pre-registered closure), C173 (linguistic hypothesis exhausted), C2015/C2022/C2032 (engineered substrate quintet), C089/C503.c/C521 (kernel architecture). C131 was the weakest evidential leg and is structurally unnecessary.** Methodology lesson saved: `feedback_made_up_threshold_audit.md` — diagnostic for "theoretical threshold + non-reproducing value + null at observed" failure pattern.	1	RETRACTED, FALSIFIED, role_consistency_metric_at_noise_floor, threshold_not_NL_calibrated, transcriber_filter_bug_pre_v2_42, framework_as_null_caught, audit_2026_05_19, C130, C132, C173
-C132	**[PHASE_821 bookkeeping (2026-12-13, v7.52): Tier 1 → 3, restated. The general claim "natural language written one token per word is excluded" has no stated measurement. Its documented legs do not stand: Phase X.5's 0.19% reference rate is tainted, C2015 is Tier 3 (v7.50) and C2022 is Tier 3 (v7.51). PHASE_821's pre-registered attempt to re-establish it, on a word-level line-edge statistic against 20 NL manuscript texts in 10 languages, stopped at calibration: a code check failed, and Currier B was not placed. What is excluded by measurement is narrower, and it is carried by the measurement rows themselves: C2091 (a one-spelling-per-word rendering of a plaintext with 8 or more repeated 5-word windows in B's line skeleton; B has none; certified with a frequency-matched assignment, and repeat counts are unchanged by any one-spelling-per-word map) and C2114 (topical text written as a word code with up to four random or page-profile-steered spellings per word, in herbal, recipe, regimen and treatise works in five languages). Open: NL with low phrase repetition (P5 < 8) that is non-topical or not written as C2114's random or page-profile-steered word code (e.g., ordinary stem-sharing orthography; C2114 leaves stem codes open); NL with variable spelling outside C2114's tested codes (stem, register-steered or homophone spellings); NL with more than four spellings per word or at the B-matched counts 8–32, where C2114 is unpowered. This is not evidence for natural language. Closes the v7.51 review flag]** **[Review flag (v7.51; CLOSED v7.52): this row had become the only registry basis for the exclusion, with no independent measurement stated]** ~~Language encoding CLOSED~~ Natural language written one token per word: not established as excluded in general; excluded by measurement only in the cases of C2091 and C2114	3	B
+C132	**[Pointer (v7.53): PHASE_822, its redesign (an empirical-Bayes line-edge statistic, G_EB, against 31 NL texts in three classes), also stopped at calibration: every code check passed, but no class reached the pre-registered power, so no class was callable and B was not placed. C132 unchanged; no new row. The stop is a power failure of the selection rule under frozen design choices (case-kept comparators, a pooled bound model, z against high-spread texts, the plant on lower-half hosts), not a finding about natural language or about B (PHASE_822 INDEX)]** **[PHASE_821 bookkeeping (2026-12-13, v7.52): Tier 1 → 3, restated. The general claim "natural language written one token per word is excluded" has no stated measurement. Its documented legs do not stand: Phase X.5's 0.19% reference rate is tainted, C2015 is Tier 3 (v7.50) and C2022 is Tier 3 (v7.51). PHASE_821's pre-registered attempt to re-establish it, on a word-level line-edge statistic against 20 NL manuscript texts in 10 languages, stopped at calibration: a code check failed, and Currier B was not placed. What is excluded by measurement is narrower, and it is carried by the measurement rows themselves: C2091 (a one-spelling-per-word rendering of a plaintext with 8 or more repeated 5-word windows in B's line skeleton; B has none; certified with a frequency-matched assignment, and repeat counts are unchanged by any one-spelling-per-word map) and C2114 (topical text written as a word code with up to four random or page-profile-steered spellings per word, in herbal, recipe, regimen and treatise works in five languages). Open: NL with low phrase repetition (P5 < 8) that is non-topical or not written as C2114's random or page-profile-steered word code (e.g., ordinary stem-sharing orthography; C2114 leaves stem codes open); NL with variable spelling outside C2114's tested codes (stem, register-steered or homophone spellings); NL with more than four spellings per word or at the B-matched counts 8–32, where C2114 is unpowered. This is not evidence for natural language. Closes the v7.51 review flag]** **[Review flag (v7.51; CLOSED v7.52): this row had become the only registry basis for the exclusion, with no independent measurement stated]** ~~Language encoding CLOSED~~ Natural language written one token per word: not established as excluded in general; excluded by measurement only in the cases of C2091 and C2114	3	B
 C137	Swap invariance confirmed	1	B
 C138	Illustrations do not constrain execution	1	B
 C139	Grammar recovered from text-only	2	B
@@ -3422,7 +3450,7 @@ C2121	**Running-word-count (running-key) carrier test: not PRESENT within paragr
 
 # FIT_TABLE.txt - Programmatic Fit Index
 # WARNING: No entry in this file constrains the model.
-# Generated: 2026-12-13
+# Generated: 2026-12-14
 # Total: 73 fits
 # Format: ID	FIT	TIER	SCOPE	RESULT	SUPPORTS	FILE
 
@@ -7325,6 +7353,22 @@ strongest piece of Voynich-Testamentum evidence. Several other patterns that
 night were similarly visible-when-read but missed-when-aggregated: f84r body
 
 […trimmed — full note: memory/feedback_read_first_scripts_verify.md]
+
+---
+
+## feedback_real_text_power_pilot_before_freeze
+
+*Check power on held-out REAL texts before freezing a power-selected design; synthetic power and pooled variance models mislead (PHASE_821/822 both stopped at calibration)*
+
+Before freezing any design whose decision rule depends on measured power, run a power pilot on held-out real texts that are not in the decisive panel. Expectations formed on synthetic smokes do not transfer.
+
+**Why:** PHASE_821 (G_edge) and PHASE_822 (G_EB) both stopped at calibration after full audit/freeze cycles, and in both a power expectation formed before the freeze did not hold on real texts (PHASE_821's formal trigger was its failed code check C3; PHASE_822's was no callable class).
+- PHASE_821: a synthetic Zipf smoke had suggested the band-pooled statistic could see the code.
+- PHASE_822: the pre-registration said "power at p = 1.0 is near 1 for every rule". On real lower-half hosts it was 0–0.33.
+
+Two design factors bound in PHASE_822 that the pilot would have exposed:
+
+[…trimmed — full note: memory/feedback_real_text_power_pilot_before_freeze.md]
 
 ---
 

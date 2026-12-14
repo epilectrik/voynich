@@ -114,7 +114,7 @@ convergence as dynamics (C1401–C1403 — the 57.8% STATE-C figure stays as a m
 - **NOT natural language written one token per word, in two measured cases**: phrase-repeating text written one
   spelling per word (C2091), and topical text under a word code with up to four spellings per word (C2114). The
   general claim (C132) is Tier 3 since v7.52: its documented legs do not stand (the old "0.19% reference rate" is
-  tainted; C2015 and C2022 are Tier 3), and PHASE_821's pre-registered test stopped at calibration without placing B
+  tainted; C2015 and C2022 are Tier 3), and two pre-registered tests (PHASE_821 and its redesign PHASE_822) stopped at calibration without placing B
   (STATUS_BRIEF §4).
 - **NOT a cipher of the classes tested** (token ≈ word codes; atom-level polyalphabetic C1976; three published decipherments
   C2017; the Naibbe verbose homophonic cipher as published, C2080). Other sub-lexical designs remain untested. Excluding a
