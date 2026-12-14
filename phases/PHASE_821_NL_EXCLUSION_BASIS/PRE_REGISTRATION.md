@@ -1,247 +1,292 @@
-# PHASE_821 pre-registration (v1, draft for the lean-expert design audit)
+# PHASE_821 pre-registration (v2, after the lean-expert design audit)
 
-**Status:** DRAFT v1 (2026-12-13). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
-been computed. The earlier steps are scoping v1 → lean scoping audit (REVISE SCOPE) → scoping v2/v2.1 → corpus scouting
-(`data_scout/MANIFEST.md`). This document turns `SCOPING.md` (v2.1) into a fixed design.
-
-**Two tags.**
-- `phase821-freeze`: put after the design audit and a confirmation pass, **before any NL statistic of §4 is computed**.
-  It fixes the corpus list, build rules, statistic, decision rule and outcomes.
-- `phase821-lock`: put after calibration (§6, NL and controls only), **before B is placed**. B is placed once.
+**Status:** DRAFT v2 (2026-12-13). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
+been computed.
+- **History:**
+  1. scoping v1, then a lean scoping audit (REVISE SCOPE);
+  2. scoping v2 and v2.1;
+  3. corpus scouting (`data_scout/MANIFEST.md`);
+  4. v1 (5b5bfadf), then a lean design audit (`results/audit/lean_design_audit_v1.md`, REVISE: D1–D4 blocking,
+     D5–D15 should, D16–D20 notes);
+  5. v2 adopts all of them. Where an audit option was not taken, this text says so.
+- **Two tags:**
+  - `phase821-freeze`: after a confirmation pass on v2, CORPUS_SPEC and the build, with a smoke test on synthetic data
+    only. It goes **before any NL statistic of §4** is computed.
+  - `phase821-lock`: after calibration (§6, NL and controls only), **before B is placed**. B is placed once.
 
 ## 0. Non-blind declaration
-- **B's values are known on every related axis:**
-  - first unit × line zone, excess 0.234 bits (PHASE_782);
-  - line-start avoidance, ratio 0.65–0.67 (C2101, C2103);
+- **B's values are known on related axes:**
+  - first unit × line zone, 0.234 bits (PHASE_782);
+  - line-start avoidance, 0.65–0.67 (C2101, C2103);
   - boundary coupling (C2108);
   - D_rot +0.303 (PHASE_819);
-  - token-level zone exclusivity (C956: 192 of 334 types);
-  - edge carriers (C803, C1417, C1486).
-- The axis (line-edge predictability) was chosen knowing that B is extreme on related statistics. The claim is a
-  placement on a chosen axis, not a discovery.
-- **NL values known before this design:**
-  - first-unit statistic: Brunschwig 1500 (0.042–0.048) and Aberdeen (0.007), neither in the decisive panel;
-  - line-start avoidance: Aberdeen 1.16, Brunschwig 0.95 (C2101).
-  - No word-level line-edge statistic has been computed on any panel text.
-- **Counts seen during scouting** (Q10, acceptable): tokens, lines, tokens per line, and line-end split rate per text.
-  None conditions on a word's line position.
+  - token-level zone exclusivity (C956);
+  - edge carriers (C803, C1417, C1486, C2089).
+- **The axis was chosen knowing that.** The claim is a placement on a chosen axis.
+- **NL values known before this design:** first unit × zone for Brunschwig 1500 and Aberdeen; line-start avoidance for
+  Aberdeen and Brunschwig (C2101). Neither text is in the decisive panel. No word-level line-edge statistic has been
+  computed on any panel text.
+- **Counts seen in scouting** (tokens, lines, tokens per line, line-end split rate) condition on no word's line
+  position.
+- **Abbreviation-sign granularity varies by source**, and is recorded per source in CORPUS_SPEC.
+- **Not carried over from the scoping audit:**
+  - the adversarial map for unit-level statistics (they are descriptive here);
+  - the Codex Seraphinianus anchor (its transliteration is outside the repository, and its OCR noise is unresolved,
+    PHASE_782).
 
-## 1. Rival, scope and what is covered
-- **R_NL.** Currier B is a natural language written one token per word with one fixed spelling per word: any
-  one-to-one map from an NL text's written words to tokens, including deterministic letter or verbose substitution that
-  keeps word spaces.
+## 1. Rival and scope
+- **R_NL.** Currier B is a natural language written one token per word, with one fixed spelling per word: any one-to-one
+  map from an NL text's written words to tokens, including deterministic letter or verbose substitution that keeps word
+  spaces.
 - **Word.** The written form in the most diplomatic layer:
   - base letters, plus one generic abbreviation mark per marked expansion, keeping sign shapes where the corpus keeps
     them;
-  - case as written;
-  - line fillers kept as tokens;
-  - punctuation and editorial marks removed.
-- **Covered already:**
-  - C2091: one-spelling-per-word codes of texts with P5 ≥ 8;
-  - C2114: topical text with up to four spellings per word, in its genres and languages, where it had power.
-- **Open part:** P5 < 8, and non-topical text or text outside C2114's power.
-- **Panel and P5 (a declared departure from the scoping audit's finding 1).** All texts that pass §2 are decisive,
-  whatever their P5. Restricting the panel to P5 < 8 would remove comparators without making the comparison easier:
-  "outside" requires B to exceed every decisive text, so more texts can only make it harder. P5 is computed for every
-  text under C2091's rule (in B's line skeleton) and reported, and the scope sentence states which panel texts belong
-  to the open part.
+  - case kept where the source documents manuscript case, otherwise folded (declared per source);
+  - numerals and line fillers kept as written forms;
+  - punctuation and editorial marks removed. This is the anti-conservative choice; it is named in the scope sentence,
+    and a punctuation-kept variant is reported (§7).
+- **Covered already:** C2091 (P5 ≥ 8) and C2114 (topical text with up to four spellings per word, within its scope).
+- **The open part** is P5 < 8 and non-topical text, or text outside C2114's power.
+- **P5 for a text shorter than B's skeleton.** Its tokens are laid into the first n_text tokens of B's line skeleton
+  (C2091's procedure), and P5 ≥ 8 · n_text / 21,610 counts as phrase-repeating. P5 is computed at the build (it is not
+  a line-position statistic) and frozen.
+- **Use of P5.** All texts that pass §2 are decisive for rule (a). Rule (b) is required on the full panel, and also on
+  the P5 < 8 subset if that subset holds at least 10 texts in 5 languages; otherwise the subset result is reported only
+  (audit D7).
 
-## 2. Corpus (to be frozen at `phase821-freeze`)
-**Inclusion rules** (from metadata and counts only; SCOPING §9):
+## 2. Corpus (frozen at `phase821-freeze`)
+**Inclusion, from metadata and counts only:**
 - the manuscript's own lines;
-- line-end splits recoverable, at a rate of at most 0.03 per line;
+- line-end splits recoverable;
 - abbreviations unexpanded or expansion-marked;
 - hand-corrected transcription;
-- word division not stated as editorial;
-- at least 1,500 analysable tokens after the §3 filters;
+- **word division not stated as editorial or unclear in the source documentation** (the criterion that also excludes
+  the Arabic texts and Serrure);
+- at least 1,500 analysable tokens after §3;
 - one witness per work;
-- at most 3 texts per language (MHG and ENHG count as German; Middle Low German is separate) or per hand cluster
-  (texts sharing a codex or pooling writers).
+- at most 3 texts per language (MHG and ENHG count as German; Middle Low German is separate) or per hand cluster.
 
-**Decisive panel, v1:** 23 texts, 10 languages. Sources and licences are in MANIFEST §(a) and §(d).
+**Split screen (a build gate per text).** The line-end split residue, after rejoining marked splits, must be at most
+0.03 per line. It is counted as marked splits not rejoinable, plus lexically detected unmarked splits (PHASE_820's rule),
+plus lines beginning with a fragment. The value is recorded at the freeze.
 
-| # | Text | Language | Date | Layout class | Source |
-|---|---|---|---|---|---|
-| 1 | Wittenwiler, *Der Ring* (BSB cgm 9300) | German | c. 1410–20 | L (verse) | ReF F069 |
-| 2 | *Runtingerbuch* (Regensburg StadtA Histor. II,1), Matthäus Runtinger's entries | German | 1383–1407 | E (entries) | ReF F002 |
-| 3 | *Märterbuch* (Klosterneuburg Cod. 713) | German | 14th–15th c. | L (verse) | ReF (alternate) |
-| 4 | *Hartebok* (Hamburg SUB Cod. in scrin. 102c) | Middle Low German | 1476 | L (paired verses) | ReN |
-| 5 | *Spieghel der leyen* (Münster Diözesanbibl. G4 57) | Middle Low German | 1444 | R (run-on) | ReN |
-| 6 | Letters of Hildebrand Veckinchusen (Tallinn StadtA Bh 81) | Middle Low German | 1413–23 | R | ReN |
-| 7 | López de Ayala, *Rimado de palacio* (BNE 4055) | Castilian | c. 1426–50 | L | HSMS RIM |
-| 8 | *Libro de Alexandre* (BNE VITR/5/10) | Castilian | 14th c. | L | HSMS ALX |
-| 9 | *Cancionero de Baena* (BnF esp. 37) | Castilian | c. 1445–50 | L (rubrics excluded) | HSMS BAE |
-| 10 | Petrarch, *RVF* (Vat. lat. 3195) | Italian | 1366–74 | L (1–2 verses per line) | Petrarchive |
-| 11 | Dante (BnF ita. 79) | Italian | 14th c. | L | MANIFEST (d) |
-| 12 | Boccaccio, *Teseida* (BnF ita. 583) | Italian | 14th–15th c. | L | MANIFEST (d) |
-| 13 | *Havelok* (Bodl. Laud Misc 108) | Middle English | c. 1300–25 | L | LAEME |
-| 14 | *Blauwe Schuit* manuscript (KB 75 H 57) | Middle Dutch | c. 1442 | L | MVN |
-| 15 | Vanden Stock (KBR II 116) | Middle Dutch | 15th c. | per MANIFEST (d) | MVN |
-| 16 | Serrure manuscript (KBR II 144), Dutch, main hand only | Middle Dutch | c. 1555 | mixed (L/R per line) | MVN |
-| 17 | Seneca, *Medea* (BnF lat. 6395) | Latin | 14th c. | L | CREMMA Medii Aevi |
-| 18 | Ovid, *Metamorphoses* I (BnF Arsenal 1046) | Latin | 15th c. | L | HTRomance |
-| 19 | Saint-Gelais, *Eneydes* (Penn Codex 909) | French | c. 1505–10 | L | MANIFEST (d) |
-| 20 | *Erec et Enide* (BnF fr. 1376) | French | 1285–1315 | L | MANIFEST (d) |
-| 21 | *Otinel* (Bodmer 168), verse-initial letter rejoined | French | 13th c. | L | MANIFEST (d) |
-| 22 | Mishnah, Kaufmann A 50 | Hebrew | 11th–13th c. | R (fillers) | Digital Mishnah |
-| 23 | Gospels, ÖNB Cod. Syr. 1 | Syriac | 1545 | R | Syriac HTR Winter School |
+**Decisive panel, v2:** 22 texts in 10 languages. Classes: **L** = line-unit (verse, one or two verses per line);
+**N** = everything else (run-on, entry, mixed).
 
+| # | Text | Language | Class | Source |
+|---|---|---|---|---|
+| 1 | Wittenwiler, *Der Ring* (BSB cgm 9300) | German | L | ReF F069 |
+| 2 | *Runtingerbuch* (Regensburg StadtA Histor. II,1), Runtinger's entries | German | N (entry) | ReF F002 |
+| 3 | *Märterbuch* (Klosterneuburg Cod. 713) | German | L | ReF |
+| 4 | *Hartebok* (Hamburg SUB Cod. in scrin. 102c) | Middle Low German | L (paired verses) | ReN |
+| 5 | *Spieghel der leyen* (Münster G4 57) | Middle Low German | N (run-on) | ReN |
+| 6 | Hildebrand Veckinchusen, letters (Tallinn Bh 81) | Middle Low German | N (run-on) | ReN |
+| 7 | *Rimado de palacio* (BNE 4055) | Castilian | L | HSMS |
+| 8 | *Libro de Alexandre* (BNE VITR/5/10) | Castilian | L | HSMS |
+| 9 | *Cancionero de Baena* (BnF esp. 37), rubrics excluded | Castilian | L | HSMS |
+| 10 | Petrarch, *RVF* (Vat. lat. 3195) | Italian | L | Petrarchive |
+| 11 | Dante (BnF ita. 79) | Italian | L | CATMuS/HTR ground truth (MANIFEST d) |
+| 12 | Boccaccio, *Teseida* (BnF ita. 583) | Italian | L | as 11 |
+| 13 | *Havelok* (Bodl. Laud Misc 108) | Middle English | L | LAEME |
+| 14 | *Blauwe Schuit* manuscript (KB 75 H 57) | Middle Dutch | L | MVN |
+| 15 | Vanden Stock (KBR II 116) | Middle Dutch | **verified at build** | MVN |
+| 16 | Seneca, *Medea* (BnF lat. 6395) | Latin | L | CREMMA |
+| 17 | Ovid, *Metamorphoses* I (BnF Arsenal 1046) | Latin | L | HTRomance |
+| 18 | Saint-Gelais, *Eneydes* (Penn Codex 909) | French | L | MANIFEST (d) |
+| 19 | *Erec et Enide* (BnF fr. 1376) | French | L | MANIFEST (d) |
+| 20 | *Otinel* (Bodmer 168), verse-initial letter rejoined | French | L | MANIFEST (d) |
+| 21 | Mishnah, Kaufmann A 50 | Hebrew | N (run-on, fillers) | Digital Mishnah |
+| 22 | Gospels, ÖNB Cod. Syr. 1 | Syriac | N (run-on) | Syriac HTR Winter School |
+
+- **Vanden Stock (15).** The summary calls it prose, but the XML encodes verse, and only 0.5% of its tokens carry an
+  abbreviation sign. The manuscript layout is verified from the facsimile description or the edition's introduction
+  before the freeze, and the class is set from that. If the layout cannot be verified, the text becomes descriptive.
 - **Descriptive (never decisive):**
-  - RASAM Arabic BULAC ARA.1977, 609 and 417 (word spaces are the transcribers' segmentation; Q3);
-  - high-split texts: Iatromathematisches Hausbuch, *Ayenbite*, Heber-Serrure, Hattem counts as recorded;
+  - Serrure KBR II 144 (word division unclear per its edition);
+  - RASAM Arabic ARA.1977, 609 and 417 (word division by the transcribers);
+  - the high-split texts (Iatromathematisches Hausbuch, *Ayenbite*, Heber-Serrure);
   - CATMuS Latin prose;
   - extra witnesses;
   - Aberdeen;
-  - the Gaskell–Bowern gibberish;
   - Currier A.
-- **Replacement rule** (applied before the freeze, from counts only). A text that fails an inclusion rule at build is
-  replaced by the next verified alternate in the same language (MANIFEST alternates), or dropped. If fewer than 20 texts
-  or fewer than 6 languages remain, the feasibility gate fails and the phase stops: C132 is rescoped (§8).
-- **Optional additions before the freeze, if the user obtains them:** Menota (Old Norse) and MEG-C (Middle English
-  medical, herbal and cookery samples). Each is admitted under the same rules.
+- **Replacement before the freeze, from counts only.** A text that fails an inclusion rule or the split screen at build
+  is replaced by the next verified alternate in its language (MANIFEST), or dropped.
+- **Optional additions before the freeze:** Menota (Old Norse) and MEG-C (Middle English medical, herbal and cookery),
+  under the same rules, if the user obtains them.
+- **Feasibility gate** (at the freeze, and again after §6):
+  - at least 20 decisive texts, 6 languages, 12 independent hands and 3 genre classes;
+  - at least one compilation;
+  - at least 5 texts in 3 languages in each class that is to be called.
+  - If the minimums fail overall, the phase stops and C132 is rescoped (§8).
 - **Build.**
-  - One build script per source writes a common JSON: text id; pages, each with ordered lines; each line with ordered
-    tokens; unit boundaries; flags for unit-first, unit-last, interrupted and unreadable-edge lines.
-  - `CORPUS_SPEC.md` gives each source's parsing rules: which layer is used; abbreviation, filler, punctuation and
-    numeral handling; how units are taken from markup; which lines are excluded (rubrics, headings, marginalia,
-    catchwords, running heads, other hands).
-  - It is written before the freeze and checked in the confirmation pass.
-  - The build reports counts only. SHA-256 hashes of every source file and every built JSON are committed at the freeze.
+  - One build script per source writes a common JSON. Each text has pages; each page has ordered lines; each line has
+    ordered tokens and flags: unit-first, unit-last, interrupted, unreadable-edge, interior gap.
+  - `CORPUS_SPEC.md` gives, per source: the layer used; abbreviation, case, filler, punctuation and numeral handling;
+    the mapping onto the §3 unit rule; the excluded lines (rubrics, headings, marginalia, catchwords, running heads,
+    other hands).
+  - The build reports counts only: tokens, lines, retained-line fraction, analysable tokens, split residue, P5, mean L,
+    and types per N.
+  - SHA-256 hashes of every source file, every built JSON and `ZL_official.txt` are committed at the freeze.
 
-## 3. Lines and tokens analysed (identical rules for B and NL)
+## 3. Lines and tokens (one rule for B and NL)
+- **Units (one visual rule).**
+  - A unit starts at a line that opens a visually marked block as encoded: a drop-capital, decorated or enlarged
+    initial, a paraph, or the first line after a heading, rubric or blank. It ends at the line before the next start,
+    a heading, or the end of the text zone.
+  - Metrical stanzas without such an opening are not units.
+  - **B:** a unit starts at `<%>` and ends at the `=` locus or `<$>`. These are read by a new wrapper, `units821.py`;
+    `core782.load_b` itself is unchanged. If a `<%>` is not preceded by a unit end, the preceding line still ends a
+    unit; mismatches are counted and reported.
 - **Lines are dropped if:**
   - L < 5 tokens;
-  - the line is the first or last line of a structural unit: B paragraph; NL paragraph, stanza, poem, letter, entry
-    block or chapter as marked;
-  - the line is interrupted by a drawing, initial, gap or `<->` (B);
-  - its first or last token is unreadable or uncertain (B: unreadable tokens; NL: `<unclear>`/`<gap>`);
+  - the line is the first or last line of a unit;
+  - it is interrupted (a drawing, initial or `<->`);
+  - its first or last token is unreadable or uncertain;
+  - it contains an interior gap of unknown length;
   - it is a label, rubric, heading, marginal note, catchword or running head.
-- **Analysable tokens** are all tokens of retained lines.
-- **B track, decisive:**
-  - ZL Currier B paragraph text, P placement, uncertain spaces (`,`) merged;
-  - loader `core782.load_b` (PHASE_782), reused unchanged;
-  - pages are folio sides in transcript order.
-- **B track, descriptive:** H (`scripts/voynich.py`; `line_key`, `line_seq`).
+- **Interior unreadable tokens** count toward L, share one "unreadable" feature, and are not scored. `load_b` turns
+  rare-glyph codes `@nnn;` into unreadable tokens, so lines with a rare-glyph edge token are dropped (conservative).
+- **B track, decisive:** ZL Currier B paragraph text, P placement, uncertain spaces merged. Pages are folio sides in
+  transcript order. **Descriptive:** H; and ZL lines whose edge tokens read identically in ZL and H.
+- **Exposure guard.** No B statistic of §4 is computed by any script before `phase821-lock`. `run821.py` refuses to
+  load B unless the lock tag and the calibration file exist (the PHASE_782 pattern).
 
-## 4. Statistic: G_edge
-For one text, and one sample of it (§4.4):
-
+## 4. Statistic
 ### 4.1 Targets
-For each retained line of length L and each token position k, y_init = 1 if k = 1, and y_fin = 1 if k = L.
+In each retained line of length L, y_init = 1 at k = 1 and y_fin = 1 at k = L.
 
-### 4.2 Features (unchanged by any one-to-one word map)
-- The identity of every type in the identity vocabulary V_X: the most frequent types, in descending whole-text
-  frequency, until they cover X = 0.60 of the text's analysable tokens (ties broken by type string).
-- Every other type is pooled into a whole-text frequency band: 1, 2–4, or 5 or more.
-- Frequencies are counted over the whole text's analysable tokens, ignoring position.
+### 4.2 Features (built inside each replicate sample; invariant under any one-to-one word map)
+- **Identity vocabulary V_X.** Every type with sample frequency ≥ f*, where f* is the largest frequency at which
+  cumulative coverage of the sample's analysable tokens reaches X = 0.60. All ties are included.
+- **Bands.** Every other type is pooled into a sample-frequency band: 1, 2–4, or 5 or more. One more feature covers
+  "unreadable".
+- **Ordering and hashing.** Features are ordered by (sample frequency descending, first-occurrence index). No code
+  iterates in string or hash order. `PYTHONHASHSEED=0`.
 
 ### 4.3 Model and gain
-- **Model:** logit P(y = 1 | type, L) = logit(1/L) + β_f(type), where f is the feature (an identity or a band). The
-  prior is β ~ N(0, 1) on the logit scale (MAP, ridge). Fitted by Newton's method to a gradient norm below 1e-8, or at
-  most 50 iterations, with the iteration count logged.
-- **Held-out gain** for the scored tokens:
-  g = mean over tokens of [log2 P_model(y) − log2 P_base(y)], with P_base(y = 1) = 1/L.
-- **Halves.** Pages in document order are assigned alternately to halves A and B. The model fits on A and scores B,
-  then fits on B and scores A, and g is the token-weighted mean of the two. A text with fewer than 10 pages uses
-  consecutive 20-line blocks as pages.
-- **Null.** Tokens are permuted within every retained line of the same sample (both halves, so words and L are kept),
-  and the model is refitted and rescored to give g_null.
-- **Excess:** e = g − g_null, computed separately for the initial and the final target.
-- **Decisive statistic:** G_edge = e_init + e_fin, in bits per token. e_init and e_fin are reported, descriptive.
+- **Model:** logit P(y = 1) = logit(1/L) + β_f. Each token has exactly one feature, so the MAP fit splits into one
+  one-dimensional problem per feature, under the prior β_f ~ N(0, 1). Each is solved by Newton's method with
+  backtracking, to a gradient below 1e-10 or at most 50 iterations. A non-converged feature is re-solved with damping,
+  and the event is logged.
+- **Gain:** g = mean over scored tokens of [log2 P_model(y) − log2 P_base(y)], with P_base(y = 1) = 1/L.
+- **Normalised gain:** ĝ = g / H_base, where H_base is the scored tokens' mean baseline log-loss −log2 P_base(y).
+- **Halves.**
+  - The pages of the window go alternately to halves A and B.
+  - If the window holds fewer than 10 pages, it is cut into consecutive 20-line blocks used as pages. This applies per
+    window, for B and NL alike.
+  - The model is fitted on A and scored on B, then fitted on B and scored on A; g is the token-weighted mean.
+- **Null.** Tokens are permuted within each line of the window **before** page resampling, so duplicated pages carry
+  the same permutation. The features are rebuilt and g_null is computed by the same steps.
+- **Excess:** e = g − g_null and ê = ĝ − ĝ_null, each for the initial and the final target.
+- **Decisive:** G_edge = e_init + e_fin (bits per token), and Ĝ_edge = ê_init + ê_fin (normalised). OUTSIDE needs both.
 
 ### 4.4 Matched size and replicates
-- **N** is fixed by rule after the build and before any statistic:
-  - N = the largest multiple of 100 not exceeding the smallest analysable-token count among the decisive texts, with
-    1,500 ≤ N ≤ 6,000;
-  - N is raised under the §6 C3 power rule if needed.
-- **One replicate**, for each text and for B:
-  1. Choose a random contiguous run of pages holding at least N analysable tokens. A text with fewer tokens than that
-     is used whole.
-  2. Split its pages into halves (§4.3).
-  3. Resample pages with replacement within each half (page-block bootstrap), up to N/2 analysable tokens per half,
-     truncating the last page's lines.
-  4. Compute G_edge with one null permutation.
-- **R = 400 replicates** per text, with fixed seeds (text id, replicate). The text's point is the median of its replicates,
-  and its interval is the 2.5–97.5 percentile range.
-- **B uses the same procedure.** B's windows span sections; that variation is part of B's interval.
+- **N is fixed at the freeze from counts:** the largest multiple of 100 not exceeding the smallest analysable-token count
+  among the decisive texts, with 1,500 ≤ N ≤ 6,000. Calibration never changes N or removes texts on power grounds
+  (audit D1).
+- **A replicate,** for each text and for B:
+  1. Draw a window: a contiguous run of pages starting at a position uniform over feasible starts, with no wrap, ending
+     at the first page that brings the analysable tokens to N or more. A text with no more than N + one page is used
+     whole.
+  2. Permute the null copy's lines.
+  3. Form the halves.
+  4. Resample pages with replacement within each half until the half holds at least N/2 analysable tokens, keeping
+     whole lines only; the last line taken may overshoot. Actual counts are logged.
+  5. Build the features, then compute g and g_null for both targets.
+- **R = 1,000 replicates** per text and for B. Seeds: `numpy.random.SeedSequence([text_index, replicate, arm])`, with
+  text_index the position in the frozen list and B as index 0.
+- **Percentiles:** numpy `percentile(method="linear")`. A text's point is the median; its interval runs from the 2.5th
+  to the 97.5th percentile.
+- **Logged per replicate:** window, pages per half, tokens per half, g, g_null, e, ê and iteration counts.
 
 ## 5. Decision rule (fixed now)
-- **(a) Non-overlap.** B's 2.5th percentile is above the 97.5th percentile of every decisive NL text.
+For each class c ∈ {L, N}, on G_edge and on Ĝ_edge separately:
+- **(a) Non-overlap.**
+  - B's 2.5th percentile is above U_j for every decisive text j of class c.
+  - U_j is the larger of: text j's 97.5th percentile; and text j's median plus the panel's median upper half-width.
+    This covers small texts whose intervals have no window variance (audit D16).
 - **(b) Prediction bound.**
-  - Model: the NL points y_ij (text j, language i) follow y = μ + a_i + e_ij, with a_i ~ N(0, τ²) and
-    e_ij ~ N(0, σ² + s_ij²). Here s_ij² is the plain variance of text ij's 400 replicates.
-  - Estimation: REML.
-  - Bound: the 99% upper prediction bound for a new text in a new language,
-    μ̂ + t(0.99, I − 1) · sqrt(τ̂² + σ̂² + Var(μ̂)), where I is the number of languages.
-  - Scale: log y if every NL point is above 0, otherwise y.
-  - B's 2.5th percentile must be above this bound.
-- **OUTSIDE:** (a) and (b) both hold.
-- **OUTSIDE FOR CLASSES:** (a) fails, but holds against every text of one or more layout classes (L line-unit,
-  E entry, R run-on, mixed counted with R). The exclusion is re-established for those classes only; the failing
-  class is named as open; (b) is reported.
-- **INSIDE:** B's 97.5th percentile is below the point of at least one decisive NL text.
-- **UNRESOLVED:** any other case.
-- **Blocking.** A single decisive NL text that passes its C1 gate blocks OUTSIDE for its class. No text is removed
-  after values are seen except by failing C1, a rule computed on its null alone. Every computed text is reported.
+  - One REML model on the linear scale over all decisive texts: y_ij = μ_c + a_i + e_ij, with a_i ~ N(0, τ²) by
+    language and e_ij ~ N(0, σ² + s_ij²), where s_ij² is the variance of text ij's replicates.
+  - The class-c 99% bound for a new text in a new language is μ̂_c + t(0.99, I − 2) · sqrt(τ̂² + σ̂² + Var(μ̂_c)), where I
+    is the number of languages.
+  - B's 2.5th percentile must be above it. The same holds on the P5 < 8 subset if that subset is large enough (§1).
+- **Class labels.** A class needs at least 5 texts in 3 languages to be called OUTSIDE.
+  - **OUTSIDE_c:** (a) and (b) both hold on both statistics.
+  - **INSIDE_c:** on G_edge, B's 97.5th percentile is below the median of some class-c text.
+  - **UNRESOLVED_c:** otherwise.
+- **Overall label:**
+  - OUTSIDE if both classes are OUTSIDE;
+  - OUTSIDE FOR CLASS c if exactly one is;
+  - otherwise INSIDE if any class is INSIDE, else UNRESOLVED.
+  - Every class label is reported.
+- **BELOW** (descriptive, no exclusion claim): B's 97.5th percentile is below every text's 2.5th percentile.
+- **Blocking and removal.** Any decisive text can block its class. No text is removed after values are seen. INSIDE is
+  a union over texts, so a false INSIDE is somewhat inflated; it leads to the conservative rescope.
 
 ## 6. Calibration (after the freeze; NL and controls only; B is not placed)
-- **C1, null centring (a code check, per text).** A permuted copy of the text replaces the real one. Its G_edge
-  (R = 100) must have a 95% interval covering 0. A failing text is removed from the decisive panel; the removal is
-  reported and the feasibility gate is re-checked.
-- **C2, invariance (a code check).** On three texts, a random one-to-one word map leaves G_edge identical to 1e-12 for
-  every replicate.
-- **C3, positional-code sweep (sensitivity, and the N rule).**
-  - Plants: on each decisive text, every type w gets one fixed line-initial variant w^I and one fixed line-final variant
-    w^F (new types). Each line-initial (or line-final) token is replaced by its variant with probability
-    p ∈ {0.05, 0.1, 0.2, 0.4, 1.0}.
-  - Detection: the planted text's G_edge exceeds the unplanted text's 97.5th percentile. R = 100 per p.
-  - Reported: detection rate against p per text, and p80, the smallest p detected in at least 80% of replicates.
-  - Code check: p = 1.0 must be detected in every text.
-  - **N rule:** if p = 0.4 is detected in fewer than 80% of decisive texts at N, N is raised in steps of 500 until it
-    is. Texts below the new N move to descriptive, and the feasibility gate is re-checked.
-  - B-matched strength, for the power statement only: p_B = (0.164 − 0.023)/(1 − 0.023) ≈ 0.14, from C1417's articulated
-    starts.
-- **C4, floor check (a gate).** The median G_edge of the class-L decisive texts must exceed the median of the class-R/E
-  decisive texts. If it does not, the statistic is not measuring line organisation: the phase stops before B and the
-  design is revisited.
-- **Feasibility gate:** at least 20 decisive texts and 6 languages after C1 and C3.
-- **NL results are recorded at calibration.** Once seen, nothing in §4–§5 changes; any change after the freeze is a
-  declared deviation, and calibration is re-run.
+- **C1, code check (no removal role).** A permuted copy of three texts gives a G_edge interval covering 0.
+- **C2, invariance (code check).** On three texts, a random one-to-one word map leaves every replicate's G_edge and
+  Ĝ_edge identical, bit for bit.
+- **C3, positional-code sweep (power; reports only, removes nothing).**
+  - Plants: on each decisive text, every type w gets a fixed line-initial variant w^I and a fixed line-final variant
+    w^F, as new types. Edge tokens are replaced with probability p ∈ {0.05, 0.1, 0.2, 0.4, 1.0}, in three arms: initial
+    only, final only, and both.
+  - A text detects at p if its planted G_edge exceeds its unplanted 97.5th percentile in at least 80% of R = 200 planted
+    replicates. p80 is reported per text and arm.
+  - B-matched strengths, for the power statement: initial p_B ≈ 0.14 (C1417: 0.164 against 0.023); final p_B ≈ 0.20
+    (C2089: -m 0.205 against about 0.007).
+  - **Full-rule power check:** plant at p_B and at p = 0.4 into each class's median text, run §5 against the rest of the
+    panel, and report how often the planted text reads OUTSIDE.
+  - Code check: p = 1.0 is detected in every text.
+- **C4, floor check (gate).**
+  - On the case-folded, fillers-dropped variant, the median G_edge of the L texts must exceed the median of the pure
+    run-on texts (5, 6, 22, and 15 if it is run-on). e_init and e_fin are reported.
+  - If C4 fails, the phase stops before B. Any redesign is NL-unblind and declared as such.
+- **Feasibility gate** re-checked (§2).
+- **Committed at the lock:** calibration outputs, including per-replicate logs.
 
-## 7. Run (after `phase821-lock`)
-- B (ZL) is placed once by §4–§5.
-- **Descriptive, after the call:**
-  - B on H;
-  - e_init and e_fin;
-  - B per section;
-  - Currier A;
-  - the descriptive texts;
-  - variants on the NL side: fillers dropped, case-folded and merged forms, high-split texts with each split word
-    assigned to its starting line, and a greedy no-split re-wrap of high-split prose at fixed width (with and without
-    abbreviating line-final words);
-  - P5 per text;
-  - the PHASE_782 first-unit statistic on the same lines;
-  - the in-period-only (14th–15th c.) ordering.
-  None of these changes the call.
+## 7. Run (after `phase821-lock`): B placed once, then descriptives that cannot change the call
+- **B variants:** H; the ZL–H agreeing-edge lines; per section; Currier A.
+- **Components:** e_init and e_fin.
+- **Robustness:** prior SD 0.5, 1 and 2; X 0.5, 0.6 and 0.7. If any setting changes the label, the label is registered
+  with "(fragile)".
+- **Split variants:**
+  - halves split by leaf instead of by side (C1977, C531);
+  - pairwise matched N, with B at each text's own size (the audit's D1 alternative, not taken as decisive).
+- **NL variants:** fillers dropped; case-folded; punctuation kept; lines beside flagged split boundaries dropped.
+- **Descriptive texts:** high-split texts with each split word assigned to its starting line; a greedy no-split re-wrap
+  of high-split prose at fixed width, with and without abbreviating line-final words.
+- **Other reports:** P5 per text; types per N; interval widths and distinct pages per half; the PHASE_782 first-unit
+  statistic on the same lines; the in-period-only (14th–15th c.) ordering.
 
 ## 8. Outcomes and registry consequences (pre-written)
 - **OUTSIDE:**
-  - A new Tier-2 measurement row: "Currier B's word-level line-edge predictability (G_edge) exceeds every one of [n]
-    natural-language manuscript texts in [I] languages written without line-end word splits, and a 99% prediction
-    bound for a new language."
-  - C132 is annotated: R_NL is excluded for NL with a fixed spelling and the line conventions of the panel; layouts,
-    languages and periods are named; the flag is closed.
-  - The scope states that the exclusion does not reach NL with position-dependent spelling (a code class) or writing
-    traditions outside the panel. Latin is represented by verse only.
-- **OUTSIDE FOR CLASSES:** as OUTSIDE, for the named classes; the blocking class is named as open.
+  - A new Tier-2 measurement row: "Currier B's word-level line-edge predictability (G_edge and its normalised form, at
+    matched N = [N] tokens, ZL track) exceeds every one of [n] natural-language manuscript texts in [I] languages
+    written without line-end word splits, and a 99% prediction bound for a new text in a new language, in both layout
+    classes."
+  - The row states:
+    - the line filters (including the visual unit rule) and the written-form rules (case per source, fillers kept,
+      punctuation removed);
+    - the composition: verse share; Latin as verse only; Latin-script prose only in German and Middle Low German;
+    - the period mix;
+    - "an axis chosen knowing B's values".
+  - **C132 is restated** to "R_NL excluded for NL with a fixed spelling and the panel's line conventions [scope]", with
+    the new row as its basis, and "CLOSED" is dropped from its title. The scope excludes position-dependent spelling (a
+    code class) and writing traditions outside the panel.
+- **OUTSIDE FOR CLASS c:** as above, for class c only; the other class is named as open.
 - **INSIDE or UNRESOLVED, or the feasibility gate fails:**
-  - C132 is restated to the union of C2091 and C2114; its unscoped part moves to Tier 3; the open part is named.
-  - A measurement row records B's placement (INSIDE or UNRESOLVED).
+  - C132 is restated to the union of C2091 and C2114; the unscoped remainder moves to Tier 3; the open part is named.
+  - A measurement row records B's placement and labels.
   - This is not evidence for natural language.
+- **BELOW:** reported as a measurement. No exclusion claim.
 - **In every outcome:** Tier 0 is unchanged, and no reading of what B encodes is licensed.
 
 ## 9. Compute and coordination
-- Single process, Idle priority, under 4 GB.
-- Estimated cost: tens of thousands of small ridge-logistic fits. The calibration C3 sweep is the largest part, about
-  30–60 minutes.
-- Announced to the coordinator if it runs over 15 minutes. Nothing runs during a coordinator hold.
+- Each fit splits into one-dimensional problems per feature, so a fit is cheap.
+- Expected: calibration (C3 at R = 200, 5 p values × 3 arms × 22 texts) and the run (R = 1,000 per text, plus
+  robustness) take minutes to tens of minutes in a single process at Idle priority, under 4 GB.
+- A job over 15 minutes is announced to the coordinator. Nothing runs during a hold.
+- Before the freeze: CORPUS_SPEC, build scripts, analysis scripts (`g821.py`, `units821.py`, `cal821.py`, `run821.py`),
+  a smoke test on synthetic data only, then the confirmation pass.
