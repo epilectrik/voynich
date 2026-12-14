@@ -1,0 +1,3474 @@
+{
+ "phase": "PHASE_821",
+ "what": "build report, counts only",
+ "rules": {
+  "min_analysable_tokens": 1500,
+  "max_split_residue_per_line": 0.03,
+  "cap_per_language_or_hand": 3,
+  "N_clamp": [
+   1500,
+   6000
+  ],
+  "B_certain_slots": 21610,
+  "retained_line": "not excluded, L >= 5, not unit_first/unit_last, not interrupted, no unreadable edge, no interior gap; analysable tokens = non-null tokens of retained lines",
+  "split_screen": "marked not rejoinable + PHASE_820 lexical flags + fragment-start lines, per text line",
+  "raw_split_rate": "marked splits (rejoined or not) + lexical flags + fragment-start lines, per text line (SCOPING Q1)"
+ },
+ "texts": [
+  {
+   "text_id": "cremma_bodmer168_otinel",
+   "title": "Chanson d'Otinel, Cologny, Bodmer 168",
+   "language": "French",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 20,
+   "alt_rank": null,
+   "work": "otinel",
+   "hand_cluster": "Cologny, Bodmer 168",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": false,
+   "date": "13th c.",
+   "case_kept": true,
+   "pages": 23,
+   "tokens": 12688,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 1908,
+   "excluded_lines": {
+    "damaged": 1,
+    "drop_capital": 52,
+    "margin": 1,
+    "numbering": 10
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 60,
+    "unit_first": 59,
+    "unit_last": 59,
+    "interrupted": 1,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 1739,
+   "retained_line_fraction": 0.9114255765199162,
+   "analysable_tokens": 11766,
+   "mean_tokens_per_retained_line": 6.76595744680851,
+   "types_in_text": 3709,
+   "types_analysable": 3465,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1907,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 11766,
+    "P5": 8,
+    "threshold": 4.355761221656641,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": false
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [
+    "word_division_not_editorial"
+   ],
+   "passes_text_rules": false,
+   "judgement": "word division: as Penn 909 (same dataset documentation; flagged)",
+   "types_at_N": 843
+  },
+  {
+   "text_id": "cremma_lat6395_medea",
+   "title": "Seneca, Medea (from v. 284), BnF lat. 6395",
+   "language": "Latin",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 16,
+   "alt_rank": null,
+   "work": "seneca_medea",
+   "hand_cluster": "BnF lat. 6395",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "14th c.",
+   "case_kept": true,
+   "pages": 3,
+   "tokens": 3163,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 600,
+   "excluded_lines": {
+    "catchword": 3,
+    "heading": 1,
+    "margin": 1,
+    "running_head": 7,
+    "speaker": 48
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 168,
+    "unit_first": 48,
+    "unit_last": 49,
+    "interrupted": 20,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 368,
+   "retained_line_fraction": 0.6133333333333333,
+   "analysable_tokens": 2164,
+   "mean_tokens_per_retained_line": 5.880434782608695,
+   "types_in_text": 2391,
+   "types_analysable": 1684,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 598,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 2164,
+    "P5": 0,
+    "threshold": 0.8011105969458584,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 1427
+  },
+  {
+   "text_id": "cremma_penn909_eneydes",
+   "title": "Octavien de Saint-Gelais, Eneydes, Penn Codex 909",
+   "language": "French",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 18,
+   "alt_rank": null,
+   "work": "saint_gelais_eneydes",
+   "hand_cluster": "UPenn Ms. Codex 909",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": false,
+   "date": "c. 1505-10 (catalogue 1450-1510)",
+   "case_kept": true,
+   "pages": 32,
+   "tokens": 16828,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 2506,
+   "excluded_lines": {
+    "catchword": 2,
+    "interlinear": 1
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 43,
+    "unit_first": 0,
+    "unit_last": 3,
+    "interrupted": 1,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 2459,
+   "retained_line_fraction": 0.981245011971269,
+   "analysable_tokens": 16634,
+   "mean_tokens_per_retained_line": 6.764538430256201,
+   "types_in_text": 5337,
+   "types_analysable": 5245,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2503,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 16634,
+    "P5": 0,
+    "threshold": 6.157889865802869,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": false
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [
+    "word_division_not_editorial"
+   ],
+   "passes_text_rules": false,
+   "judgement": "word division: dataset documentation says spacing is manuscript in some transcriptions and lexical in others, without saying which (strict application; flagged)",
+   "types_at_N": 918
+  },
+  {
+   "text_id": "cremma_reglat1616_otinel",
+   "title": "Chanson d'Otinel, Vatican Reg. lat. 1616",
+   "language": "French",
+   "class": "L",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "otinel",
+   "hand_cluster": "Vatican, Reg. lat. 1616",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "14th c.",
+   "case_kept": true,
+   "pages": 52,
+   "tokens": 11344,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 1708,
+   "excluded_lines": {
+    "drop_capital": 49,
+    "margin": 5,
+    "numbering": 7
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 38,
+    "unit_first": 58,
+    "unit_last": 58,
+    "interrupted": 2,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 1563,
+   "retained_line_fraction": 0.9151053864168618,
+   "analysable_tokens": 10483,
+   "mean_tokens_per_retained_line": 6.706973768394114,
+   "types_in_text": 3827,
+   "types_analysable": 3574,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1706,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 10483,
+    "P5": 30,
+    "threshold": 3.8807959278111985,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": false
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [
+    "word_division_not_editorial"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 929
+  },
+  {
+   "text_id": "dm_kaufmann",
+   "title": "Mishnah (Kaufmann A 50)",
+   "language": "Hebrew",
+   "class": "N",
+   "status": "decisive",
+   "panel_no": 21,
+   "alt_rank": null,
+   "work": "Mishnah",
+   "hand_cluster": "Budapest MTA Kaufmann A 50",
+   "genre_class": "legal/learned compilation",
+   "compilation": true,
+   "in_period": false,
+   "date": "11th-13th c. (header handNote 1000-1300)",
+   "case_kept": false,
+   "pages": 570,
+   "tokens": 193639,
+   "null_tokens": 204,
+   "filler_tokens": 2292,
+   "lines": 32292,
+   "excluded_lines": {
+    "blank": 29,
+    "heading": 274,
+    "other_hand": 1,
+    "rubric": 209
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 1987,
+    "unit_first": 1344,
+    "unit_last": 1345,
+    "interrupted": 252,
+    "unreadable_edge": 130,
+    "interior_gap": 127
+   },
+   "lines_retained": 28029,
+   "retained_line_fraction": 0.8679858788554441,
+   "analysable_tokens": 172561,
+   "mean_tokens_per_retained_line": 6.158264654465018,
+   "types_in_text": 27451,
+   "types_analysable": 24942,
+   "split_screen": {
+    "marked_rejoined": 89,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 31744,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0027561005821875387
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 366,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 89,
+    "rejoined": 89,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 789
+  },
+  {
+   "text_id": "galli_fr1376_erec",
+   "title": "Chretien de Troyes, Erec et Enide, BnF fr. 1376",
+   "language": "French",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 19,
+   "alt_rank": null,
+   "work": "chretien_erec",
+   "hand_cluster": "BnF fr. 1376",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "1285-1315 (Gallica record)",
+   "case_kept": true,
+   "pages": 10,
+   "tokens": 3897,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 700,
+   "excluded_lines": {
+    "drop_capital": 9,
+    "heading": 1,
+    "margin": 3,
+    "numbering": 6
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 104,
+    "unit_first": 10,
+    "unit_last": 11,
+    "interrupted": 0,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 579,
+   "retained_line_fraction": 0.8271428571428572,
+   "analysable_tokens": 3400,
+   "mean_tokens_per_retained_line": 5.872193436960276,
+   "types_in_text": 1427,
+   "types_analysable": 1240,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 697,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 3400,
+    "P5": 2,
+    "threshold": 1.2586765386395187,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 779
+  },
+  {
+   "text_id": "hsms_ALX",
+   "title": "Libro de Alexandre (BNE VITR/5/10)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 8,
+   "alt_rank": null,
+   "work": "Libro de Alexandre",
+   "hand_cluster": "Madrid BNE VITR/5/10 (Juan Lorenzo de Astorga)",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "14th c. (1301-1400)",
+   "case_kept": true,
+   "pages": 307,
+   "tokens": 73093,
+   "null_tokens": 171,
+   "filler_tokens": 0,
+   "lines": 10096,
+   "excluded_lines": {
+    "blank": 5,
+    "catchword": 18,
+    "gloss": 11,
+    "rubric": 7,
+    "running_head": 1
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 39,
+    "unit_first": 2513,
+    "unit_last": 2513,
+    "interrupted": 0,
+    "unreadable_edge": 48,
+    "interior_gap": 1
+   },
+   "lines_retained": 5029,
+   "retained_line_fraction": 0.49811806656101426,
+   "analysable_tokens": 36614,
+   "mean_tokens_per_retained_line": 7.28335653211374,
+   "types_in_text": 12711,
+   "types_analysable": 8542,
+   "split_screen": {
+    "marked_rejoined": 26,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 10015,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0025752773375594296
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 12,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 974
+  },
+  {
+   "text_id": "hsms_APO",
+   "title": "Libro de Apolonio (Escorial K-III-4)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 6,
+   "work": "Libro de Apolonio",
+   "hand_cluster": "Escorial K-III-4",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "14th c. (1301-1400)",
+   "case_kept": true,
+   "pages": 128,
+   "tokens": 19454,
+   "null_tokens": 18,
+   "filler_tokens": 0,
+   "lines": 2622,
+   "excluded_lines": {
+    "catchword": 5
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 4,
+    "unit_first": 1,
+    "unit_last": 1,
+    "interrupted": 0,
+    "unreadable_edge": 12,
+    "interior_gap": 0
+   },
+   "lines_retained": 2605,
+   "retained_line_fraction": 0.9935163996948894,
+   "analysable_tokens": 19350,
+   "mean_tokens_per_retained_line": 7.430710172744722,
+   "types_in_text": 5049,
+   "types_analysable": 5027,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2615,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 19350,
+    "P5": 2,
+    "threshold": 7.163350300786673,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 853
+  },
+  {
+   "text_id": "hsms_BAE",
+   "title": "Cancionero de Baena (BnF esp. 37)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 9,
+   "alt_rank": null,
+   "work": "Cancionero de Baena",
+   "hand_cluster": "Paris BnF esp. 37",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "c. 1445-1450",
+   "case_kept": true,
+   "pages": 369,
+   "tokens": 142006,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 27128,
+   "excluded_lines": {
+    "blank": 2,
+    "catchword": 11,
+    "rubric": 2393
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 9147,
+    "unit_first": 628,
+    "unit_last": 628,
+    "interrupted": 8,
+    "unreadable_edge": 44,
+    "interior_gap": 28
+   },
+   "lines_retained": 17141,
+   "retained_line_fraction": 0.6318563845473312,
+   "analysable_tokens": 104913,
+   "mean_tokens_per_retained_line": 6.120588063706902,
+   "types_in_text": 23275,
+   "types_analysable": 16980,
+   "split_screen": {
+    "marked_rejoined": 174,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 26373,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.006414037157180773
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 23,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 655
+  },
+  {
+   "text_id": "hsms_BAG",
+   "title": "Juan Ruiz, Libro de buen amor, MS G (RAE 19)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 2,
+   "work": "Libro de buen amor",
+   "hand_cluster": "Madrid RAE 19",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "1389",
+   "case_kept": true,
+   "pages": 172,
+   "tokens": 36033,
+   "null_tokens": 1,
+   "filler_tokens": 0,
+   "lines": 4476,
+   "excluded_lines": {
+    "blank": 1,
+    "gloss": 4,
+    "other_text": 5,
+    "rubric": 5,
+    "running_head": 31
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 35,
+    "unit_first": 25,
+    "unit_last": 25,
+    "interrupted": 0,
+    "unreadable_edge": 16,
+    "interior_gap": 0
+   },
+   "lines_retained": 4380,
+   "retained_line_fraction": 0.9785522788203753,
+   "analysable_tokens": 35424,
+   "mean_tokens_per_retained_line": 8.087671232876712,
+   "types_in_text": 8017,
+   "types_analysable": 7910,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 4473,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 2,
+    "threshold": 8.0,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 789
+  },
+  {
+   "text_id": "hsms_BAS",
+   "title": "Juan Ruiz, Libro de buen amor, MS S (Salamanca BGH 2663)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 1,
+   "work": "Libro de buen amor",
+   "hand_cluster": "Salamanca BGH 2663 (Alfonso de Paradinas)",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "c. 1421-1440",
+   "case_kept": true,
+   "pages": 207,
+   "tokens": 52433,
+   "null_tokens": 1,
+   "filler_tokens": 0,
+   "lines": 6657,
+   "excluded_lines": {
+    "catchword": 8,
+    "other_text": 8,
+    "rubric": 134,
+    "running_head": 101
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 383,
+    "unit_first": 1619,
+    "unit_last": 1620,
+    "interrupted": 0,
+    "unreadable_edge": 14,
+    "interior_gap": 2
+   },
+   "lines_retained": 3187,
+   "retained_line_fraction": 0.47874417905963645,
+   "analysable_tokens": 26177,
+   "mean_tokens_per_retained_line": 8.213680577345466,
+   "types_in_text": 10533,
+   "types_analysable": 6596,
+   "split_screen": {
+    "marked_rejoined": 13,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 6550,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0019528316058284513
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 10,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 748
+  },
+  {
+   "text_id": "hsms_BAT",
+   "title": "Juan Ruiz, Libro de buen amor, MS T (BNE VITR/6/1)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 3,
+   "work": "Libro de buen amor",
+   "hand_cluster": "Madrid BNE VITR/6/1",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "1330-1400",
+   "case_kept": true,
+   "pages": 73,
+   "tokens": 14401,
+   "null_tokens": 4,
+   "filler_tokens": 0,
+   "lines": 1818,
+   "excluded_lines": {
+    "blank": 1,
+    "other_text": 1,
+    "running_head": 37
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 5,
+    "unit_first": 467,
+    "unit_last": 467,
+    "interrupted": 0,
+    "unreadable_edge": 42,
+    "interior_gap": 1
+   },
+   "lines_retained": 863,
+   "retained_line_fraction": 0.4746974697469747,
+   "analysable_tokens": 6851,
+   "mean_tokens_per_retained_line": 7.939745075318656,
+   "types_in_text": 4271,
+   "types_analysable": 2513,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1814,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 6851,
+    "P5": 0,
+    "threshold": 2.53623322535863,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 923
+  },
+  {
+   "text_id": "hsms_BER",
+   "title": "Gonzalo de Berceo, works (RAE 4)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 4,
+   "work": "Obras de Gonzalo de Berceo (RAE 4)",
+   "hand_cluster": "Madrid RAE 4",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "c. 1325",
+   "case_kept": true,
+   "pages": 226,
+   "tokens": 50639,
+   "null_tokens": 145,
+   "filler_tokens": 0,
+   "lines": 7096,
+   "excluded_lines": {
+    "blank": 1,
+    "catchword": 14,
+    "rubric": 18
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 44,
+    "unit_first": 1769,
+    "unit_last": 1769,
+    "interrupted": 0,
+    "unreadable_edge": 58,
+    "interior_gap": 33
+   },
+   "lines_retained": 3511,
+   "retained_line_fraction": 0.4947857948139797,
+   "analysable_tokens": 25206,
+   "mean_tokens_per_retained_line": 7.187410994018798,
+   "types_in_text": 9232,
+   "types_analysable": 6100,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 7027,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 8,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 896
+  },
+  {
+   "text_id": "hsms_CID",
+   "title": "Cantar de mio Cid (BNE VITR/7/17)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 5,
+   "work": "Cantar de mio Cid",
+   "hand_cluster": "Madrid BNE VITR/7/17",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "1301-1350",
+   "case_kept": true,
+   "pages": 147,
+   "tokens": 29353,
+   "null_tokens": 49,
+   "filler_tokens": 0,
+   "lines": 3733,
+   "excluded_lines": {
+    "catchword": 2,
+    "other_text": 2
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 18,
+    "unit_first": 14,
+    "unit_last": 15,
+    "interrupted": 34,
+    "unreadable_edge": 26,
+    "interior_gap": 0
+   },
+   "lines_retained": 3628,
+   "retained_line_fraction": 0.9718724886150549,
+   "analysable_tokens": 28554,
+   "mean_tokens_per_retained_line": 7.871278941565601,
+   "types_in_text": 5321,
+   "types_analysable": 5220,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 3705,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 141,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 821
+  },
+  {
+   "text_id": "hsms_RIM",
+   "title": "Pero López de Ayala, Rimado de palacio (BNE MSS/4055)",
+   "language": "Castilian",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 7,
+   "alt_rank": null,
+   "work": "Rimado de palacio",
+   "hand_cluster": "Madrid BNE MSS/4055",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "c. 1426-1450",
+   "case_kept": true,
+   "pages": 282,
+   "tokens": 51084,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 6692,
+   "excluded_lines": {
+    "catchword": 3,
+    "rubric": 43,
+    "running_head": 139
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 59,
+    "unit_first": 667,
+    "unit_last": 668,
+    "interrupted": 0,
+    "unreadable_edge": 1,
+    "interior_gap": 2
+   },
+   "lines_retained": 5298,
+   "retained_line_fraction": 0.7916915720263,
+   "analysable_tokens": 40499,
+   "mean_tokens_per_retained_line": 7.644205360513402,
+   "types_in_text": 8070,
+   "types_analysable": 6907,
+   "split_screen": {
+    "marked_rejoined": 1,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 6647,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.00014943215780035862
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 99,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 776
+  },
+  {
+   "text_id": "htr_arsenal1046_ovid",
+   "title": "Ovid, Metamorphoses I, BnF Arsenal 1046",
+   "language": "Latin",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 17,
+   "alt_rank": null,
+   "work": "ovid_metamorphoses",
+   "hand_cluster": "BnF Arsenal 1046",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "15th c.",
+   "case_kept": true,
+   "pages": 10,
+   "tokens": 2457,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 383,
+   "excluded_lines": {
+    "interlinear": 2,
+    "margin": 2,
+    "numbering": 7,
+    "other_text": 1
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 6,
+    "unit_first": 1,
+    "unit_last": 1,
+    "interrupted": 2,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 374,
+   "retained_line_fraction": 0.9765013054830287,
+   "analysable_tokens": 2418,
+   "mean_tokens_per_retained_line": 6.46524064171123,
+   "types_in_text": 1815,
+   "types_analysable": 1783,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 382,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 2418,
+    "P5": 0,
+    "threshold": 0.8951411383618695,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 1384
+  },
+  {
+   "text_id": "htr_ita583_teseida",
+   "title": "Boccaccio, Teseida, BnF ita. 583",
+   "language": "Italian",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 12,
+   "alt_rank": null,
+   "work": "boccaccio_teseida",
+   "hand_cluster": "BnF ita. 583",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "15th c.",
+   "case_kept": true,
+   "pages": 5,
+   "tokens": 2078,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 349,
+   "excluded_lines": {
+    "drop_capital": 5,
+    "numbering": 3,
+    "rubric": 11,
+    "running_head": 5
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 35,
+    "unit_first": 6,
+    "unit_last": 7,
+    "interrupted": 0,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 302,
+   "retained_line_fraction": 0.8653295128939829,
+   "analysable_tokens": 1862,
+   "mean_tokens_per_retained_line": 6.1655629139072845,
+   "types_in_text": 1125,
+   "types_analysable": 1011,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 343,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 1862,
+    "P5": 0,
+    "threshold": 0.6893105043961129,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 988
+  },
+  {
+   "text_id": "htr_ita79_dante",
+   "title": "Dante, Commedia (Paradiso I-), BnF ita. 79",
+   "language": "Italian",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 11,
+   "alt_rank": null,
+   "work": "dante_commedia",
+   "hand_cluster": "BnF ita. 79",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "14th c.",
+   "case_kept": true,
+   "pages": 5,
+   "tokens": 2404,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 416,
+   "excluded_lines": {
+    "catchword": 1,
+    "drop_capital": 3,
+    "numbering": 3
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 46,
+    "unit_first": 3,
+    "unit_last": 3,
+    "interrupted": 0,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 364,
+   "retained_line_fraction": 0.875,
+   "analysable_tokens": 2190,
+   "mean_tokens_per_retained_line": 6.016483516483516,
+   "types_in_text": 1433,
+   "types_analysable": 1275,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 415,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 2190,
+    "P5": 0,
+    "threshold": 0.8107357704766311,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 1115
+  },
+  {
+   "text_id": "htr_lat8001_ovid",
+   "title": "Ovid, Metamorphoses XI, BnF lat. 8001",
+   "language": "Latin",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 1,
+   "work": "ovid_metamorphoses",
+   "hand_cluster": "BnF lat. 8001",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": false,
+   "date": "13th c.",
+   "case_kept": true,
+   "pages": 5,
+   "tokens": 3128,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 480,
+   "excluded_lines": {
+    "interlinear": 10,
+    "margin": 11,
+    "numbering": 2,
+    "running_head": 2
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 6,
+    "unit_first": 8,
+    "unit_last": 9,
+    "interrupted": 1,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 459,
+   "retained_line_fraction": 0.95625,
+   "analysable_tokens": 3013,
+   "mean_tokens_per_retained_line": 6.564270152505447,
+   "types_in_text": 2221,
+   "types_analysable": 2146,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 477,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 3013,
+    "P5": 0,
+    "threshold": 1.1154095326237854,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 1357
+  },
+  {
+   "text_id": "laeme_ayenbite",
+   "title": "Dan Michel, Ayenbite of Inwyt (London, BL, Arundel 57), LAEME tagged sample",
+   "language": "Middle English",
+   "class": "N",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "ayenbite",
+   "hand_cluster": "Arundel_57",
+   "genre_class": "religious/didactic prose",
+   "compilation": false,
+   "in_period": true,
+   "date": "1340 (autograph)",
+   "case_kept": true,
+   "pages": 62,
+   "tokens": 31107,
+   "null_tokens": 1,
+   "filler_tokens": 0,
+   "lines": 2229,
+   "excluded_lines": {
+    "blank": 7,
+    "heading": 30,
+    "margin": 331,
+    "other_hand": 5,
+    "other_language": 2
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 30,
+    "unit_first": 69,
+    "unit_last": 70,
+    "interrupted": 0,
+    "unreadable_edge": 1,
+    "interior_gap": 0
+   },
+   "lines_retained": 2073,
+   "retained_line_fraction": 0.9300134589502019,
+   "analysable_tokens": 29260,
+   "mean_tokens_per_retained_line": 14.114809454896285,
+   "types_in_text": 4166,
+   "types_analysable": 3980,
+   "split_screen": {
+    "marked_rejoined": 481,
+    "marked_not_rejoinable": 4,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1720,
+    "residue_per_line": 0.001794526693584567,
+    "raw_split_rate_per_line": 0.21758636159712877
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 117,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 485,
+    "rejoined": 481,
+    "unrejoinable": 4
+   },
+   "fails_text_rules": [
+    "raw_split_rate_gt_0.03 (SCOPING Q1)"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 574
+  },
+  {
+   "text_id": "laeme_havelok",
+   "title": "Havelok the Dane (Oxford, Bodleian Library, Laud Misc 108, fols. 204r-219va)",
+   "language": "Middle English",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 13,
+   "alt_rank": null,
+   "work": "havelok",
+   "hand_cluster": "Laud_Misc_108_hand_C",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "c. 1300-1325",
+   "case_kept": true,
+   "pages": 32,
+   "tokens": 17613,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 2812,
+   "excluded_lines": {
+    "margin": 3,
+    "other_hand": 2,
+    "other_language": 2
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 82,
+    "unit_first": 95,
+    "unit_last": 95,
+    "interrupted": 0,
+    "unreadable_edge": 3,
+    "interior_gap": 0
+   },
+   "lines_retained": 2546,
+   "retained_line_fraction": 0.9054054054054054,
+   "analysable_tokens": 16133,
+   "mean_tokens_per_retained_line": 6.336606441476826,
+   "types_in_text": 3206,
+   "types_analysable": 2989,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2811,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 16133,
+    "P5": 32,
+    "threshold": 5.972420175844516,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 725
+  },
+  {
+   "text_id": "mvn_bs",
+   "title": "Het Blauwe Schuit-handschrift (Den Haag, KB 75 H 57)",
+   "language": "Middle Dutch",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 14,
+   "alt_rank": null,
+   "work": "blauwe_schuit_ms",
+   "hand_cluster": "KB_75_H_57",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "c. 1442 (watermarks)",
+   "case_kept": true,
+   "pages": 134,
+   "tokens": 15697,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 2708,
+   "excluded_lines": {
+    "blank": 31,
+    "heading": 1,
+    "margin": 1,
+    "rubric": 3
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 262,
+    "unit_first": 75,
+    "unit_last": 75,
+    "interrupted": 0,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 2310,
+   "retained_line_fraction": 0.8530280649926145,
+   "analysable_tokens": 13876,
+   "mean_tokens_per_retained_line": 6.006926406926407,
+   "types_in_text": 4004,
+   "types_analysable": 3526,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2675,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 13876,
+    "P5": 11,
+    "threshold": 5.136881073577047,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 704
+  },
+  {
+   "text_id": "mvn_hbsr",
+   "title": "De Heber-Serrurecodex (Gent, UB, 1374)",
+   "language": "Middle Dutch",
+   "class": "N",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "heber_serrure_ms",
+   "hand_cluster": "Gent_UB_1374",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "2nd half 14th c.",
+   "case_kept": true,
+   "pages": 264,
+   "tokens": 62761,
+   "null_tokens": 100,
+   "filler_tokens": 0,
+   "lines": 6900,
+   "excluded_lines": {
+    "catchword": 11,
+    "colophon": 6,
+    "heading": 116,
+    "margin": 204,
+    "running_head": 201
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 158,
+    "unit_first": 273,
+    "unit_last": 273,
+    "interrupted": 0,
+    "unreadable_edge": 89,
+    "interior_gap": 20
+   },
+   "lines_retained": 6229,
+   "retained_line_fraction": 0.9027536231884058,
+   "analysable_tokens": 57901,
+   "mean_tokens_per_retained_line": 9.296676834162787,
+   "types_in_text": 10737,
+   "types_analysable": 10178,
+   "split_screen": {
+    "marked_rejoined": 1393,
+    "marked_not_rejoinable": 5,
+    "lexical_unmarked": 28,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 5326,
+    "residue_per_line": 0.004782608695652174,
+    "raw_split_rate_per_line": 0.20666666666666667
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 0,
+    "threshold": 8.0,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 1398,
+    "rejoined": 1393,
+    "unrejoinable": 5
+   },
+   "fails_text_rules": [
+    "raw_split_rate_gt_0.03 (SCOPING Q1)"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 856
+  },
+  {
+   "text_id": "mvn_serrure",
+   "title": "Het handschrift-Serrure (Brussel, KBR, II 144), hand A",
+   "language": "Middle Dutch",
+   "class": null,
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "serrure_ms",
+   "hand_cluster": "KBR_II_144",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": false,
+   "date": "16th c. (hand A c. 1555)",
+   "case_kept": true,
+   "pages": 228,
+   "tokens": 33157,
+   "null_tokens": 9,
+   "filler_tokens": 0,
+   "lines": 5488,
+   "excluded_lines": {
+    "blank": 129,
+    "heading": 144,
+    "margin": 2,
+    "other_language": 52
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 624,
+    "unit_first": 294,
+    "unit_last": 294,
+    "interrupted": 0,
+    "unreadable_edge": 7,
+    "interior_gap": 1
+   },
+   "lines_retained": 4348,
+   "retained_line_fraction": 0.7922740524781341,
+   "analysable_tokens": 27535,
+   "mean_tokens_per_retained_line": 6.333026678932843,
+   "types_in_text": 6594,
+   "types_analysable": 5641,
+   "split_screen": {
+    "marked_rejoined": 30,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 1,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 5190,
+    "residue_per_line": 0.00018221574344023323,
+    "raw_split_rate_per_line": 0.00564868804664723
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 50,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": false
+   },
+   "build_split_counts": {
+    "marked": 30,
+    "rejoined": 30,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [
+    "word_division_not_editorial"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 869
+  },
+  {
+   "text_id": "mvn_vds",
+   "title": "Het handschrift Vanden Stock (Brussel, KBR, II 116)",
+   "language": "Middle Dutch",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 15,
+   "alt_rank": null,
+   "work": "vanden_stock_ms",
+   "hand_cluster": "KBR_II_116",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "mid-15th c., region of Ghent",
+   "case_kept": true,
+   "pages": 78,
+   "tokens": 9003,
+   "null_tokens": 8,
+   "filler_tokens": 0,
+   "lines": 1574,
+   "excluded_lines": {
+    "blank": 6,
+    "colophon": 2,
+    "heading": 17,
+    "other_hand": 14,
+    "rubric": 118
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 206,
+    "unit_first": 258,
+    "unit_last": 260,
+    "interrupted": 0,
+    "unreadable_edge": 8,
+    "interior_gap": 4
+   },
+   "lines_retained": 908,
+   "retained_line_fraction": 0.576874205844981,
+   "analysable_tokens": 5412,
+   "mean_tokens_per_retained_line": 5.960352422907489,
+   "types_in_text": 2575,
+   "types_analysable": 1736,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1430,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 5412,
+    "P5": 2,
+    "threshold": 2.0035168903285516,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "judgement": "word division: the edition separates words only where the scribe's spacing is ambiguous and joining gives odd compounds; read as a local rule, not editorial word division (passes; flagged)",
+   "types_at_N": 820
+  },
+  {
+   "text_id": "petrarchive_rvf",
+   "title": "Petrarch, Rerum vulgarium fragmenta (Vat. lat. 3195)",
+   "language": "Italian",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 10,
+   "alt_rank": null,
+   "work": "Rerum vulgarium fragmenta",
+   "hand_cluster": "Vat. lat. 3195 (Giovanni Malpaghini and Petrarch)",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "1366-1374",
+   "case_kept": true,
+   "pages": 144,
+   "tokens": 50449,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 4087,
+   "excluded_lines": {
+    "blank": 272,
+    "catchword": 5,
+    "heading": 1,
+    "margin": 3
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 14,
+    "unit_first": 539,
+    "unit_last": 539,
+    "interrupted": 0,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 3003,
+   "retained_line_fraction": 0.7347687790555419,
+   "analysable_tokens": 37297,
+   "mean_tokens_per_retained_line": 12.41991341991342,
+   "types_in_text": 10789,
+   "types_analysable": 9043,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 3828,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 0,
+    "threshold": 8.0,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 962
+  },
+  {
+   "text_id": "rasam_ara1977",
+   "title": "BULAC MS.ARA.1977 (chronicle / cosmogony)",
+   "language": "Arabic",
+   "class": "N",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "BULAC MS.ARA.1977",
+   "hand_cluster": "BULAC MS.ARA.1977",
+   "genre_class": "religious/didactic prose",
+   "compilation": false,
+   "in_period": false,
+   "date": "18th-19th c.",
+   "case_kept": false,
+   "pages": 102,
+   "tokens": 59621,
+   "null_tokens": 39,
+   "filler_tokens": 0,
+   "lines": 3182,
+   "excluded_lines": {
+    "catchword": 54,
+    "margin": 230
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 19,
+    "unit_first": 0,
+    "unit_last": 48,
+    "interrupted": 0,
+    "unreadable_edge": 6,
+    "interior_gap": 0
+   },
+   "lines_retained": 3110,
+   "retained_line_fraction": 0.9773727215587681,
+   "analysable_tokens": 58580,
+   "mean_tokens_per_retained_line": 18.846623794212217,
+   "types_in_text": 17441,
+   "types_analysable": 17209,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 6,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 3130,
+    "residue_per_line": 0.0018856065367693275,
+    "raw_split_rate_per_line": 0.0018856065367693275
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 187,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": false
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [
+    "word_division_not_editorial"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 870
+  },
+  {
+   "text_id": "rasam_ara417",
+   "title": "BULAC MS.ARA.417 (history)",
+   "language": "Arabic",
+   "class": "N",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "BULAC MS.ARA.417",
+   "hand_cluster": "BULAC MS.ARA.417",
+   "genre_class": "documentary",
+   "compilation": false,
+   "in_period": false,
+   "date": "18th-19th c.",
+   "case_kept": false,
+   "pages": 97,
+   "tokens": 6625,
+   "null_tokens": 9,
+   "filler_tokens": 0,
+   "lines": 1165,
+   "excluded_lines": {
+    "margin": 30
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 185,
+    "unit_first": 0,
+    "unit_last": 1,
+    "interrupted": 0,
+    "unreadable_edge": 2,
+    "interior_gap": 0
+   },
+   "lines_retained": 979,
+   "retained_line_fraction": 0.8403433476394849,
+   "analysable_tokens": 5933,
+   "mean_tokens_per_retained_line": 6.067415730337078,
+   "types_in_text": 3164,
+   "types_analysable": 2802,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1158,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 5933,
+    "P5": 4,
+    "threshold": 2.1963905599259603,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": false
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [
+    "word_division_not_editorial"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 1129
+  },
+  {
+   "text_id": "rasam_ara609",
+   "title": "BULAC MS.ARA.609 (inheritance law)",
+   "language": "Arabic",
+   "class": "N",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "BULAC MS.ARA.609",
+   "hand_cluster": "BULAC MS.ARA.609",
+   "genre_class": "legal/learned compilation",
+   "compilation": false,
+   "in_period": false,
+   "date": "18th-19th c.",
+   "case_kept": false,
+   "pages": 100,
+   "tokens": 29991,
+   "null_tokens": 12,
+   "filler_tokens": 0,
+   "lines": 2621,
+   "excluded_lines": {
+    "catchword": 48,
+    "margin": 181
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 172,
+    "unit_first": 0,
+    "unit_last": 54,
+    "interrupted": 0,
+    "unreadable_edge": 2,
+    "interior_gap": 0
+   },
+   "lines_retained": 2407,
+   "retained_line_fraction": 0.9183517741320106,
+   "analysable_tokens": 29116,
+   "mean_tokens_per_retained_line": 12.100540091400083,
+   "types_in_text": 7249,
+   "types_analysable": 7108,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 2,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2567,
+    "residue_per_line": 0.0007630675314765357,
+    "raw_split_rate_per_line": 0.0007630675314765357
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 106,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": false
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [
+    "word_division_not_editorial"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 1035
+  },
+  {
+   "text_id": "ref_F002_runtinger",
+   "title": "Runtingerbuch, Matthaeus Runtinger's entries (Regensburg, Stadtarchiv, Histor. II,1)",
+   "language": "German",
+   "class": "N",
+   "status": "decisive",
+   "panel_no": 2,
+   "alt_rank": null,
+   "work": "runtingerbuch",
+   "hand_cluster": "Regensburg_HistorII1_Runtinger",
+   "genre_class": "documentary",
+   "compilation": false,
+   "in_period": true,
+   "date": "1383-1407",
+   "case_kept": true,
+   "pages": 103,
+   "tokens": 13000,
+   "null_tokens": 40,
+   "filler_tokens": 0,
+   "lines": 1319,
+   "excluded_lines": {
+    "editorial": 1,
+    "heading": 81,
+    "other_hand": 66
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 137,
+    "unit_first": 187,
+    "unit_last": 215,
+    "interrupted": 0,
+    "unreadable_edge": 108,
+    "interior_gap": 0
+   },
+   "lines_retained": 779,
+   "retained_line_fraction": 0.5905989385898408,
+   "analysable_tokens": 8205,
+   "mean_tokens_per_retained_line": 10.532734274711169,
+   "types_in_text": 1655,
+   "types_analysable": 1192,
+   "split_screen": {
+    "marked_rejoined": 27,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1176,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.02047005307050796
+   },
+   "p5": {
+    "n_poured": 8205,
+    "P5": 249,
+    "threshold": 3.037482646922721,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 577
+  },
+  {
+   "text_id": "ref_F024_maerterbuch",
+   "title": "Maerterbuch (Klosterneuburg, Stiftsbibliothek, Cod. 713)",
+   "language": "German",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 3,
+   "alt_rank": null,
+   "work": "maerterbuch",
+   "hand_cluster": "Klosterneuburg_Cod713",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "beginning of the 15th c.",
+   "case_kept": true,
+   "pages": 82,
+   "tokens": 23688,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 4606,
+   "excluded_lines": {
+    "heading": 18
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 1164,
+    "unit_first": 19,
+    "unit_last": 19,
+    "interrupted": 0,
+    "unreadable_edge": 16,
+    "interior_gap": 0
+   },
+   "lines_retained": 3405,
+   "retained_line_fraction": 0.7392531480677378,
+   "analysable_tokens": 19113,
+   "mean_tokens_per_retained_line": 5.613215859030837,
+   "types_in_text": 4714,
+   "types_analysable": 3721,
+   "split_screen": {
+    "marked_rejoined": 4,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 4584,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0008684324793747286
+   },
+   "p5": {
+    "n_poured": 19113,
+    "P5": 12,
+    "threshold": 7.075613142063859,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 767
+  },
+  {
+   "text_id": "ref_F069_ring",
+   "title": "Heinrich Wittenwiler, Der Ring (Munich, BSB, cgm 9300)",
+   "language": "German",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 1,
+   "alt_rank": null,
+   "work": "wittenwiler_ring",
+   "hand_cluster": "BSB_cgm9300",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "c. 1410-1420",
+   "case_kept": true,
+   "pages": 39,
+   "tokens": 16773,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 2936,
+   "excluded_lines": {},
+   "lines_dropped_by_reason": {
+    "L_lt_5": 370,
+    "unit_first": 1,
+    "unit_last": 5,
+    "interrupted": 0,
+    "unreadable_edge": 1,
+    "interior_gap": 0
+   },
+   "lines_retained": 2561,
+   "retained_line_fraction": 0.872275204359673,
+   "analysable_tokens": 15341,
+   "mean_tokens_per_retained_line": 5.990238188207732,
+   "types_in_text": 4668,
+   "types_analysable": 4140,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2932,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 15341,
+    "P5": 10,
+    "threshold": 5.679222582137899,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 881
+  },
+  {
+   "text_id": "ref_F092_appenwiler",
+   "title": "Chronik Erhards von Appenwiler (Basel, UB, Cod. E VI 26)",
+   "language": "German",
+   "class": "N",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 4,
+   "work": "appenwiler_chronik",
+   "hand_cluster": "Basel_EVI26",
+   "genre_class": "documentary",
+   "compilation": false,
+   "in_period": true,
+   "date": "1439-1471 (manuscript dated 1420/30 in the header)",
+   "case_kept": true,
+   "pages": 36,
+   "tokens": 12130,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 1098,
+   "excluded_lines": {
+    "heading": 13
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 53,
+    "unit_first": 13,
+    "unit_last": 18,
+    "interrupted": 0,
+    "unreadable_edge": 29,
+    "interior_gap": 0
+   },
+   "lines_retained": 992,
+   "retained_line_fraction": 0.9034608378870674,
+   "analysable_tokens": 11399,
+   "mean_tokens_per_retained_line": 11.490927419354838,
+   "types_in_text": 3096,
+   "types_analysable": 2949,
+   "split_screen": {
+    "marked_rejoined": 24,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1057,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.02185792349726776
+   },
+   "p5": {
+    "n_poured": 11399,
+    "P5": 29,
+    "threshold": 4.219898195279963,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 790
+  },
+  {
+   "text_id": "ref_F116_iatromath",
+   "title": "Iatromathematisches Hausbuch (Philadelphia, UPenn, LJS 463)",
+   "language": "German",
+   "class": "N",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "iatromath_hausbuch",
+   "hand_cluster": "UPenn_LJS463",
+   "genre_class": "technical",
+   "compilation": true,
+   "in_period": true,
+   "date": "1443",
+   "case_kept": true,
+   "pages": 110,
+   "tokens": 21763,
+   "null_tokens": 10,
+   "filler_tokens": 0,
+   "lines": 2990,
+   "excluded_lines": {
+    "heading": 57,
+    "rubric": 176
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 401,
+    "unit_first": 133,
+    "unit_last": 137,
+    "interrupted": 0,
+    "unreadable_edge": 32,
+    "interior_gap": 0
+   },
+   "lines_retained": 2327,
+   "retained_line_fraction": 0.7782608695652173,
+   "analysable_tokens": 18624,
+   "mean_tokens_per_retained_line": 8.00472711645896,
+   "types_in_text": 3651,
+   "types_analysable": 3252,
+   "split_screen": {
+    "marked_rejoined": 453,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 1,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2415,
+    "residue_per_line": 0.00033444816053511704,
+    "raw_split_rate_per_line": 0.15183946488294314
+   },
+   "p5": {
+    "n_poured": 18624,
+    "P5": 105,
+    "threshold": 6.89458583988894,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [
+    "raw_split_rate_gt_0.03 (SCOPING Q1)"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 624
+  },
+  {
+   "text_id": "ref_F219_mondbuch",
+   "title": "Mondwahrsagetext / Mondbuch (Heidelberg, UB, Cpg 3)",
+   "language": "German",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 2,
+   "work": "mondbuch",
+   "hand_cluster": "Heidelberg_Cpg3",
+   "genre_class": "technical",
+   "compilation": false,
+   "in_period": true,
+   "date": "c. 1400-1420 (2nd half 14th c. per Palmer/Speckenbach)",
+   "case_kept": true,
+   "pages": 28,
+   "tokens": 8900,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 784,
+   "excluded_lines": {},
+   "lines_dropped_by_reason": {
+    "L_lt_5": 0,
+    "unit_first": 0,
+    "unit_last": 1,
+    "interrupted": 0,
+    "unreadable_edge": 31,
+    "interior_gap": 0
+   },
+   "lines_retained": 753,
+   "retained_line_fraction": 0.9604591836734694,
+   "analysable_tokens": 8544,
+   "mean_tokens_per_retained_line": 11.346613545816734,
+   "types_in_text": 2107,
+   "types_analysable": 2046,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 783,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 8544,
+    "P5": 4,
+    "threshold": 3.16298010180472,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 697
+  },
+  {
+   "text_id": "ref_F243_erfurter_moralitaet",
+   "title": "Erfurter Moralitaet (Coburg, Landesbibliothek, Ms. Cas. 43)",
+   "language": "German",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 1,
+   "work": "erfurter_moralitaet",
+   "hand_cluster": "Coburg_MsCas43",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "1450",
+   "case_kept": true,
+   "pages": 42,
+   "tokens": 25142,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 4765,
+   "excluded_lines": {
+    "rubric": 330
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 1113,
+    "unit_first": 312,
+    "unit_last": 313,
+    "interrupted": 0,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 3170,
+   "retained_line_fraction": 0.6652675760755509,
+   "analysable_tokens": 18168,
+   "mean_tokens_per_retained_line": 5.731230283911672,
+   "types_in_text": 5307,
+   "types_analysable": 3950,
+   "split_screen": {
+    "marked_rejoined": 7,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 4543,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0014690451206715634
+   },
+   "p5": {
+    "n_poured": 18168,
+    "P5": 13,
+    "threshold": 6.725775104118464,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 784
+  },
+  {
+   "text_id": "ref_F262_dresden",
+   "title": "Aeltestes Stadtbuch Dresden, scribe Nicolaus Thirmann (Dresden, Stadtarchiv, RA A.XXII.86)",
+   "language": "German",
+   "class": "N",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 5,
+   "work": "stadtbuch_dresden",
+   "hand_cluster": "Dresden_AXXII86_Thirmann",
+   "genre_class": "documentary",
+   "compilation": false,
+   "in_period": true,
+   "date": "1413-1423",
+   "case_kept": true,
+   "pages": 26,
+   "tokens": 8838,
+   "null_tokens": 117,
+   "filler_tokens": 0,
+   "lines": 680,
+   "excluded_lines": {
+    "margin": 2,
+    "other_hand": 2
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 33,
+    "unit_first": 123,
+    "unit_last": 126,
+    "interrupted": 0,
+    "unreadable_edge": 118,
+    "interior_gap": 0
+   },
+   "lines_retained": 341,
+   "retained_line_fraction": 0.5014705882352941,
+   "analysable_tokens": 4887,
+   "mean_tokens_per_retained_line": 14.501466275659824,
+   "types_in_text": 2131,
+   "types_analysable": 1388,
+   "split_screen": {
+    "marked_rejoined": 3,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 652,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.004411764705882353
+   },
+   "p5": {
+    "n_poured": 4887,
+    "P5": 4,
+    "threshold": 1.8091624248033318,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 725
+  },
+  {
+   "text_id": "ref_F281_sorau",
+   "title": "Landregister Sorau (Bonn, UB, Lf 452/150 (8.1))",
+   "language": "German",
+   "class": "N",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 3,
+   "work": "landregister_sorau",
+   "hand_cluster": "Bonn_Lf452_150",
+   "genre_class": "documentary",
+   "compilation": false,
+   "in_period": true,
+   "date": "1381",
+   "case_kept": true,
+   "pages": 150,
+   "tokens": 10594,
+   "null_tokens": 4,
+   "filler_tokens": 0,
+   "lines": 1174,
+   "excluded_lines": {
+    "heading": 59,
+    "other_hand": 1,
+    "rubric": 1747
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 51,
+    "unit_first": 384,
+    "unit_last": 395,
+    "interrupted": 3,
+    "unreadable_edge": 7,
+    "interior_gap": 0
+   },
+   "lines_retained": 510,
+   "retained_line_fraction": 0.434412265758092,
+   "analysable_tokens": 4474,
+   "mean_tokens_per_retained_line": 8.77843137254902,
+   "types_in_text": 1481,
+   "types_analysable": 911,
+   "split_screen": {
+    "marked_rejoined": 37,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 759,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.03151618398637138
+   },
+   "p5": {
+    "n_poured": 4474,
+    "P5": 283,
+    "threshold": 1.6562702452568256,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [
+    "raw_split_rate_gt_0.03 (SCOPING Q1)"
+   ],
+   "passes_text_rules": false,
+   "types_at_N": 574
+  },
+  {
+   "text_id": "ren_gandersheim",
+   "title": "Gandersheimer Reimchronik (Wolfenbuettel, HAB, Cod. 503 Helmst.)",
+   "language": "Middle Low German",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 3,
+   "work": "gandersheimer_reimchronik",
+   "hand_cluster": "Wolfenbuettel_503Helmst",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "before 1484",
+   "case_kept": true,
+   "pages": 74,
+   "tokens": 15128,
+   "null_tokens": 1,
+   "filler_tokens": 0,
+   "lines": 2142,
+   "excluded_lines": {
+    "heading": 40
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 167,
+    "unit_first": 175,
+    "unit_last": 176,
+    "interrupted": 26,
+    "unreadable_edge": 2,
+    "interior_gap": 0
+   },
+   "lines_retained": 1739,
+   "retained_line_fraction": 0.8118580765639589,
+   "analysable_tokens": 13227,
+   "mean_tokens_per_retained_line": 7.606095457159287,
+   "types_in_text": 3556,
+   "types_analysable": 3210,
+   "split_screen": {
+    "marked_rejoined": 4,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 1828,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0018674136321195146
+   },
+   "p5": {
+    "n_poured": 13227,
+    "P5": 2,
+    "threshold": 4.896621934289681,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 824
+  },
+  {
+   "text_id": "ren_hartebok",
+   "title": "Hartebok (Hamburg, SUB, Cod. in scrin. 102c)",
+   "language": "Middle Low German",
+   "class": "L",
+   "status": "decisive",
+   "panel_no": 4,
+   "alt_rank": null,
+   "work": "hartebok",
+   "hand_cluster": "Hamburg_SUB_102c",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "1476 or a few years later",
+   "case_kept": true,
+   "pages": 144,
+   "tokens": 28177,
+   "null_tokens": 6,
+   "filler_tokens": 0,
+   "lines": 4448,
+   "excluded_lines": {
+    "other_hand": 41
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 519,
+    "unit_first": 2,
+    "unit_last": 3,
+    "interrupted": 29,
+    "unreadable_edge": 97,
+    "interior_gap": 0
+   },
+   "lines_retained": 3814,
+   "retained_line_fraction": 0.8574640287769785,
+   "analysable_tokens": 25494,
+   "mean_tokens_per_retained_line": 6.684583114840063,
+   "types_in_text": 4437,
+   "types_analysable": 4022,
+   "split_screen": {
+    "marked_rejoined": 1,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 4333,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0002248201438848921
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 58,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 708
+  },
+  {
+   "text_id": "ren_livlaendische",
+   "title": "Livlaendische Sammlung (Berlin, SBB, mgo 186)",
+   "language": "Middle Low German",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 2,
+   "work": "livlaendische_sammlung",
+   "hand_cluster": "Berlin_mgo186",
+   "genre_class": "literary verse",
+   "compilation": true,
+   "in_period": true,
+   "date": "1431",
+   "case_kept": true,
+   "pages": 179,
+   "tokens": 19087,
+   "null_tokens": 28,
+   "filler_tokens": 6,
+   "lines": 3364,
+   "excluded_lines": {
+    "heading": 70,
+    "other_hand": 124
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 425,
+    "unit_first": 42,
+    "unit_last": 43,
+    "interrupted": 15,
+    "unreadable_edge": 84,
+    "interior_gap": 2
+   },
+   "lines_retained": 2776,
+   "retained_line_fraction": 0.8252080856123662,
+   "analysable_tokens": 16498,
+   "mean_tokens_per_retained_line": 5.943804034582133,
+   "types_in_text": 3048,
+   "types_analysable": 2689,
+   "split_screen": {
+    "marked_rejoined": 3,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 3286,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0008917954815695601
+   },
+   "p5": {
+    "n_poured": 16498,
+    "P5": 52,
+    "threshold": 6.107542804257288,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 643
+  },
+  {
+   "text_id": "ren_meister_stephan",
+   "title": "Meister Stephan, Disticha Catonis (verse; Gdansk, PAN, Ms. 2416)",
+   "language": "Middle Low German",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 4,
+   "work": "meister_stephan_cato",
+   "hand_cluster": "Gdansk_PAN_2416",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "mid-14th c.",
+   "case_kept": true,
+   "pages": 105,
+   "tokens": 16142,
+   "null_tokens": 30,
+   "filler_tokens": 0,
+   "lines": 2862,
+   "excluded_lines": {},
+   "lines_dropped_by_reason": {
+    "L_lt_5": 389,
+    "unit_first": 7,
+    "unit_last": 8,
+    "interrupted": 13,
+    "unreadable_edge": 83,
+    "interior_gap": 0
+   },
+   "lines_retained": 2382,
+   "retained_line_fraction": 0.8322851153039832,
+   "analysable_tokens": 14332,
+   "mean_tokens_per_retained_line": 6.020570948782535,
+   "types_in_text": 4453,
+   "types_analysable": 3928,
+   "split_screen": {
+    "marked_rejoined": 2,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2750,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0006988120195667365
+   },
+   "p5": {
+    "n_poured": 14332,
+    "P5": 2,
+    "threshold": 5.3056918093475245,
+    "phrase_repeating": false
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 800
+  },
+  {
+   "text_id": "ren_spieghel",
+   "title": "Spieghel der leyen (Muenster, Dioezesanbibliothek, Ms. G4 57)",
+   "language": "Middle Low German",
+   "class": "N",
+   "status": "decisive",
+   "panel_no": 5,
+   "alt_rank": null,
+   "work": "spieghel_der_leyen",
+   "hand_cluster": "Muenster_G4_57",
+   "genre_class": "religious/didactic prose",
+   "compilation": false,
+   "in_period": true,
+   "date": "1444",
+   "case_kept": true,
+   "pages": 106,
+   "tokens": 20013,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 2758,
+   "excluded_lines": {},
+   "lines_dropped_by_reason": {
+    "L_lt_5": 58,
+    "unit_first": 165,
+    "unit_last": 165,
+    "interrupted": 57,
+    "unreadable_edge": 0,
+    "interior_gap": 0
+   },
+   "lines_retained": 2377,
+   "retained_line_fraction": 0.8618564176939811,
+   "analysable_tokens": 17325,
+   "mean_tokens_per_retained_line": 7.28859907446361,
+   "types_in_text": 3404,
+   "types_analysable": 3163,
+   "split_screen": {
+    "marked_rejoined": 56,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2699,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.02030456852791878
+   },
+   "p5": {
+    "n_poured": 17325,
+    "P5": 41,
+    "threshold": 6.413697362332254,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 657
+  },
+  {
+   "text_id": "ren_valentin",
+   "title": "Valentin vnde Namelos (Stockholm, KB, Vu 73)",
+   "language": "Middle Low German",
+   "class": "L",
+   "status": "alternate",
+   "panel_no": null,
+   "alt_rank": 1,
+   "work": "valentin_namelos",
+   "hand_cluster": "Stockholm_Vu73",
+   "genre_class": "literary verse",
+   "compilation": false,
+   "in_period": true,
+   "date": "c. 1420",
+   "case_kept": true,
+   "pages": 65,
+   "tokens": 13335,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 2328,
+   "excluded_lines": {
+    "heading": 2
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 261,
+    "unit_first": 1,
+    "unit_last": 3,
+    "interrupted": 5,
+    "unreadable_edge": 26,
+    "interior_gap": 0
+   },
+   "lines_retained": 2039,
+   "retained_line_fraction": 0.8758591065292096,
+   "analysable_tokens": 12334,
+   "mean_tokens_per_retained_line": 6.049043648847475,
+   "types_in_text": 2596,
+   "types_analysable": 2410,
+   "split_screen": {
+    "marked_rejoined": 1,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2245,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.000429553264604811
+   },
+   "p5": {
+    "n_poured": 12334,
+    "P5": 43,
+    "threshold": 4.566034243405831,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 750
+  },
+  {
+   "text_id": "ren_veckinchusen",
+   "title": "Hildebrand Veckinchusen, letters (Tallinn, Stadtarchiv, Bh 81 i-ii)",
+   "language": "Middle Low German",
+   "class": "N",
+   "status": "decisive",
+   "panel_no": 6,
+   "alt_rank": null,
+   "work": "veckinchusen_letters",
+   "hand_cluster": "Tallinn_Bh81_Veckinchusen",
+   "genre_class": "documentary",
+   "compilation": false,
+   "in_period": true,
+   "date": "1413-1423",
+   "case_kept": true,
+   "pages": 57,
+   "tokens": 15076,
+   "null_tokens": 4,
+   "filler_tokens": 0,
+   "lines": 953,
+   "excluded_lines": {
+    "label": 8,
+    "other_hand": 12,
+    "other_text": 126
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 78,
+    "unit_first": 11,
+    "unit_last": 38,
+    "interrupted": 4,
+    "unreadable_edge": 8,
+    "interior_gap": 0
+   },
+   "lines_retained": 835,
+   "retained_line_fraction": 0.8761804826862539,
+   "analysable_tokens": 14326,
+   "mean_tokens_per_retained_line": 17.15688622754491,
+   "types_in_text": 2171,
+   "types_analysable": 2103,
+   "split_screen": {
+    "marked_rejoined": 8,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 914,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.008394543546694649
+   },
+   "p5": {
+    "n_poured": 14326,
+    "P5": 165,
+    "threshold": 5.303470615455807,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": null,
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 548
+  },
+  {
+   "text_id": "syr_onb1_gospels",
+   "title": "Gospels (ÖNB Cod. Syr. 1)",
+   "language": "Syriac",
+   "class": "N",
+   "status": "decisive",
+   "panel_no": 22,
+   "alt_rank": null,
+   "work": "Gospels (Syriac, Peshitta)",
+   "hand_cluster": "Vienna ONB Cod. Syr. 1 (Moses of Mardin)",
+   "genre_class": "scripture",
+   "compilation": false,
+   "in_period": false,
+   "date": "1545 (dated codex)",
+   "case_kept": false,
+   "pages": 140,
+   "tokens": 22200,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 2516,
+   "excluded_lines": {
+    "margin": 195,
+    "numbering": 151,
+    "rubric": 13
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 15,
+    "unit_first": 3,
+    "unit_last": 16,
+    "interrupted": 0,
+    "unreadable_edge": 3,
+    "interior_gap": 0
+   },
+   "lines_retained": 2483,
+   "retained_line_fraction": 0.9868839427662957,
+   "analysable_tokens": 22032,
+   "mean_tokens_per_retained_line": 8.873137333870318,
+   "types_in_text": 6562,
+   "types_analysable": 6519,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 2,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 2501,
+    "residue_per_line": 0.000794912559618442,
+    "raw_split_rate_per_line": 0.000794912559618442
+   },
+   "p5": {
+    "n_poured": 21610,
+    "P5": 111,
+    "threshold": 8.0,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 1025
+  },
+  {
+   "text_id": "syr_smmj36",
+   "title": "St Mark's 36 (Jerusalem)",
+   "language": "Syriac",
+   "class": "N",
+   "status": "descriptive",
+   "panel_no": null,
+   "alt_rank": null,
+   "work": "Jerusalem SMMJ 36 contents",
+   "hand_cluster": "Jerusalem St Mark's 36",
+   "genre_class": "religious/didactic prose",
+   "compilation": false,
+   "in_period": false,
+   "date": "c. 12th-14th c.",
+   "case_kept": false,
+   "pages": 133,
+   "tokens": 58776,
+   "null_tokens": 0,
+   "filler_tokens": 0,
+   "lines": 17548,
+   "excluded_lines": {
+    "margin": 288
+   },
+   "lines_dropped_by_reason": {
+    "L_lt_5": 16631,
+    "unit_first": 0,
+    "unit_last": 13,
+    "interrupted": 0,
+    "unreadable_edge": 72,
+    "interior_gap": 0
+   },
+   "lines_retained": 912,
+   "retained_line_fraction": 0.051971734670617734,
+   "analysable_tokens": 4624,
+   "mean_tokens_per_retained_line": 5.0701754385964914,
+   "types_in_text": 14302,
+   "types_analysable": 1316,
+   "split_screen": {
+    "marked_rejoined": 0,
+    "marked_not_rejoinable": 0,
+    "lexical_unmarked": 0,
+    "fragment_start_lines": 0,
+    "boundaries_screened": 17539,
+    "residue_per_line": 0.0,
+    "raw_split_rate_per_line": 0.0
+   },
+   "p5": {
+    "n_poured": 4624,
+    "P5": 2,
+    "threshold": 1.7118000925497454,
+    "phrase_repeating": true
+   },
+   "inclusion_meta": {
+    "manuscript_lines": true,
+    "splits_recoverable": true,
+    "abbr_unexpanded_or_marked": true,
+    "hand_corrected": true,
+    "word_division_not_editorial": true
+   },
+   "build_split_counts": {
+    "marked": 0,
+    "rejoined": 0,
+    "unrejoinable": 0
+   },
+   "fails_text_rules": [],
+   "passes_text_rules": true,
+   "types_at_N": 665
+  }
+ ],
+ "replacement_log": [
+  {
+   "panel_no": 1,
+   "text_id": "ref_F069_ring",
+   "action": "kept"
+  },
+  {
+   "panel_no": 2,
+   "text_id": "ref_F002_runtinger",
+   "action": "kept"
+  },
+  {
+   "panel_no": 3,
+   "text_id": "ref_F024_maerterbuch",
+   "action": "kept"
+  },
+  {
+   "panel_no": 4,
+   "text_id": "ren_hartebok",
+   "action": "kept"
+  },
+  {
+   "panel_no": 5,
+   "text_id": "ren_spieghel",
+   "action": "kept"
+  },
+  {
+   "panel_no": 6,
+   "text_id": "ren_veckinchusen",
+   "action": "kept"
+  },
+  {
+   "panel_no": 7,
+   "text_id": "hsms_RIM",
+   "action": "kept"
+  },
+  {
+   "panel_no": 8,
+   "text_id": "hsms_ALX",
+   "action": "kept"
+  },
+  {
+   "panel_no": 9,
+   "text_id": "hsms_BAE",
+   "action": "kept"
+  },
+  {
+   "panel_no": 10,
+   "text_id": "petrarchive_rvf",
+   "action": "kept"
+  },
+  {
+   "panel_no": 11,
+   "text_id": "htr_ita79_dante",
+   "action": "kept"
+  },
+  {
+   "panel_no": 12,
+   "text_id": "htr_ita583_teseida",
+   "action": "kept"
+  },
+  {
+   "panel_no": 13,
+   "text_id": "laeme_havelok",
+   "action": "kept"
+  },
+  {
+   "panel_no": 14,
+   "text_id": "mvn_bs",
+   "action": "kept"
+  },
+  {
+   "panel_no": 15,
+   "text_id": "mvn_vds",
+   "action": "kept"
+  },
+  {
+   "panel_no": 16,
+   "text_id": "cremma_lat6395_medea",
+   "action": "kept"
+  },
+  {
+   "panel_no": 17,
+   "text_id": "htr_arsenal1046_ovid",
+   "action": "kept"
+  },
+  {
+   "panel_no": 18,
+   "text_id": "cremma_penn909_eneydes",
+   "action": "dropped",
+   "fails": [
+    "word_division_not_editorial"
+   ],
+   "alternates_tried": []
+  },
+  {
+   "panel_no": 19,
+   "text_id": "galli_fr1376_erec",
+   "action": "kept"
+  },
+  {
+   "panel_no": 20,
+   "text_id": "cremma_bodmer168_otinel",
+   "action": "dropped",
+   "fails": [
+    "word_division_not_editorial"
+   ],
+   "alternates_tried": []
+  },
+  {
+   "panel_no": 21,
+   "text_id": "dm_kaufmann",
+   "action": "kept"
+  },
+  {
+   "panel_no": 22,
+   "text_id": "syr_onb1_gospels",
+   "action": "kept"
+  }
+ ],
+ "decisive_final": [
+  "ref_F069_ring",
+  "ref_F002_runtinger",
+  "ref_F024_maerterbuch",
+  "ren_hartebok",
+  "ren_spieghel",
+  "ren_veckinchusen",
+  "hsms_RIM",
+  "hsms_ALX",
+  "hsms_BAE",
+  "petrarchive_rvf",
+  "htr_ita79_dante",
+  "htr_ita583_teseida",
+  "laeme_havelok",
+  "mvn_bs",
+  "mvn_vds",
+  "cremma_lat6395_medea",
+  "htr_arsenal1046_ovid",
+  "galli_fr1376_erec",
+  "dm_kaufmann",
+  "syr_onb1_gospels"
+ ],
+ "feasibility_gate": {
+  "n_texts": 20,
+  "n_languages": 10,
+  "languages": [
+   "Castilian",
+   "French",
+   "German",
+   "Hebrew",
+   "Italian",
+   "Latin",
+   "Middle Dutch",
+   "Middle English",
+   "Middle Low German",
+   "Syriac"
+  ],
+  "n_hands": 20,
+  "genre_classes": [
+   "documentary",
+   "legal/learned compilation",
+   "literary verse",
+   "religious/didactic prose",
+   "scripture"
+  ],
+  "compilations": 6,
+  "by_class": {
+   "L": {
+    "texts": 15,
+    "languages": 8,
+    "callable": true
+   },
+   "N": {
+    "texts": 5,
+    "languages": 4,
+    "callable": true
+   }
+  },
+  "checks": {
+   "texts_ge_20": true,
+   "languages_ge_6": true,
+   "hands_ge_12": true,
+   "genre_classes_ge_3": true,
+   "compilation_ge_1": true,
+   "class_L_5_texts_3_languages": true,
+   "class_N_5_texts_3_languages": true
+  },
+  "overall_minimums_met": true,
+  "p5_lt_8_subset": {
+   "texts": 6,
+   "languages": 3
+  }
+ },
+ "proposed_N": {
+  "smallest_analysable": 1862,
+  "smallest_text": "htr_ita583_teseida",
+  "N_unclamped": 1800,
+  "N": 1800
+ },
+ "judgements_to_confirm": {
+  "cremma_penn909_eneydes": "word division: dataset documentation says spacing is manuscript in some transcriptions and lexical in others, without saying which (strict application; flagged)",
+  "cremma_bodmer168_otinel": "word division: as Penn 909 (same dataset documentation; flagged)",
+  "mvn_vds": "word division: the edition separates words only where the scribe's spacing is ambiguous and joining gives odd compounds; read as a local rule, not editorial word division (passes; flagged)"
+ },
+ "sensitivity_to_judgements": {
+  "vds_strict_fail": {
+   "n_texts": 19,
+   "n_languages": 10,
+   "n_hands": 19,
+   "overall_minimums_met": false,
+   "N": 1800,
+   "by_class": {
+    "L": {
+     "texts": 14,
+     "languages": 8,
+     "callable": true
+    },
+    "N": {
+     "texts": 5,
+     "languages": 4,
+     "callable": true
+    }
+   }
+  },
+  "cremma_medieval_pass": {
+   "n_texts": 22,
+   "n_languages": 10,
+   "n_hands": 22,
+   "overall_minimums_met": true,
+   "N": 1800,
+   "by_class": {
+    "L": {
+     "texts": 17,
+     "languages": 8,
+     "callable": true
+    },
+    "N": {
+     "texts": 5,
+     "languages": 4,
+     "callable": true
+    }
+   }
+  },
+  "both": {
+   "n_texts": 21,
+   "n_languages": 10,
+   "n_hands": 21,
+   "overall_minimums_met": true,
+   "N": 1800,
+   "by_class": {
+    "L": {
+     "texts": 16,
+     "languages": 8,
+     "callable": true
+    },
+    "N": {
+     "texts": 5,
+     "languages": 4,
+     "callable": true
+    }
+   }
+  }
+ }
+}

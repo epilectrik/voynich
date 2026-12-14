@@ -1,6 +1,6 @@
-# PHASE_821 pre-registration (v2.1, after the lean-expert design audit)
+# PHASE_821 pre-registration (v2.2, after the lean-expert design audit)
 
-**Status:** DRAFT v2.1 (2026-12-13; v2.1 changes rule (a) to a difference test, §5, after a synthetic power check). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
+**Status:** DRAFT v2.2 (2026-12-13). v2.1 changed rule (a) to a difference test (§5) after a synthetic power check; v2.2 writes in the panel as built, N = 1,800 and the build judgement calls (§2). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
 been computed.
 - **History:**
   1. scoping v1, then a lean scoping audit (REVISE SCOPE);
@@ -97,6 +97,37 @@ plus lines beginning with a fragment. The value is recorded at the freeze.
 | 20 | *Otinel* (Bodmer 168), verse-initial letter rejoined | French | L | MANIFEST (d) |
 | 21 | Mishnah, Kaufmann A 50 | Hebrew | N (run-on, fillers) | Digital Mishnah |
 | 22 | Gospels, ÖNB Cod. Syr. 1 | Syriac | N (run-on) | Syriac HTR Winter School |
+
+**Panel as built (v2.2; supersedes the table above for the freeze).** From `results/build821_report.json` (`decisive_final`, in this order; text_index = position, B = 0). CORPUS_SPEC §4 lists ten judgement calls, all adopted as written there, and the confirmation pass reviews them. They include: the cremma-medieval texts Penn 909 and Bodmer 168 fail the word-division rule, because that dataset states some transcriptions use lexical spacing without saying which, and there is no French alternate; Vanden Stock passes, because its edition imposes word division only where the scribe's spacing is ambiguous, the same local fallback as the CATMuS guidelines, and it is verified as verse one per line (class L).
+
+| # | text_id | Title | Language | Class | Analysable tokens |
+|---|---|---|---|---|---|
+| 1 | `ref_F069_ring` | Heinrich Wittenwiler, Der Ring (Munich, BSB, cgm 9300) | German | L | 15341 |
+| 2 | `ref_F002_runtinger` | Runtingerbuch, Matthaeus Runtinger's entries (Regensburg, Stadtarchiv, Histor. II,1) | German | N | 8205 |
+| 3 | `ref_F024_maerterbuch` | Maerterbuch (Klosterneuburg, Stiftsbibliothek, Cod. 713) | German | L | 19113 |
+| 4 | `ren_hartebok` | Hartebok (Hamburg, SUB, Cod. in scrin. 102c) | Middle Low German | L | 25494 |
+| 5 | `ren_spieghel` | Spieghel der leyen (Muenster, Dioezesanbibliothek, Ms. G4 57) | Middle Low German | N | 17325 |
+| 6 | `ren_veckinchusen` | Hildebrand Veckinchusen, letters (Tallinn, Stadtarchiv, Bh 81 i-ii) | Middle Low German | N | 14326 |
+| 7 | `hsms_RIM` | Pero López de Ayala, Rimado de palacio (BNE MSS/4055) | Castilian | L | 40499 |
+| 8 | `hsms_ALX` | Libro de Alexandre (BNE VITR/5/10) | Castilian | L | 36614 |
+| 9 | `hsms_BAE` | Cancionero de Baena (BnF esp. 37) | Castilian | L | 104913 |
+| 10 | `petrarchive_rvf` | Petrarch, Rerum vulgarium fragmenta (Vat. lat. 3195) | Italian | L | 37297 |
+| 11 | `htr_ita79_dante` | Dante, Commedia (Paradiso I-), BnF ita. 79 | Italian | L | 2190 |
+| 12 | `htr_ita583_teseida` | Boccaccio, Teseida, BnF ita. 583 | Italian | L | 1862 |
+| 13 | `laeme_havelok` | Havelok the Dane (Oxford, Bodleian Library, Laud Misc 108, fols. 204r-219va) | Middle English | L | 16133 |
+| 14 | `mvn_bs` | Het Blauwe Schuit-handschrift (Den Haag, KB 75 H 57) | Middle Dutch | L | 13876 |
+| 15 | `mvn_vds` | Het handschrift Vanden Stock (Brussel, KBR, II 116) | Middle Dutch | L | 5412 |
+| 16 | `cremma_lat6395_medea` | Seneca, Medea (from v. 284), BnF lat. 6395 | Latin | L | 2164 |
+| 17 | `htr_arsenal1046_ovid` | Ovid, Metamorphoses I, BnF Arsenal 1046 | Latin | L | 2418 |
+| 18 | `galli_fr1376_erec` | Chretien de Troyes, Erec et Enide, BnF fr. 1376 | French | L | 3400 |
+| 19 | `dm_kaufmann` | Mishnah (Kaufmann A 50) | Hebrew | N | 172561 |
+| 20 | `syr_onb1_gospels` | Gospels (ÖNB Cod. Syr. 1) | Syriac | N | 22032 |
+
+- **Composition:** 20 texts in 10 languages, 20 hands, 5 genre classes and 6 compilations; the feasibility gate passes with no margin. Class L holds 15 texts in 8 languages; class N holds 5 texts in 4 languages.
+- **Pure run-on texts for C4:** `ren_spieghel`, `ren_veckinchusen`, `syr_onb1_gospels`.
+- **N = 1,800**: the smallest decisive text, `htr_ita583_teseida`, holds 1,862 analysable tokens.
+- **P5:** 14 of the 20 are phrase-repeating. The P5 < 8 subset is 6 texts in 3 languages, all class L, so rule (b) on that subset is report-only (§1).
+- **Sensitivity to the judgement calls** (build report): with Penn 909 and Bodmer 168 admitted, the panel would hold 22 texts; on a strict reading of Vanden Stock it would hold 19, and the gate would fail.
 
 - **Vanden Stock (15).** The summary calls it prose, but the XML encodes verse, and only 0.5% of its tokens carry an
   abbreviation sign. The manuscript layout is verified from the facsimile description or the edition's introduction

@@ -30,6 +30,7 @@ P_GRID = (0.05, 0.1, 0.2, 0.4, 1.0)
 P_B = {'init': 0.14, 'fin': 0.20}
 POWER_SEEDS = 5
 MARK_I, MARK_F = '⁩I', '⁩F'
+PURE_RUNON = {'ren_spieghel', 'ren_veckinchusen', 'syr_onb1_gospels'}   # PRE_REGISTRATION section 6 C4
 ARM = {'main': 0, 'c1': 1, 'c2': 2, 'c4': 3, 'plant': 10, 'power': 50}
 
 LOG = None
@@ -114,13 +115,15 @@ def load_panel(smoke):
                           'pure_runon': k % 4 == 0, 'pages': pages, 'built': None})
         return panel, 1500
     rep = json.loads((RES / 'build821_report.json').read_text(encoding='utf-8'))
+    meta = {t['text_id']: t for t in rep['texts']}
     panel = []
-    for k, t in enumerate(rep['decisive'], start=1):
-        built = json.loads((PH / 'data/built' / f"{t['text_id']}.json").read_text(encoding='utf-8'))
+    for k, tid in enumerate(rep['decisive_final'], start=1):      # text_index = position in the frozen list (B = 0)
+        t = meta[tid]
+        built = json.loads((PH / 'data/built' / f'{tid}.json').read_text(encoding='utf-8'))
         pages, _ = G.retain(built)
-        panel.append({'text_id': t['text_id'], 'index': k, 'lang': t['language'], 'cls': t['class'],
-                      'pure_runon': bool(t.get('pure_runon')), 'pages': pages, 'built': built})
-    return panel, int(rep['N'])
+        panel.append({'text_id': tid, 'index': k, 'lang': t['language'], 'cls': t['class'],
+                      'pure_runon': tid in PURE_RUNON, 'pages': pages, 'built': built})
+    return panel, int(rep['proposed_N']['N'])
 
 
 def summarise_all(recs):
