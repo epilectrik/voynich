@@ -261,3 +261,220 @@ manual browser download.
 - **Q13. Deduplication.** ReM `Y` files (alternative transcriptions of the same manuscript), ReF.UP (duplicates of
   ReF.MLU), ReN texts sharing a codex (Stockholm Vu 73; Helmstedt Cod. Guelf. 1203), Gent UB 1374 (in both MVN and
   Herne), and Laud Misc 108 (LAEME and AEME): dedupe by shelfmark before freezing.
+
+---
+
+## (d) Follow-up scouting
+
+**Date:** 2026-12-13, after SCOPING v2.1 §9. **Scope:** the Latin gap (Q8), the split rates of texts 10, 21, 22 and 23,
+and other languages where cheap.
+
+**What was computed.** The same inventory counts as before: tokens, lines, and line-end split counts. Two things are new.
+- A *lexical screen* for unmarked splits. At each line boundary not already flagged as a split, it tests whether the last
+  word plus the next line's first word occurs at least twice as a whole word inside lines, while one of the two parts
+  never does. It counts splits; it computes no line-position statistic. It finds only splits whose whole word recurs, so
+  it is a lower bound on unmarked splits.
+- A *fragment-start screen*: a short, lower-case line-initial word that never occurs inside a line. Hits were read by eye.
+
+No Voynich data was touched.
+
+**Where things are.**
+- Scripts, all run with `python -I`: `../scripts/scout/followup/`.
+  - `mvn_split_verify.py`, `mvn_lang_lines.py`: MVN TEI.
+  - `mnl_blacklab_splits.py`: Corpus Middelnederlands.
+  - `petrarchive_lines.py`: Petrarchive.
+  - `alto_split_profile.py`, `sourcedoc_split_profile.py`: ALTO, and TEI with a `sourceDoc`.
+  - `catmus_meta_columns.py`, `catmus_meta_summary.py`: CATMuS. These read only the text and metadata columns, by HTTP
+    range requests; no line images were downloaded.
+  - `faithful_tei_profile.py`: Faithful Transcriptions.
+- New samples, about 50 MB in all:
+  - `petrarchive/content/` (104 charta files);
+  - `corpus_middelnederlands/followup/` (Hattem parts 02, 12, 21);
+  - `catmus_medieval/followup*/` (column extracts);
+  - `cremma/{latin6395, bodmer_168-otinel, vaticane_reg_lat_1616-otinel, pennsylvania_codex_909-eneide,
+    bnf_fr_22549-septSages, kbr_9232-examensMoraux}/`;
+  - `htromance/{arsenal1046, lat8001, bnf-it-79, bnf-it-583}/`;
+  - `gallicorpora/full_*.xml`;
+  - `faithful_transcriptions/`.
+- `data_scout/` now holds about 0.59 GB.
+
+**Split rate.** Split boundaries divided by line boundaries (lines − 1) within a text.
+- "Marked" counts the scribe's hyphens, hyphens the editor supplied, and no-whitespace joins at `<lb/>`.
+- Lexical candidates are reported separately. Marked plus lexical gives the upper figure.
+
+**Access note, for the user's judgement.** The `robots.txt` of `corpusmiddelnederlands.ivdnt.org` (Cloudflare-managed)
+allows `User-agent: *`, but:
+- it carries `Content-Signal: search=yes, ai-train=no, use=reference`;
+- it disallows named AI crawlers (ClaudeBot, anthropic-ai, Claude-Web).
+
+This pass fetched three Hattem documents through the BlackLab API (6.8 MB), on top of the earlier pass's samples, for
+counts only, as reference use with no training. Nothing more will be fetched there without the user's decision.
+
+**Resolution (2026-12-13, at the main session):** because the site's robots.txt disallows ClaudeBot by name, every file fetched
+from corpusmiddelnederlands.ivdnt.org (both passes) was deleted from `data_scout/`, and the source is excluded from
+PHASE_821. Hattem C 5 (text 23) was descriptive-only anyway (split rate 0.127–0.138); its counts above stay as recorded. Every other source
+fetched here was GitHub, Zenodo, Hugging Face, or a Huygens or DBNL information page. No registration was needed, and no
+personal data was sent.
+
+### (d1) Verified split rates: texts 10, 21, 22, 23
+
+| # | Text | Lines | Tokens | Splits, marked | Lexical screen | Split / line | Verdict |
+|---|---|---|---|---|---|---|---|
+| 10 | Petrarch, *RVF* (Vat. lat. 3195) | 4,090 | 48,766 word tokens (55,414 with punctuation) | 1 line ending in a hyphen; 0 verses encoded across two line units | n/a (whole verses per line) | **0.0002** | **decisive, USABLE** |
+| 21 | *Blauwe Schuit* manuscript (KB 75 H 57) | 2,738 | 16,166 | 0 | 0 | **0.000** | **decisive, USABLE** |
+| 22 | Heber-Serrure codex (Gent UB 1374) | 7,034 | 77,622 | 1,411 = 666 scribal `<c type="shy">` + 3 plain "-" + 742 editor-supplied | 22 (0.003) | **0.201** (≤ 0.204) | split class (descriptive) |
+| 23 | Hattem C 5, parts 02, 06, 12, 21 (of 22) | 9,183 | 53,125 | 1,166 `<pc>-</pc>` before `<lb/>` | 103 (0.011) | **0.127** (≤ 0.138) | split class (descriptive, with work) |
+
+**Text 10, Petrarchive (Vat. lat. 3195).**
+1. *Access / licence.* GitHub `Petrarchive/The-Petrarchive`, `content/c*.xml`: 104 charta files, 4.0 MB. The repository
+   `LICENSE` is TEI Boilerplate's (CC BY 3.0); the edition's site footer says CC BY 4.0. Two test files were skipped
+   (`c026r_donna`, `c026r_test`). [S]
+2. *Line source.* Petrarch's 31-line ruled canvas.
+   - Each `<lg type="dblvrs|trplvrs|single">` is one manuscript line holding 2, 3 or 1 verses.
+   - Each `<l>` outside such a group is one line (sestine in columns).
+   - `@corresp="#canvasline"` is missing on some groups, so the group structure defines lines, not the attribute.
+   - Units: 3,522 two-verse, 127 three-verse, 129 one-verse, 394 lone `<l>`, 2 prose lines. [S]
+3. *Split marking.* No element lets a word straddle two lines: 0 `@part`, 0 `<lb/>` inside `<l>`. One line ends in "-".
+   The edition places whole verses on canvas lines. [S]
+4. *Abbreviations.* `<choice><abbr>/<expan>` through DOCTYPE entities (the parser expands them); kept. `<orig>/<reg>`
+   keeps the manuscript word division (`chel`, `laspetta`). `<supplied>` punctuation is to be dropped. [S]
+5. *Layout.* Line-unit (paired) under Q5: two verses per line in sonnets, two or three in canzoni, one in sestine.
+   13.5 tokens per line. [S]
+6. *Language, date, hand, tokens.* Italian, 1366–74.
+   - Hands: Giovanni Malpaghini (ff. 1r–38v, 53r–62r) and Petrarch (ff. 38v–49r, 62r–72v). [D, from catalogue and
+     facsimile descriptions found by search; not checked in the edition]
+   - One codex, so one hand cluster (Q2).
+   - 4,090 lines, 48.8k word tokens. [S]
+7. *Problems.* None for the decisive rule. The diplomatic layer is abbr plus orig, with expan, reg and supplied
+   dropped.
+
+**Text 21, Blauwe Schuit manuscript (KB 75 H 57).**
+1. *Access / licence.* `HuygensING/mvn-xml`, `bs/bs.xml`. CC BY-SA 4.0 in the file header and on the web edition;
+   Zenodo 10.5281/zenodo.8396664. [S]
+2. *Line source.* `<lb n xml:id>` marks manuscript lines: 2,709 `<l>`, 0 `<p>`, 60 heads. [S]
+3. *Split marking.* 0 scribal hyphens, 0 hyphens supplied by the editor, 0 no-whitespace joins, 0 lexical candidates. [S]
+4. *Abbreviations.* `<choice><abbr>…<g/></abbr><expan>…<ex/></expan>`. 10.7% of tokens carry a sign. [S]
+5. *Layout.* Line-unit, one verse per line.
+6. *Language, date, hand, tokens.* Middle Dutch with German colouring. c. 1442 (watermarks), probably Holland.
+   - Two collaborating hands in littera cursiva: A wrote ff. 1r1–27r1, B wrote ff. 27r2–67v20. [D, edition summary]
+   - Edited by Brinkman, diplomatic with a "strenge benadering" (strict approach). [D]
+   - 16,166 tokens. [S]
+7. *Problems.* No collation statement; readers are referred to the photographs. [D]
+
+**Text 22, Heber-Serrure codex (Gent UB 1374).**
+1. *Access / licence.* `HuygensING/mvn-xml`, `hbsr/hbsr.xml`; CC BY-SA 4.0. [S]
+2. *Line source.* Manuscript `<lb>`; verse is written run-on, 11.0 tokens per line. [S]
+3. *Split marking.* Complete. The scribe's own hyphens are `<c type="shy">` (666, plus 3 plain "-"). Where the scribe
+   wrote none, the editor adds `<supplied><c type="shy">-</c></supplied>` (742).
+   - Unmarked splits are therefore present in the manuscript: 53% of all splits.
+   - They are recoverable from the edition.
+   - The earlier entry ("scribal hyphens 1,427") counted both kinds as scribal. [S]
+4. *Abbreviations.* abbr kept; 36.6% of tokens carry a sign. [S]
+5. *Layout.* Run-on verse.
+6. *Language, date, hand, tokens.* Middle Dutch, second half of the 14th c. One copyist, the "Tweede Partie-kopiist"
+   (the Speculum scribe), per the `handNote`.
+   - **Hand-made:** transcribed from photographs, then collated in situ with the original (`sourceDesc`). [S]
+   - 77,622 tokens.
+7. *Problems.* The split rate, 0.20, fails the 0.03 cap.
+
+**Text 23, Hattem C 5.**
+1. *Access / licence.* Corpus Middelnederlands (INT) BlackLab `docs/<pid>/contents`. DBNL `_hat001hatt03_01` (WEMAL
+   edition, 2017; colofon: "redactionele ingrepen: geen"). See the access note above. [S, D]
+2. *Line source.* `<lb n>` manuscript lines; `<w>` tokens; editor notes as `<note resp="editor">`. [S]
+3. *Split marking.* A split word becomes two `<w>`, with `<pc>-</pc>` before `<lb/>`.
+   - Parts 02, 06, 12 and 21: 1,166 hyphen splits in 9,183 lines, 0.127. By part: 0.129 / 0.132 / 0.129 / 0.120.
+   - The screen finds 103 more boundaries with no "-" (e.g. `brin|ghet`, `licha|me`, `Ga|lien`). So unmarked splits
+     exist and are **not** flagged.
+   - The origin of the "-" is not stated in the DBNL colofon. [S, D] The unflagged splits suggest the hyphens reproduce
+     the scribe's. [I]
+4. *Abbreviations.* Expansions as `<expan>` inside `<seg>` (marked); 18–32% of tokens. [S]
+5. *Layout.* Entries (recipes) start lines; text is run-on inside an entry.
+6. *Language, date, hand, tokens.* Middle Dutch, 15th c. (DBNL). Hands not documented in the material scouted.
+   - Hand-made scholarly edition, not HTR. [D]
+   - 53,125 tokens in the four parts, about 143k in the whole codex.
+7. *Problems.* Fails the cap. The split class would need a word-break model for the unflagged splits.
+
+### (d2) Latin (Q8)
+
+| Source | 1 Access / licence | 2 Lines | 3 Splits | 4 Abbreviations | 5 Layout | 6 Language, date, hand, tokens | 7 Problems | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| **Paris, BnF, lat. 6395**: Seneca, *Medea* (from v. 284) | CREMMA Medii Aevi, `HTR-United/CREMMA-Medieval-LAT/data/Latin6395`, 3 double-page ALTO; CC BY 4.0 [S] | ALTO lines in SegmOnto zones: main zone 622 lines; margin 49 (speaker names); running titles 7 [S] | 0 hyphen-final; 0 lexical candidates in 610 boundaries; all 20 fragment-start hits are verse-initial words. Split **0.000** [S]. CATMuS rule: a hyphen only if written [D] | Graphemic, unexpanded (ũ, ꝑ, q̃, ꝯ) [S, D] | Line-unit verse (drama; a change of speaker gives half-lines) | Latin, **14th c.**, Semitextualis libraria, one hand [D, README]; **3,171** main-zone tokens [S] | Short (6 pages). Transcription credited to the SCTA project, with corrections for abbreviations [D]. Margin speaker labels to drop. A copy of an ancient text | **USABLE (decisive)** |
+| **Paris, BnF, Arsenal 1046**: Ovid, *Metamorphoses* I (ff. 1r–5v) | HTRomance `medieval-latin/data/bnf-arsenal-ms-1046`, 10 ALTO pages; CC BY 4.0 [S] | 387 main-zone lines (2 interlinear) [S] | 0 hyphen-final; 1 lexical candidate (a numeral). By eye, 1–2 overflowing verses continue on the next line (`muta \| stis`; perhaps `mina…\|tia`). Split **0.003–0.005** [S] | Unexpanded (tñ, ẽ, ꝗ, &) [S] | Line-unit verse (hexameters) | Latin, **15th c.**, Humanistica [D]; **2,464** tokens [S] | Short; interlinear lines to drop | **USABLE (decisive)** |
+| **Paris, BnF, lat. 8001**: Ovid, *Metamorphoses* XI | HTRomance, 5 ALTO pages; CC BY 4.0 | 491 main-zone lines | 0 / 0. Split 0.000 [S] | Unexpanded | Line-unit verse | Latin, 13th c.; 3,163 tokens [S] | The same work as Arsenal 1046 (one witness per work, Q2); out of period | **Alternate** |
+| **CATMuS Latin prose, 14th–15th c., ≥ 2,000 tokens**. 14th c.: BnF lat. 15168 (6,196 tok), Sorbonne 193 (8,127), Mazarine 915 (5,742), Leipzig UB 758 (4,367), BnF lat. 14354 (4,076; 13th c. per HTRomance), NAL 775 (3,104), lat. 7720 (2,869), Arras 315 (2,416), NAL 730 (2,429), AN LL 108A / 108B (3,257 / 2,474), NLS Adv. 34.5.3 (2,165). 15th c.: BL Nero E VI (11,651), Lisbon BN il. 135 / 134 (Trevet; 7,932 / 4,766), AN LL 125 (3,197), Laur. Plut. 53.08 (2,983), Pal. lat. 373 (2,358), BIU Santé 5119 (2,061) | HF `CATMuS/medieval`, CC BY 4.0; column-only reads [S] | Manuscript lines, but shuffled within a shelfmark. The source repositories keep page order: CREMMA, HTRomance, HTRogène, DEEDS, ANR LIBER [S, D] | Hyphen only if written: hyphen-final share 0.00–0.14. Samples show unmarked splits (lat. 15168 lines begin "bant." and end "co", "no") [S] | Unexpanded [S] | Run-on prose (treatises, registers, narratives) | Latin, 14th–15th c.; 2–12k tokens per shelfmark [S] | High or unknown split. Rebuild order from the source repository; word-break model needed | **Split class** (with work); not decisive |
+| **Faithful Transcriptions** (Zenodo 5582483): UBL Ms 758 (Latin with German), SBB Hdschr. 25 (Latin book of hours) | Zenodo, CC0; 1.4 MB TEI [S] | `sourceDoc`, `<line>`, `<w>` [S] | No split marking. Lexical screen ≥ 0.11 (Ms 758) and ≥ 0.038 (Hdschr. 25) [S] | `<choice><abbr>/<expan>` [S] | Run-on prose; hours | 14th–15th c.; Ms 758: 1,094 lines, 10,321 tokens; Hdschr. 25: 1,926 tokens [S] | Crowd transcription (Transkribathon 2021); correction level not documented | Split class / below 2k |
+| TranscriboQuest 2025 Medieval Latin (Zenodo 17062009) | CC BY-NC-SA | — | — | — | Glosses | 735 transcribed lines across 12 manuscripts [D] | Too small | **NOT USABLE** |
+| Himanis Guérin (Zenodo 5535306; HF `Teklia/Himanis-line`) | CC BY 4.0 / MIT | Edition text aligned to manuscript lines [D] | — | Base text is Guérin's 1881–1919 edition; sample lines are normalised and expanded (accents, apostrophes, punctuation) [S]. Mostly French [S] | Registers | 14th–15th c.; about 30k lines | Edition text; fails item 4 | **NOT USABLE** |
+| monasterium.net (CEI) | Per-charter CEI XML; depth of encoding varies [D] | Variable | — | — | Charters | — | Not sampled. Charters are short (hundreds of tokens), pooling merges writers into one hand cluster (Q2), and prose charters split often | Not pursued |
+| Other HTR-United Latin: Paris Bible Project, DISTINGUO, Königsfelden, Gwalther (1540–80), Caroline Minuscule | CC BY 4.0 [D] | Manuscript lines | — | — | Prose | — | Small per hand (PBP: 1,700 lines, >10 hands; Caroline: 457 lines), or prose (split class at best). Guidelines for DISTINGUO and Königsfelden not checked | Not checked further |
+
+**Latin result.** Two decisive texts, both verse and both short: BnF lat. 6395 (Seneca, 14th c., 3,171 tokens) and BnF
+Arsenal 1046 (Ovid, 15th c., 2,464 tokens). No low-split Latin prose was found. Latin therefore enters the decisive
+panel in the line-unit class only, and the scope sentence should say so.
+
+### (d3) Other languages, and Middle Dutch additions
+
+| Source | 1 Access / licence | 2 Lines | 3 Splits | 4 Abbreviations | 5 Layout | 6 Language, date, hand, tokens | 7 Problems | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| **Philadelphia, UPenn, Ms. Codex 909**: Octavien de Saint-Gelais, *Eneydes* | CREMMA medieval, `HTR-United/cremma-medieval/data/pennsylvania_codex_909-eneide`, 32 ALTO pages; CC BY 4.0 [S] | Two columns (MainZone#1 / #2); 2,507 lines [S] | 0 hyphen-final, 0 lexical, 0 fragment starts. Split **0.000** [S] | Graphemic, unexpanded (CREMMA) [D] | Line-unit verse (decasyllabic couplets) | **Middle French**; c. 1505–10 (Penn exhibit; catalogue range 1450–1510; CATMuS tags it 15th c.), lettre bâtarde [D]; **16,833** tokens [S] | Out of period (early 16th c.); allowed by Q11 | **USABLE (decisive)** |
+| **Paris, BnF, fr. 1376**: Aimon de Varennes, *Florimont*; Chrétien, *Erec et Enide* | Gallicorpora `HTR-MSS-15e-Siecle`, assembled TEI with `sourceDoc`; CC0 [S] | 709 main-zone lines [S] | 0 hyphen-final. The 7 lexical hits are drop capitals encoded as their own line (`L \| I uilains`). Split **0.000** once `DropCapitalLine` is merged [S] | Unexpanded (sõ, mľt, Q̾) [S] | Line-unit verse (octosyllables; some verses written as two half-lines beside a miniature) | **Old French**; 1285–1315 (Gallica record) [S]; **3,910** tokens | Drop-capital lines to merge. Edge of the period | **USABLE (decisive)** |
+| **Cologny, Bodmer 168**: *Chanson d'Otinel* | CREMMA medieval, 23 ALTO pages; CC BY 4.0 [S] | 1,962 lines [S] | 0 hyphen-final. The 7 lexical hits are detached initials. Split **0.000** [S] | Unexpanded | Line-unit verse (laisses). The verse-initial letter stands apart in a column and is transcribed as a separate token (about 529 line starts) | Old French, 13th c.; **14,607** tokens [S] | Out of period. The initial-letter column needs a declared tokenisation rule (merge, or keep as a line-initial form) | **USABLE WITH WORK** (decisive candidate) |
+| Vatican, Reg. lat. 1616: *Otinel* | CREMMA medieval, 52 pages | 1,761 lines | 0.000 [S] | Unexpanded | Verse | Old French; 12,938 tokens | The same work as Bodmer 168 | Descriptive |
+| French prose: BnF fr. 22549 (*Sept Sages*, 14th c., 13.4k tokens), KBR 9232 (*Examens moraux*, 15th c., 8.9k), BnF fr. 185 (15th c., 8.9k) | CREMMA / Gallicorpora | Manuscript lines | Lexical screen 0.09 / 0.03 / 0.08; fragment starts 0.13 / 0.08 / 0.11 [S] | Unexpanded | Run-on prose | — | Unmarked splits frequent | Split class |
+| **Paris, BnF, ita. 79**: Dante, *Commedia* (*Paradiso* I–, ff. 54r–56r) | HTRomance `medieval-italian`; CC BY 4.0 [S] | 416 lines [S] | 0 / 0. Split **0.000** [S] | Unexpanded (ꝑ, pẽde) [S] | Line-unit (terza rima, a verse per line) | Italian, 14th c.; **2,404** tokens | Short | **USABLE (decisive)** |
+| **Paris, BnF, ita. 583**: Boccaccio, *Teseida* (ff. 41r–43r) | HTRomance; CC BY 4.0 [S] | 360 lines [S] | 0 / 0. Split **0.000** [S] | Unexpanded | Line-unit (ottava rima) | Italian, 15th c.; **2,135** tokens | Short | **USABLE (decisive)** |
+| Milan, Triv. 1080 (*Commedia*, 1337); Vat. Ott. lat. 2373 (*Commedia*) | CATMuS (eDante) | 428 / 447 lines | Hyphen-final 0 [S]; source order not checked | Unexpanded | Verse | Italian, 14th c.; 2,827 / 2,786 tokens | The same work as ita. 79 | Alternates |
+| **Brussels, KBR, II 116**: handschrift Vanden Stock | `HuygensING/mvn-xml`, `vds/vds.xml`; CC BY-SA 4.0 [S] | 962 lines; 1,722 `<l>`, 3 `<p>` [S] | 0 marked, 0 lexical. Split **0.000** [S] | `<choice><abbr>/<expan>`; only 72 signs (0.5% of tokens) [S] | Line-unit verse | Middle Dutch, 15th c., **one scribe** (three codicological units) [D, summary]; **5,289** tokens [S] | The summary calls most texts prose, but the XML encodes verse lines: check the layout on the images | **USABLE (decisive)** |
+| **Brussels, KBR, II 144**: handschrift Serrure | `HuygensING/mvn-xml`, `serrure/serrure.xml`; CC BY-SA 4.0 [S] | 8,209 lines; per `xml:lang`: Dutch 6,547, German 1,521 [S] | The scribe's hyphen is written as text "-": Dutch 54 (0.008), plus at most 7 lexical candidates. Split **≤ 0.010** [S] | Inline `<ex>` (expansion marked; sign shape lost) [S] | Mixed: 5,906 `<l>`, 497 `<p>` | Dutch of the Dutch–German border (hand A: around Sittard, Maastricht, Aachen); **16th c.** (hand A c. 1555; ff. 1r–113v); hands A–D plus w–z [D]; Dutch 44,430 tokens [S] | Out of period. Hand A must be isolated by folio (hand B's German riddles excluded). "woordscheiding en aaneenschrijving vaak onduidelijk" (word division in the manuscript is often unclear) [D] | **USABLE WITH WORK** (decisive candidate under Q11) |
+| Catalan (CATMuS: BnF esp. 98, 15th c., 2,589 tokens; esp. 563, 14th c., 2,504) | HTRomance Spain | Manuscript lines | Hyphen-final 0; unmarked splits not checked | Unexpanded | Prose | — | Prose; the only verse set (esp. 225) is 16th c. with 1,352 tokens | Split class at best; no decisive Catalan |
+| Occitan, Venetian, Galician, Navarrese (CATMuS) | — | — | — | — | — | Files of 3–35 MB, under 2,000 tokens each; except Venetian ita. 783 (Dandolo, prose, 6.4k characters). Galician esp. 37 belongs to the *Cancionero de Baena* codex (text 9's hand cluster) | Too small / same codex | NOT USABLE |
+| Old Czech, Old Polish, Greek, Coptic, Armenian, Georgian, Ethiopic, Old Irish | — | — | — | — | — | — | No source beyond those in (a) | Not found |
+
+All CATMuS-guideline sources (CREMMA, HTRomance, Gallicorpora) are HTR ground truth transcribed by hand. Gallicorpora
+names its transcriber; the CREMMA and HTRomance guidelines are in the cited paper [D]. None of these sources is an
+HTR-only layer.
+
+### (d4) Updated decisive count (SCOPING §9 rules)
+
+**Decisive now:** split ≤ 0.03 verified, ≥ 2,000 tokens, hand-made transcription, one witness per work, at most 3 per
+language.
+
+| Language | Decisive now | With work | Texts |
+|---|---|---|---|
+| German (MHG + ENHG) | 2 | +1 alternate (e.g. Märterbuch, Klosterneuburg Cod. 713, 0.001) | 1, 2 |
+| Middle Low German | 3 | — | 4, 5, 6 |
+| Castilian | 3 | — | 7, 8, 9 |
+| Italian | **3** | (Triv. 1080 alternate) | 10 (split verified 0.0002), BnF ita. 79, BnF ita. 583 |
+| Middle English | 1 | +1 (19, Piers Plowman W; permission) | 18 |
+| Middle Dutch | **2** | +1 (KBR II 144, hand A) | 21 (verified 0.000), KBR II 116 |
+| **Latin** | **2** | (BnF lat. 8001 alternate) | BnF lat. 6395, BnF Arsenal 1046 |
+| **French** | **2** | +1 (Bodmer 168) | Penn Codex 909, BnF fr. 1376 |
+| Hebrew | 1 | — | 11 |
+| Arabic | 3 | — | 14, 15, 16 |
+| Syriac | 1 | — | 17 |
+| **Total** | **23** (11 languages) | **27** | |
+
+- **Moved out of the decisive count:**
+  - text 22 (split 0.20) and text 23 (split 0.13), now in the descriptive split class;
+  - text 12 (HTR v0.9) and text 13 (the same work as 11) stay out (Q2, Q12).
+- **§4 minimums:**
+  - 20 texts: met (23);
+  - 6 languages: met (11);
+  - 12 independent hands: met (23 manuscripts; Petrarch's and the Blauwe Schuit's two hands are one cluster each);
+  - at most 3 per language: met;
+  - at least 3 genre classes: met;
+  - compilations: met (Hartebok, Baena, Kaufmann, Blauwe Schuit, Vanden Stock);
+  - layout classified: met.
+- **In period (14th–15th c.):** 17 of the 23. Counted in: Havelok (c. 1300–25), and fr. 1376 (1285–1315) at the edge.
+  Out of period: Penn Codex 909 (c. 1505–10), Hebrew, Arabic and Syriac.
+- **Layout balance (to declare in the pre-registration):**
+  - 15 of the 23 are line-unit verse, including every Latin, French, Italian and Middle Dutch text.
+  - Run-on or entry-structured texts with near-zero splits: 2, 5, 6, 11, 14–17.
+  - Low-split run-on prose in Latin script is still represented only by German and Middle Low German texts (2, 5, 6).
+- **Small N.** Several new texts are just above the 2,000-token floor: ita. 583 (2,135), ita. 79 (2,404), Arsenal 1046
+  (2,464), lat. 6395 (3,171), fr. 1376 (3,910). The matched-N bootstrap has to be set with them in view.
+- **Before the freeze:**
+  - hash each text;
+  - fix the tokenisation rules for drop-capital lines (fr. 1376) and detached initials (Bodmer 168);
+  - check KBR II 116's layout on the images;
+  - isolate KBR II 144 hand A by folio.

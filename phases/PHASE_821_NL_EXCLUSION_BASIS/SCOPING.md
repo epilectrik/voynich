@@ -201,3 +201,36 @@ pre-registration before any NL statistic.
 That is below the minimum of 20. The candidates to reach it are Middle Dutch texts 22 and 23 (unmarked splits to
 verify), Old Norse (Menota) and MEG-C (both need a person to download), and any Latin text the search finds. If 20 is
 not reached, the feasibility gate (§4) applies.
+
+**Follow-up scouting** (MANIFEST §(d)).
+- **The decisive count is 23 texts in 11 languages** under the §9 rules, and 27 with more work:
+
+  | Language | Decisive |
+  |---|---|
+  | German | 2 |
+  | Middle Low German | 3 |
+  | Castilian | 3 |
+  | Italian | 3 |
+  | Middle English | 1 |
+  | Middle Dutch | 2 |
+  | Latin | 2 |
+  | French | 2 |
+  | Hebrew | 1 |
+  | Arabic | 3 |
+  | Syriac | 1 |
+
+- **Every §4 minimum is met without the human-mediated sources.** Q7 is now optional breadth, not a requirement.
+- **Latin enters only as verse:**
+  - BnF lat. 6395, Seneca, *Medea*, 14th c., 3,171 tokens, split rate 0.000;
+  - Arsenal 1046, Ovid, *Metamorphoses* I, 15th c., 2,464 tokens, split rate about 0.003.
+  - No low-split Latin prose of the period was found; about 20 CATMuS Latin prose manuscripts split too often. The
+    scope sentence will say this.
+- **Texts 22 and 23 (Middle Dutch) fail the split rule** (0.201 and 0.13) and go to the descriptive class. Texts 10 and
+  21 are verified at 0.0002 and 0.000.
+- **To declare at the freeze:**
+  - 17 of the 23 are 14th–15th century;
+  - 15 of the 23 are verse written one or two verses per line;
+  - low-split prose in Latin script is German and Middle Low German only;
+  - five texts hold 2,135–3,910 tokens, near the floor, so N for the matched bootstrap must be chosen with them in view.
+- **One source excluded on access grounds.** The Corpus Middelnederlands robots.txt disallows ClaudeBot by name, so
+  every file fetched from it was deleted and the source is excluded.
