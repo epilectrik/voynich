@@ -1,12 +1,14 @@
-# PHASE_822 pre-registration (v2.1: v2 after the lean-expert design audit, with pre-freeze implementation amendments)
+# PHASE_822 pre-registration (v2.2: v2 after the design audit; v2.1 implementation amendments; v2.2 confirmation-pass fixes)
 
-**Status:** DRAFT v2.1 (2026-12-13). Not frozen.
+**Status:** DRAFT v2.2 (2026-12-13). Not frozen.
 - **History.** v1 (74bc655c); then the design audit (`results/audit/lean_design_audit_v1.md`: REVISE; D1–D5
   blocking, D6–D12 should, D13–D16 notes); then v2, which adopts all of them (each marked [Dn]). The class-S build is
   in `results/build822_report.md` and `CORPUS_SPEC_S.md`.
 - **v2.1 (pre-freeze, no NL statistic of §4 and no B statistic computed).** The code was implemented to v2 and
   smoke-tested on synthetic texts only. Its implementation found seven points, adopted as amendments A1–A7 (each marked
   [An]; summary in §11).
+- **v2.2 (pre-freeze).** The lean-expert confirmation pass (`results/audit/lean_confirmation_pass.md`: FIX FIRST; two
+  blocking items, eight should items) is adopted in full (each marked [CP-xn]; summary in §12).
 - **Origin.** PHASE_821 stopped at calibration and C132 was demoted to Tier 3 (v7.52). The user said "do it" to the
   redesign (2026-12-13).
 - **Tags.**
@@ -22,6 +24,10 @@
   - That component is close to C803 (rare words at B's line edges, 1.68× and 1.74× above three line controls).
   - Other related B values: first unit × zone 0.234 bits (PHASE_782); line-start avoidance (C2101–C2103); zone
     exclusivity (C956); edge carriers (C1417, C1486, C2089).
+- **Duplication amplifies the frequency-class component [CP-S4].** About a third of every sample is repeated units
+  (§5). Under the null the paired permutation keeps e centred, but under an edge effect a duplicated edge hapax becomes
+  a count-2 type at the edge twice, so an edge-hapax excess (the C803-like component) partly reads as type consistency.
+  This applies to every text and to B alike, and it strengthens B's anticipated direction.
 - **B's high type-token ratio (C2085) works against B** on G_EB. Long lines are disadvantaged; Ĝ_EB corrects this only
   in part.
 - **The claim** is a placement on an axis chosen knowing B's values and designed knowing PHASE_821's NL values.
@@ -61,6 +67,9 @@ texts in 8 languages, N is 5 texts in 4 languages.
 - **Sensitivity (pre-registered).** The S variant drops every line that ends in a rejoined split, and the line after it.
   An S label counts only if the main and the sensitivity panel give it alike; otherwise S is UNRESOLVED. INSIDE_S is
   reported, never registered.
+  - **[CP-S3]** Counted before the freeze (structure counts only): the variants hold 1,645–36,701 readable tokens.
+    `ren_nd_apok_tf`'s variant (1,645) is below N and is resampled from the whole text, as any text with a single
+    feasible window is (§5). It is kept, so the two S panels differ only by the rejoin treatment.
 
 **Panel-wide feasibility gate [D15]:**
 - at least 20 decisive texts, 6 languages, 12 hands and 3 genres;
@@ -78,7 +87,8 @@ descriptive (§8).
 ## 3. Lines and tokens
 As PHASE_821 §3, unchanged. B is ZL Currier B paragraph text, loaded only through `units821.py` (with its
 alternative-reading edge rule) and `core782.load_b`, whose files are hashed at the freeze. `run822` asserts 1,235 lines,
-11,796 tokens and 11,770 analysable (readable) tokens [A6].
+11,796 tokens and 11,770 analysable (readable) tokens [A6]. A wrong constant would refuse the run after B is loaded;
+both were counted before the freeze (§11 A6).
 
 ## 4. Statistic: G_EB
 For one sample and one target y ∈ {init, fin}:
@@ -104,7 +114,9 @@ For one sample and one target y ∈ {init, fin}:
 As in v1:
 - matched N = 1,800;
 - windows, with 20-line units when a window holds fewer than 10 pages;
-- resampling with replacement, whole lines;
+- units (pages, or 20-line blocks) resampled with replacement until N readable tokens, the last unit cut at a line
+  boundary; lines are never split or resampled singly. About a third of a sample is repeated units [CP-S4];
+- a text or variant with fewer than N readable tokens is resampled from the whole text [CP-S3];
 - plants before the null permutation;
 - R = 1,000 for each text and B;
 - seeds `SeedSequence([text_index, replicate, arm])`, with B as index 0;
@@ -134,9 +146,11 @@ As in v1:
       own-class sizes, and the leave-one-out share of overall OUTSIDE labels is asserted to be 0.
     - Judged on the rule over G_EB and Ĝ_EB; it omits the P5 subset rule and the S agreement, so it is an upper bound
       for the full label [A4].
-  - **Model-based.** 10,000 new-language texts are drawn from the fitted REML predictive N(μ̂_c, τ̂² + σ̂²) on G_EB.
-    Each gets the panel's median replicate variance, with normal percentiles, and is judged against the panel.
-    - size_c (class-c draws labelled OUTSIDE_c) must be ≤ 0.05;
+  - **Model-based [CP-S1].** 10,000 new-language observed medians are drawn from N(μ̂_c, τ̂² + σ̂² + v) on G_EB, v the
+    panel's median replicate variance; each gets variance v, with normal percentiles, and is judged against the panel.
+    - size_c (class-c draws labelled OUTSIDE_c) must be ≤ 0.05. **This is a consistency check, not evidence of size:**
+      under the fitted normal model it cannot exceed 0.05 for any rule (t ≥ 1.645 at every df). Size rests on the
+      leave-one-out check: 15, 5 and 11 held-out texts for L, N and S, so N's evidence is thin.
     - **[A3]** the union and cross-class shares are reported and do not gate, for the reason in A1;
     - judged on G_EB alone, this is an upper bound for the G_EB-and-Ĝ_EB conjunction.
 - **Power [D1].**
@@ -144,17 +158,25 @@ As in v1:
   - Plants: both arms, at p = 0.4, p = 1.0 and B-matched (init 0.14, fin 0.20); 3 seeds per host; R = 200, against
     B's R = 1,000 (declared).
   - Power is reported per host and pooled. It is pessimistic (lower-half hosts), and the effective n is the number of
-    hosts. It is computed on the main panel, without the P5 subset rule or the S agreement [A4].
+    hosts.
+  - **Full-label power [CP-S2].** A host's planted replicate counts as detected only if the rule holds on the main
+    panel and, where the P5 subset rule applies to its class (§7), on the subset too, with the host removed from the
+    subset if it belongs to it. Selection uses full-label power. Main-rule-only power is reported. The S agreement is
+    not in power (the S sensitivity panel has no planted hosts) [A4].
 - **Selection.**
   - The nested menu [D2], R1 ⊂ R2′ ⊂ R3′:
     - **R1:** min_j z_j > 1.96 and B's 2.5th percentile above the 99% bound;
     - **R2′:** min_j z_j > 1.96 and above the 95% bound;
     - **R3′:** min_j z_j > 0 (B's median above every class text's median) and above the 95% bound.
-  - The selected rule per class is the most stringent with pooled power ≥ 0.80 at p = 0.4 and size within the size
-    criteria. Otherwise, the most stringent with power ≥ 0.80 at p = 1.0 and size within the criteria, flagged
-    **low-power** [D16]. Otherwise the class is not callable.
-  - Definitions: z_j = (B median − text median) / sqrt(var_B + max(var_j, v_floor)). v_floor is the median replicate
-    variance of the texts judged against. The bounds come from one REML model over all decisive texts (S included;
+  - The selected rule per class is the most stringent with pooled full-label power ≥ 0.80 at p = 0.4 and size within
+    the size criteria. Otherwise, the most stringent with power ≥ 0.80 at p = 1.0 and size within the criteria, flagged
+    **low-power** [D16]. Otherwise the class is not callable. (Power at p = 1.0 is near 1 for every rule on the main
+    panel, so the fallback is usually R1.)
+  - Definitions: z_j = (B median − text median) / sqrt(max(var_B, v_floor) + max(var_j, v_floor)). v_floor is the
+    median replicate variance of the texts judged against. **[CP-S5]** B is floored as the texts are: if var_B <
+    v_floor, B's 2.5th and 97.5th percentiles are widened to at least median ∓ 1.96·sqrt(v_floor) for every bound,
+    INSIDE and BELOW test; otherwise B's own percentiles are used. var_B / v_floor is reported. The same applies to
+    every summary judged as "B" (leave-one-out texts and power hosts). The bounds come from one REML model over all decisive texts (S included;
     class fixed effect; language random effect; linear scale), using t(q, I − K), where K is the number of classes.
     S enters the shared variance components even when it is not callable [D9].
 - **S sensitivity panel.** The S texts' split-boundary variant is computed at R = 1,000, for the §7 agreement rule.
@@ -186,9 +208,12 @@ As in v1:
   - otherwise INSIDE or UNRESOLVED, or BELOW.
 - **P5 subset rule [D4].** The selected rule must also hold on the P5 < 8 subset (classes pooled, class effect kept)
   when that subset holds at least 10 texts in 5 languages. Otherwise the subset is report-only.
-  - **[A5]** By the build reports' P5 values the subset is 13 texts in 5 languages, so the rule binds for L and S.
+  - **[A5]** By the build reports' P5 values the subset is 13 texts in 5 languages, so the rule binds for L and S. Its
+    REML has I = 5 and K = 2, so df = 3 (t99 4.54, t95 2.35).
+  - **[CP-S7]** The rule applies only to classes with texts in the subset; a subset model error fails those classes
+    only.
     Class N has no P5 < 8 text, so the rule does not apply to it (consistent with §1: N covers nothing beyond C2091).
-  - Power is not computed on the subset; the rule can only remove an OUTSIDE (declared conservative).
+  - The subset rule enters power and selection (§6, CP-S2).
 
 ## 8. Run (after `phase822-lock`)
 - **The guard carries PHASE_821's in full [D10]:**
@@ -198,18 +223,26 @@ As in v1:
   - scripts and `cal822.json` unchanged since the lock; no untracked files in `scripts/`;
   - PYTHONHASHSEED;
   - an exposure guard (no B statistic before the lock);
-  - the asserted B counts.
+  - the asserted B counts;
+  - **[CP-S6]** PRE_REGISTRATION.md unchanged since `phase822-freeze`, and `phase822-freeze` an ancestor of
+    `phase822-lock`; `--desc` also checks the scripts and calibration against the lock;
+  - **[CP-B1]** the Python, numpy and scipy versions recorded in `cal822.json` (the fidelity check is bit-exact).
+- **Re-run before B [CP-B1].** The decisive invocation first recomputes the NL summaries and checks them against the
+  calibration (fidelity). A crash, or a fidelity failure, before B is loaded may be re-run: B is not loaded, and the
+  scripts, seeds and calibration are locked, so a re-run reproduces the same replicates. A fidelity failure is written
+  to `run822_fidelity_failure.json`. Once `run822_B_reps.jsonl` or `run822_decisive.json` exists there is no re-run.
 - **The decisive placement** is written first (`run822_decisive.json`). The descriptives are a second invocation.
 - **Descriptives** (they cannot change the call):
   - B on H, and the ZL–H agreeing-edge lines [D15]; per section; Currier A;
   - e_init and e_fin;
   - the labels under every menu rule; ŝ;
-  - B on PHASE_821's G_edge;
+  - B on PHASE_821's G_edge: its summary and rank among PHASE_821's panel medians only, tagged uncalibrated (that
+    instrument failed its code check C3), with no labels [CP-S8];
   - the case-folded and fillers-dropped panel;
   - the split-boundary variant for class N [D15];
   - labels with Penn 909 and Bodmer 168 admitted, and with Vanden Stock removed [D15];
-  - G_EB on types with count ≥ 2 against all types [D8];
-  - per text: types per N, hapax share, mean L, interval width and distinct units [D15];
+  - G_EB on types with count ≥ 2 against all types [D8], counts taken in the window before resampling [CP-S4];
+  - per text: types per N, hapax share (in the window [CP-S4]), mean L, interval width and distinct units [D15];
   - B against the panel's relation between G_EB and type-token ratio and mean L [D8];
   - the in-period ordering.
 
@@ -227,12 +260,18 @@ As in v1:
     - "an axis chosen knowing B's values; designed knowing PHASE_821's NL values";
     - the frequency-class component (§0).
   - C132's annotation records the scoped re-establishment, using PHASE_821 §8's wording: "R_NL excluded for NL with a
-    fixed spelling and the panel's line conventions [scope]", for the classes called and with any INSIDE class named.
-    It is never unscoped. **Any change to C132's tier needs human sign-off.**
+    fixed spelling and the panel's line conventions [scope]", for the classes called and with any INSIDE class named
+    (INSIDE_S excepted). It is never unscoped. **Any change to C132's tier needs human sign-off.**
+  - **[CP-B2] Class N.** An OUTSIDE in N alone gives the measurement row and no change to C132's annotation. When N is
+    called with L or S, the annotation's coverage is that of L or S (§1).
+  - **[CP-B2] INSIDE_S** appears in the row as "S: INSIDE (reported only; uninterpretable, rejoin artefact §2)" and is
+    never named in C132's annotation.
+  - **[CP-B2]** An OUTSIDE FOR CLASS c is compatible with B being an NL text of a class not named.
   - An S-only OUTSIDE supports a row scoped to "run-on texts written with marked splits, rejoined". It does not
     re-establish the exclusion for prose.
 - **INSIDE, UNRESOLVED or BELOW:**
-  - A measurement row records the placement.
+  - A measurement row records the placement. **[CP-B2]** An INSIDE carried only by S counts as UNRESOLVED for every
+    registry purpose; the row reports the raw S label. (`run822` writes this registry view next to the raw labels.)
   - C132 stays Tier 3.
   - Never write "B is NL-like" or "inside the NL range" for BELOW.
   - This is not evidence for natural language.
@@ -261,11 +300,32 @@ computed.
   upper bound; power and BELOW are judged on the main panel; C5 and C6 use the first 20 main replicates of the three
   code-check texts (smallest, median and largest by retained tokens); feasibility needs a callable class.
 - **A5 (P5 subset binds).** 13 texts in 5 languages; class N has none.
-- **A6 (B count).** v2 wrote 11,796 as the analysable count. That figure is PHASE_821's count of all retained tokens;
-  11,770 are readable (26 interior unreadable tokens). Counted on 2026-12-13 with `g821.retain` on `units821.build_b`
-  (a structure count; no statistic of §4). `run822` asserts both.
+- **A6 (B count).** v2 wrote 11,796 as the analysable count. That figure is PHASE_821's count of all retained tokens
+  (`g821.retain` counts every token); 11,770 are readable (26 interior unreadable tokens), counted on 2026-12-13 as
+  the non-null tokens of `g821.retain`'s output on `units821.build_b` (a structure count; no statistic of §4).
+  `run822` asserts both, through `g822.retain`'s readable and all-token counters.
 - **A7 (compute and minor).** Replicate count and runtimes (§10). `freeze822.py` also hashes the ZL and H transcript
   files, `g821.py`, `cal821.py`, `run821.py`, `cal821.json` and both build-hash files. Descriptive R is 200 for
   whole-panel variants and 1,000 for the class-N split and alternates panels. The S build carries no compilation
   field, so the compilation count is PHASE_821's. The smoke-only hooks `--crash-after` and `--resume` are refused
   outside smoke mode.
+
+## 12. Confirmation-pass changes (v2.2)
+From `results/audit/lean_confirmation_pass.md` (FIX FIRST). No NL statistic of §4 and no B statistic had been
+computed; the S-variant counts (CP-S3) are structure counts.
+- **CP-B1.** run822 could block itself for good on a crash or a fidelity failure before B was loaded. The exposure guard
+  now covers only the B-touching outputs, the log appends, a fidelity failure has its own file, and the environment
+  is recorded at calibration and checked at the run (§8).
+- **CP-B2.** §9 now matches §1–§2 for N-only OUTSIDE, INSIDE_S, and an INSIDE carried by S alone; scoping sentence
+  added.
+- **CP-S1.** The model-based size check is declared a consistency check; its draws include the replicate variance.
+- **CP-S2.** Full-label power (with the P5 subset rule) is computed from the existing host replicates and used for
+  selection.
+- **CP-S3.** S-variant sizes counted; the one below N is declared.
+- **CP-S4.** Duplication declared (§0, §5); the D8 decomposition and hapax shares use window counts.
+- **CP-S5.** B's replicate variance floored as the texts' are.
+- **CP-S6.** Run guard: PRE_REGISTRATION.md against the freeze tag, tag ancestry, and the lock check under `--desc`.
+- **CP-S7.** The P5 subset rule applies only to classes present in the subset.
+- **CP-S8.** B on G_edge reported without labels.
+- **Notes adopted.** §5 wording on unit resampling; subset df stated; the fallback is usually R1; A6's provenance
+  stated; the status line changes at the freeze.

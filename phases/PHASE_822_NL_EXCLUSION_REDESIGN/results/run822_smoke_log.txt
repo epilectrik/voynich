@@ -16,3 +16,22 @@
 [23:11:20] B G_EB +0.1610 [+0.1127, +0.1924]  Gn +0.3109  hit3 0.000
 [23:11:20] LABEL OUTSIDE [low-power: L+N]  classes {'L': 'OUTSIDE', 'N': 'OUTSIDE', 'S': 'OUTSIDE'}  selection {'L': {'rule': 'R1', 'low_power': True}, 'N': {'rule': 'R1', 'low_power': True}, 'S': {'rule': "R3'", 'low_power': False}}
 [23:11:20] decisive part written; runtime 30 s
+[23:37:45] (re)start of the decisive invocation
+[23:37:47] NL fidelity: recomputing 20 texts and 6 S sensitivity texts
+[23:37:51]   tasks 5/52
+[23:37:54]   tasks 10/52
+[23:37:57]   tasks 15/52
+[23:37:59]   tasks 20/52
+[23:38:01]   tasks 25/52
+[23:38:03]   tasks 30/52
+[23:38:06]   tasks 35/52
+[23:38:09]   tasks 40/52
+[23:38:12]   tasks 45/52
+[23:38:15]   tasks 50/52
+[23:38:15]   tasks 52/52
+[23:38:16] NL fidelity True
+[23:38:18]   tasks 1/2
+[23:38:19]   tasks 2/2
+[23:38:23] B G_EB +0.1610 [+0.1127, +0.1924]  Gn +0.3109  hit3 0.000
+[23:38:23] LABEL OUTSIDE [low-power: L+N]  classes {'L': 'OUTSIDE', 'N': 'OUTSIDE', 'S': 'OUTSIDE'}  selection {'L': {'rule': 'R1', 'low_power': True}, 'N': {'rule': 'R1', 'low_power': True}, 'S': {'rule': "R3'", 'low_power': False}}
+[23:38:23] decisive part written; runtime 38 s

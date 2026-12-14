@@ -60,7 +60,7 @@ R_DESC = 200
 R_DESC_SMOKE = 10
 B_LINES, B_TOKENS, B_TOKENS_ALL = 1235, 11770, 11796      # readable (analysable) and all tokens [v2.1 A6]
 ARM_DESC = {'B_H': 101, 'B_agree': 102, 'B_section': 103, 'A': 104, 'nsplit': 500}
-DECISIVE_OUT = ('run822_decisive.json', 'run822_log.txt', 'run822_B_reps.jsonl')
+DECISIVE_OUT = ('run822_decisive.json', 'run822_B_reps.jsonl')    # B-touching outputs only (confirmation B1)
 DESC_OUT = ('run822_desc.json', 'run822_desc_log.txt')
 log = CAL.log
 
@@ -81,6 +81,25 @@ def exposure_guard(outputs):
             sys.exit(f'refused: results/{f} exists (B is placed once)')
 
 
+def lock_guard_extra():
+    """Confirmation S6: PRE_REGISTRATION.md unchanged since phase822-freeze, and phase822-freeze an ancestor of
+    phase822-lock."""
+    if CAL.git('rev-parse', '-q', '--verify', 'refs/tags/phase822-freeze').returncode != 0:
+        sys.exit('refused: tag phase822-freeze not found')
+    if CAL.git('merge-base', '--is-ancestor', 'phase822-freeze', 'phase822-lock').returncode != 0:
+        sys.exit('refused: phase822-freeze is not an ancestor of phase822-lock')
+    if CAL.git('diff', '--quiet', 'phase822-freeze', '--', CAL.rel(PH / 'PRE_REGISTRATION.md')).returncode != 0:
+        sys.exit('refused: PRE_REGISTRATION.md changed since phase822-freeze')
+
+
+def env_check(cal):
+    """Confirmation B1: the fidelity check is bit-exact, so the interpreter and libraries must match the calibration's."""
+    import scipy
+    now = {'python': sys.version, 'numpy': np.__version__, 'scipy': scipy.__version__}
+    if cal.get('env') != now:
+        sys.exit(f'refused: environment differs from the calibration; restore {cal.get("env")} (now {now})')
+
+
 def guard():
     exposure_guard(DECISIVE_OUT)
     calp = RES / 'cal822.json'
@@ -95,6 +114,7 @@ def guard():
             sys.exit(f'refused: {p} is not committed at phase822-lock')
     if CAL.git('diff', '--quiet', 'phase822-lock', '--', *locked).returncode != 0:
         sys.exit('refused: scripts, cal822.json, its replicate log or freeze822_hashes.json changed since phase822-lock')
+    lock_guard_extra()
     st = CAL.git('status', '--porcelain', '--untracked-files=all', '--', CAL.rel(HERE))
     if st.returncode != 0 or st.stdout.strip():
         sys.exit('refused: untracked or modified files in scripts/:\n' + st.stdout)
@@ -158,7 +178,9 @@ def decisive(smoke=False, workers=4):
         cal = json.loads(calp.read_text(encoding='utf-8'))
     else:
         cal = guard()
-    CAL.LOG = open(RES / f'run822{tag}_log.txt', 'w', encoding='utf-8')
+        env_check(cal)
+    CAL.LOG = open(RES / f'run822{tag}_log.txt', 'a', encoding='utf-8')     # a re-run before B appends (B1)
+    log('(re)start of the decisive invocation')
     T0 = time.time()
     panel, N = CAL.load_panel(smoke)
     if [t['text_id'] for t in panel] != cal['panel'] or N != cal['N']:
@@ -190,8 +212,8 @@ def decisive(smoke=False, workers=4):
     out['fidelity_failures'] = bad
     log(f'NL fidelity {out["fidelity_ok"]}' + (f': {bad}' if bad else ''))
     if bad:
-        (RES / f'run822{tag}_decisive.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
-        sys.exit('fidelity failed: NL summaries differ from the calibration')
+        (RES / f'run822{tag}_fidelity_failure.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
+        sys.exit('fidelity failed: NL summaries differ from the calibration (B was not loaded)')
     texts = [CAL.panel_entry(t, summ_main[t['text_id']]) for t in panel]
     sens_by_id = {t['text_id']: CAL.panel_entry(t, summ_sens[t['text_id']]) for t in panel if t['cls'] == 'S'}
     texts_sens = with_s(texts, sens_by_id)
@@ -230,8 +252,11 @@ def per_text_stats(recs, summ_g):
     n = [r['n_tokens'] for r in recs]
     return {'types_per_N': float(np.median([r['n_types'] for r in recs])),
             'tokens_median': float(np.median(n)),
-            'hapax_share_of_types': float(np.median([r['n_hapax'] / r['n_types'] for r in recs])),
-            'hapax_share_of_tokens': float(np.median([r['n_hapax'] / r['n_tokens'] for r in recs])),
+            'window_tokens_median': float(np.median([r['win_tokens'] for r in recs])),
+            'window_types_median': float(np.median([r['win_types'] for r in recs])),
+            'hapax_share_of_types': float(np.median([r['win_hapax'] / r['win_types'] for r in recs])),
+            'hapax_share_of_tokens': float(np.median([r['win_hapax'] / r['win_tokens'] for r in recs])),
+            'hapax_share_of_types_in_sample_with_duplication': float(np.median([r['n_hapax'] / r['n_types'] for r in recs])),
             'mean_L': float(np.median([r['mean_L'] for r in recs])),
             'mean_readable_per_line': float(np.median([r['mean_nread'] for r in recs])),
             'interval_width_G': summ_g['hi'] - summ_g['lo'],
@@ -254,6 +279,10 @@ def descriptives(smoke=False, workers=4):
                 sys.exit(f'refused: results/{f} exists')
         if CAL.git('rev-parse', '-q', '--verify', 'refs/tags/phase822-lock').returncode != 0:
             sys.exit('refused: tag phase822-lock not found')
+        locked = [CAL.rel(HERE), CAL.rel(RES / 'cal822.json'), CAL.rel(RES / 'freeze822_hashes.json')]
+        if CAL.git('diff', '--quiet', 'phase822-lock', '--', *locked).returncode != 0:
+            sys.exit('refused: scripts, cal822.json or freeze822_hashes.json changed since phase822-lock (S6)')
+        lock_guard_extra()
         CAL.check_hashes()
     cal = json.loads((RES / f'cal822{tag}.json').read_text(encoding='utf-8'))
     CAL.LOG = open(RES / f'run822{tag}_desc_log.txt', 'w', encoding='utf-8')
@@ -412,8 +441,11 @@ def descriptives(smoke=False, workers=4):
                   for tid, v in c821['texts'].items()]
     g821 = p821('g821')
     gsum = {k: g821.summarise(rec[('g821', 'B')], k) for k in ('G', 'Gn', 'e_init', 'e_fin')}
-    lab821, _, _ = R821.decide(gsum, p821_panel)
-    desc['B_on_G_edge_821'] = {'R': Rg, 'B': gsum, 'labels_with_821_rules': lab821,
+    meds821 = sorted((t['G']['median'] for t in p821_panel), reverse=True)
+    desc['B_on_G_edge_821'] = {'status': 'uncalibrated: PHASE_821 code check C3 failed; no labels (confirmation S8)',
+                               'R': Rg, 'B': gsum,
+                               'B_rank_from_top_among_821_medians': int(1 + sum(m > gsum['G']['median'] for m in meds821)),
+                               'n_821_panel': len(meds821),
                                'panel_G_median': {t['text_id']: t['G']['median'] for t in p821_panel}}
 
     # B variants (real B only) on G_EB, placed descriptively against the decisive panel

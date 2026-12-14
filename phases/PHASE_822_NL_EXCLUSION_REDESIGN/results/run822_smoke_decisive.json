@@ -172,7 +172,10 @@
       "inside": false,
       "below": false,
       "n_texts": 8,
-      "n_langs": 5
+      "n_langs": 5,
+      "var_B": 0.0004803249759178082,
+      "v_floor": 0.00023075178201287973,
+      "B_floored": false
      },
      "N": {
       "z_min": 3.44270050885696,
@@ -183,7 +186,10 @@
       "inside": false,
       "below": false,
       "n_texts": 6,
-      "n_langs": 4
+      "n_langs": 4,
+      "var_B": 0.0004803249759178082,
+      "v_floor": 0.00023075178201287973,
+      "B_floored": false
      },
      "S": {
       "z_min": 3.801587113463841,
@@ -194,7 +200,10 @@
       "inside": false,
       "below": false,
       "n_texts": 6,
-      "n_langs": 4
+      "n_langs": 4,
+      "var_B": 0.0004803249759178082,
+      "v_floor": 0.00023075178201287973,
+      "B_floored": false
      }
     },
     "Gn": {
@@ -207,7 +216,10 @@
       "inside": false,
       "below": false,
       "n_texts": 8,
-      "n_langs": 5
+      "n_langs": 5,
+      "var_B": 0.0017301832653434067,
+      "v_floor": 0.0008646440225399384,
+      "B_floored": false
      },
      "N": {
       "z_min": 3.4176082500802307,
@@ -218,7 +230,10 @@
       "inside": false,
       "below": false,
       "n_texts": 6,
-      "n_langs": 4
+      "n_langs": 4,
+      "var_B": 0.0017301832653434067,
+      "v_floor": 0.0008646440225399384,
+      "B_floored": false
      },
      "S": {
       "z_min": 3.815439641370247,
@@ -229,7 +244,10 @@
       "inside": false,
       "below": false,
       "n_texts": 6,
-      "n_langs": 4
+      "n_langs": 4,
+      "var_B": 0.0017301832653434067,
+      "v_floor": 0.0008646440225399384,
+      "B_floored": false
      }
     }
    },
@@ -337,6 +355,10 @@
       "n_langs": 3
      }
     },
+    "classes_present": [
+     "L",
+     "S"
+    ],
     "model_G": {
      "key": "G",
      "mu": {
@@ -447,6 +469,10 @@
       "n_langs": 3
      }
     },
+    "classes_present": [
+     "L",
+     "S"
+    ],
     "model_G": {
      "key": "G",
      "mu": {
@@ -486,7 +512,10 @@
      "inside": false,
      "below": false,
      "n_texts": 6,
-     "n_langs": 4
+     "n_langs": 4,
+     "var_B": 0.0004803249759178082,
+     "v_floor": 0.0002420903987876235,
+     "B_floored": false
     },
     "Gn": {
      "z_min": 4.180278679633737,
@@ -497,9 +526,25 @@
      "inside": false,
      "below": false,
      "n_texts": 6,
-     "n_langs": 4
+     "n_langs": 4,
+     "var_B": 0.0017301832653434067,
+     "v_floor": 0.0008973161465951774,
+     "B_floored": false
     }
    }
+  },
+  "registry": {
+   "classes": {
+    "L": "OUTSIDE",
+    "N": "OUTSIDE",
+    "S": "OUTSIDE"
+   },
+   "overall": "OUTSIDE",
+   "c132_coverage_classes": [
+    "L",
+    "S"
+   ],
+   "note": "an OUTSIDE FOR CLASS c is compatible with B being NL of a class not named"
   },
   "classes": {
    "L": "OUTSIDE",
@@ -1775,5 +1820,5 @@
    }
   }
  ],
- "runtime_s": 29.505154132843018
+ "runtime_s": 38.09583616256714
 }

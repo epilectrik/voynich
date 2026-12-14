@@ -599,7 +599,9 @@ def main(smoke=False, workers=4, resume=False):
     log(f'stage 1: {len(jobs)} tasks')
     results = run_jobs(jobs, reg, workers, sink, done)
 
+    import scipy
     out = {'smoke': smoke, 'N': N, 'R': R, 'panel': [t['text_id'] for t in panel], 'texts': {}, 'texts_s_sens': {},
+           'env': {'python': sys.version, 'numpy': np.__version__, 'scipy': scipy.__version__},
            'gates': {}, 'control_texts': [t['text_id'] for t in ctrl]}
     for t in panel:
         recs = recs_of(results, jobs, ('main', t['text_id']))
@@ -700,6 +702,7 @@ def main(smoke=False, workers=4, resume=False):
     power = {}
     for c in classes:
         pooled = {lev: {r: [] for r in G.RULES} for lev in HOST_LEVELS}
+        pooled_main = {lev: {r: [] for r in G.RULES} for lev in HOST_LEVELS}
         per_host = {}
         for h in hosts[c]:
             rest = [t for t in texts if t['text_id'] != h]
@@ -713,11 +716,20 @@ def main(smoke=False, workers=4, resume=False):
                     parts = {k: G.rule_parts(bs[k], models[k]) for k in G.STATS}
                     for r in G.RULES:
                         v = G.holds_both(parts, c, r)
-                        hits[r].append(v); pooled[lev][r].append(v)
+                        # full label (confirmation S2): the P5 subset rule as well, with the host out of the subset
+                        p5 = G.p5_subset(bs, rest, {c: {'rule': r}})
+                        if p5['required'] and c in p5['classes_present']:
+                            p5c = p5['per_class'].get(c)
+                            vf = bool(v and p5c is not None and p5c['holds'])
+                        else:
+                            vf = v
+                        hits[r].append(vf); pooled[lev][r].append(vf); pooled_main[lev][r].append(v)
                 ph[lev] = {r: float(np.mean(hits[r])) for r in G.RULES}
             per_host[h] = ph
-        power[c] = {'per_host': per_host,
+        power[c] = {'per_host': per_host, 'power_is': 'full label: main rule and the P5 subset rule (section 6, S2)',
                     'pooled': {lev: {r: float(np.mean(v)) if v else 0.0 for r, v in d.items()} for lev, d in pooled.items()},
+                    'pooled_main_rule_only': {lev: {r: float(np.mean(v)) if v else 0.0 for r, v in d.items()}
+                                              for lev, d in pooled_main.items()},
                     'effective_n_hosts': len(hosts[c]), 'seeds_per_host': HOST_SEEDS, 'R_host': R['host'],
                     'R_B': R['main']}
         log(f"class {c}: pooled power p0.4 {power[c]['pooled']['p0.4']}  p1.0 {power[c]['pooled']['p1.0']}  "

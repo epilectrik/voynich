@@ -179,7 +179,7 @@ class _Fit:
     """Per-target constants of one sample: rows (typ, off, w, y), per-type sums WY = sum w y, WYO = sum w y off, the
     baseline l_t(0), and the type-count mask for min_count."""
 
-    def __init__(self, typ, off, y, w, nt, min_count=1):
+    def __init__(self, typ, off, y, w, nt, min_count=1, free=None):
         self.typ, self.off, self.w, self.nt = typ, off, w, nt
         wy = w * y
         self.WY = np.bincount(typ, weights=wy, minlength=nt)
@@ -187,7 +187,10 @@ class _Fit:
         self.l0 = np.bincount(typ, weights=wy * off - w * np.logaddexp(0.0, off), minlength=nt)
         self.base = float(np.sum(self.l0))
         self.n = float(np.sum(w))
-        self.free = (np.bincount(typ, weights=w, minlength=nt) >= min_count) if min_count > 1 else None
+        if free is not None:                      # eligibility from window counts (descriptive D8; confirmation S4)
+            self.free = free
+        else:
+            self.free = (np.bincount(typ, weights=w, minlength=nt) >= min_count) if min_count > 1 else None
         self.wy = wy
 
 
@@ -338,9 +341,16 @@ def eb_gain(fit, nodes=AGH_NODES, alt_nodes=None, fine=False):
     return out
 
 
-def gains(lines, min_count=1, alt_nodes=None, fine=False):
+def gains(lines, min_count=1, alt_nodes=None, fine=False, eligible=None):
+    """eligible: with min_count > 1, the set of types free to vary (counted in the window before resampling, so that
+    duplicated hapaxes do not count as count-2 types); types are indexed in first-occurrence order, as in encode."""
     typ, off, yi, yf, w, nt, info = encode(lines)
-    return {t: eb_gain(_Fit(typ, off, y, w, nt, min_count), alt_nodes=alt_nodes, fine=fine)
+    free = None
+    if min_count > 1 and eligible is not None:
+        order = list(dict.fromkeys(t for ln in lines for t in ln if t is not None))
+        assert len(order) == nt
+        free = np.array([t in eligible for t in order], bool)
+    return {t: eb_gain(_Fit(typ, off, y, w, nt, min_count, free), alt_nodes=alt_nodes, fine=fine)
             for t, y in (('init', yi), ('fin', yf))}, info
 
 
@@ -356,13 +366,17 @@ def replicate(pages, N, rng, plant=None, min_count=1, check=None):
     picks, n_draws, n_distinct = resample(units, N, rng)
     real = [units[k][j] for k, j in picks]
     null = [null_units[k][j] for k, j in picks]
-    kw = {'min_count': min_count, 'alt_nodes': AGH_NODES_CHECK if check == 'c6' else None, 'fine': check == 'c5'}
+    wc = Counter(t for u in units for ln in u for t in ln if t is not None)       # window counts, before resampling
+    eligible = {t for t, c in wc.items() if c >= min_count} if min_count > 1 else None
+    kw = {'min_count': min_count, 'alt_nodes': AGH_NODES_CHECK if check == 'c6' else None, 'fine': check == 'c5',
+          'eligible': eligible}
     gr, info = gains(real, **kw)
     gn, _ = gains(null, **kw)
     hb = gr['init']['hb']
     fits = (gr['init'], gr['fin'], gn['init'], gn['fin'])
     rec = {'whole': whole, 'window': [window[0][0], window[-1][0]] if window else None, 'n_units': len(units),
            'units_drawn': n_draws, 'distinct_units': n_distinct, **info, 'hb': hb,
+           'win_tokens': int(sum(wc.values())), 'win_types': len(wc), 'win_hapax': int(sum(c == 1 for c in wc.values())),
            'hb_reldiff': max(abs(f['hb'] - hb) for f in fits) / hb}
     for t in TARGETS:
         a, b = gr[t], gn[t]
@@ -480,14 +494,21 @@ def rule_parts(b, model):
     class text's median)."""
     out = {}
     vf = model['vfloor']
+    # B's variance is floored as the texts' are (confirmation S5): if var_B < v_floor, z uses v_floor and the percentiles
+    # widen to at least median -/+ 1.96 sqrt(v_floor); otherwise B's own percentiles are used, as pre-registered.
+    vb = max(b['var'], vf)
+    floored = bool(b['var'] < vf)
+    lo = min(b['lo'], b['median'] - Z975 * math.sqrt(vf)) if floored else b['lo']
+    hi = max(b['hi'], b['median'] + Z975 * math.sqrt(vf)) if floored else b['hi']
     for c, tc in model['texts'].items():
-        z = min((b['median'] - med) / math.sqrt(b['var'] + max(var, vf)) for _, med, var, _ in tc)
-        out[c] = {'z_min': float(z), 'above99': bool(b['lo'] > model['bound99'][c]),
-                  'above95': bool(b['lo'] > model['bound95'][c]),
+        z = min((b['median'] - med) / math.sqrt(vb + max(var, vf)) for _, med, var, _ in tc)
+        out[c] = {'z_min': float(z), 'above99': bool(lo > model['bound99'][c]),
+                  'above95': bool(lo > model['bound95'][c]),
                   'bound99': float(model['bound99'][c]), 'bound95': float(model['bound95'][c]),
-                  'inside': bool(any(b['hi'] < med for _, med, _, _ in tc)),
-                  'below': bool(all(b['hi'] < med for _, med, _, _ in tc)),
-                  'n_texts': len(tc), 'n_langs': len(set(l for *_, l in tc))}
+                  'inside': bool(any(hi < med for _, med, _, _ in tc)),
+                  'below': bool(all(hi < med for _, med, _, _ in tc)),
+                  'n_texts': len(tc), 'n_langs': len(set(l for *_, l in tc)),
+                  'var_B': float(b['var']), 'v_floor': float(vf), 'B_floored': floored}
     return out
 
 
@@ -515,7 +536,8 @@ def p5_subset(bsum, texts, selection):
     sub = [t for t in texts if t.get('p5_lt8')]
     langs = sorted(set(t['lang'] for t in sub))
     info = {'texts': [t['text_id'] for t in sub], 'n_texts': len(sub), 'n_langs': len(langs),
-            'required': bool(len(sub) >= 10 and len(langs) >= 5), 'per_class': {}}
+            'required': bool(len(sub) >= 10 and len(langs) >= 5), 'per_class': {},
+            'classes_present': sorted(set(t['cls'] for t in sub))}
     if len(sub) < 2:
         return info
     try:
@@ -556,7 +578,7 @@ def labels(bsum, texts, selection):
             callable_.append(c)
         holds = bool(can and holds_both(parts, c, rule))
         p5c = p5['per_class'].get(c)
-        p5_req = bool(p5['required'] and (p5c is not None or 'error' in p5))
+        p5_req = bool(p5['required'] and c in p5['classes_present'])       # an error fails only these classes (S7)
         p5_ok = None
         if p5_req:
             p5_ok = bool(p5c is not None and p5c['holds'])
@@ -626,6 +648,13 @@ def place(bsum, texts, texts_sens, selection):
             classes['S'] = s_agreement(main['classes']['S'], sens['classes']['S'])
         overall = overall_label(classes, main['callable'])
     low = sorted(c for c in main['callable'] if main['detail'][c]['low_power'])
+    # registry view (section 9, confirmation B2): INSIDE_S is reported, never registered, so it counts as UNRESOLVED;
+    # C132 coverage comes from OUTSIDE in L or S only (class N covers nothing beyond C2091, section 1)
+    reg_classes = {c: ('UNRESOLVED' if (c == 'S' and v == 'INSIDE') else v) for c, v in classes.items()}
+    reg_overall = 'BELOW' if overall == 'BELOW' else overall_label(reg_classes, main['callable'])
+    res['registry'] = {'classes': reg_classes, 'overall': reg_overall,
+                       'c132_coverage_classes': sorted(c for c in ('L', 'S') if classes.get(c) == 'OUTSIDE'),
+                       'note': 'an OUTSIDE FOR CLASS c is compatible with B being NL of a class not named'}
     res.update({'classes': classes, 'overall': overall, 'callable': main['callable'], 'low_power_classes': low,
                 'overall_display': overall + (f' [low-power: {"+".join(low)}]' if low else ''),
                 'notes': ['INSIDE_S is reported, never registered (section 2).',
@@ -636,7 +665,8 @@ def place(bsum, texts, texts_sens, selection):
 
 # ------------------------------------------------------------------------------------------------ model-based size (section 6) [D1]
 def model_based_size(texts, count_callable, n_draws=10000, seed=950, config=None):
-    """New-language texts drawn from the fitted REML predictive N(mu_c, tau2 + sigma2) on G, each with the panel's median
+    """A consistency check, not evidence of size (it cannot exceed 0.05 under the fitted normal model; size rests on the
+    leave-one-out check). New-language texts drawn from N(mu_c, tau2 + sigma2 + v) on G, each with the panel's median
     replicate variance and normal percentiles, judged on G against the full panel. Per rule: size[c] = share of class-c
     draws labelled OUTSIDE_c; union[c] = share of class-c draws labelled OUTSIDE in any count-callable class (rule applied
     in every class); with config (class -> rule), also config_union[c] under the selected rules."""
@@ -644,7 +674,7 @@ def model_based_size(texts, count_callable, n_draws=10000, seed=950, config=None
     v = m['vfloor']
     classes = sorted(m['mu'])
     rng = np.random.default_rng(np.random.SeedSequence([0, 0, seed]))
-    sd_new = math.sqrt(m['tau2'] + m['sigma2'])
+    sd_new = math.sqrt(m['tau2'] + m['sigma2'] + v)   # the observed-median predictive (confirmation S1)
     draws = {c: rng.normal(m['mu'][c], sd_new, n_draws) for c in classes}
     half = Z975 * math.sqrt(v)
     out = {'n_draws': n_draws, 'var_new': v, 'sd_new_language': sd_new,
