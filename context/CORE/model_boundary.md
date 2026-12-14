@@ -52,7 +52,7 @@
 ## What the Manuscript DOES NOT Encode (Proven)
 
 > **Scope note (v7.25):** exclusions are scoped to what was tested (STATUS_BRIEF §4; `falsifications.md`).
-> Excluded: natural language written one token per word (C132, under a review flag since v7.51; C2015 demoted to Tier 3 in v7.50, PHASE_810; C2022 removed in v7.51, PHASE_819);
+> Excluded: natural language written one token per word only in the measured cases of C2091 and C2114 (the general claim, C132, is Tier 3 since v7.52, PHASE_821; C2015 and C2022 are Tier 3);
 > token ≈ word codes, atom-level polyalphabetic ciphers and three published decipherments (C1976, C2017); the Naibbe
 > verbose homophonic cipher as published (C2080); Timm & Schinner copy-and-modify (C2077); a table walk over a
 > coordinate lookup (C2079); plain syllable writing with one spelling per syllable (C2085); topical text under a word
@@ -66,7 +66,7 @@
 
 | Claim | Status | Evidence |
 |-------|--------|----------|
-| **Language** | FALSIFIED (scoped: natural language written one token per word) | ~~Phase X.5: 0.19% reference rate~~ (tainted statistic, not relied on — C130/C131); now C132, under a review flag since v7.51 (C2015 demoted to Tier 3 in v7.50, PHASE_810; C2022 removed in v7.51, PHASE_819) |
+| **Language** | NOT ESTABLISHED in general (C132 Tier 3 since v7.52); excluded in two measured cases | ~~Phase X.5: 0.19% reference rate~~ (tainted statistic, not relied on — C130/C131); measured exclusions C2091 (phrase-repeating text, one spelling per word) and C2114 (topical text, up to four spellings per word); PHASE_821 stopped at calibration (C2015 and C2022 Tier 3) |
 | **Cipher** | FALSIFIED (scoped to the tested classes — see note above) | Phase G: transforms DECREASE MI; C1976, C2017, C2080 |
 | **Glyph Semantics** | FALSIFIED | Phase 19: 0 identifier tokens [where the same "no identifier tokens" evidence is used against herbarium/taxonomy, SYSTEM/NEGATIVE_AUDIT.md Disposition 1 rates it SUSPECT (unstated threshold)] |
 | **Illustration-Dependent Logic** | FALSIFIED | Phase ILL: swap invariance p=1.0 |

@@ -41,7 +41,7 @@ These are measurements, reproduced under controls and, where noted, on a second 
 |---|---|---|
 | Naibbe verbose homophonic cipher (Greshko 2025), as published | Excluded on all 64 variants (2 code versions × 4 plaintexts × 2 layouts × 2 spacing × 2 noise settings). B has boundary coupling, chance-level repetition and line-position vocabulary that Naibbe lacks, and less order information than the average of every variant | C2080; PHASE_757 |
 | Timm & Schinner self-citation generator | Excluded | C2077 |
-| Natural language written one token per word | Excluded; the basis is under review | C132 (under review since v7.51: no independent measurement is stated for it). C2015 demoted to Tier 3 in v7.50: its comparison models were unequally fitted (PHASE_810). C2022 removed in v7.51: its ByT5 evidence was a sampler artefact: its two samplers drew lines of different lengths (PHASE_819) |
+| Natural language written one token per word | Excluded only in two measured cases; the general claim is not established | C2091 (text that repeats phrases, written one spelling per word); C2114 (topical text in a word code with up to four spellings per word). The general claim (C132) moved to Tier 3 in v7.52: its earlier evidence did not hold up (C2015, C2022), and a pre-registered test (PHASE_821) stopped at calibration without measuring Voynich |
 | Token ≈ word codes; atom-level polyalphabetic cipher; three published decipherments | Excluded | C1976, C2017 |
 | Tokens as coordinates read off a table (a "table walk") | No signature: adjacent words do not step through neighbouring cells | C2079; PHASE_760 |
 | A language written syllable by syllable (Chinese-style, or an invented syllabary), one spelling per syllable | Excluded on unit inventory: B has 5,141 types per 20,000 tokens; syllable-written Mandarin, Vietnamese, Lahu and syllabified European texts have 685–1,338 | C2085; PHASE_767 |
@@ -97,8 +97,8 @@ verbose ciphers with nulls or other modifications.
 
 | | |
 |---|---|
-| Live constraints | 1,919 (Tier 0: 0, Tier 1: 38, Tier 2: 1,700, Tier 3: 177, Tier 4: 4; v7.51) |
-| Research phases | 820 |
+| Live constraints | 1,919 (Tier 0: 0, Tier 1: 37, Tier 2: 1,700, Tier 3: 178, Tier 4: 4; v7.52) |
+| Research phases | 821 |
 | Method | Pre-registration for load-bearing tests; negative controls; external rival generators; test designs audited before lock by a separate statistics-only reviewer (same model, restricted context — a rigor check, not independent confirmation) |
 
 ## Data

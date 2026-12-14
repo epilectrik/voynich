@@ -1,4 +1,4 @@
-# Research Agenda — open questions and the tests that would move them (v7.51, 2026-12-13)
+# Research Agenda — open questions and the tests that would move them (v7.52, 2026-12-13)
 
 **Companion to** `SYSTEM/STATUS_BRIEF.md` (what stands) and `SYSTEM/STRATEGIC_REVIEW_2026-09-27.md` (review record).
 **Principle:** after ~760 phases on one corpus there is no untouched holdout. New channels are the only genuinely
@@ -59,16 +59,23 @@ text made to look meaningful? And, if it carries content, what content?
 1c. **Token-unit (syllable) test.** Done: PHASE_767, C2085 — plain syllable writing EXCLUDED on unit inventory.
     - B has 5,141 types per 20,000 tokens; syllable-written controls 685–1,338; k* > 16 spellings per syllable.
     - Open: syllables written with spelling variation, morpheme-sized units (item 2).
-1d. **Re-establish the natural-language exclusion (C132; review flag, v7.51).** Since PHASE_819 demoted C2022 (Tier 3), the
-    exclusion of "natural language written one token per word" rests on C132 alone, a closure label with no
-    independent measurement stated for it (its documented legs were X.5's tainted 0.19%, C2015 and C2022, both demoted to Tier 3; none still stands).
-    - What: a pre-registered contrast between Currier B and NL texts written one word per token, on statistics fixed
-      before looking (candidates: the Tier-0 line-position, boundary-coupling and line-start statistics, measured with
-      the same estimator on every corpus), with NL comparators whose lines hold whole words and plain-NL positive
-      controls that must pass first (the PHASE_819–820 lessons).
-    - Already measured, narrower cases not stated as C132's basis: C2091 (one spelling per word, phrase-repeating
-      text) and C2114 (topical text, up to four spellings per word, k = 1 included). A rescope starts from these.
-    - Resolves: either a measured basis for the exclusion, or its rescoping. Removing a basis is not evidence for NL.
+1d. **Re-establish the natural-language exclusion.** Attempted as PHASE_821, which **stopped at calibration**
+    (v7.52). C132 was demoted to Tier 3: natural language written one token per word is excluded by measurement only
+    in the cases of C2091 (phrase-repeating text, one spelling per word) and C2114 (topical text, word code with up to
+    four spellings per word).
+    - **What PHASE_821 found, descriptive and NL only.** On its word-level line-edge statistic (G_edge) the 20 NL
+      manuscript texts span 0.007–0.380 bits per token at N = 1,800. The 99% new-language bounds were 0.56 for verse
+      and 0.42 for other text, and B was not placed.
+    - **Why it stopped.** The positional-code check failed: the map-invariant features pool rare positional variants
+      into frequency bands, so the statistic barely sees codes on rare words. As frozen, the decision rule had
+      essentially no power against planted codes of that kind (0 of 20 planted runs OUTSIDE); B's own value is unknown.
+    - **A redesign would be NL-unblind and stays B-blind** (B was never placed). It needs:
+      - a map-invariant statistic sensitive to positional codes on rare words, for example held-out type-specific edge
+        rates under empirical-Bayes shrinkage, with no identity cut-off;
+      - a rule with measured power against the observed NL bar;
+      - the plant re-specified as a sensitivity report;
+      - NL comparators with low phrase repetition in prose, which the panel lacked.
+    - **Removing a basis is not evidence for natural language.**
 2. **The untested rival generators.**
    - What: the Rugg grille (done: PHASE_778, C2096, below), a word-level codebook, a syllable codebook with spelling variation
      (one spelling per syllable is excluded, C2085) and a modified verbose cipher, each through the PHASE_757

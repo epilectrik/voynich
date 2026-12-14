@@ -280,7 +280,7 @@ The conference policy explicitly rejects "proposed manuscript solutions" / decip
 
 | # | Inflection | Date / Version | Status |
 |---|---|---|---|
-| 1 | Natural-language hypothesis exhausted (DSL, semantic slots, compositional morphology all rejected) | Phase 23, v1.8 FROZEN, 2026-01-08 | STILL HOLDS (C130, C132 Tier 1) |
+| 1 | Natural-language hypothesis exhausted (DSL, semantic slots, compositional morphology all rejected) | Phase 23, v1.8 FROZEN, 2026-01-08 | NO LONGER HOLDS in general (C132 Tier 3 since v7.52; C130's 0.19% tainted); natural language written one token per word excluded only in the measured cases of C2091 and C2114 |
 | 2 | Data-file/source-code framing adopted | v2.0, 2026-01-09 | STILL HOLDS (C115, C120 Tier 0) |
 | 3 | k/h/e kernel structure identified | v2.0, 2026-01-10 | STILL HOLDS (C085, C089 Tier 0) |
 | 4 | Purpose-class elimination → semantic ceiling (C171 established) | PCI phase, 2026-01-04 (NOT the later physics battery) | STILL HOLDS (Tier 2) |
@@ -346,7 +346,7 @@ This is a distinction without a textual difference at the claim level but a sign
 - PPA 7-track plausibility validation (Tier 2)
 - PHYS: C339 (stability dominance), C340 (LINK-escalation complementarity) — both Tier 2
 - Kernel structure (C085, C089) — Tier 0
-- Language/cipher rejection (C130, C132) — Tier 1
+- ~~Language/cipher rejection (C130, C132) — Tier 1~~ [v7.52: do not cite; cite C2091 and C2114 (natural language written one token per word, measured cases) and C1976, C2017, C2080 (the tested cipher classes)]
 - Testamentum matching pipeline + 8D residual matching (Phases 629-638)
 - Atom compositional formalism (C1394, C1897-C1900, Phase 630)
 

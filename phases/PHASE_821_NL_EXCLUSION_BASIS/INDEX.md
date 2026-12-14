@@ -4,7 +4,7 @@
 detected in every text) failed in 13 of 20 texts. Under §6 a failed code check stops the phase before B is placed.
 - **What did not happen.** There is no lock and no run. **Currier B was not placed**, and no B statistic of §4 was
   computed. B therefore stays unexposed on G_edge, which keeps any redesign blind on the B side.
-- **Phase record only.** C132's v7.51 review flag stays OPEN.
+- **Phase record only.** At bookkeeping (v7.52, 2026-12-13, on the user's word) the scoping fallback was applied: C132 is demoted 1 → 3 and restated to the measured cases (C2091, C2114), its v7.51 flag closed; pointer on C119 and scope note on C173 updated. No new row. Runtime: calibration 2,632 s.
 - **Origin.** The v7.51 C132 flag: with C2015 and C2022 demoted, C132 is the only registry basis for "natural language
   written one token per word: excluded", and no independent measurement is stated for it (RESEARCH_AGENDA Tier A
   item 1d). Started under the user's "proceed as you see fit" (2026-12-13).
@@ -88,9 +88,8 @@ detected in every text) failed in 13 of 20 texts. Under §6 a failed code check 
   pre-registered anew. It stays B-blind only because B was not placed.
 
 ## Consequence
-- **No registry change from this phase.** C132's review flag stays OPEN. The attempt to re-establish the exclusion did
-  not reach a call.
-- **Recommended at the next bookkeeping** (a delegated registry decision). The scoping memo's fallback applies in
+- **The attempt to re-establish the exclusion did not reach a call.**
+- **Applied at bookkeeping v7.52** (recommended here, approved by the user). The scoping memo's fallback applies in
   substance: re-establishment was not achieved. So C132 should be restated to the union of C2091 and C2114, its
   unscoped part should move to Tier 3, and the open part should be named. The lean scoping audit recommended the same
   if neither the test nor a rescope happened.

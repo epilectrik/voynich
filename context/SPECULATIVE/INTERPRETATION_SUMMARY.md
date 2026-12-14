@@ -7092,7 +7092,7 @@ Three VMS features have NO precedent in any surveyed genre:
 2. **Multi-register architecture** (C1499) -- no medieval document uses four coordinated functional registers
 3. **Formal operational grammar** (C121, C124) -- no medieval document reduces operations to a finite instruction class set with universal coverage
 
-The fundamental gap is between **DESCRIPTION** (all existing genres use natural language to describe procedures) and **EXECUTION** (the VMS uses formal notation to specify control states). This gap directly explains the decipherment failure: the VMS was never natural language (C132).
+The fundamental gap is between **DESCRIPTION** (all existing genres use natural language to describe procedures) and **EXECUTION** (the VMS uses formal notation to specify control states). This gap directly explains the decipherment failure: the VMS was never natural language (C132) [C132 demoted to Tier 3, v7.52: NL excluded by measurement only in the cases of C2091 and C2114; this sentence is historical].
 
 ### Proposed Classification
 
@@ -7110,7 +7110,7 @@ The proposed genre's rarity follows from structural properties:
 
 | Topic | Evidence |
 |-------|----------|
-| Language/cipher falsification | C130, C132, C207 |
+| Language/cipher falsification | C130, C132, C207 [C132 demoted to Tier 3, v7.52: NL excluded by measurement only in the cases of C2091 and C2114] |
 | Four-register architecture | C1499 |
 | Instruction grammar | C121, C124 |
 | Safety architecture | C109, C783, C997 [withdrawn: C783 demoted, C109/C997 scoped, zeros reduce per C2081] |

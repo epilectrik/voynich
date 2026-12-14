@@ -159,7 +159,7 @@ C121, C591, C171 (demoted to Tier 3), C935, F-BRU-011, F-BRU-012
 This analysis does NOT claim Voynich structural features "implement" concealment strategies. That would contradict:
 - C120 (PURE_OPERATIONAL -- not language, cipher, or code) [C120 demoted to Tier 3 2026-09-28; the negative part is carried by C119]
 - C119 (0 translation-eligible zones)
-- C130/C132 (language/DSL encoding CLOSED) [scoped: excludes natural language written one token per word; C130's rate is tainted, STATUS_BRIEF §4]
+- C130/C132 (language/DSL encoding CLOSED) [historical: C130's rate is tainted; C132 is Tier 3 since v7.52; natural language written one token per word is excluded only in the measured cases of C2091 and C2114, STATUS_BRIEF §4]
 - C207 (0/18 micro-cipher tests passed)
 
 Instead: **Rupescissa documents the concealment culture of the tradition. The Voynich's non-semantic design is CONSISTENT WITH an artifact produced within this culture, but its structural properties have independent structural explanations.**
@@ -199,7 +199,7 @@ Pattern: Concealment language concentrates in THEORY (doctrinal justification) a
 | Knowledge for practitioners only | Expert-reference archetype | Yes | C196/C197: 100% EXPERT_REFERENCE is a grammar property [v7.26 status: C196, C197 demoted to Tier 3 (invented archetype)] |
 | Operational, not theoretical | PURE_OPERATIONAL | Yes | C120: Tier 0 structural fact, not concealment [C120 demoted to Tier 3 2026-09-28] |
 | Multiple names / obfuscation | Non-semantic notation | Yes | C119: zero translation-eligible zones follows from operational design |
-| "Fictively and under parables" | Non-readable by outsiders | Yes | C130/C132 close language/DSL encoding; C207: 0/18 cipher tests |
+| "Fictively and under parables" | Non-readable by outsiders | Yes | C130/C132 close language/DSL encoding [C132 demoted to Tier 3, v7.52: NL excluded by measurement only in the cases of C2091 and C2114]; C207: 0/18 cipher tests |
 | Degree-4 danger awareness | Hazard topology | Yes | C109: physical failure modes (F-BRU-023: THERMODYNAMIC_COHERENCE) [hazard topology withdrawn; C109 scoped, C2081] |
 
 **5/5 consistent, but ALL have independent structural explanations.**

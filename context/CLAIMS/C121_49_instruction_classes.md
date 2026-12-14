@@ -22,7 +22,7 @@ The Currier B grammar compresses 479 unique token types into exactly 49 instruct
 
 This compression proves the text is:
 - NOT random (would not compress)
-- NOT natural language (different compression signature)
+- NOT natural language (different compression signature) [historical: the compression contrast C2015 is Tier 3 (v7.50) and C132 is Tier 3 (v7.52); natural language written one token per word is excluded only in the measured cases of C2091 and C2114]
 - A FORMAL SYSTEM with finite instruction set
 
 ## Related Constraints

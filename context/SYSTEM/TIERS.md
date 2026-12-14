@@ -46,7 +46,7 @@ These are hypotheses that have been **explicitly tested and rejected** with fals
 - Include citation to the phase that falsified them
 
 **Examples:**
-- Language encoding (0.19% reference rate)
+- ~~Language encoding (0.19% reference rate)~~ [no longer a Tier-1 example (v7.52): the figure is tainted and C132 is Tier 3; natural language written one token per word is excluded only in the measured cases of C2091 and C2114]
 - Cipher encoding (transforms decrease MI)
 - Illustration-dependent logic (swap invariance p=1.0)
 - Step-by-step recipe format (families are emergent)

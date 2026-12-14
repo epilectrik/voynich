@@ -23,11 +23,11 @@ Look up constraint number to find source phase.
 | C109-C114 | Phase 18 (C109 scoped: class level demoted C783, taxonomy imposed C2060, zeros reduce C2081) |
 | C115 | Phase 19 (demoted to Tier 3) |
 | C119-C124 | Phase 19, 20 (C120 demoted to Tier 3; C119 Tier 2; C121, C124 Tier 0) |
-| C130-C132 | Phase X.5 (C130's 0.19% figure is tainted, not relied on — see STATUS_BRIEF §4) |
+| C130-C132 [C132 demoted to Tier 3, v7.52: NL excluded by measurement only in the cases of C2091 and C2114] | Phase X.5 (C130's 0.19% figure is tainted, not relied on — see STATUS_BRIEF §4) |
 
 ---
 
-## Family/Illustration (C126-C144)
+## Family/Illustration (C126-C144; the range spans C132, demoted to Tier 3 in v7.52, which is not listed in this table)
 
 | Constraint | Phase |
 |------------|-------|

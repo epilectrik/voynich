@@ -4,6 +4,50 @@
 
 ---
 
+## Version 7.52 (2026-12-13) — PHASE_821: the natural-language exclusion narrowed; C132 demoted to Tier 3
+
+### Summary
+PHASE_821 tried to put "natural language written one token per word: excluded" on a measured basis after v7.51 found
+C132 to be its only, unsupported, basis.
+- **The test.** A pre-registered word-level line-edge contrast (G_edge: held-out gain for predicting that a word is
+  line-initial or line-final from its identity, beyond line length, minus a within-line permutation null; map-invariant, with identities only for frequent types and the rest pooled into frequency bands) between Currier B and 20 NL
+  manuscript texts in 10 languages (N = 1,800).
+- **The design path.** Scoping audit, corpus scouting, design audit, confirmation pass and diff check; freeze at tag
+  `phase821-freeze`.
+- **Calibration** (NL and controls only) **stopped it at code check C3.** A full positional-code plant was detected in
+  only 7 of 20 texts: the map-invariant features pool rare positional variants into frequency bands (post hoc
+  diagnosis). The full-rule power check read INSIDE in 20 of 20 planted runs.
+- **B was not placed**, and stays unexposed on this statistic.
+- **Descriptive (NL only):** G_edge spans 0.007–0.380 bits per token; the 99% new-language bounds were 0.56 (verse) and
+  0.42 (other text).
+
+**Registry decision (the user's word at bookkeeping, 2026-12-13).** The scoping memo's fallback is applied.
+- C132 is demoted 1 → 3 and restated: the general exclusion is not established, and natural language written one token
+  per word is excluded by measurement only in the cases of C2091 (phrase-repeating text, one spelling per word) and
+  C2114 (topical text, word code with up to four spellings per word).
+- The open part is named: fixed-spelling NL with low phrase repetition, non-topical NL, and more spellings per word.
+- Removing a basis is not evidence for natural language. The demotion is basis-driven (no stated measurement; the
+  re-establishment attempt reached no call), and no opposite claim is made.
+
+**No Tier-0 change.** The Tier-0 sentence does not include the natural-language exclusion.
+
+| Row | Phase | Statement | Verdict |
+|---|---|---|---|
+| C132 | 821 | Natural language written one token per word: excluded (general claim) | DEMOTED 1 → 3; restated to the measured cases C2091, C2114 |
+
+### Changes
+| Item | Change |
+|---|---|
+| Registry | C132 Tier 1 → 3, restated (annotation, title, v7.51 flag closed); C130 review flag (tier unchanged: it rests on the tainted 0.19%); C131 pointer; C173 title struck; C119 pointer; findings summary section for PHASE_821. A lean-expert check (`phases/PHASE_821_NL_EXCLUSION_BASIS/results/audit/v752_bookkeeping_check.md`: 8 required, 12 recommended) was applied before commit |
+| Claim files | C173 (organization.md) scope note; tier0_core.md (the C131 audit text) |
+| Rival-exclusion documents | The NL exclusion narrowed to C2091 and C2114 in STATUS_BRIEF §3 (new row) and §4, CORE/frozen_conclusion.md, CORE/falsifications.md (table, Language Encoding section, early-phase table), CORE/model_boundary.md, MODEL_CONTEXT, CLAUDE_INDEX, CRAZY_EXPERT_STANCE, README, WHAT_WE_CLAIM, PROJECT_SYNTHESIS, MAPS/phase_index.md |
+| Living documents | RESEARCH_AGENDA Tier A 1d (outcome and redesign route); STOP_CONDITIONS, TIERS (Tier-1 example struck), PAPER_NOTES, PENDING_TESTS, the BCSC contract note, MAPS/claim_to_phase.md and phase_to_claim.md, SPECULATIVE/INTERPRETATION_SUMMARY.md and rupescissa_comparative.md, the C121 claim file (annotations); CLAUDE.md, CLAUDE_INDEX and README counts |
+| Phase records | PHASE_821 stopped at calibration, phase record only (scoping, corpus build, pre-registration v2.3, calibration) |
+| Not done | the redesigned NL-contrast test; C130 ("DSL hypothesis rejected (0.19% reference rate)", Tier 1) still rests on the tainted figure and is not re-examined here |
+- Live: 1,919 (T0 0, T1 37, T2 1,700, T3 178, T4 4); 821 phases (PHASE_821 phase record without a row).
+
+---
+
 ## Version 7.51 (2026-12-13) — PHASE_819–820: C2016 and C2022 demoted to Tier 3; C132 flagged as the natural-language exclusion's only basis
 
 ### Summary

@@ -4001,7 +4001,7 @@ disallowed:
 
   - interpretation: "Grammar encodes semantic content"
     reason: "PURE_OPERATIONAL verdict"
-    note: "C120 demoted to Tier 3: the positive 'operational' verdict is the working interpretation; what stands is negative knowledge (no reading as token-by-word natural language or as the tested ciphers; C119 and the rival exclusions, STATUS_BRIEF §4)"
+    note: "C120 demoted to Tier 3: the positive 'operational' verdict is the working interpretation; what stands is negative knowledge (no reading as token-by-word natural language in the measured cases of C2091 and C2114 (C132 Tier 3 since v7.52), or as the tested ciphers; C119 and the rival exclusions, STATUS_BRIEF §4)"
     provenance: "C120"  # C120 demoted to Tier 3 (Tier-0 restatement)
 
   - interpretation: "Grammar is directional (narrative)"

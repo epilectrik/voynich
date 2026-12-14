@@ -22,7 +22,7 @@ Look up phase to find constraints it produced.
 | Phase 18 | C109-C114 (C109 scoped: class level demoted C783, 5-class taxonomy imposed C2060, zeros reduce C2081) |
 | Phase 19 | C115, C119, C120 (C115, C120 demoted to Tier 3; C119 now Tier 2) |
 | Phase 20 | C121, C124, C153-C155 |
-| Phase X.5 | C130-C132 (C130's 0.19% figure tainted, not relied on — STATUS_BRIEF §4) |
+| Phase X.5 | C130-C132 [C132 demoted to Tier 3, v7.52: NL excluded by measurement only in the cases of C2091 and C2114] (C130's 0.19% figure tainted, not relied on — STATUS_BRIEF §4) |
 
 ---
 

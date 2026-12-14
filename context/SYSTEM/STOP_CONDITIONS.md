@@ -68,7 +68,7 @@ This bug has caused false results multiple times. See METHODOLOGY.md.
 ### 2. Reopening Settled Questions
 
 **WRONG:** "What if the text actually does encode language?"
-**RIGHT:** Language encoding was falsified in Phase X.5 (0.19% reference rate)
+**RIGHT:** Natural language written one token per word is excluded only in the measured cases of C2091 and C2114; the general claim (C132) is Tier 3 since v7.52, and Phase X.5's 0.19% is tainted. Reopen only through a new pre-registered test (RESEARCH_AGENDA 1d).
 
 ### 3. Promoting Speculation
 

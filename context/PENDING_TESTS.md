@@ -734,7 +734,7 @@ surface) — read the full source line before assimilating to a tidy frame.
   A and B share the same atom inventory and similar baseline adjacency statistics. A is 85-90% as structurally rich as B at the atomic level. The "flat vs. structured" framing doesn't survive quantitative comparison. The real B/A distinction is architectural (gallows-delimited paragraphs, 49-class instruction hierarchy, 17 forbidden transitions, positional line zones) — all features B has and A lacks — but NOT statistical richness at the atom level.
 
 - **What we have falsified about A:**
-  - A is natural language (C130, C132)
+  - A is natural language (C130, C132) [v7.52: not established in general; C130 flagged, C132 Tier 3; excluded only in the measured cases of C2091 and C2114]
   - A is a cipher over natural language (C207)
   - A → B semantic lookup (C384)
   - A is apparatus diagrams (C454-C456, specifically targeted AZC but related)
