@@ -75,7 +75,39 @@ def main():
     out['self_detection'] = sorted(sd, key=lambda x: x['self_detection_both_p1.0'])
     rho = spearmanr([x['window_hapax_per_token'] for x in sd], [x['self_detection_both_p1.0'] for x in sd])
     out['spearman_hapax_vs_self_detection_p1.0'] = {'rho': float(rho.statistic), 'p': float(rho.pvalue), 'n': len(sd)}
+    # results-check figures (lean_results_check.md section 3): per-class variance components, case-folded vs kept,
+    # and the z requirement against each class's widest text (B's variance at the floor)
+    from scipy.stats import t as tdist
+    per = {}
+    for cl in 'LNS':
+        tc = [t for t in texts if t['cls'] == cl]
+        mu, cov, tau2, sig2, _ = G.reml([t['G']['median'] for t in tc], [t['lang'] for t in tc], [cl] * len(tc),
+                                        [t['G']['var'] for t in tc])
+        I = len(set(t['lang'] for t in tc))
+        per[cl] = {'tau2': tau2, 'sigma2': sig2, 'mu': mu[cl], 'I': I,
+                   'bound95': mu[cl] + float(tdist.ppf(0.95, max(I - 1, 1))) * math.sqrt(tau2 + sig2 + cov[0, 0])}
+    out['per_class_reml_descriptive'] = per
+    c4 = c['gates']['C4']['per_text']
+    ids = sorted(c4)
+    sub = [t for t in texts if t['text_id'] in ids]
+    kept = G.reml([t['G']['median'] for t in sub], [t['lang'] for t in sub], [t['cls'] for t in sub],
+                  [t['G']['var'] for t in sub])
+    fold = G.reml([c4[t['text_id']]['G']['median'] for t in sub], [t['lang'] for t in sub], [t['cls'] for t in sub],
+                  [c4[t['text_id']]['G']['var'] for t in sub])
+    out['case_folded_vs_kept_reml'] = {'n_texts': len(sub), 'kept': {'tau2': kept[2], 'sigma2': kept[3]},
+                                       'folded': {'tau2': fold[2], 'sigma2': fold[3]}}
+    vf = m['vfloor']
+    zreq = {}
+    for cl in 'LNS':
+        tc = [t for t in texts if t['cls'] == cl]
+        need = [(t['G']['median'] + G.Z975 * math.sqrt(vf + max(t['G']['var'], vf)), t['text_id']) for t in tc]
+        zreq[cl] = {'required_median': max(need)[0], 'set_by': max(need)[1]}
+    out['z_requirement_B_at_floor'] = zreq
     (RES / 'diag822_power.json').write_text(json.dumps(out, indent=1), encoding='utf-8')
+    print('per-class REML', {k: (round(v['tau2'], 4), round(v['bound95'], 3)) for k, v in per.items()})
+    print('case kept vs folded (n=%d): tau2 %.4f -> %.4f, sigma2 %.4f -> %.4f' % (len(sub), kept[2], fold[2], kept[3],
+                                                                                 fold[3]))
+    print('z requirement', zreq)
 
     print(f"REML G: mu {m['mu']}  tau2 {m['tau2']:.5f}  sigma2 {m['sigma2']:.5f}  df {m['df']}")
     print(f"bound95 {m['bound95']}\nbound99 {m['bound99']}\nclass max {out['class_max_median']}")
