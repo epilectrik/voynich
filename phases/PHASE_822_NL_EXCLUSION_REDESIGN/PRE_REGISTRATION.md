@@ -1,9 +1,12 @@
-# PHASE_822 pre-registration (v2, after the lean-expert design audit)
+# PHASE_822 pre-registration (v2.1: v2 after the lean-expert design audit, with pre-freeze implementation amendments)
 
-**Status:** DRAFT v2 (2026-12-13). Not frozen.
+**Status:** DRAFT v2.1 (2026-12-13). Not frozen.
 - **History.** v1 (74bc655c); then the design audit (`results/audit/lean_design_audit_v1.md`: REVISE; D1–D5
   blocking, D6–D12 should, D13–D16 notes); then v2, which adopts all of them (each marked [Dn]). The class-S build is
   in `results/build822_report.md` and `CORPUS_SPEC_S.md`.
+- **v2.1 (pre-freeze, no NL statistic of §4 and no B statistic computed).** The code was implemented to v2 and
+  smoke-tested on synthetic texts only. Its implementation found seven points, adopted as amendments A1–A7 (each marked
+  [An]; summary in §11).
 - **Origin.** PHASE_821 stopped at calibration and C132 was demoted to Tier 3 (v7.52). The user said "do it" to the
   redesign (2026-12-13).
 - **Tags.**
@@ -74,8 +77,8 @@ descriptive (§8).
 
 ## 3. Lines and tokens
 As PHASE_821 §3, unchanged. B is ZL Currier B paragraph text, loaded only through `units821.py` (with its
-alternative-reading edge rule) and `core782.load_b`, whose files are hashed at the freeze. `run822` asserts 1,235 lines
-and 11,796 analysable tokens. Analysable tokens are the readable tokens.
+alternative-reading edge rule) and `core782.load_b`, whose files are hashed at the freeze. `run822` asserts 1,235 lines,
+11,796 tokens and 11,770 analysable (readable) tokens [A6].
 
 ## 4. Statistic: G_EB
 For one sample and one target y ∈ {init, fin}:
@@ -111,8 +114,9 @@ As in v1:
 - **Code checks.** A failure stops the phase before B.
   - C1: a permuted copy of the smallest, median and largest text gives a G_EB interval covering 0 (R = 200).
   - C2: a one-to-one map leaves replicates unchanged, bit for bit (three texts).
-  - C5 [D5]: on three texts, a fine grid (log s step 0.02) and the optimiser give g within 1e-4 bits per token on
-    every replicate of 20.
+  - C5 [D5, A2]: on three texts, on every replicate of 20, the optimiser's maximised Laplace objective falls short of
+    a fine grid's maximum (log s step 0.02) by at most 1e-4 bits per scored token, and the two give g within 1e-3 bits
+    per token. ŝ differences are reported.
   - C6 [D7]: on three texts, adaptive Gauss–Hermite with 20 and with 40 nodes gives G_EB within 0.002 bits per token.
   - P1: at p = 1.0 the both arm's planted median exceeds the unplanted median in every text.
 - **Power curves (report).**
@@ -120,19 +124,27 @@ As in v1:
   - Reported: the detection rate (planted G_EB above the unplanted 97.5th percentile) and p80.
 - **Size [D1].** For every rule:
   - **Leave-one-out.** Every decisive text's R = 1,000 summary is treated as "B" and judged against the rest.
-    - size_c is the share of class-c texts labelled OUTSIDE_c;
-    - the family-wise size is the share labelled OUTSIDE in any callable class;
-    - both must be 0.
+    - size_c is the share of class-c texts labelled OUTSIDE_c; it must be 0.
+    - **[A1]** A text of another class labelled OUTSIDE_c (a verse text read OUTSIDE_N, say) is a correct statement
+      that it is not of class c, so it is not a false alarm for class c. Those shares are reported and do not gate.
+      v2's family-wise count included them; with the declared spread (§0) it would have made N and S uncallable by
+      construction, and one high verse text could block every class.
+    - The overall OUTSIDE label requires every class callable and OUTSIDE (§7), so an NL text of class c reads
+      overall OUTSIDE only by reading OUTSIDE_c. The family-wise false-OUTSIDE rate is therefore bounded by the
+      own-class sizes, and the leave-one-out share of overall OUTSIDE labels is asserted to be 0.
+    - Judged on the rule over G_EB and Ĝ_EB; it omits the P5 subset rule and the S agreement, so it is an upper bound
+      for the full label [A4].
   - **Model-based.** 10,000 new-language texts are drawn from the fitted REML predictive N(μ̂_c, τ̂² + σ̂²) on G_EB.
     Each gets the panel's median replicate variance, with normal percentiles, and is judged against the panel.
-    - size must be ≤ 0.05 per class and ≤ 0.05 for the union over callable classes;
+    - size_c (class-c draws labelled OUTSIDE_c) must be ≤ 0.05;
+    - **[A3]** the union and cross-class shares are reported and do not gate, for the reason in A1;
     - judged on G_EB alone, this is an upper bound for the G_EB-and-Ĝ_EB conjunction.
 - **Power [D1].**
   - Hosts are each class's texts at or below the class median; at least 3 hosts are needed.
   - Plants: both arms, at p = 0.4, p = 1.0 and B-matched (init 0.14, fin 0.20); 3 seeds per host; R = 200, against
     B's R = 1,000 (declared).
   - Power is reported per host and pooled. It is pessimistic (lower-half hosts), and the effective n is the number of
-    hosts.
+    hosts. It is computed on the main panel, without the P5 subset rule or the S agreement [A4].
 - **Selection.**
   - The nested menu [D2], R1 ⊂ R2′ ⊂ R3′:
     - **R1:** min_j z_j > 1.96 and B's 2.5th percentile above the 99% bound;
@@ -146,6 +158,7 @@ As in v1:
     class fixed effect; language random effect; linear scale), using t(q, I − K), where K is the number of classes.
     S enters the shared variance components even when it is not callable [D9].
 - **S sensitivity panel.** The S texts' split-boundary variant is computed at R = 1,000, for the §7 agreement rule.
+- **Feasibility [A4]** also requires at least one callable class.
 - **C4 (gate) [D11].**
   - On the case-folded, fillers-dropped variant, the median G_EB of the L texts must exceed the median of the pure
     run-on texts (`ren_spieghel`, `ren_veckinchusen`, `syr_onb1_gospels`) by more than twice the larger of the two
@@ -159,18 +172,23 @@ As in v1:
 ## 7. Labels (selected rule per class)
 - **OUTSIDE_c:** the rule holds on G_EB and on Ĝ_EB. For S, the sensitivity panel must agree. An OUTSIDE never
   coexists with INSIDE (asserted).
-- **BELOW [D9]** (judged on G_EB; it takes precedence): B's 97.5th percentile is below every text's median, in every
-  class.
+- **BELOW [D9]** (judged on G_EB on the main panel; it takes precedence): B's 97.5th percentile is below every text's
+  median, in every class.
 - **INSIDE_c:** B's 97.5th percentile is below the median of some class-c text. INSIDE is a union over texts, so a false
   INSIDE is inflated.
-- **UNRESOLVED_c:** otherwise. This includes a class that is not callable, and S when the two S panels disagree.
+- **UNRESOLVED_c:** otherwise. This includes a class that is not callable, even when B is below one of its texts
+  (the raw INSIDE condition is reported) [A4], and S when the two S panels disagree.
 - **Low-power flag.** Carried into the label; under the fallback, INSIDE and UNRESOLVED are uninformative.
 - **Overall:**
-  - OUTSIDE if every callable class is OUTSIDE and at least two classes are callable;
+  - OUTSIDE if every class (L, N and S) is callable and OUTSIDE [A1; v2 read "every callable class is OUTSIDE and at
+    least two classes are callable"];
   - otherwise "OUTSIDE FOR CLASS c[+c′]; INSIDE c″" (naming any INSIDE class);
   - otherwise INSIDE or UNRESOLVED, or BELOW.
 - **P5 subset rule [D4].** The selected rule must also hold on the P5 < 8 subset (classes pooled, class effect kept)
   when that subset holds at least 10 texts in 5 languages. Otherwise the subset is report-only.
+  - **[A5]** By the build reports' P5 values the subset is 13 texts in 5 languages, so the rule binds for L and S.
+    Class N has no P5 < 8 text, so the rule does not apply to it (consistent with §1: N covers nothing beyond C2091).
+  - Power is not computed on the subset; the rule can only remove an OUTSIDE (declared conservative).
 
 ## 8. Run (after `phase822-lock`)
 - **The guard carries PHASE_821's in full [D10]:**
@@ -224,6 +242,30 @@ As in v1:
 
 ## 10. Compute and coordination [D12]
 - 4 worker processes, started from an Idle-priority parent (children inherit Idle on Windows), under 4 GB in total.
-- About 95,000 replicates in calibration, plus leave-one-out and the S sensitivity panel: roughly 60–90 minutes.
+- **[A7]** About 127,000 replicates in calibration with class S (v2's 95,000 predated it): roughly 50–80 minutes on 4
+  workers. `run822`'s decisive invocation recomputes the 42,000 NL main and S-sensitivity replicates as a fidelity
+  check (about 20–30 minutes); `--desc` is about 10 minutes.
 - Announced to the coordinator with an until-when. Nothing runs during a hold.
 - Not taken: averaging 2–4 nulls per replicate [D14]. Declared.
+
+## 11. Pre-freeze amendments (v2.1)
+Found while implementing v2 in code, on synthetic smokes only; no NL statistic of §4 and no B statistic had been
+computed.
+- **A1 (size counts own-class false alarms).** See §6 Size and §7 Overall.
+- **A2 (C5 tests the optimiser's objective).** ŝ maximises the Laplace objective, and g is then evaluated by AGH at ŝ,
+  so a fine grid's own ±0.01 resolution in log s moves g slightly even when the optimiser is right (a synthetic
+  case-kept text failed at 1.07e-4 bits on g with the Laplace objective agreeing to 3e-6). C5 now checks the objective
+  (1e-4) and g at a working tolerance (1e-3, about 5% of a typical replicate SD).
+- **A3 (model-based union reported).** Follows from A1. v2 did not say what to do if the union exceeded 0.05.
+- **A4 (implementation choices made explicit).** Non-callable classes read UNRESOLVED; leave-one-out size is an
+  upper bound; power and BELOW are judged on the main panel; C5 and C6 use the first 20 main replicates of the three
+  code-check texts (smallest, median and largest by retained tokens); feasibility needs a callable class.
+- **A5 (P5 subset binds).** 13 texts in 5 languages; class N has none.
+- **A6 (B count).** v2 wrote 11,796 as the analysable count. That figure is PHASE_821's count of all retained tokens;
+  11,770 are readable (26 interior unreadable tokens). Counted on 2026-12-13 with `g821.retain` on `units821.build_b`
+  (a structure count; no statistic of §4). `run822` asserts both.
+- **A7 (compute and minor).** Replicate count and runtimes (§10). `freeze822.py` also hashes the ZL and H transcript
+  files, `g821.py`, `cal821.py`, `run821.py`, `cal821.json` and both build-hash files. Descriptive R is 200 for
+  whole-panel variants and 1,000 for the class-N split and alternates panels. The S build carries no compilation
+  field, so the compilation count is PHASE_821's. The smoke-only hooks `--crash-after` and `--resume` are refused
+  outside smoke mode.

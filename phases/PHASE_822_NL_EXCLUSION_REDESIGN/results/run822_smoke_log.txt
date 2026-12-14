@@ -1,0 +1,18 @@
+[23:10:52] NL fidelity: recomputing 20 texts and 6 S sensitivity texts
+[23:10:55]   tasks 5/52
+[23:10:57]   tasks 10/52
+[23:11:00]   tasks 15/52
+[23:11:02]   tasks 20/52
+[23:11:03]   tasks 25/52
+[23:11:05]   tasks 30/52
+[23:11:07]   tasks 35/52
+[23:11:09]   tasks 40/52
+[23:11:11]   tasks 45/52
+[23:11:13]   tasks 50/52
+[23:11:14]   tasks 52/52
+[23:11:14] NL fidelity True
+[23:11:16]   tasks 1/2
+[23:11:17]   tasks 2/2
+[23:11:20] B G_EB +0.1610 [+0.1127, +0.1924]  Gn +0.3109  hit3 0.000
+[23:11:20] LABEL OUTSIDE [low-power: L+N]  classes {'L': 'OUTSIDE', 'N': 'OUTSIDE', 'S': 'OUTSIDE'}  selection {'L': {'rule': 'R1', 'low_power': True}, 'N': {'rule': 'R1', 'low_power': True}, 'S': {'rule': "R3'", 'low_power': False}}
+[23:11:20] decisive part written; runtime 30 s
