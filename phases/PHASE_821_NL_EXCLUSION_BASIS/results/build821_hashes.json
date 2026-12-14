@@ -913,5 +913,9 @@
  "b_skeleton_slots": {
   "data/b_skeleton_slots.json": "b359972235c90b9d8b7bfb421b2022e3ee207b6b76f6cf62b591df413eb5b7f3"
  },
- "note": "ZL_official.txt is not hashed here (Voynich data; this build reads only the slot patterns)."
+ "note": "ZL_official.txt is not hashed here (Voynich data; this build reads only the slot patterns).",
+ "zl_official": {
+  "path": "data/transcriptions/reference/ZL_official.txt",
+  "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+ }
 }

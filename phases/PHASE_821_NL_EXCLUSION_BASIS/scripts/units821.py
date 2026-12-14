@@ -48,6 +48,20 @@ def _zl_markers():
     return out
 
 
+ALT = re.compile(r'\[[^\]]*:[^\]]*\]')
+
+
+def _alt_edge(body):
+    """True if the line's first or last word holds a ZL alternative reading [a:b] (an uncertain edge reading; audit
+    B3). Words are split on '.', so a ',' (uncertain space) stays inside the merged word, as in load_b."""
+    b = re.sub(r'<![^>]*>', '', body).replace('<%>', '').replace('<$>', '')
+    segs = [re.sub(r'<[^>]*>', '', x).strip() for x in b.split('<->')]
+    words = [w for w in '.'.join(segs).split('.') if w.strip()]
+    if not words:
+        return False
+    return bool(ALT.search(words[0]) or ALT.search(words[-1]))
+
+
 def build_b():
     core = _core()
     lines = core.load_b()
@@ -65,6 +79,7 @@ def build_b():
         assert mk['folio'] == ln.unit and mk['para'] == ln.first
     n = len(lines)
     first = [mk['para'] for mk in kept]
+    alt_edge = [_alt_edge(mk['body']) for mk in kept]
     last = [mk['locus'] == '=' or mk['end'] for mk in kept]
     mismatch = 0
     for i in range(1, n):
@@ -74,9 +89,10 @@ def build_b():
     pages, cur = [], None
     for i, ln in enumerate(lines):
         toks = [None if t is None else ''.join(t) for t in ln.toks]
-        rec = {'n': i, 'tokens': toks, 'section': ln.group,
+        rec = {'n': i, 'tokens': toks, 'section': ln.group, 'alt_edge': bool(alt_edge[i]),
                'flags': {'unit_first': bool(first[i]), 'unit_last': bool(last[i]),
-                         'interrupted': bool(any(ln.brk)), 'unreadable_edge': toks[0] is None or toks[-1] is None,
+                         'interrupted': bool(any(ln.brk)),
+                         'unreadable_edge': toks[0] is None or toks[-1] is None or alt_edge[i],
                          'interior_gap': False, 'excluded': False}}
         if cur is None or cur['page'] != ln.unit:
             cur = {'page': ln.unit, 'lines': []}

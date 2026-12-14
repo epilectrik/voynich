@@ -1,6 +1,6 @@
-# PHASE_821 pre-registration (v2.2, after the lean-expert design audit)
+# PHASE_821 pre-registration (v2.3, after the confirmation pass)
 
-**Status:** DRAFT v2.2 (2026-12-13). v2.1 changed rule (a) to a difference test (§5) after a synthetic power check; v2.2 writes in the panel as built, N = 1,800 and the build judgement calls (§2). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
+**Status:** v2.3 (2026-12-13), for the freeze. The confirmation pass (`results/audit/lean_confirmation_pass.md`, FIX FIRST: B1–B5 blocking, S1–S11, N1–N7) is applied in v2.3, each change marked in place. v2.1 changed rule (a) to a difference test (§5) after a synthetic power check; v2.2 writes in the panel as built, N = 1,800 and the build judgement calls (§2). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
 been computed.
 - **History:**
   1. scoping v1, then a lean scoping audit (REVISE SCOPE);
@@ -43,8 +43,8 @@ been computed.
     them;
   - case kept where the source documents manuscript case, otherwise folded (declared per source);
   - numerals and line fillers kept as written forms;
-  - punctuation and editorial marks removed. This is the anti-conservative choice; it is named in the scope sentence,
-    and a punctuation-kept variant is reported (§7).
+  - punctuation and editorial marks removed. This is the anti-conservative choice and is named in the scope sentence.
+    The punctuation-kept variant would need a rebuild and is dropped (v2.3, declared).
 - **Covered already:** C2091 (P5 ≥ 8) and C2114 (topical text with up to four spellings per word, within its scope).
 - **The open part** is P5 < 8 and non-topical text, or text outside C2114's power.
 - **P5 for a text shorter than B's skeleton.** Its tokens are laid into the first n_text tokens of B's line skeleton
@@ -62,6 +62,12 @@ been computed.
 - hand-corrected transcription;
 - **word division not stated as editorial or unclear in the source documentation** (the criterion that also excludes
   the Arabic texts and Serrure);
+  - **Operative reading (v2.3, audit S8):** a stated local fallback for occasional ambiguous spaces passes (CATMuS
+    guidelines, HSMS 3.221, Vanden Stock §17); a statement that a whole transcription is lexically or
+    transcriber-segmented fails (RASAM, cremma-medieval), as does a statement that word division is generally unclear
+    (Serrure); silence passes. **Eleventh judgement call:** the Syriac Gospels pass on silence (spaces from a Kraken
+    pre-transcription corrected by participants, in a connected script); without them class N would hold 4 texts and
+    could not be called, and C4's run-on group would hold 2.
 - at least 1,500 analysable tokens after §3;
 - one witness per work;
 - at most 3 texts per language (MHG and ENHG count as German; Middle Low German is separate) or per hand cluster.
@@ -70,7 +76,7 @@ been computed.
 0.03 per line. It is counted as marked splits not rejoinable, plus lexically detected unmarked splits (PHASE_820's rule),
 plus lines beginning with a fragment. The value is recorded at the freeze.
 
-**Decisive panel, v2:** 22 texts in 10 languages. Classes: **L** = line-unit (verse, one or two verses per line);
+**Decisive panel, v2 (superseded by "Panel as built" below):** 22 texts in 10 languages. Classes: **L** = line-unit (verse, one or two verses per line);
 **N** = everything else (run-on, entry, mixed).
 
 | # | Text | Language | Class | Source |
@@ -129,9 +135,8 @@ plus lines beginning with a fragment. The value is recorded at the freeze.
 - **P5:** 14 of the 20 are phrase-repeating. The P5 < 8 subset is 6 texts in 3 languages, all class L, so rule (b) on that subset is report-only (§1).
 - **Sensitivity to the judgement calls** (build report): with Penn 909 and Bodmer 168 admitted, the panel would hold 22 texts; on a strict reading of Vanden Stock it would hold 19, and the gate would fail.
 
-- **Vanden Stock (15).** The summary calls it prose, but the XML encodes verse, and only 0.5% of its tokens carry an
-  abbreviation sign. The manuscript layout is verified from the facsimile description or the edition's introduction
-  before the freeze, and the class is set from that. If the layout cannot be verified, the text becomes descriptive.
+- **Vanden Stock (15) (superseded: resolved at build).** Verified as verse written one per line (class L); its 0.5%
+  abbreviation-sign rate is the manuscript's (CORPUS_SPEC §2.7).
 - **Descriptive (never decisive):**
   - Serrure KBR II 144 (word division unclear per its edition);
   - RASAM Arabic ARA.1977, 609 and 417 (word division by the transcribers);
@@ -177,6 +182,10 @@ plus lines beginning with a fragment. The value is recorded at the freeze.
   - it is a label, rubric, heading, marginal note, catchword or running head.
 - **Interior unreadable tokens** count toward L, share one "unreadable" feature, and are not scored. `load_b` turns
   rare-glyph codes `@nnn;` into unreadable tokens, so lines with a rare-glyph edge token are dropped (conservative).
+- **B alternative readings (v2.3, audit B3).** A B line whose first or last word holds a ZL alternative reading
+  `[a:b]` is flagged as an uncertain edge and dropped, as uncertain edges are on the NL side (143 lines). Interior
+  alternative readings are resolved to the first reading, as in PHASE_782. After §3, B keeps 1,235 lines and 11,796
+  analysable tokens.
 - **B track, decisive:** ZL Currier B paragraph text, P placement, uncertain spaces merged. Pages are folio sides in
   transcript order. **Descriptive:** H; and ZL lines whose edge tokens read identically in ZL and H.
 - **Exposure guard.** No B statistic of §4 is computed by any script before `phase821-lock`. `run821.py` refuses to
@@ -197,8 +206,8 @@ In each retained line of length L, y_init = 1 at k = 1 and y_fin = 1 at k = L.
 ### 4.3 Model and gain
 - **Model:** logit P(y = 1) = logit(1/L) + β_f. Each token has exactly one feature, so the MAP fit splits into one
   one-dimensional problem per feature, under the prior β_f ~ N(0, 1). Each is solved by Newton's method with
-  backtracking, to a gradient below 1e-10 or at most 50 iterations. A non-converged feature is re-solved with damping,
-  and the event is logged.
+  backtracking (per-feature step halving), to a gradient below 1e-10 or at most 50 iterations; non-convergence is
+  logged (v2.3: the separate damped re-solve is not implemented, declared).
 - **Gain:** g = mean over scored tokens of [log2 P_model(y) − log2 P_base(y)], with P_base(y = 1) = 1/L.
 - **Normalised gain:** ĝ = g / H_base, where H_base is the scored tokens' mean baseline log-loss −log2 P_base(y).
 - **Halves.**
@@ -206,8 +215,8 @@ In each retained line of length L, y_init = 1 at k = 1 and y_fin = 1 at k = L.
   - If the window holds fewer than 10 pages, it is cut into consecutive 20-line blocks used as pages. This applies per
     window, for B and NL alike.
   - The model is fitted on A and scored on B, then fitted on B and scored on A; g is the token-weighted mean.
-- **Null.** Tokens are permuted within each line of the window **before** page resampling, so duplicated pages carry
-  the same permutation. The features are rebuilt and g_null is computed by the same steps.
+- **Null.** The readable tokens of each line of the window are permuted among their own slots (unreadable slots stay
+  in place; v2.3, audit N1), **before** page resampling, so duplicated pages carry the same permutation. The features are rebuilt and g_null is computed by the same steps.
 - **Excess:** e = g − g_null and ê = ĝ − ĝ_null, each for the initial and the final target.
 - **Decisive:** G_edge = e_init + e_fin (bits per token), and Ĝ_edge = ê_init + ê_fin (normalised). OUTSIDE needs both.
 
@@ -217,8 +226,9 @@ In each retained line of length L, y_init = 1 at k = 1 and y_fin = 1 at k = L.
   (audit D1).
 - **A replicate,** for each text and for B:
   1. Draw a window: a contiguous run of pages starting at a position uniform over feasible starts, with no wrap, ending
-     at the first page that brings the analysable tokens to N or more. A text with no more than N + one page is used
-     whole.
+     at the first page that brings the analysable tokens to N or more. **Analysable tokens are readable (non-null)
+     tokens of retained lines, in the build, the windows and the halves alike** (v2.3, audit B2). A text is used whole
+     when only the first page is a feasible start (audit N3).
   2. Permute the null copy's lines.
   3. Form the halves.
   4. Resample pages with replacement within each half until the half holds at least N/2 analysable tokens, keeping
@@ -276,26 +286,40 @@ For each class c ∈ {L, N}, on G_edge and on Ĝ_edge separately:
     (C2089: -m 0.205 against about 0.007).
   - **Full-rule power check:** plant at p_B and at p = 0.4 into each class's median text, run §5 against the rest of the
     panel, and report how often the planted text reads OUTSIDE.
-  - Code check: p = 1.0 is detected in every text.
+  - Code check: at p = 1.0 the **both** arm is detected in every text. Init and fin rates are reported; a single-edge
+    arm may miss where the source already marks that edge (line-initial majuscules, line-end fillers) (v2.3, audit B1).
+  - **A failed code check (C1, C2, or C3 on the both arm) stops the phase before B**, as C4 does.
 - **C4, floor check (gate).**
   - On the case-folded, fillers-dropped variant, the median G_edge of the L texts must exceed the median of the pure
-    run-on texts (5, 6, 22, and 15 if it is run-on). e_init and e_fin are reported.
+    run-on texts `ren_spieghel`, `ren_veckinchusen` and `syr_onb1_gospels`. e_init and e_fin are reported.
   - If C4 fails, the phase stops before B. Any redesign is NL-unblind and declared as such.
-- **Feasibility gate** re-checked (§2).
-- **Committed at the lock:** calibration outputs, including per-replicate logs.
+- **Feasibility gate** re-counted (§2). Nothing in §6 removes a text, so this is a re-count only (audit S11).
+- **Committed at the lock:** calibration outputs, including per-replicate logs (window first and last page, units per
+  half, tokens per half, g, g_null, e, ê, iterations).
+- **Integrity (v2.3, audit S2).** `cal821.py` refuses unless `phase821-freeze` exists, no calibration output exists, and
+  every built JSON matches `build821_hashes.json`. `run821.py` refuses unless `phase821-lock` exists, the calibration
+  is non-smoke with every gate passed, no run output exists, ZL_official.txt and every built JSON match their hashes,
+  and the scripts and `cal821.json` are unchanged since the lock. Both re-launch with PYTHONHASHSEED=0.
 
 ## 7. Run (after `phase821-lock`): B placed once, then descriptives that cannot change the call
 - **B variants:** H; the ZL–H agreeing-edge lines; per section; Currier A.
 - **Components:** e_init and e_fin.
-- **Robustness:** prior SD 0.5, 1 and 2; X 0.5, 0.6 and 0.7. If any setting changes the label, the label is registered
-  with "(fragile)".
+- **Robustness:** prior SD 0.5, 1 and 2; X 0.5, 0.6 and 0.7, every cell at R = 200 with the decisive seed arms. If any
+  cell's label differs from the R = 200 default cell (SD 1, X 0.6), the decisive label is registered with "(fragile)";
+  whether the default cell matches the decisive label is reported (v2.3, audit B4).
+- **Two invocations (v2.3, audit S3).** The decisive placement writes `run821_decisive.json` (guarded, run once); the
+  descriptives are a second invocation that reads it and never recomputes B's decisive summary.
+- **Labels, descriptive (audit S7):** on the case-folded, fillers-dropped panel; with Penn 909 and Bodmer 168
+  admitted; with Vanden Stock removed.
+- **Split-boundary variant:** lines carrying the build's `split_end` flag and the next text line dropped (marked splits
+  only; lexically detected splits carry no per-line flag).
 - **Split variants:**
   - halves split by leaf instead of by side (C1977, C531);
   - pairwise matched N, with B at each text's own size (the audit's D1 alternative, not taken as decisive).
 - **NL variants:** fillers dropped; case-folded; punctuation kept; lines beside flagged split boundaries dropped.
 - **Descriptive texts:** high-split texts with each split word assigned to its starting line; a greedy no-split re-wrap
   of high-split prose at fixed width, with and without abbreviating line-final words.
-- **Other reports:** P5 per text; types per N; interval widths and distinct pages per half; the PHASE_782 first-unit
+- **Other reports:** the HSMS prose line counts per text (audit N7); P5 per text; types per N; interval widths and distinct pages per half; the PHASE_782 first-unit
   statistic on the same lines; the in-period-only (14th–15th c.) ordering.
 
 ## 8. Outcomes and registry consequences (pre-written)
@@ -307,23 +331,31 @@ For each class c ∈ {L, N}, on G_edge and on Ĝ_edge separately:
   - The row states:
     - the line filters (including the visual unit rule) and the written-form rules (case per source, fillers kept,
       punctuation removed);
-    - the composition: verse share; Latin as verse only; Latin-script prose only in German and Middle Low German;
-    - the period mix;
+    - the composition: class L is all verse (15 texts, 8 languages); Latin and French as verse only; Latin-script
+      prose only in German and Middle Low German; class N (5 texts, 4 languages) at the callability minimum, with two
+      unvowelled abjads without case, Kaufmann's line-end fillers kept, and 2 of its 5 texts out of period;
+    - **P5 (v2.3, audit B5):** [k] of [n] texts are phrase-repeating, including all of class N; the P5 < 8 texts are 6
+      verse texts in 3 languages; (b) was not required on them (§1); the panel holds no P5 < 8 prose;
+    - the feasibility gate's zero margin and its dependence on the Vanden Stock and Syriac word-division calls, and the
+      documentation-based word-division criterion;
+    - the period mix (18 of 20 flagged in period, Erec and Havelok at the edge);
     - "an axis chosen knowing B's values".
   - **C132 is restated** to "R_NL excluded for NL with a fixed spelling and the panel's line conventions [scope]", with
     the new row as its basis, and "CLOSED" is dropped from its title. The scope excludes position-dependent spelling (a
-    code class) and writing traditions outside the panel.
-- **OUTSIDE FOR CLASS c:** as above, for class c only; the other class is named as open.
+    code class) and writing traditions outside the panel, and states: **for text with P5 < 8, the basis is verse
+    only.**
+- **OUTSIDE FOR CLASS c:** as above, for class c only, giving that class's n and I; the other class is named with its
+  label (INSIDE or UNRESOLVED) as open.
 - **INSIDE or UNRESOLVED, or the feasibility gate fails:**
   - C132 is restated to the union of C2091 and C2114; the unscoped remainder moves to Tier 3; the open part is named.
   - A measurement row records B's placement and labels.
   - This is not evidence for natural language.
-- **BELOW:** reported as a measurement. No exclusion claim.
+- **BELOW** (judged on G_edge): reported as a measurement. No exclusion claim.
 - **In every outcome:** Tier 0 is unchanged, and no reading of what B encodes is licensed.
 
 ## 9. Compute and coordination
 - Each fit splits into one-dimensional problems per feature, so a fit is cheap.
-- Expected: calibration (C3 at R = 200, 5 p values × 3 arms × 22 texts) and the run (R = 1,000 per text, plus
+- Expected: calibration (C3 at R = 200, 5 p values × 3 arms × 20 texts) and the run (R = 1,000 per text, plus
   robustness) take minutes to tens of minutes in a single process at Idle priority, under 4 GB.
 - A job over 15 minutes is announced to the coordinator. Nothing runs during a hold.
 - Before the freeze: CORPUS_SPEC, build scripts, analysis scripts (`g821.py`, `units821.py`, `cal821.py`, `run821.py`),

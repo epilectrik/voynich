@@ -52,15 +52,20 @@ def retain(built):
     return pages, dict(c)
 
 
+def n_read(ln):
+    """Analysable tokens of a line: its readable (non-null) tokens (section 4.4; audit B2)."""
+    return sum(t is not None for t in ln)
+
+
 def n_tokens(pages):
-    return sum(len(ln) for _, lines in pages for ln in lines)
+    return sum(n_read(ln) for _, lines in pages for ln in lines)
 
 
 # ------------------------------------------------------------------------------------------------ sampling
 def draw_window(pages, N, rng):
     """Contiguous page run from a start uniform over feasible starts (no wrap), ending at the first page bringing the
     analysable tokens to >= N. If only start 0 is feasible, or the text holds < N tokens, the text is used whole."""
-    sizes = np.array([sum(len(ln) for ln in lines) for _, lines in pages])
+    sizes = np.array([sum(n_read(ln) for ln in lines) for _, lines in pages])
     suffix = np.cumsum(sizes[::-1])[::-1]
     feasible = np.nonzero(suffix >= N)[0]
     if len(feasible) <= 1:
@@ -82,8 +87,17 @@ def as_units(window):
     return [flat[i:i + BLOCK_LINES] for i in range(0, len(flat), BLOCK_LINES)]
 
 
+def permute_line(ln, rng):
+    """Within-line permutation of the readable tokens; unreadable slots stay in place (audit N1)."""
+    slots = [i for i, t in enumerate(ln) if t is not None]
+    out = list(ln)
+    for i, j in zip(slots, rng.permutation(len(slots))):
+        out[i] = ln[slots[j]]
+    return out
+
+
 def permute_lines(units, rng):
-    return [[[ln[i] for i in rng.permutation(len(ln))] for ln in u] for u in units]
+    return [[permute_line(ln, rng) for ln in u] for u in units]
 
 
 def resample_half(unit_idx, units_real, units_null, half_target, rng):
@@ -96,7 +110,7 @@ def resample_half(unit_idx, units_real, units_null, half_target, rng):
         k = unit_idx[rng.integers(len(unit_idx))]
         for lr, ln_ in zip(units_real[k], units_null[k]):
             real.append(lr); null.append(ln_)
-            tot += len(lr)
+            tot += n_read(lr)
             if tot >= half_target:
                 break
     return real, null
@@ -225,6 +239,7 @@ def replicate(pages, N, rng, prior_sd=PRIOR_SD, x_cover=X_COVER, plant=None):
     before the null permutation (calibration C3); the null copy is the permuted planted window."""
     window, whole = draw_window(pages, N, rng)
     units = as_units(window)
+    w_first, w_last = (window[0][0], window[-1][0]) if window else (None, None)
     if plant is not None:
         units = plant(units, rng)
     null_units = permute_lines(units, rng)
@@ -234,7 +249,8 @@ def replicate(pages, N, rng, prior_sd=PRIOR_SD, x_cover=X_COVER, plant=None):
     rb, nb = resample_half(idx_b, units, null_units, N / 2, rng)
     g_real, it_r, nc_r, nf = gains(ra, rb, prior_sd, x_cover)
     g_null, it_n, nc_n, _ = gains(na, nb, prior_sd, x_cover)
-    rec = {'whole': whole, 'n_units': len(units), 'tok_a': sum(map(len, ra)), 'tok_b': sum(map(len, rb)),
+    rec = {'whole': whole, 'window': [w_first, w_last], 'n_units': len(units), 'units_a': len(idx_a),
+           'units_b': len(idx_b), 'tok_a': sum(map(n_read, ra)), 'tok_b': sum(map(n_read, rb)),
            'n_features': nf, 'iter_max': max(it_r + it_n), 'nonconv': nc_r + nc_n}
     for t in ('init', 'fin'):
         g, hb = g_real[t]; g0, hb0 = g_null[t]

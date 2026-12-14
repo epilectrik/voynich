@@ -15,10 +15,14 @@ from pathlib import Path
 
 import numpy as np
 
+if sys.flags.hash_randomization and __name__ == '__main__':          # S1: hash seed actually fixed
+    os.environ['PYTHONHASHSEED'] = '0'
+    os.execv(sys.executable, [sys.executable] + sys.argv)
+
 HERE = Path(__file__).resolve().parent
 PH = HERE.parent
 RES = PH / 'results'
-os.environ.setdefault('PYTHONHASHSEED', '0')
+ROOT = PH.parents[1]
 
 spec = importlib.util.spec_from_file_location('g821', HERE / 'g821.py')
 G = importlib.util.module_from_spec(spec)
@@ -93,7 +97,23 @@ def relabel(pages, rng):
 
 
 def permuted_copy(pages, rng):
-    return [(pid, [[ln[i] for i in rng.permutation(len(ln))] for ln in lines]) for pid, lines in pages]
+    return [(pid, [G.permute_line(ln, rng) for ln in lines]) for pid, lines in pages]
+
+
+def freeze_guard():
+    """S2: calibration runs once, after phase821-freeze, on built files matching the frozen hashes."""
+    import hashlib
+    import subprocess
+    if subprocess.run(['git', 'rev-parse', '-q', '--verify', 'refs/tags/phase821-freeze'], cwd=ROOT,
+                      capture_output=True).returncode != 0:
+        sys.exit('refused: tag phase821-freeze not found')
+    if (RES / 'cal821.json').exists() or (RES / 'cal821_log.txt').exists():
+        sys.exit('refused: calibration outputs exist (run once)')
+    h = json.loads((RES / 'build821_hashes.json').read_text(encoding='utf-8'))
+    bad = [k for k, v in h['built_json'].items() if hashlib.sha256((PH / k.split('PHASE_821_NL_EXCLUSION_BASIS/')[-1]
+                                                                     if 'PHASE_821' in k else PH / k).read_bytes()).hexdigest() != v]
+    if bad:
+        sys.exit(f'refused: built files differ from frozen hashes: {bad[:5]}')
 
 
 # ------------------------------------------------------------------------------------------------ main
@@ -133,6 +153,8 @@ def summarise_all(recs):
 def main(smoke=False):
     global LOG
     RES.mkdir(exist_ok=True)
+    if not smoke:
+        freeze_guard()
     tag = '_smoke' if smoke else ''
     LOG = open(RES / f'cal821{tag}_log.txt', 'w', encoding='utf-8')
     reps_dir = RES / f'cal821{tag}_reps'
@@ -207,7 +229,7 @@ def main(smoke=False):
                 rates[str(p)] = float(np.mean([r['G'] > hi for r in recs]))
             p80 = next((p for p in P_GRID if rates[str(p)] >= 0.8), None)
             res[arm_name] = {'rates': rates, 'p80': p80}
-            if rates['1.0'] < 0.8:
+            if arm_name == 'both' and rates['1.0'] < 0.8:     # B1: code check on the both arm only
                 p1_all = False
         c3[t['text_id']] = res
         log(f"C3 {t['text_id']}: p80 init {res['init']['p80']} fin {res['fin']['p80']} both {res['both']['p80']}")
