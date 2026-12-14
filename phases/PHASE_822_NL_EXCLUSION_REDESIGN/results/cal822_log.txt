@@ -1,0 +1,69 @@
+[23:55:12] panel 31 texts (L 15, N 5, S 11), N 1800, workers 4, smoke False, R {'main': 1000, 'c1': 200, 'c2': 10, 'c5': 20, 'c6': 20, 'curve': 100, 'host': 200, 'c4': 400, 'sens': 1000}
+[23:55:15] stage 1: 999 tasks
+[23:59:06]   tasks 99/999
+[00:02:04]   tasks 198/999
+[00:05:31]   tasks 297/999
+[00:08:47]   tasks 396/999
+[00:11:22]   tasks 495/999
+[00:14:41]   tasks 594/999
+[00:18:31]   tasks 693/999
+[00:21:59]   tasks 792/999
+[00:24:57]   tasks 891/999
+[00:28:22]   tasks 990/999
+[00:28:35]   tasks 999/999
+[00:28:36] ref_F069_ring [L]: G_EB +0.3974 [+0.3427, +0.4626]  Gn +0.6148  hit3 0.000
+[00:28:36] ref_F002_runtinger [N]: G_EB +0.3284 [+0.0301, +0.4504]  Gn +0.7545  hit3 0.000
+[00:28:36] ref_F024_maerterbuch [L]: G_EB +0.2917 [+0.2419, +0.3604]  Gn +0.4332  hit3 0.000
+[00:28:36] ren_hartebok [L]: G_EB +0.4925 [+0.1429, +0.5567]  Gn +0.7594  hit3 0.000
+[00:28:36] ren_spieghel [N]: G_EB +0.3842 [+0.1939, +0.4483]  Gn +0.6677  hit3 0.000
+[00:28:36] ren_veckinchusen [N]: G_EB +0.0626 [+0.0171, +0.1375]  Gn +0.1955  hit3 0.000
+[00:28:36] hsms_RIM [L]: G_EB +0.1734 [+0.1290, +0.2272]  Gn +0.3116  hit3 0.000
+[00:28:36] hsms_ALX [L]: G_EB +0.3189 [+0.1310, +0.3744]  Gn +0.5515  hit3 0.000
+[00:28:36] hsms_BAE [L]: G_EB +0.2398 [+0.1679, +0.3307]  Gn +0.3724  hit3 0.000
+[00:28:36] petrarchive_rvf [L]: G_EB +0.0910 [+0.0473, +0.1693]  Gn +0.2331  hit3 0.000
+[00:28:37] htr_ita79_dante [L]: G_EB +0.1420 [+0.1031, +0.1872]  Gn +0.2194  hit3 0.000
+[00:28:37] htr_ita583_teseida [L]: G_EB +0.1538 [+0.1186, +0.1966]  Gn +0.2415  hit3 0.000
+[00:28:37] laeme_havelok [L]: G_EB +0.4474 [+0.3992, +0.5012]  Gn +0.7142  hit3 0.000
+[00:28:37] mvn_bs [L]: G_EB +0.4408 [+0.3782, +0.5170]  Gn +0.6820  hit3 0.000
+[00:28:37] mvn_vds [L]: G_EB +0.4262 [+0.3774, +0.4824]  Gn +0.6570  hit3 0.000
+[00:28:37] cremma_lat6395_medea [L]: G_EB +0.1027 [+0.0744, +0.1379]  Gn +0.1566  hit3 0.000
+[00:28:37] htr_arsenal1046_ovid [L]: G_EB +0.1227 [+0.0932, +0.1579]  Gn +0.1980  hit3 0.000
+[00:28:37] galli_fr1376_erec [L]: G_EB +0.4352 [+0.3837, +0.4905]  Gn +0.6604  hit3 0.000
+[00:28:37] dm_kaufmann [N]: G_EB +0.0132 [-0.0198, +0.0594]  Gn +0.0208  hit3 0.000
+[00:28:37] syr_onb1_gospels [N]: G_EB +0.0140 [-0.0094, +0.0478]  Gn +0.0278  hit3 0.000
+[00:28:37] mvn_hbsr [S]: G_EB +0.0243 [-0.0002, +0.0653]  Gn +0.0494  hit3 0.000
+[00:28:37] ref_F161_die_24_alten [S]: G_EB +0.0584 [+0.0193, +0.1134]  Gn +0.0848  hit3 0.000
+[00:28:37] ref_F118_facetien [S]: G_EB +0.0451 [+0.0095, +0.0867]  Gn +0.0695  hit3 0.000
+[00:28:37] ref_F286_hedwigslegende [S]: G_EB +0.0490 [+0.0146, +0.0985]  Gn +0.0698  hit3 0.000
+[00:28:37] ren_alexander_helmst [S]: G_EB +0.0313 [-0.0012, +0.0800]  Gn +0.0484  hit3 0.000
+[00:28:37] ren_gott_liebesbr [S]: G_EB +0.0075 [-0.0090, +0.0315]  Gn +0.0201  hit3 0.000
+[00:28:37] ren_nd_apok_tf [S]: G_EB +0.0164 [-0.0068, +0.0474]  Gn +0.0308  hit3 0.000
+[00:28:37] hsms_CIS [S]: G_EB +0.0361 [+0.0059, +0.0782]  Gn +0.0610  hit3 0.000
+[00:28:37] hsms_SEC [S]: G_EB +0.0642 [+0.0299, +0.1114]  Gn +0.0923  hit3 0.000
+[00:28:37] hsms_RAM [S]: G_EB +0.0741 [+0.0351, +0.1232]  Gn +0.1054  hit3 0.000
+[00:28:37] laeme_ayenbite [S]: G_EB +0.0067 [-0.0116, +0.1775]  Gn +0.0184  hit3 0.000
+[00:28:37] C1 True  C2 True  C5 True (Laplace shortfall 7.60e-10, g 1.98e-04)  C6 True (max 1.91e-04)
+[00:28:37] power curves done; P1 True
+[00:28:37] stage 2: 306 host tasks; hosts {'L': ['ref_F024_maerterbuch', 'hsms_RIM', 'hsms_BAE', 'petrarchive_rvf', 'htr_ita79_dante', 'htr_ita583_teseida', 'cremma_lat6395_medea', 'htr_arsenal1046_ovid'], 'N': ['ren_veckinchusen', 'dm_kaufmann', 'syr_onb1_gospels'], 'S': ['mvn_hbsr', 'ren_alexander_helmst', 'ren_gott_liebesbr', 'ren_nd_apok_tf', 'hsms_CIS', 'laeme_ayenbite']}
+[00:29:40]   tasks 30/306
+[00:30:58]   tasks 60/306
+[00:32:04]   tasks 90/306
+[00:32:56]   tasks 120/306
+[00:33:57]   tasks 150/306
+[00:35:02]   tasks 180/306
+[00:36:07]   tasks 210/306
+[00:37:11]   tasks 240/306
+[00:38:10]   tasks 270/306
+[00:39:00]   tasks 300/306
+[00:39:08]   tasks 306/306
+[00:39:13] class L: pooled power p0.4 {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}  p1.0 {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}  p_B {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}
+[00:39:14] class N: pooled power p0.4 {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}  p1.0 {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}  p_B {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}
+[00:39:17] class S: pooled power p0.4 {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}  p1.0 {'R1': 0.0, "R2'": 0.3333333333333333, "R3'": 0.3333333333333333}  p_B {'R1': 0.0, "R2'": 0.0, "R3'": 0.0}
+[00:39:20] size R1: LOO size {'L': 0.0, 'N': 0.0, 'S': 0.0} attributable {'L': 0.0, 'N': 0.0, 'S': 0.03225806451612903} family-wise 0.032; model size {'L': 0.0001, 'N': 0.0, 'S': 0.0001}
+[00:39:20] size R2': LOO size {'L': 0.0, 'N': 0.0, 'S': 0.0} attributable {'L': 0.0, 'N': 0.0, 'S': 0.16129032258064516} family-wise 0.161; model size {'L': 0.0002, 'N': 0.0, 'S': 0.0084}
+[00:39:20] size R3': LOO size {'L': 0.0, 'N': 0.0, 'S': 0.0} attributable {'L': 0.0, 'N': 0.0, 'S': 0.16129032258064516} family-wise 0.161; model size {'L': 0.0072, 'N': 0.007, 'S': 0.0084}
+[00:39:20] class L: selected None low-power False (no rule with power >= 0.80 and size within criteria)
+[00:39:20] class N: selected None low-power False (no rule with power >= 0.80 and size within criteria)
+[00:39:20] class S: selected None low-power False (no rule with power >= 0.80 and size within criteria)
+[00:39:20] C4 median L +0.2003 - pure run-on +0.0574 = +0.1428 vs margin 0.0741: True
+[00:39:38] ALL GATES PASS False; runtime 2652 s
