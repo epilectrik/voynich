@@ -33,8 +33,8 @@ and `run822.py` refuses to run.
 
 **1. Gates.**
 - **Code checks pass.**
-  - C1: permuted copies of Teseida, Seneca's *Medea* (SEC) and Kaufmann cover 0, with medians −0.002, −0.003 and
-    +0.000.
+  - C1: permuted copies of Teseida, the Castilian *Secreto de los secretos* (hsms_SEC) and Kaufmann cover 0, with
+    medians −0.002, −0.003 and +0.000.
   - C2: the one-to-one map leaves replicates unchanged, bit for bit.
   - C5: the Laplace shortfall is at most 7.6e-10 bits, and g differs by at most 2.0e-4.
   - C6: 20 and 40 AGH nodes agree within 1.9e-4.
@@ -88,7 +88,7 @@ only, not pre-registered).**
 - **The plant is weakly visible in some texts even against the text's own baseline.**
   - Self-detection in the both arm at p = 1.0 (planted G above the text's own unplanted 97.5th percentile) is
     below 0.8 in 8 of 31 texts:
-    - the Castilian *Alexandre* (ALX), 0.09;
+    - the Castilian *Libro de Alexandre* (hsms_ALX), 0.09;
     - Ovid, 0.15;
     - Petrarch's RVF, 0.21;
     - Seneca's *Medea*, 0.30;
