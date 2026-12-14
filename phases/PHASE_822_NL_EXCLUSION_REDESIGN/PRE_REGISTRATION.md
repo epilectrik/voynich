@@ -1,6 +1,6 @@
 # PHASE_822 pre-registration (v2.2: v2 after the design audit; v2.1 implementation amendments; v2.2 confirmation-pass fixes)
 
-**Status:** DRAFT v2.2 (2026-12-13). Not frozen.
+**Status:** FROZEN v2.2 (2026-12-13) at tag `phase822-freeze`, after the confirmation pass and its diff check (FREEZE). Any later change is a declared deviation.
 - **History.** v1 (74bc655c); then the design audit (`results/audit/lean_design_audit_v1.md`: REVISE; D1–D5
   blocking, D6–D12 should, D13–D16 notes); then v2, which adopts all of them (each marked [Dn]). The class-S build is
   in `results/build822_report.md` and `CORPUS_SPEC_S.md`.
@@ -231,6 +231,8 @@ As in v1:
   calibration (fidelity). A crash, or a fidelity failure, before B is loaded may be re-run: B is not loaded, and the
   scripts, seeds and calibration are locked, so a re-run reproduces the same replicates. A fidelity failure is written
   to `run822_fidelity_failure.json`. Once `run822_B_reps.jsonl` or `run822_decisive.json` exists there is no re-run.
+  If the placement step raised after `run822_B_reps.jsonl` was written, the labels are computed from that file with
+  the locked code (B is neither reloaded nor recomputed), and the step is reported.
 - **The decisive placement** is written first (`run822_decisive.json`). The descriptives are a second invocation.
 - **Descriptives** (they cannot change the call):
   - B on H, and the ZL–H agreeing-edge lines [D15]; per section; Currier A;
@@ -329,3 +331,6 @@ computed; the S-variant counts (CP-S3) are structure counts.
 - **CP-S8.** B on G_edge reported without labels.
 - **Notes adopted.** §5 wording on unit resampling; subset df stated; the fallback is usually R1; A6's provenance
   stated; the status line changes at the freeze.
+- **Diff check (e0bbd744): FREEZE.** Its three optional notes are adopted: `--desc` also checks the calibration's
+  replicate log against the lock; the run log carries the registry view; labels from stored B replicates if the
+  placement step raised (§8).

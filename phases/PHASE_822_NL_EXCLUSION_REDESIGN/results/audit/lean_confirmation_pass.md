@@ -266,3 +266,49 @@ consistently:
     `cal822`/`g822` never import a B loader.
 - **cal822 restart.** One restart, with the same seeds, reusing finished tasks; partial lines are skipped; host tasks
   are resumed. The smoke-only hooks are refused outside smoke.
+
+---
+
+## Diff check (e0bbd744)
+
+**Verdict: FREEZE.** Every BLOCKING and SHOULD item, and the notes, landed as specified. I found no new defect that
+needs a fix before the freeze. Three optional notes follow at the end.
+
+**What I did.** I read `git diff 1bd8470e e0bbd744` for PRE_REGISTRATION.md, INDEX.md and `scripts/`, and checked the
+code against the v2.2 text. Synthetic checks only, on scratch copies; no repository file other than this report was
+written:
+- `run822.py --smoke` (decisive) and `--smoke --desc`, re-run from the committed code and the committed
+  `cal822_smoke.json`. Both reproduce the committed smoke outputs exactly (runtime excluded), and
+  `run822_smoke_B_reps.jsonl` is byte-identical.
+- Unit checks of the S5 floor, the S7 error path and the B2 registry view on the smoke panel.
+
+I did not re-run the workers 1-versus-4 comparison; I rely on the coordinator's report for it. Nothing was computed on
+any NL text or on B.
+
+| Item | Landed | Check |
+|---|---|---|
+| **B1** | yes | `DECISIVE_OUT` holds only `run822_decisive.json` and `run822_B_reps.jsonl`. The log is opened with `'a'` and gets a restart line; the committed smoke log shows two appended runs. A fidelity failure goes to `run822_fidelity_failure.json`, and the decisive file is not written. `env_check` (Python, numpy, scipy) runs after the guard and before the fidelity step, and `cal822.json` records `env`. §8 declares a re-run before B, and none once either B output exists. |
+| **B2** | yes | §9 covers an N-only OUTSIDE (no C132 change), INSIDE_S (row only, never annotated), an INSIDE carried only by S (UNRESOLVED for the registry), and the scoping sentence. `g822.place` writes `registry`: S INSIDE → UNRESOLVED, `overall_label` recomputed, BELOW kept, `c132_coverage_classes` from L and S only. Unit check: {L OUTSIDE, N OUTSIDE, S INSIDE} gives the raw label "OUTSIDE FOR CLASS L+N; INSIDE S" and the registry label "OUTSIDE FOR CLASS L+N". |
+| **S1** | yes | The draws use √(τ̂² + σ̂² + v), and §6 declares a consistency check that cannot exceed 0.05, with size resting on the leave-one-out (15, 5 and 11 trials). Smoke model sizes are now 0.0001–0.0017, not 0. |
+| **S2** | yes | The host loop calls `G.p5_subset(bs, rest, {c: {'rule': r}})`, with `rest` excluding the host, and applies the subset rule only when it is required and c is present. Full-label power is in `pooled` and drives `select_rules`; main-only power is in `pooled_main_rule_only`. Correct: in the real subset, removing any one host leaves 12 texts in 5 languages (Middle Dutch and Latin each keep a second text), so the rule stays required for every L and S host, as for B. Subset models are cached per `rest`, so the cost is negligible. Smoke: full and main-only power are equal, as in my earlier check. |
+| **S3** | yes | §2 and §5 declare that `ren_nd_apok_tf` (1,645 tokens) is resampled from the whole text and kept. That matches the code path (`draw_window` falls back to the whole text). |
+| **S4** | yes | `replicate` counts the window after the plant and before resampling. The null shares that eligibility, which is correct because the permutation keeps each line's multiset. `gains` maps `eligible` to first-occurrence order (`dict.fromkeys`), with an assertion on nt, and stays map-invariant. With min_count = 1 nothing changes: the smoke G values are unchanged and C2 is still identical. `per_text_stats` uses window counts and also reports the share inside the duplicated sample. §0 and §5 declare the duplication. |
+| **S5** | yes | `rule_parts` uses max(var_B, v_floor) in z. When floored, lo and hi are widened to at least median ∓ 1.96√v_floor for the bound, INSIDE and BELOW tests; otherwise B's own percentiles are kept. var_B, v_floor and the flag are reported. The floor also applies to the leave-one-out texts, hosts and the P5 subset (with the subset's v_floor), which is right: the leave-one-out then rehearses exactly the rule B faces. Unit check: var_B = 1e-6 is floored and lo moved to median − 1.96√v_floor. |
+| **S6** | yes | `lock_guard_extra` checks that the freeze tag exists, that `merge-base --is-ancestor phase822-freeze phase822-lock` holds, and the PRE_REGISTRATION diff against the freeze. `--desc` checks scripts, `cal822.json` and the freeze hashes against the lock, then runs `lock_guard_extra` and `check_hashes`. |
+| **S7** | yes | `p5_req = required and c in classes_present`. Unit check with a forced subset-model error: L and S fail (UNRESOLVED), and N stays OUTSIDE with `p5_required` False. |
+| **S8** | yes | B on G_edge is reported as its summary and its rank among PHASE_821's medians, tagged uncalibrated, with no labels. |
+| **Notes** | yes | §5 unit-resampling wording; subset df 3 stated; "fallback usually R1"; A6 provenance (the non-null tokens of `g821.retain`'s output, asserted through `g822.retain`). The status line is to change at the freeze. |
+
+**New defects:** none blocking. Three optional notes:
+- The `--desc` lock diff (`run822.py:282`) does not list `cal822_reps.jsonl.gz`, which the descriptives read (D8
+  all-types, per-text window counts). The decisive guard has already verified it against the lock. Adding it is
+  cosmetic.
+- **A narrow post-B window.** If `G.place` raised after `run822_B_reps.jsonl` is written (`run822.py`, between the B
+  replicates and the decisive JSON), no re-run is allowed, and there is no path to label from the stored B replicates.
+  `place` is exercised by both smokes and is deterministic, so the risk is low. Optionally, declare that labels may be
+  computed from an existing B replicate file without reloading B.
+- The run log and `lab_summary` show only the raw labels; the registry view is in `decision.registry`. Optionally log
+  the registry label too.
+
+**At the freeze:** change the status line in PRE_REGISTRATION.md before committing and tagging. After the tag,
+`freeze_guard` diffs that file against `phase822-freeze`, so any later edit would block the calibration.

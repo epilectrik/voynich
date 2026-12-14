@@ -35,3 +35,23 @@
 [23:38:23] B G_EB +0.1610 [+0.1127, +0.1924]  Gn +0.3109  hit3 0.000
 [23:38:23] LABEL OUTSIDE [low-power: L+N]  classes {'L': 'OUTSIDE', 'N': 'OUTSIDE', 'S': 'OUTSIDE'}  selection {'L': {'rule': 'R1', 'low_power': True}, 'N': {'rule': 'R1', 'low_power': True}, 'S': {'rule': "R3'", 'low_power': False}}
 [23:38:23] decisive part written; runtime 38 s
+[23:52:07] (re)start of the decisive invocation
+[23:52:10] NL fidelity: recomputing 20 texts and 6 S sensitivity texts
+[23:52:22]   tasks 5/52
+[23:52:25]   tasks 10/52
+[23:52:29]   tasks 15/52
+[23:52:32]   tasks 20/52
+[23:52:35]   tasks 25/52
+[23:52:39]   tasks 30/52
+[23:52:42]   tasks 35/52
+[23:52:45]   tasks 40/52
+[23:52:49]   tasks 45/52
+[23:52:53]   tasks 50/52
+[23:52:54]   tasks 52/52
+[23:52:54] NL fidelity True
+[23:53:00]   tasks 1/2
+[23:53:03]   tasks 2/2
+[23:53:11] B G_EB +0.1610 [+0.1127, +0.1924]  Gn +0.3109  hit3 0.000
+[23:53:11] LABEL OUTSIDE [low-power: L+N]  classes {'L': 'OUTSIDE', 'N': 'OUTSIDE', 'S': 'OUTSIDE'}  selection {'L': {'rule': 'R1', 'low_power': True}, 'N': {'rule': 'R1', 'low_power': True}, 'S': {'rule': "R3'", 'low_power': False}}
+[23:53:11] REGISTRY VIEW OUTSIDE  classes {'L': 'OUTSIDE', 'N': 'OUTSIDE', 'S': 'OUTSIDE'}  C132 coverage ['L', 'S']
+[23:53:11] decisive part written; runtime 64 s

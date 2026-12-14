@@ -241,6 +241,8 @@ def decisive(smoke=False, workers=4):
     log(f"B G_EB {s['median']:+.4f} [{s['lo']:+.4f}, {s['hi']:+.4f}]  Gn {bsum['Gn']['median']:+.4f}  "
         f"hit3 {out['B_diag']['share_hit_upper3_any']:.3f}")
     log(f"LABEL {dec['overall_display']}  classes {dec['classes']}  selection {selection}")
+    log(f"REGISTRY VIEW {dec['registry']['overall']}  classes {dec['registry']['classes']}  "
+        f"C132 coverage {dec['registry']['c132_coverage_classes']}")
     out['runtime_s'] = time.time() - T0
     (RES / f'run822{tag}_decisive.json').write_text(json.dumps(out, indent=1, default=str), encoding='utf-8')
     log(f"decisive part written; runtime {out['runtime_s']:.0f} s")
@@ -279,9 +281,11 @@ def descriptives(smoke=False, workers=4):
                 sys.exit(f'refused: results/{f} exists')
         if CAL.git('rev-parse', '-q', '--verify', 'refs/tags/phase822-lock').returncode != 0:
             sys.exit('refused: tag phase822-lock not found')
-        locked = [CAL.rel(HERE), CAL.rel(RES / 'cal822.json'), CAL.rel(RES / 'freeze822_hashes.json')]
+        locked = [CAL.rel(HERE), CAL.rel(RES / 'cal822.json'), CAL.rel(RES / 'cal822_reps.jsonl.gz'),
+                  CAL.rel(RES / 'freeze822_hashes.json')]
         if CAL.git('diff', '--quiet', 'phase822-lock', '--', *locked).returncode != 0:
-            sys.exit('refused: scripts, cal822.json or freeze822_hashes.json changed since phase822-lock (S6)')
+            sys.exit('refused: scripts, cal822.json, its replicate log or freeze822_hashes.json changed since '
+                     'phase822-lock (S6)')
         lock_guard_extra()
         CAL.check_hashes()
     cal = json.loads((RES / f'cal822{tag}.json').read_text(encoding='utf-8'))

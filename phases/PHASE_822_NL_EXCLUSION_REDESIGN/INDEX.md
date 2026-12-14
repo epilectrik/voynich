@@ -1,9 +1,9 @@
 # PHASE_822 — Redesigned NL-contrast test for the natural-language exclusion (C132)
 
-**Status:** DESIGN, pre-freeze (2026-12-13). Pre-registration v2.2: v2 adopts the lean-expert design audit (D1–D16);
-v2.1 adds seven implementation amendments (A1–A7, §11); v2.2 adopts the confirmation pass (FIX FIRST; §12). The
-engine, calibration, run and freeze scripts implement v2.2 and pass synthetic smokes (workers 1 vs 4 identical; restart
-reproduces). No NL statistic of §4 and no B statistic has been computed. Next: diff check, freeze, calibration, lock,
+**Status:** FROZEN (2026-12-13, tag `phase822-freeze`). Pre-registration v2.2: v2 adopts the lean-expert design audit
+(D1–D16); v2.1 adds seven implementation amendments (A1–A7, §11); v2.2 adopts the confirmation pass (FIX FIRST; §12),
+and its diff check says FREEZE. The scripts implement v2.2 and pass synthetic smokes (workers 1 vs 4 identical; restart
+reproduces). No NL statistic of §4 and no B statistic has been computed. Next: calibration (NL and plants only), lock,
 B placed once.
 - **Origin.** PHASE_821 stopped at calibration, and C132 was demoted to Tier 3 (v7.52). The user said "do it" to the
   redesign (2026-12-13).
