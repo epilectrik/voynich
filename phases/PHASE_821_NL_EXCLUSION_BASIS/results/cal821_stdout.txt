@@ -1,0 +1,49 @@
+[19:55:49] panel 20 texts, N 1800, R 1000/100/200, smoke False
+[19:56:06] ref_F069_ring: G +0.3053 [+0.2439, +0.3625]  Gn +0.4714
+[19:56:21] ref_F002_runtinger: G +0.3320 [+0.0385, +0.4546]  Gn +0.7442
+[19:56:38] ref_F024_maerterbuch: G +0.2607 [+0.1986, +0.3459]  Gn +0.3870
+[19:56:56] ren_hartebok: G +0.3796 [+0.1245, +0.4618]  Gn +0.5866
+[19:57:12] ren_spieghel: G +0.2916 [+0.1706, +0.3547]  Gn +0.5090
+[19:57:27] ren_veckinchusen: G +0.0671 [+0.0066, +0.1730]  Gn +0.2056
+[19:57:46] hsms_RIM: G +0.1221 [+0.0713, +0.1707]  Gn +0.2205
+[19:58:05] hsms_ALX: G +0.1885 [+0.0844, +0.2371]  Gn +0.3250
+[19:58:33] hsms_BAE: G +0.1773 [+0.0896, +0.2760]  Gn +0.2753
+[19:58:51] petrarchive_rvf: G +0.0732 [+0.0319, +0.1503]  Gn +0.1871
+[19:59:06] htr_ita79_dante: G +0.0877 [+0.0559, +0.1168]  Gn +0.1360
+[19:59:22] htr_ita583_teseida: G +0.0969 [+0.0546, +0.1354]  Gn +0.1524
+[19:59:39] laeme_havelok: G +0.3494 [+0.2936, +0.4042]  Gn +0.5566
+[19:59:55] mvn_bs: G +0.3274 [+0.2620, +0.4226]  Gn +0.5057
+[20:00:11] mvn_vds: G +0.3220 [+0.2574, +0.3827]  Gn +0.4946
+[20:00:27] cremma_lat6395_medea: G +0.0717 [+0.0419, +0.0990]  Gn +0.1095
+[20:00:47] htr_arsenal1046_ovid: G +0.0768 [+0.0478, +0.1024]  Gn +0.1236
+[20:01:02] galli_fr1376_erec: G +0.3127 [+0.2565, +0.3610]  Gn +0.4766
+[20:01:37] dm_kaufmann: G +0.0083 [-0.0297, +0.0571]  Gn +0.0132
+[20:01:53] syr_onb1_gospels: G +0.0070 [-0.0208, +0.0351]  Gn +0.0135
+[20:01:54] G: class bounds {'L': np.float64(0.5565443783502793), 'N': np.float64(0.4196188515091117)}; max U {'L': 0.46177734249875974, 'N': 0.45463635612290954}
+[20:01:54] Gn: class bounds {'L': np.float64(0.9134192836297301), 'N': np.float64(0.7832590131268516)}; max U {'L': 0.71520735774026, 'N': 1.0096332782436164}
+[20:02:01] C1 True
+[20:02:04] C2 True
+[20:02:57] C3 ref_F069_ring: p80 init None fin None both None
+[20:03:42] C3 ref_F002_runtinger: p80 init None fin None both None
+[20:04:40] C3 ref_F024_maerterbuch: p80 init 1.0 fin None both 1.0
+[20:05:48] C3 ren_hartebok: p80 init None fin None both None
+[20:06:44] C3 ren_spieghel: p80 init None fin None both None
+[20:07:39] C3 ren_veckinchusen: p80 init None fin None both None
+[20:08:57] C3 hsms_RIM: p80 init 1.0 fin None both 1.0
+[20:10:20] C3 hsms_ALX: p80 init None fin None both None
+[20:12:21] C3 hsms_BAE: p80 init 1.0 fin None both 1.0
+[20:13:34] C3 petrarchive_rvf: p80 init None fin None both None
+[20:14:44] C3 htr_ita79_dante: p80 init 1.0 fin None both 1.0
+[20:15:45] C3 htr_ita583_teseida: p80 init 1.0 fin None both 1.0
+[20:16:56] C3 laeme_havelok: p80 init None fin None both None
+[20:18:23] C3 mvn_bs: p80 init None fin None both None
+[20:19:29] C3 mvn_vds: p80 init None fin None both None
+[20:20:38] C3 cremma_lat6395_medea: p80 init None fin None both None
+[20:21:44] C3 htr_arsenal1046_ovid: p80 init None fin None both None
+[20:22:33] C3 galli_fr1376_erec: p80 init None fin None both None
+[20:24:22] C3 dm_kaufmann: p80 init 1.0 fin 1.0 both 1.0
+[20:25:12] C3 syr_onb1_gospels: p80 init None fin 1.0 both 1.0
+[20:28:58] power class L host hsms_ALX: {'p_B': {'labels': ['INSIDE', 'INSIDE', 'INSIDE', 'INSIDE', 'INSIDE'], 'outside_rate': 0.0}, '0.4': {'labels': ['INSIDE', 'INSIDE', 'INSIDE', 'INSIDE', 'INSIDE'], 'outside_rate': 0.0}}
+[20:32:10] power class N host ren_veckinchusen: {'p_B': {'labels': ['INSIDE', 'INSIDE', 'INSIDE', 'INSIDE', 'INSIDE'], 'outside_rate': 0.0}, '0.4': {'labels': ['INSIDE', 'INSIDE', 'INSIDE', 'INSIDE', 'INSIDE'], 'outside_rate': 0.0}}
+[20:39:39] C4 median L +0.1870 vs pure run-on +0.0681: True
+[20:39:39] ALL GATES PASS False; runtime 2632 s
