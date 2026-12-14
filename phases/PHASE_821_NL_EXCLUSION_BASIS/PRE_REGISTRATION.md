@@ -1,6 +1,6 @@
-# PHASE_821 pre-registration (v2, after the lean-expert design audit)
+# PHASE_821 pre-registration (v2.1, after the lean-expert design audit)
 
-**Status:** DRAFT v2 (2026-12-13). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
+**Status:** DRAFT v2.1 (2026-12-13; v2.1 changes rule (a) to a difference test, §5, after a synthetic power check). Not frozen, not locked. No NL line-position statistic and no Currier B statistic has
 been computed.
 - **History:**
   1. scoping v1, then a lean scoping audit (REVISE SCOPE);
@@ -201,10 +201,17 @@ In each retained line of length L, y_init = 1 at k = 1 and y_fin = 1 at k = L.
 
 ## 5. Decision rule (fixed now)
 For each class c ∈ {L, N}, on G_edge and on Ĝ_edge separately:
-- **(a) Non-overlap.**
-  - B's 2.5th percentile is above U_j for every decisive text j of class c.
-  - U_j is the larger of: text j's 97.5th percentile; and text j's median plus the panel's median upper half-width.
-    This covers small texts whose intervals have no window variance (audit D16).
+- **(a) Difference test (v2.1).**
+  - For every decisive text j of class c: z_j = (B median − text j median) / sqrt(var_B + max(var_j, v_floor)), where
+    the variances are those of the replicates and v_floor is the panel's median replicate variance. The floor covers
+    small texts whose intervals have no window variance (audit D16).
+  - (a) holds if min_j z_j > 1.96: a one-sided 2.5% test against each text. It is an intersection-union test (every
+    pair must pass), so its size is at most 2.5% with no multiplicity correction.
+  - **Why v2.1 changed it (before the freeze, on synthetic data only).** v2's non-overlap rule (B's 2.5th percentile
+    above every text's floored 97.5th percentile) needs a gap of about 3.9 replicate SDs. The synthetic smoke showed it
+    could not detect a 40% positional-code plant at N = 1,500 (0 of 4; NL maximum +0.004, planted text +0.073, SD
+    0.025), while the difference test detects it (4 of 4). At N = 3,000 both detect it. No NL or B statistic was
+    involved. The non-overlap rule is kept as a descriptive report.
 - **(b) Prediction bound.**
   - One REML model on the linear scale over all decisive texts: y_ij = μ_c + a_i + e_ij, with a_i ~ N(0, τ²) by
     language and e_ij ~ N(0, σ² + s_ij²), where s_ij² is the variance of text ij's replicates.

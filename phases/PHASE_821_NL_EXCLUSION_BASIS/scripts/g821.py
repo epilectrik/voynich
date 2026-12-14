@@ -305,13 +305,18 @@ def class_labels(b, texts, key, bounds):
     Returns per-class (a) result, (b) result, and INSIDE flag, on this statistic (section 5)."""
     half_widths = [t[key]['hi'] - t[key]['median'] for t in texts]
     med_hw = float(np.median(half_widths))
+    vfloor = float(np.median([t[key]['var'] for t in texts]))
     out = {}
     for c in sorted(set(t['cls'] for t in texts)):
         tc = [t for t in texts if t['cls'] == c]
         U = [max(t[key]['hi'], t[key]['median'] + med_hw) for t in tc]
+        # (a), v2.1: one-sided 2.5% difference test against every class-c text, text variance floored at the panel
+        # median replicate variance (audit D16); an intersection-union test, so no multiplicity correction
+        zmin = min((b['median'] - t[key]['median']) / math.sqrt(b['var'] + max(t[key]['var'], vfloor)) for t in tc)
         out[c] = {
             'n_texts': len(tc), 'n_langs': len(set(t['lang'] for t in tc)),
-            'a': bool(b['lo'] > max(U)), 'max_U': float(max(U)),
+            'a': bool(zmin > 1.959963984540054), 'z_min': float(zmin),
+            'a_nonoverlap': bool(b['lo'] > max(U)), 'max_U': float(max(U)),
             'b': bool(b['lo'] > bounds[c]), 'bound': float(bounds[c]),
             'inside': bool(any(b['hi'] < t[key]['median'] for t in tc)),
             'below_all': bool(all(b['hi'] < t[key]['lo'] for t in tc)),
