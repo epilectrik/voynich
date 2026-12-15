@@ -1,0 +1,340 @@
+{
+ "texts": [
+  {
+   "text_id": "ref_F069_ring",
+   "panel": "821",
+   "lang": "German",
+   "cls": "L",
+   "pairs": 12780,
+   "pairs_orth": 12780,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\ref_F069_ring.json"
+  },
+  {
+   "text_id": "ref_F002_runtinger",
+   "panel": "821",
+   "lang": "German",
+   "cls": "N",
+   "pairs": 7426,
+   "pairs_orth": 7426,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\ref_F002_runtinger.json"
+  },
+  {
+   "text_id": "ref_F024_maerterbuch",
+   "panel": "821",
+   "lang": "German",
+   "cls": "L",
+   "pairs": 15708,
+   "pairs_orth": 15708,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\ref_F024_maerterbuch.json"
+  },
+  {
+   "text_id": "ren_hartebok",
+   "panel": "821",
+   "lang": "Middle Low German",
+   "cls": "L",
+   "pairs": 21642,
+   "pairs_orth": 21642,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\ren_hartebok.json"
+  },
+  {
+   "text_id": "ren_spieghel",
+   "panel": "821",
+   "lang": "Middle Low German",
+   "cls": "N",
+   "pairs": 14948,
+   "pairs_orth": 14948,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\ren_spieghel.json"
+  },
+  {
+   "text_id": "ren_veckinchusen",
+   "panel": "821",
+   "lang": "Middle Low German",
+   "cls": "N",
+   "pairs": 13225,
+   "pairs_orth": 13225,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\ren_veckinchusen.json"
+  },
+  {
+   "text_id": "hsms_RIM",
+   "panel": "821",
+   "lang": "Castilian",
+   "cls": "L",
+   "pairs": 32158,
+   "pairs_orth": 32158,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\hsms_RIM.json"
+  },
+  {
+   "text_id": "hsms_ALX",
+   "panel": "821",
+   "lang": "Castilian",
+   "cls": "L",
+   "pairs": 30024,
+   "pairs_orth": 30024,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\hsms_ALX.json"
+  },
+  {
+   "text_id": "hsms_BAE",
+   "panel": "821",
+   "lang": "Castilian",
+   "cls": "L",
+   "pairs": 80824,
+   "pairs_orth": 80824,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\hsms_BAE.json"
+  },
+  {
+   "text_id": "petrarchive_rvf",
+   "panel": "821",
+   "lang": "Italian",
+   "cls": "L",
+   "pairs": 31833,
+   "pairs_orth": 31833,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\petrarchive_rvf.json"
+  },
+  {
+   "text_id": "htr_ita79_dante",
+   "panel": "821",
+   "lang": "Italian",
+   "cls": "L",
+   "pairs": 1824,
+   "pairs_orth": 1824,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\htr_ita79_dante.json"
+  },
+  {
+   "text_id": "htr_ita583_teseida",
+   "panel": "821",
+   "lang": "Italian",
+   "cls": "L",
+   "pairs": 1438,
+   "pairs_orth": 1438,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\htr_ita583_teseida.json"
+  },
+  {
+   "text_id": "laeme_havelok",
+   "panel": "821",
+   "lang": "Middle English",
+   "cls": "L",
+   "pairs": 13587,
+   "pairs_orth": 13587,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\laeme_havelok.json"
+  },
+  {
+   "text_id": "mvn_bs",
+   "panel": "821",
+   "lang": "Middle Dutch",
+   "cls": "L",
+   "pairs": 11566,
+   "pairs_orth": 11566,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\mvn_bs.json"
+  },
+  {
+   "text_id": "mvn_vds",
+   "panel": "821",
+   "lang": "Middle Dutch",
+   "cls": "L",
+   "pairs": 4504,
+   "pairs_orth": 4504,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\mvn_vds.json"
+  },
+  {
+   "text_id": "cremma_lat6395_medea",
+   "panel": "821",
+   "lang": "Latin",
+   "cls": "L",
+   "pairs": 1711,
+   "pairs_orth": 1711,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\cremma_lat6395_medea.json"
+  },
+  {
+   "text_id": "htr_arsenal1046_ovid",
+   "panel": "821",
+   "lang": "Latin",
+   "cls": "L",
+   "pairs": 1922,
+   "pairs_orth": 1922,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\htr_arsenal1046_ovid.json"
+  },
+  {
+   "text_id": "galli_fr1376_erec",
+   "panel": "821",
+   "lang": "French",
+   "cls": "L",
+   "pairs": 2628,
+   "pairs_orth": 2628,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\galli_fr1376_erec.json"
+  },
+  {
+   "text_id": "dm_kaufmann",
+   "panel": "821",
+   "lang": "Hebrew",
+   "cls": "N",
+   "pairs": 141579,
+   "pairs_orth": 141579,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\dm_kaufmann.json"
+  },
+  {
+   "text_id": "syr_onb1_gospels",
+   "panel": "821",
+   "lang": "Syriac",
+   "cls": "N",
+   "pairs": 19549,
+   "pairs_orth": 19549,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_821_NL_EXCLUSION_BASIS\\data\\built\\syr_onb1_gospels.json"
+  },
+  {
+   "text_id": "mvn_hbsr",
+   "panel": "822S",
+   "lang": "Middle Dutch",
+   "cls": "S",
+   "pairs": 51663,
+   "pairs_orth": 51663,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\mvn_hbsr.json"
+  },
+  {
+   "text_id": "ref_F161_die_24_alten",
+   "panel": "822S",
+   "lang": "German",
+   "cls": "S",
+   "pairs": 11814,
+   "pairs_orth": 11814,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\ref_F161_die_24_alten.json"
+  },
+  {
+   "text_id": "ref_F118_facetien",
+   "panel": "822S",
+   "lang": "German",
+   "cls": "S",
+   "pairs": 11821,
+   "pairs_orth": 11821,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\ref_F118_facetien.json"
+  },
+  {
+   "text_id": "ref_F286_hedwigslegende",
+   "panel": "822S",
+   "lang": "German",
+   "cls": "S",
+   "pairs": 4519,
+   "pairs_orth": 4519,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\ref_F286_hedwigslegende.json"
+  },
+  {
+   "text_id": "ren_alexander_helmst",
+   "panel": "822S",
+   "lang": "Middle Low German",
+   "cls": "S",
+   "pairs": 4572,
+   "pairs_orth": 4572,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\ren_alexander_helmst.json"
+  },
+  {
+   "text_id": "ren_gott_liebesbr",
+   "panel": "822S",
+   "lang": "Middle Low German",
+   "cls": "S",
+   "pairs": 2346,
+   "pairs_orth": 2346,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\ren_gott_liebesbr.json"
+  },
+  {
+   "text_id": "ren_nd_apok_tf",
+   "panel": "822S",
+   "lang": "Middle Low German",
+   "cls": "S",
+   "pairs": 2194,
+   "pairs_orth": 2194,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\ren_nd_apok_tf.json"
+  },
+  {
+   "text_id": "hsms_CIS",
+   "panel": "822S",
+   "lang": "Castilian",
+   "cls": "S",
+   "pairs": 17549,
+   "pairs_orth": 17549,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\hsms_CIS.json"
+  },
+  {
+   "text_id": "hsms_SEC",
+   "panel": "822S",
+   "lang": "Castilian",
+   "cls": "S",
+   "pairs": 12156,
+   "pairs_orth": 12156,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\hsms_SEC.json"
+  },
+  {
+   "text_id": "hsms_RAM",
+   "panel": "822S",
+   "lang": "Castilian",
+   "cls": "S",
+   "pairs": 20162,
+   "pairs_orth": 20162,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\hsms_RAM.json"
+  },
+  {
+   "text_id": "laeme_ayenbite",
+   "panel": "822S",
+   "lang": "Middle English",
+   "cls": "S",
+   "pairs": 27160,
+   "pairs_orth": 27160,
+   "path": "C:\\git\\epilectrik\\voynich\\phases\\PHASE_822_NL_EXCLUSION_REDESIGN\\data\\built\\laeme_ayenbite.json"
+  }
+ ],
+ "labelled_at": {
+  "2000": {
+   "n": 27,
+   "by_class": {
+    "L": 11,
+    "N": 5,
+    "S": 11
+   },
+   "languages": [
+    "Castilian",
+    "French",
+    "German",
+    "Hebrew",
+    "Italian",
+    "Middle Dutch",
+    "Middle English",
+    "Middle Low German",
+    "Syriac"
+   ]
+  },
+  "4000": {
+   "n": 24,
+   "by_class": {
+    "L": 10,
+    "N": 5,
+    "S": 9
+   },
+   "languages": [
+    "Castilian",
+    "German",
+    "Hebrew",
+    "Italian",
+    "Middle Dutch",
+    "Middle English",
+    "Middle Low German",
+    "Syriac"
+   ]
+  },
+  "8000": {
+   "n": 20,
+   "by_class": {
+    "L": 9,
+    "N": 4,
+    "S": 7
+   },
+   "languages": [
+    "Castilian",
+    "German",
+    "Hebrew",
+    "Italian",
+    "Middle Dutch",
+    "Middle English",
+    "Middle Low German",
+    "Syriac"
+   ]
+  }
+ }
+}

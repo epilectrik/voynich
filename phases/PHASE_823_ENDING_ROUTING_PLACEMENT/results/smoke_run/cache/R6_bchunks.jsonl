@@ -1,0 +1,120 @@
+{"key": "[0, \"gib\", \"DA_01\", 162]", "res": {"R": 0.014154564446794193, "pairs": 162}}
+{"key": "[0, \"gib\", \"DA_02\", 301]", "res": {"R": -0.009411276361225185, "pairs": 301}}
+{"key": "[0, \"gib\", \"DC_01\", 312]", "res": {"R": 0.007073524935418407, "pairs": 312}}
+{"key": "[0, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.0023911295106264774, "pairs": 2562}}
+{"key": "[0, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.00429596640891057, "pairs": 3679}}
+{"key": "[0, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.0017093515680047522, "pairs": 2677}}
+{"key": "[1, \"gib\", \"DA_01\", 162]", "res": {"R": 0.0025468209375009154, "pairs": 162}}
+{"key": "[1, \"gib\", \"DA_02\", 301]", "res": {"R": -0.010955145268511601, "pairs": 301}}
+{"key": "[1, \"gib\", \"DC_01\", 312]", "res": {"R": -0.0003325899680440836, "pairs": 312}}
+{"key": "[1, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.0021148924554001414, "pairs": 2562}}
+{"key": "[1, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.0004012177521754978, "pairs": 3679}}
+{"key": "[1, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.002165975567408829, "pairs": 2677}}
+{"key": "[2, \"gib\", \"DA_01\", 162]", "res": {"R": -0.0035470925668142916, "pairs": 162}}
+{"key": "[2, \"gib\", \"DA_02\", 301]", "res": {"R": 0.007168061176375695, "pairs": 301}}
+{"key": "[2, \"gib\", \"DC_01\", 312]", "res": {"R": 0.006548774554491488, "pairs": 312}}
+{"key": "[2, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.003922775463000683, "pairs": 2562}}
+{"key": "[2, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.0022005697838032717, "pairs": 3679}}
+{"key": "[2, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": 0.0012222849766870547, "pairs": 2677}}
+{"key": "[3, \"gib\", \"DA_01\", 162]", "res": {"R": 0.000313882509037966, "pairs": 162}}
+{"key": "[3, \"gib\", \"DA_02\", 301]", "res": {"R": -0.022735871335866853, "pairs": 301}}
+{"key": "[3, \"gib\", \"DC_01\", 312]", "res": {"R": -0.013684435101496972, "pairs": 312}}
+{"key": "[3, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.0037207519909419895, "pairs": 2562}}
+{"key": "[3, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.001758867793008309, "pairs": 3679}}
+{"key": "[3, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.0021633018259916703, "pairs": 2677}}
+{"key": "[4, \"gib\", \"DA_01\", 162]", "res": {"R": 0.003426593994349747, "pairs": 162}}
+{"key": "[4, \"gib\", \"DA_02\", 301]", "res": {"R": 0.00685797959863077, "pairs": 301}}
+{"key": "[4, \"gib\", \"DC_01\", 312]", "res": {"R": 0.009362525597843063, "pairs": 312}}
+{"key": "[4, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.0004776146403316639, "pairs": 2562}}
+{"key": "[4, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.001729565338995126, "pairs": 3679}}
+{"key": "[4, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": 0.001197762594112639, "pairs": 2677}}
+{"key": "[5, \"gib\", \"DA_01\", 162]", "res": {"R": 0.015088613859951694, "pairs": 162}}
+{"key": "[5, \"gib\", \"DA_02\", 301]", "res": {"R": 0.014828307391841378, "pairs": 301}}
+{"key": "[5, \"gib\", \"DC_01\", 312]", "res": {"R": 0.012448529514505757, "pairs": 312}}
+{"key": "[5, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.0004288497190782503, "pairs": 2562}}
+{"key": "[5, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.003550077796038484, "pairs": 3679}}
+{"key": "[5, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.003693041438787459, "pairs": 2677}}
+{"key": "[6, \"gib\", \"DA_01\", 162]", "res": {"R": -0.019816442831657288, "pairs": 162}}
+{"key": "[6, \"gib\", \"DA_02\", 301]", "res": {"R": 0.0008677794520757232, "pairs": 301}}
+{"key": "[6, \"gib\", \"DC_01\", 312]", "res": {"R": 0.01011993754550422, "pairs": 312}}
+{"key": "[6, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 3.693189570644351e-05, "pairs": 2562}}
+{"key": "[6, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.005019052336677765, "pairs": 3679}}
+{"key": "[6, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.0041223788769727265, "pairs": 2677}}
+{"key": "[7, \"gib\", \"DA_01\", 162]", "res": {"R": -0.0014511695277145131, "pairs": 162}}
+{"key": "[7, \"gib\", \"DA_02\", 301]", "res": {"R": -0.010551876175221409, "pairs": 301}}
+{"key": "[7, \"gib\", \"DC_01\", 312]", "res": {"R": 0.0078971587536949, "pairs": 312}}
+{"key": "[7, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.0023260382171172433, "pairs": 2562}}
+{"key": "[7, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.0018476390352586414, "pairs": 3679}}
+{"key": "[7, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.001606888288825603, "pairs": 2677}}
+{"key": "[8, \"gib\", \"DA_01\", 162]", "res": {"R": -0.013584649311356167, "pairs": 162}}
+{"key": "[8, \"gib\", \"DA_02\", 301]", "res": {"R": -0.005928471608020569, "pairs": 301}}
+{"key": "[8, \"gib\", \"DC_01\", 312]", "res": {"R": 0.004758435261568272, "pairs": 312}}
+{"key": "[8, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.0035792616443678926, "pairs": 2562}}
+{"key": "[8, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.004603845249374669, "pairs": 3679}}
+{"key": "[8, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": 0.002563900135729019, "pairs": 2677}}
+{"key": "[9, \"gib\", \"DA_01\", 162]", "res": {"R": 0.0029261918120151442, "pairs": 162}}
+{"key": "[9, \"gib\", \"DA_02\", 301]", "res": {"R": -0.007911224340287903, "pairs": 301}}
+{"key": "[9, \"gib\", \"DC_01\", 312]", "res": {"R": 0.010463824192475157, "pairs": 312}}
+{"key": "[9, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.0021667661540513417, "pairs": 2562}}
+{"key": "[9, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.0006748713623112162, "pairs": 3679}}
+{"key": "[9, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": 0.0017102017422315208, "pairs": 2677}}
+{"key": "[10, \"gib\", \"DA_01\", 162]", "res": {"R": -0.03475571187774951, "pairs": 162}}
+{"key": "[10, \"gib\", \"DA_02\", 301]", "res": {"R": 0.008131878346357646, "pairs": 301}}
+{"key": "[10, \"gib\", \"DC_01\", 312]", "res": {"R": 0.006542177833671281, "pairs": 312}}
+{"key": "[10, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.0013036458910511972, "pairs": 2562}}
+{"key": "[10, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.0011859747250893005, "pairs": 3679}}
+{"key": "[10, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.0010946123889553905, "pairs": 2677}}
+{"key": "[11, \"gib\", \"DA_01\", 162]", "res": {"R": -0.009310018497032502, "pairs": 162}}
+{"key": "[11, \"gib\", \"DA_02\", 301]", "res": {"R": 0.019617836196574923, "pairs": 301}}
+{"key": "[11, \"gib\", \"DC_01\", 312]", "res": {"R": -0.01787951950361044, "pairs": 312}}
+{"key": "[11, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.004526298054428779, "pairs": 2562}}
+{"key": "[11, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.0008138575430862716, "pairs": 3679}}
+{"key": "[11, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.002580494483901491, "pairs": 2677}}
+{"key": "[12, \"gib\", \"DA_01\", 162]", "res": {"R": 0.00922739295271563, "pairs": 162}}
+{"key": "[12, \"gib\", \"DA_02\", 301]", "res": {"R": -0.015743539990775157, "pairs": 301}}
+{"key": "[12, \"gib\", \"DC_01\", 312]", "res": {"R": 0.007836007827433988, "pairs": 312}}
+{"key": "[12, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.0016463870003532999, "pairs": 2562}}
+{"key": "[12, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.002372486421876374, "pairs": 3679}}
+{"key": "[12, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.00032151927644435974, "pairs": 2677}}
+{"key": "[13, \"gib\", \"DA_01\", 162]", "res": {"R": 0.004477506706075163, "pairs": 162}}
+{"key": "[13, \"gib\", \"DA_02\", 301]", "res": {"R": 0.000150052238476861, "pairs": 301}}
+{"key": "[13, \"gib\", \"DC_01\", 312]", "res": {"R": -0.0009844918780868017, "pairs": 312}}
+{"key": "[13, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.005304605993966094, "pairs": 2562}}
+{"key": "[13, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.0008648158222839264, "pairs": 3679}}
+{"key": "[13, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.0005233165848463339, "pairs": 2677}}
+{"key": "[14, \"gib\", \"DA_01\", 162]", "res": {"R": 0.02089841325170594, "pairs": 162}}
+{"key": "[14, \"gib\", \"DA_02\", 301]", "res": {"R": -0.010952269730060415, "pairs": 301}}
+{"key": "[14, \"gib\", \"DC_01\", 312]", "res": {"R": -0.02115795091728312, "pairs": 312}}
+{"key": "[14, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.0008394508089551722, "pairs": 2562}}
+{"key": "[14, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.0007758280496369119, "pairs": 3679}}
+{"key": "[14, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": 0.0016380616834829748, "pairs": 2677}}
+{"key": "[15, \"gib\", \"DA_01\", 162]", "res": {"R": -0.030129981533152494, "pairs": 162}}
+{"key": "[15, \"gib\", \"DA_02\", 301]", "res": {"R": 0.005419687343731994, "pairs": 301}}
+{"key": "[15, \"gib\", \"DC_01\", 312]", "res": {"R": -0.008019108164710131, "pairs": 312}}
+{"key": "[15, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.003351330684034981, "pairs": 2562}}
+{"key": "[15, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.0037863483962014277, "pairs": 3679}}
+{"key": "[15, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.0005121761171219263, "pairs": 2677}}
+{"key": "[16, \"gib\", \"DA_01\", 162]", "res": {"R": -0.01518425395220202, "pairs": 162}}
+{"key": "[16, \"gib\", \"DA_02\", 301]", "res": {"R": 0.012255033527911963, "pairs": 301}}
+{"key": "[16, \"gib\", \"DC_01\", 312]", "res": {"R": 0.004029047839448796, "pairs": 312}}
+{"key": "[16, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.0056202399732354635, "pairs": 2562}}
+{"key": "[16, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.0011351485106105424, "pairs": 3679}}
+{"key": "[16, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": 0.004732259743771117, "pairs": 2677}}
+{"key": "[17, \"gib\", \"DA_01\", 162]", "res": {"R": -0.019903799117593768, "pairs": 162}}
+{"key": "[17, \"gib\", \"DA_02\", 301]", "res": {"R": -0.017704392189813012, "pairs": 301}}
+{"key": "[17, \"gib\", \"DC_01\", 312]", "res": {"R": 0.0034432418154837774, "pairs": 312}}
+{"key": "[17, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": -0.003497059117106238, "pairs": 2562}}
+{"key": "[17, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.0008376317556545165, "pairs": 3679}}
+{"key": "[17, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.001141882163864183, "pairs": 2677}}
+{"key": "[18, \"gib\", \"DA_01\", 162]", "res": {"R": -6.045534441911915e-05, "pairs": 162}}
+{"key": "[18, \"gib\", \"DA_02\", 301]", "res": {"R": -0.004125409732342544, "pairs": 301}}
+{"key": "[18, \"gib\", \"DC_01\", 312]", "res": {"R": -0.014395276050910844, "pairs": 312}}
+{"key": "[18, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.0015873058321479727, "pairs": 2562}}
+{"key": "[18, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": -0.0026612493094690937, "pairs": 3679}}
+{"key": "[18, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": -0.003719178323945027, "pairs": 2677}}
+{"key": "[19, \"gib\", \"DA_01\", 162]", "res": {"R": 0.033104952298998236, "pairs": 162}}
+{"key": "[19, \"gib\", \"DA_02\", 301]", "res": {"R": 0.00792078432806137, "pairs": 301}}
+{"key": "[19, \"gib\", \"DC_01\", 312]", "res": {"R": 0.005271661374351033, "pairs": 312}}
+{"key": "[19, \"mean\", \"Modern - Turkish - Technical - Middle Ages Wiki\", 2562]", "res": {"R": 0.001111802544446261, "pairs": 2562}}
+{"key": "[19, \"mean\", \"Modern - Wolof - Technical - Senegal Wiki\", 3679]", "res": {"R": 0.0008333258152700418, "pairs": 3679}}
+{"key": "[19, \"mean\", \"Modern - Yoruba - Technical - Jupiter Wiki\", 2677]", "res": {"R": 0.0053312285271449045, "pairs": 2677}}

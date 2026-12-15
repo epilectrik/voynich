@@ -1,0 +1,1 @@
+{"pass": true, "max_abs_diff": 0.0, "n": 50, "names": {"18": "EXTENDED/random/d2/continue/keep/noredraw/full/V0", "24": "STEELMAN/chain/d2/continue/keep/noredraw/full/V0"}, "sec": 65.0}

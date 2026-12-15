@@ -1,0 +1,32 @@
+{
+ "ren_valentin+hsms_BER": {
+  "pairs": 21012,
+  "n_pages": 176,
+  "contiguous_median": 0.02512850442142031,
+  "contiguous_q": [
+   0.011799062275588967,
+   0.03266600802832637
+  ],
+  "half_ci": [
+   0.014125761620719986,
+   0.02454232433194037
+  ],
+  "half_median": 0.019211051136007545,
+  "median_inside_ci": false
+ },
+ "ref_F092_appenwiler+hsms_BAS": {
+  "pairs": 21717,
+  "n_pages": 149,
+  "contiguous_median": 0.015902703996536205,
+  "contiguous_q": [
+   0.007886240221631747,
+   0.03813562042261147
+  ],
+  "half_ci": [
+   0.012281339624315771,
+   0.028869470383682577
+  ],
+  "half_median": 0.01946345347147252,
+  "median_inside_ci": true
+ }
+}

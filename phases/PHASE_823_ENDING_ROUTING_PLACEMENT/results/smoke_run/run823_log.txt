@@ -1,0 +1,196 @@
+23:01:38 === run823 start; lock check passed; {'SEED': 823700000, 'LEVEL': 'S4', 'N': 8000, 'K_FULL': 40, 'K_WIN': 20, 'K_BOOT': 20, 'K_RIVAL': 20, 'K_SEC': 20, 'M_SIZE': 4, 'M_POW': 3, 'M_C3': 3, 'P_GRID_C3': (0.05, 0.06, 0.07, 0.08, 0.1), 'TARGET_R': 0.01, 'W': 4, 'W_BOOT': 3, 'N_BOOT': 8, 'SURVIVORS': (40, 41), 'M_RIVAL': 3, 'OFFSETS': (0, 5000000), 'M_PLACE': 2, 'Z_STAR': 3.4807564043462422, 'C1_Z': 2.8652602385321346, 'C1_KS': 0.004166666666666667, 'NAIBBE_VARIANT': ('GV1', 'P-REC', 'STREAM', 0, 'V0'), 'P815_VARIANT': 'A/P-REC'}
+23:01:38 R1 certification
+23:02:14 C4 True [('text:hsms_BAG', '2.0e-15', '1.5e-17', -0.45), ('text:hsms_CID', '3.3e-16', '1.2e-17', -0.14), ('text:hsms_BAS', '1.2e-15', '2.2e-18', -0.86), ('text:hsms_BER', '2.2e-16', '1.6e-16', 1.11), ('text:hsms_CZM', '3.3e-16', '7.6e-17', -0.05), ('G-EDGE2:0', '6.6e-15', '5.0e-16', 1.37), ('G-EDGE2:1', '5.3e-15', '1.6e-15', -0.09), ('G-EDGE2:2', '2.5e-15', '1.0e-15', 0.93), ('G-EDGE2:3', '5.3e-15', '1.4e-17', -0.99), ('G-EDGE2:4', '6.7e-15', '6.8e-16', -1.56)]
+23:02:14   R1_size: 15 tasks, 0 cached, 15 to run
+23:02:27   R1_size 1/15 (12s)
+23:02:27   R1_size 2/15 (12s)
+23:02:27   R1_size 3/15 (12s)
+23:02:27   R1_size 4/15 (12s)
+23:02:27   R1_size 5/15 (13s)
+23:02:27   R1_size 6/15 (13s)
+23:02:32   R1_size 7/15 (17s)
+23:02:32   R1_size 8/15 (17s)
+23:02:47   R1_size 9/15 (33s)
+23:02:47   R1_size 10/15 (33s)
+23:02:48   R1_size 11/15 (33s)
+23:02:48   R1_size 12/15 (33s)
+23:02:52   R1_size 13/15 (37s)
+23:02:52   R1_size 14/15 (37s)
+23:02:57   R1_size 15/15 (42s)
+23:02:57 C1 True {'G-EDGE': {'R': (-0.22, 0.906), 'R_coarse': (-0.27, 0.572), 'Rxv': (2.2, 0.168), 'Rxv_coarse': (2.5, 0.044)}, 'G-EDGE2': {'R': (0.4, 1.0), 'R_coarse': (0.05, 0.877), 'Rxv': (0.9, 0.655), 'Rxv_coarse': (0.68, 0.736)}, 'R2aL': {'R': (-0.11, 0.829), 'R_coarse': (-0.6, 0.392), 'Rxv': (-2.0, 0.26), 'Rxv_coarse': (-2.34, 0.142)}}
+23:02:57 C2 {'R': 0.0, 'R_coarse': 0.0, 'Rxv': 0.0, 'Rxv_coarse': 0.0, 'pass': False}
+23:02:57   R1_c3: 18 tasks, 0 cached, 18 to run
+23:03:16   R1_c3 1/18 (19s)
+23:03:16   R1_c3 2/18 (19s)
+23:03:16   R1_c3 3/18 (19s)
+23:03:16   R1_c3 4/18 (19s)
+23:03:16   R1_c3 5/18 (19s)
+23:03:16   R1_c3 6/18 (19s)
+23:03:31   R1_c3 7/18 (34s)
+23:03:31   R1_c3 8/18 (34s)
+23:03:31   R1_c3 9/18 (34s)
+23:03:31   R1_c3 10/18 (34s)
+23:03:31   R1_c3 11/18 (35s)
+23:03:31   R1_c3 12/18 (35s)
+23:03:47   R1_c3 13/18 (50s)
+23:03:47   R1_c3 14/18 (50s)
+23:03:48   R1_c3 15/18 (51s)
+23:03:48   R1_c3 16/18 (51s)
+23:03:48   R1_c3 17/18 (51s)
+23:03:48   R1_c3 18/18 (51s)
+23:03:48 C3 {'p_star': 0.06, 'base_detect_R': 0.0, 'base_detect_Rxv': 0.0, 'power_R': 0.0, 'power_Rxv': 0.0, 'pass': False}
+23:03:48 stage R1 written, sha256 55cf7732291383a1
+23:03:48 STOP after R1: certification failed {'continue': False, 'q2_labels_callable': False}
+23:03:48 R2 decisive natural texts
+23:04:02   R2_windows: 40 tasks, 0 cached, 40 to run
+23:04:13   R2_windows 2/40 (11s)
+23:04:13   R2_windows 4/40 (11s)
+23:04:13   R2_windows 6/40 (11s)
+23:04:13   R2_windows 8/40 (11s)
+23:04:13   R2_windows 10/40 (11s)
+23:04:13   R2_windows 12/40 (11s)
+23:04:13   R2_windows 14/40 (11s)
+23:04:13   R2_windows 16/40 (11s)
+23:04:13   R2_windows 18/40 (11s)
+23:04:13   R2_windows 20/40 (11s)
+23:04:13   R2_windows 22/40 (12s)
+23:04:13   R2_windows 24/40 (12s)
+23:04:13   R2_windows 26/40 (12s)
+23:04:13   R2_windows 28/40 (12s)
+23:04:13   R2_windows 30/40 (12s)
+23:04:18   R2_windows 32/40 (17s)
+23:04:18   R2_windows 34/40 (17s)
+23:04:18   R2_windows 36/40 (17s)
+23:04:18   R2_windows 38/40 (17s)
+23:04:18   R2_windows 40/40 (17s)
+23:04:18   R2_full: 6 tasks, 0 cached, 6 to run
+23:04:29   R2_full 1/6 (11s)
+23:04:32   R2_full 2/6 (14s)
+23:04:36   R2_full 3/6 (17s)
+23:04:36   R2_full 4/6 (18s)
+23:04:40   R2_full 5/6 (22s)
+23:04:44   R2_full 6/6 (26s)
+23:04:44 stage R2 written, sha256 243efb387097fe74
+23:04:44 R3 B
+23:04:44   R3_full: 2 tasks, 0 cached, 2 to run
+23:04:50   R3_full 1/2 (6s)
+23:04:51   R3_full 2/2 (7s)
+23:04:51   R3_windows: 4 tasks, 0 cached, 4 to run
+23:04:56   R3_windows 1/4 (5s)
+23:04:56   R3_windows 2/4 (5s)
+23:04:56   R3_windows 3/4 (5s)
+23:04:56   R3_windows 4/4 (5s)
+23:04:56   R3_boot: 24 tasks, 0 cached, 24 to run
+23:05:02   R3_boot 1/24 (5s)
+23:05:02   R3_boot 2/24 (5s)
+23:05:02   R3_boot 3/24 (5s)
+23:05:02   R3_boot 4/24 (5s)
+23:05:02   R3_boot 5/24 (5s)
+23:05:02   R3_boot 6/24 (5s)
+23:05:02   R3_boot 7/24 (5s)
+23:05:02   R3_boot 8/24 (5s)
+23:05:02   R3_boot 9/24 (5s)
+23:05:04   R3_boot 10/24 (8s)
+23:05:04   R3_boot 11/24 (8s)
+23:05:04   R3_boot 12/24 (8s)
+23:05:04   R3_boot 13/24 (8s)
+23:05:04   R3_boot 14/24 (8s)
+23:05:04   R3_boot 15/24 (8s)
+23:05:04   R3_boot 16/24 (8s)
+23:05:04   R3_boot 17/24 (8s)
+23:05:04   R3_boot 18/24 (8s)
+23:05:06   R3_boot 19/24 (10s)
+23:05:06   R3_boot 20/24 (10s)
+23:05:06   R3_boot 21/24 (10s)
+23:05:06   R3_boot 22/24 (10s)
+23:05:06   R3_boot 23/24 (10s)
+23:05:06   R3_boot 24/24 (10s)
+23:05:06 stage R3 written, sha256 aae165e000bc8409
+23:05:06 R4 B-null, Q2 labels, certification
+23:05:06 B-null {'R': {'p': 0.3170731707317073, 'discriminator': False}, 'Rxv': {'p': 0.43902439024390244, 'discriminator': False}}
+23:05:06 Q2 R SCALE-DEPENDENT DESCRIPTIVE certified {'R': False} OC joint {'SCALE-DEPENDENT': 3, 'EDGE': 2}
+23:05:06 stage R4 written, sha256 070b81369e6c5fef
+23:05:06 R5 rivals
+23:05:06   R5_regen: 4 tasks, 0 cached, 4 to run
+23:05:10   R5_regen 1/4 (4s)
+23:05:10   R5_regen 2/4 (4s)
+23:05:10   R5_regen 3/4 (4s)
+23:05:11   R5_regen 4/4 (5s)
+23:05:11 regeneration check True max |diff| 0.0
+23:05:11   R5_rivals: 12 tasks, 0 cached, 12 to run
+23:05:18   R5_rivals 1/12 (7s)
+23:05:18   R5_rivals 2/12 (7s)
+23:05:23   R5_rivals 3/12 (12s)
+23:05:23   R5_rivals 4/12 (12s)
+23:05:23   R5_rivals 5/12 (12s)
+23:05:23   R5_rivals 6/12 (12s)
+23:05:23   R5_rivals 7/12 (12s)
+23:05:23   R5_rivals 8/12 (12s)
+23:05:23   R5_rivals 9/12 (12s)
+23:05:23   R5_rivals 10/12 (12s)
+23:05:23   R5_rivals 11/12 (12s)
+23:05:23   R5_rivals 12/12 (12s)
+23:05:25 Q1 40 PLACEMENT ONLY (B-null on R, Rxv) {'R': (-2.03, 0), 'Rxv': (-0.08, 3)}
+23:05:25 Q1 41 PLACEMENT ONLY (B-null on R, Rxv) {'R': (-2.18, 0), 'Rxv': (-0.13, 2)}
+23:05:25   R5_place: 6 tasks, 0 cached, 6 to run
+23:05:34   R5_place 1/6 (9s)
+23:05:39   R5_place 2/6 (14s)
+23:05:39   R5_place 3/6 (14s)
+23:05:39   R5_place 4/6 (14s)
+23:05:39   R5_place 5/6 (14s)
+23:05:39   R5_place 6/6 (14s)
+23:05:39 stage R5 written, sha256 dfe80d2eac020c13
+23:05:39 R6 descriptives
+23:05:39   R6_desc: 1 tasks, 0 cached, 1 to run
+23:05:43   R6_desc 1/1 (5s)
+23:05:55   R6_gb: 6 tasks, 0 cached, 6 to run
+23:06:10   R6_gb 1/6 (16s)
+23:06:10   R6_gb 2/6 (16s)
+23:06:10   R6_gb 3/6 (16s)
+23:06:10   R6_gb 4/6 (16s)
+23:06:21   R6_gb 5/6 (27s)
+23:06:21   R6_gb 6/6 (27s)
+23:06:21   R6_bchunks: 120 tasks, 0 cached, 120 to run
+23:06:25   R6_bchunks 6/120 (3s)
+23:06:25   R6_bchunks 12/120 (3s)
+23:06:25   R6_bchunks 18/120 (3s)
+23:06:25   R6_bchunks 24/120 (3s)
+23:06:25   R6_bchunks 30/120 (3s)
+23:06:25   R6_bchunks 36/120 (3s)
+23:06:25   R6_bchunks 42/120 (3s)
+23:06:25   R6_bchunks 48/120 (3s)
+23:06:25   R6_bchunks 54/120 (3s)
+23:06:25   R6_bchunks 60/120 (3s)
+23:06:25   R6_bchunks 66/120 (4s)
+23:06:25   R6_bchunks 72/120 (4s)
+23:06:25   R6_bchunks 78/120 (4s)
+23:06:25   R6_bchunks 84/120 (4s)
+23:06:25   R6_bchunks 90/120 (4s)
+23:06:25   R6_bchunks 96/120 (4s)
+23:06:25   R6_bchunks 102/120 (4s)
+23:06:25   R6_bchunks 108/120 (4s)
+23:06:25   R6_bchunks 114/120 (4s)
+23:06:25   R6_bchunks 120/120 (4s)
+23:06:25 stage R6 written, sha256 ff0d3564c63b233c
+23:06:25 === run823 done
+23:11:56 === run823 start; lock check passed; {'SEED': 823700000, 'LEVEL': 'S4', 'N': 8000, 'K_FULL': 40, 'K_WIN': 20, 'K_BOOT': 20, 'K_RIVAL': 20, 'K_SEC': 20, 'M_SIZE': 4, 'M_POW': 3, 'M_C3': 3, 'P_GRID_C3': (0.05, 0.06, 0.07, 0.08, 0.1), 'TARGET_R': 0.01, 'W': 4, 'W_BOOT': 3, 'N_BOOT': 8, 'SURVIVORS': (40, 41), 'M_RIVAL': 3, 'OFFSETS': (0, 5000000), 'M_PLACE': 2, 'Z_STAR': 3.4807564043462422, 'C1_Z': 2.8652602385321346, 'C1_KS': 0.004166666666666667, 'NAIBBE_VARIANT': ('GV1', 'P-REC', 'STREAM', 0, 'V0'), 'P815_VARIANT': 'A/P-REC'}
+23:11:56 R1 certification
+23:12:40 C4 True [('text:hsms_BAG', '2.0e-15', '1.5e-17', -0.45), ('text:hsms_CID', '3.3e-16', '1.2e-17', -0.14), ('text:hsms_BAS', '1.2e-15', '2.2e-18', -0.86), ('text:hsms_BER', '2.2e-16', '1.6e-16', 1.11), ('text:hsms_CZM', '3.3e-16', '7.6e-17', -0.05), ('G-EDGE2:0', '6.6e-15', '5.0e-16', 1.37), ('G-EDGE2:1', '5.3e-15', '1.6e-15', -0.09), ('G-EDGE2:2', '2.5e-15', '1.0e-15', 0.93), ('G-EDGE2:3', '5.3e-15', '1.4e-17', -0.99), ('G-EDGE2:4', '6.7e-15', '6.8e-16', -1.56)]
+23:12:40   R1_regen: 4 tasks, 0 cached, 4 to run
+23:12:45   R1_regen 1/4 (6s)
+23:12:47   R1_regen 2/4 (7s)
+23:12:48   R1_regen 3/4 (8s)
+23:12:49   R1_regen 4/4 (9s)
+23:12:49 regeneration check True max |diff| 0.0
+23:12:49   R1_size: 15 tasks, 15 cached, 0 to run
+23:12:49 C1 True {'G-EDGE': {'R': (-0.22, 0.906), 'R_coarse': (-0.27, 0.572), 'Rxv': (2.2, 0.168), 'Rxv_coarse': (2.5, 0.044)}, 'G-EDGE2': {'R': (0.4, 1.0), 'R_coarse': (0.05, 0.877), 'Rxv': (0.9, 0.655), 'Rxv_coarse': (0.68, 0.736)}, 'R2aL': {'R': (-0.11, 0.829), 'R_coarse': (-0.6, 0.392), 'Rxv': (-2.0, 0.26), 'Rxv_coarse': (-2.34, 0.142)}}
+23:12:49 C2 {'R': 0.0, 'R_coarse': 0.0, 'Rxv': 0.0, 'Rxv_coarse': 0.0, 'pass': False}
+23:12:49   R1_c3: 18 tasks, 18 cached, 0 to run
+23:12:49 C3 {'p_star': 0.06, 'base_detect_R': 0.0, 'base_detect_Rxv': 0.0, 'power_R': 0.0, 'power_Rxv': 0.0, 'pass': False}
+23:12:49 stage R1 written, sha256 8f0036080f7599b3
+23:12:49 STOP after R1: certification failed {'continue': False, 'q2_labels_callable': False}
+23:12:49 R4 B-null, Q2 labels, certification
+23:12:49 B-null {'R': {'p': 0.3170731707317073, 'discriminator': False}, 'Rxv': {'p': 0.43902439024390244, 'discriminator': False}}
+23:12:49 Q2 R SCALE-DEPENDENT DESCRIPTIVE certified {'R': False} OC joint {'SCALE-DEPENDENT': 3, 'EDGE': 2}
+23:12:49 stage R4 written, sha256 070b81369e6c5fef
+23:12:49 === run823 done

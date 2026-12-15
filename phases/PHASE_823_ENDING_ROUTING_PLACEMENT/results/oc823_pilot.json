@@ -1,0 +1,159 @@
+{
+ "n_texts": 22,
+ "per_stat": {
+  "R": {
+   "INSIDE": 15,
+   "EDGE": 7
+  },
+  "R_coarse": {
+   "INSIDE": 18,
+   "EDGE": 4
+  },
+  "Rxv": {
+   "INSIDE": 22
+  },
+  "Rxv_coarse": {
+   "INSIDE": 21,
+   "EDGE": 1
+  }
+ },
+ "joint_R_Rcoarse": {
+  "INSIDE": 13,
+  "SCALE-DEPENDENT": 7,
+  "EDGE": 2
+ },
+ "per_text": {
+  "hsms_BAG.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "hsms_BAS.json": {
+   "R": "INSIDE",
+   "R_coarse": "EDGE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "hsms_BER.json": {
+   "R": "INSIDE",
+   "R_coarse": "EDGE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "hsms_CID.json": {
+   "R": "EDGE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "hsms_CMN.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "hsms_CZM.json": {
+   "R": "EDGE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "hsms_DTM.json": {
+   "R": "EDGE",
+   "R_coarse": "EDGE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "hsms_LUC.json": {
+   "R": "EDGE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ref_F019_rationale_divinorum_offi.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ref_F067_de_nabuchodonosor.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ref_F092_appenwiler.json": {
+   "R": "EDGE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ref_F131_buch_von_troja.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ref_F218_der_karrenritter_episode.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "EDGE"
+  },
+  "ref_F243_erfurter_moralitaet.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_gandersheim.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_livlaendische.json": {
+   "R": "EDGE",
+   "R_coarse": "EDGE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_lub_chr_korner_han.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_mandeville_15_jh.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_meister_stephan.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_oldb_ssp.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_pistoris_trakt_minne.json": {
+   "R": "INSIDE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  },
+  "ren_valentin.json": {
+   "R": "EDGE",
+   "R_coarse": "INSIDE",
+   "Rxv": "INSIDE",
+   "Rxv_coarse": "INSIDE"
+  }
+ }
+}
