@@ -1,0 +1,12 @@
+15:19:42 === run825 start ['GEN'] smoke M 8 K_gen 200 K_ms 50
+15:19:42 GEN: 8 texts, 0 cached, 8 to run, K 200
+15:20:11   GEN 1/8 (30s)
+15:20:12   GEN 2/8 (31s)
+15:20:38   GEN 3/8 (57s)
+15:20:40   GEN 4/8 (59s)
+15:21:04   GEN 5/8 (82s)
+15:21:04   GEN 6/8 (83s)
+15:21:29   GEN 7/8 (107s)
+15:21:33   GEN 8/8 (111s)
+15:21:33 GEN summary {"mean": -0.00012447104473130993, "sd": 0.0015229589003404901, "certified_share": 0.0}
+15:21:33 === run825 written C:\git\epilectrik\voynich\phases\PHASE_825_COPYING_SCRIBE_ROUTING\results\smoke825_k200.json

@@ -1,0 +1,15 @@
+17:54:03 === run825 start ['S0', 'GEN', 'MS', 'SCORE'] smoke M 8 K_gen 30 K_ms 50
+17:54:03 S0 pass {"hashes": {"g823": "ad3a935b354c3d066393ebbad4e63930a47d14d4033ee6daf9af04683cfe2303", "zl": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"}, "PYTHONHASHSEED": "0", "versions": {"python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]", "numpy": "2.3.2"}, "mask_counts": {"both": 5487, "test": 2733, "fit": 2754}}
+17:54:03 GEN: 8 texts, 0 cached, 8 to run, K 30
+17:54:13   GEN 1/8 (10s)
+17:54:13   GEN 2/8 (10s)
+17:54:14   GEN 3/8 (11s)
+17:54:18   GEN 4/8 (15s)
+17:54:19   GEN 5/8 (16s)
+17:54:19   GEN 6/8 (16s)
+17:54:24   GEN 7/8 (22s)
+17:54:25   GEN 8/8 (23s)
+17:54:25 GEN summary {"mean": -2.930323887911576e-05, "sd": 0.0014082832382671154, "certified_share": 0.0}
+17:54:38 MS measured (13s)
+17:54:38 SCORE UNRESOLVED {"R_ms": 0.000205057019431798, "p_ms": 0.47058823529411764, "mean_g": -2.930323887911576e-05, "sd_g": 0.0014082832382671154, "z_gen": 0.16641557035024626, "p_MC": 1.0}
+17:54:38 === run825 written C:\git\epilectrik\voynich\phases\PHASE_825_COPYING_SCRIBE_ROUTING\results\smoke825_k30.json

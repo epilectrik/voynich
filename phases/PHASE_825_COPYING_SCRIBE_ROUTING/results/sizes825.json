@@ -1,0 +1,65 @@
+{
+ "all_24": {
+  "bifolia": 24,
+  "pages": 95,
+  "lines": 1225,
+  "words": 8020,
+  "pairs": 6795
+ },
+ "exemplar": {
+  "bifolia": 1,
+  "pages": 3,
+  "lines": 48,
+  "words": 361,
+  "pairs": 313
+ },
+ "fit_half_without_exemplar": {
+  "bifolia": 11,
+  "pages": 46,
+  "lines": 587,
+  "words": 3809,
+  "pairs": 3222
+ },
+ "test_half": {
+  "bifolia": 12,
+  "pages": 46,
+  "lines": 590,
+  "words": 3850,
+  "pairs": 3260
+ },
+ "fit_plus_test_23": {
+  "bifolia": 23,
+  "pages": 92,
+  "lines": 1177,
+  "words": 7659,
+  "pairs": 6482
+ },
+ "per_bifolio_test": {
+  "f2r..(4p)": 266,
+  "f4r..(4p)": 210,
+  "f10r..(4p)": 267,
+  "f13r..(2p)": 125,
+  "f18r..(4p)": 309,
+  "f20r..(4p)": 293,
+  "f27r..(4p)": 272,
+  "f35r..(4p)": 247,
+  "f42r..(4p)": 354,
+  "f49r..(4p)": 369,
+  "f52r..(4p)": 237,
+  "f93r..(4p)": 311
+ },
+ "per_bifolio_fit": {
+  "f3r..(4p)": 332,
+  "f9r..(4p)": 283,
+  "f11r..(4p)": 224,
+  "f17r..(4p)": 336,
+  "f19r..(4p)": 288,
+  "f25r..(4p)": 228,
+  "f28r..(4p)": 256,
+  "f36r..(4p)": 249,
+  "f44r..(4p)": 301,
+  "f51r..(4p)": 318,
+  "f87r..(6p)": 407
+ },
+ "para_start_lines_test": 81
+}

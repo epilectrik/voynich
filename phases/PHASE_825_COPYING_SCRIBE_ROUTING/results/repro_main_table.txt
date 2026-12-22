@@ -1,0 +1,58 @@
+Section: Herbal, Language: Currier A, Scribe: 1, Number of bifolia: 24
+Exemplar: 361 words (bifolio f1+f8)
+Train set: 12 bifolia, 4170 words
+Test set: 12 bifolia, 3850 words
+
+Step 1 of 3: computing the 19 metrics of the real manuscript (test set)...
+Step 2 of 3: writing the test set 100 times with the scribe and computing the same 19 metrics
+  1 of 100 passes done  2 of 100 passes done  3 of 100 passes done  4 of 100 passes done  5 of 100 passes done  6 of 100 passes done  7 of 100 passes done  8 of 100 passes done  9 of 100 passes done  10 of 100 passes done  11 of 100 passes done  12 of 100 passes done  13 of 100 passes done  14 of 100 passes done  15 of 100 passes done  16 of 100 passes done  17 of 100 passes done  18 of 100 passes done  19 of 100 passes done  20 of 100 passes done  21 of 100 passes done  22 of 100 passes done  23 of 100 passes done  24 of 100 passes done  25 of 100 passes done  26 of 100 passes done  27 of 100 passes done  28 of 100 passes done  29 of 100 passes done  30 of 100 passes done  31 of 100 passes done  32 of 100 passes done  33 of 100 passes done  34 of 100 passes done  35 of 100 passes done  36 of 100 passes done  37 of 100 passes done  38 of 100 passes done  39 of 100 passes done  40 of 100 passes done  41 of 100 passes done  42 of 100 passes done  43 of 100 passes done  44 of 100 passes done  45 of 100 passes done  46 of 100 passes done  47 of 100 passes done  48 of 100 passes done  49 of 100 passes done  50 of 100 passes done  51 of 100 passes done  52 of 100 passes done  53 of 100 passes done  54 of 100 passes done  55 of 100 passes done  56 of 100 passes done  57 of 100 passes done  58 of 100 passes done  59 of 100 passes done  60 of 100 passes done  61 of 100 passes done  62 of 100 passes done  63 of 100 passes done  64 of 100 passes done  65 of 100 passes done  66 of 100 passes done  67 of 100 passes done  68 of 100 passes done  69 of 100 passes done  70 of 100 passes done  71 of 100 passes done  72 of 100 passes done  73 of 100 passes done  74 of 100 passes done  75 of 100 passes done  76 of 100 passes done  77 of 100 passes done  78 of 100 passes done  79 of 100 passes done  80 of 100 passes done  81 of 100 passes done  82 of 100 passes done  83 of 100 passes done  84 of 100 passes done  85 of 100 passes done  86 of 100 passes done  87 of 100 passes done  88 of 100 passes done  89 of 100 passes done  90 of 100 passes done  91 of 100 passes done  92 of 100 passes done  93 of 100 passes done  94 of 100 passes done  95 of 100 passes done  96 of 100 passes done  97 of 100 passes done  98 of 100 passes done  99 of 100 passes done  100 of 100 passes done
+Step 3 of 3: comparing the scribe with the manuscript
+
+| statistic                      | manuscript     | procedure     | deviation | verdict |
+| ------------------------------ | -------------- | ------------- | --------- | ------- |
+| h2                             | 2.396 ± 0.035  | 2.504 ± 0.056 | +1.6σ     | match   |
+| bifolio island                 | 0.056 ± 0.015  | 0.092 ± 0.019 | +1.5σ     | match   |
+| glyph order                    | 0.800 ± 0.014  | 0.764 ± 0.026 | -1.2σ     | match   |
+| gallows edit share             | 0.244 ± 0.018  | 0.300 ± 0.046 | +1.1σ     | match   |
+| length spread                  | 1.379 ± 0.046  | 1.320 ± 0.032 | -1.1σ     | match   |
+| near repeat ×                  | 1.219 ± 0.112  | 1.082 ± 0.070 | -1.0σ     | match   |
+| shared glyphs left ×           | 1.014 ± 0.014  | 0.998 ± 0.011 | -0.9σ     | match   |
+| word length                    | 3.636 ± 0.070  | 3.713 ± 0.072 | +0.8σ     | match   |
+| line edges, bits               | 0.079 ± 0.007  | 0.092 ± 0.018 | +0.7σ     | match   |
+| island stability               | 0.614 ± 0.207  | 0.769 ± 0.112 | +0.7σ     | match   |
+| similar word above / displaced | 1.183 ± 0.109  | 1.109 ± 0.096 | -0.5σ     | match   |
+| same word above ×              | 1.181 ± 0.129  | 1.106 ± 0.079 | -0.5σ     | match   |
+| shared glyphs above ×          | 1.083 ± 0.018  | 1.073 ± 0.009 | -0.5σ     | match   |
+| junction, bits                 | 0.123 ± 0.012  | 0.131 ± 0.028 | +0.3σ     | match   |
+| repeated pairs ×               | 1.355 ± 0.105  | 1.317 ± 0.122 | -0.2σ     | match   |
+| p,f at paragraph start         | 0.405 ± 0.054  | 0.389 ± 0.050 | -0.2σ     | match   |
+| junction across line, bits     | -0.001 ± 0.036 | 0.002 ± 0.019 | +0.1σ     | match   |
+| hapax share                    | 0.266 ± 0.021  | 0.265 ± 0.013 | -0.1σ     | match   |
+| immediate repeat ×             | 1.158 ± 0.319  | 1.166 ± 0.214 | +0.0σ     | match   |
+
+match 19 of 19, mismatch (>3σ) 0, sum of squared sigmas 13.1
+
+Additional check 1: how much each per-bifolio metric varies from bifolio to bifolio
+
+| spread between bifolia     | manuscript    | procedure     | deviation | verdict |
+| -------------------------- | ------------- | ------------- | --------- | ------- |
+| h2 per bifolio             | 0.087 ± 0.014 | 0.099 ± 0.026 | +0.4σ     | match   |
+| word length per bifolio    | 0.224 ± 0.063 | 0.118 ± 0.030 | -1.5σ     | match   |
+| word diversity per bifolio | 0.050 ± 0.013 | 0.041 ± 0.009 | -0.6σ     | match   |
+| top word share per page    | 0.029 ± 0.005 | 0.023 ± 0.008 | -0.6σ     | match   |
+
+Additional check 2: share of words that are found in the exemplar
+
+| statistic                   | manuscript    | procedure     | deviation | verdict |
+| --------------------------- | ------------- | ------------- | --------- | ------- |
+| words found in the exemplar | 0.434 ± 0.023 | 0.381 ± 0.041 | -1.1σ     | match   |
+
+sample of generated text:
+   key cthey cheor ykal schodaiin shok shy cheol schm
+   ycthy chody aram cheycthy ksheeey ain key osody ol
+   dcthey okal schody oy cheol cheal ochey
+   to key ychey chodaiin cheody cheodm
+   dal chokoy chey ycthaiin
+   cthey chey ky
+   ddchody key cheolol cthey
+   sdaiin chey cheal schchotaiin cfhar
