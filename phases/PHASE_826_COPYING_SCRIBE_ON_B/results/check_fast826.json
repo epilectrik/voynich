@@ -1,0 +1,7 @@
+{
+ "cases": 6,
+ "max_abs_difference": 5.072331443756184e-15,
+ "p_values_identical": true,
+ "seconds_fast": 0.7263085842132568,
+ "seconds_g823": 22.923946857452393
+}

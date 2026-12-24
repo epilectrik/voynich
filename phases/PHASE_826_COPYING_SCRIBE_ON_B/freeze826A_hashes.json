@@ -1,0 +1,23 @@
+{
+ "tag": "fd117083bc-89d2dcf7ee-a9d7be5647",
+ "files": {
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/PRE_REGISTRATION.md": "c0b47b33e14ef0cbb47fd3da1dcf08fa31bbcf0ecebb27bb5e107a7404d3dc1d",
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/scripts/g826.py": "fd117083bce5b0a1757a9c7a4d1b9a95a6928d1464c28385749fbb0cd6ac9004",
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/scripts/fast826.py": "89d2dcf7eeef33947d7162fe0b2da11dbec1fb8abd49faa3079ab09bd0045c79",
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/scripts/stage0_826.py": "a9d7be56474f5de08936f210c7930777131ff3bdb30d950f97a46df7fd92c72e",
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/scripts/freeze826A.py": "6d803199012c885d6426bab0a12e5a73e8448a1ff70bf506211054b01c01d8bf",
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/results/parameter_sets_826.json": "4111f6f8f88982682079fb4d8f2c02e78124c8cadbde5e02ed8849cdd1e8ecfe",
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/results/gates826A.json": "eb80a28160b506ecda81772d564aa0e09aebd8dfa42c33cbeb77577f64ff04b9",
+  "phases/PHASE_826_COPYING_SCRIBE_ON_B/results/check_fast826.json": "6bdbcb55be708e88d0ffa812e2be53bab4f6862a45c1dd87490b6729e602c9e9",
+  "phases/PHASE_825_COPYING_SCRIBE_ROUTING/scripts/g825.py": "29b16fd39fbd7f0ad80dcf8e23a25cb895d3b065b20e0d0f8a06f81c382f888e",
+  "phases/PHASE_825_COPYING_SCRIBE_ROUTING/results/repro_main_table.txt": "bcb2a483c2ef7cb7d234a63daa2177ded53c71c8d1c7b3ca9b7b5de6b9c3c7f3",
+  "phases/PHASE_823_ENDING_ROUTING_PLACEMENT/scripts/g823.py": "ad3a935b354c3d066393ebbad4e63930a47d14d4033ee6daf9af04683cfe2303",
+  "phases/PHASE_823_ENDING_ROUTING_PLACEMENT/scripts/pilot823.py": "272af201460c844618f5083bdb92b18a6fde6d0648d208bacf1393cd0836b020",
+  "phases/PHASE_786_LINE_START_AVOIDANCE/scripts/ls786.py": "90c279178989c36ae24ad0b34ab8e1dee6df4382cd31234b7b9c6b54e38bdd41",
+  "phases/PHASE_825_COPYING_SCRIBE_ROUTING/external/markelov_v1.0/amarcus-voynich-9cd78fb/voynich_scribe.py": "a0fd617168417705ccf4132a0772a0363c15e1c8d9b2f45067a29f3998482657",
+  "phases/PHASE_825_COPYING_SCRIBE_ROUTING/external/markelov_v1.0/amarcus-voynich-9cd78fb/fit.py": "09ccb11070e56a8a65bfb1f87202c23451188625f9ba04f01a0e38de92ccbeb1",
+  "phases/PHASE_825_COPYING_SCRIBE_ROUTING/external/markelov_v1.0/amarcus-voynich-9cd78fb/other_languages_scribe.py": "46173cfe3507a0de4915ca2a3a37fa1e4f420f6ae6a027852845e8b7ba7d87c4",
+  "phases/PHASE_825_COPYING_SCRIBE_ROUTING/external/markelov_v1.0/amarcus-voynich-9cd78fb/data/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "phases/PHASE_825_COPYING_SCRIBE_ROUTING/external/markelov_v1.0/amarcus-voynich-9cd78fb/data/ZL3b-n.params.json": "e26b8435a87c276ec16b0d1116fcbe275bfeef78265aba45d42dc5b8def1db79"
+ }
+}
