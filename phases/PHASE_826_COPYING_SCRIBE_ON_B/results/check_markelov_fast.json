@@ -1,0 +1,76 @@
+{
+ "sha256": "2ed3427fe9096215725adf9495091982a3f843e84a950a40aadad67a82a25c94",
+ "herbal A": {
+  "texts": 200,
+  "texts_same": 200,
+  "values": 5400,
+  "values_same": 5067,
+  "max_diff": 1.7763568394002505e-15,
+  "nan_mismatch": 0,
+  "rng_same": 200,
+  "his_metrics_undefined": 0,
+  "his_s": 116.73155210004188,
+  "fast_s": 3.5361426001763903,
+  "speedup": 33.0
+ },
+ "arm S fit": {
+  "texts": 200,
+  "texts_same": 200,
+  "values": 5400,
+  "values_same": 5037,
+  "max_diff": 1.7763568394002505e-15,
+  "nan_mismatch": 0,
+  "rng_same": 200,
+  "his_metrics_undefined": 0,
+  "his_s": 109.40551230014535,
+  "fast_s": 3.565977099526208,
+  "speedup": 30.7
+ },
+ "arm S test": {
+  "texts": 200,
+  "texts_same": 200,
+  "values": 5400,
+  "values_same": 5023,
+  "max_diff": 4.593547764386585e-15,
+  "nan_mismatch": 0,
+  "rng_same": 200,
+  "his_metrics_undefined": 0,
+  "his_s": 177.67011090018786,
+  "fast_s": 5.5547660998418,
+  "speedup": 32.0
+ },
+ "loss": [
+  {
+   "set": 0,
+   "his": 14.526569759982435,
+   "fast": 14.52656975998244,
+   "same": false,
+   "his_s": 16.666301399993245,
+   "fast_s": 0.7584940000087954
+  },
+  {
+   "set": 1,
+   "his": 294.9821651440488,
+   "fast": 294.9821651440488,
+   "same": true,
+   "his_s": 11.49017319997074,
+   "fast_s": 0.34972490003565326
+  },
+  {
+   "set": 0,
+   "his": 14.526569759982435,
+   "fast": 14.52656975998244,
+   "same": false,
+   "his_s": 14.454081399948336,
+   "fast_s": 0.4735261000460014
+  },
+  {
+   "set": 100,
+   "his": 1106.1219670185865,
+   "fast": 1106.1219670185865,
+   "same": true,
+   "his_s": 6.906653799989726,
+   "fast_s": 0.19976310001220554
+  }
+ ]
+}

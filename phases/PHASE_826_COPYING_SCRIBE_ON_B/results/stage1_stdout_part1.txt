@@ -1,0 +1,5 @@
+21:17:03 stage 1 RUN fd117083-2ed3427f-58b5fe4c-354264cd-0a4d7a74-30139136 jobs ['T1a', 'T2a', 'T3a', 'NAI']
+21:51:34 T3a loss 16.45 p_fit 0.0989010989010989 {'DOES NOT FIT': 0.01, 'NOT DISTINGUISHED': 0.195, 'UNCLEAR': 0.795} secs [32, 1873, 157]
+21:51:46 T2a loss 4.39 p_fit 0.977022977022977 {'DOES NOT FIT': 0.005, 'NOT DISTINGUISHED': 0.89, 'UNCLEAR': 0.105} secs [31, 1881, 162]
+21:52:23 NAI loss 34.58 p_fit 0.000999000999000999 {'DOES NOT FIT': 1.0, 'NOT DISTINGUISHED': 0.0, 'UNCLEAR': 0.0} secs [15, 1998, 105]
+T1a FAILED BrokenProcessPool('A process in the process pool was terminated abruptly while the future was running or pending.')

@@ -1,6 +1,6 @@
 # PHASE_826 — Markelov's copying scribe refitted to Currier B
 
-**Status: v1, FREEZE A (2026-12-23); Q2 run and checked (ACCEPT WITH EDITS), reading signed off; Q1 plan in `PLAN_Q1.md` (draft).** Q1 stays open until freeze B. See `PRE_REGISTRATION.md`.
+**Status: v1, FREEZE A (2026-12-23); Q2 run and checked (ACCEPT WITH EDITS), reading signed off; Q1 STOPPED at gate G2 (recovery failed, 6.2% against 5%); nothing fitted to B.** Q1 stays open until freeze B. See `PRE_REGISTRATION.md`.
 
 - **Question:** refitted to B (hand 3, Stars), does the scribe match 18 of his 19 metrics on fitted and held-out pages (Q1,
   open)? Can settings sampled from his ranges reach B's R (Q2, anticipated no)?
@@ -33,6 +33,15 @@
    the 17 closest on R; previous-word length is a further open explanation (post hoc: holding it fixed lowers B's R to 0.0074,
    against about 0.0124 for a random factor of the same sizes); no setting has been fitted to B yet.
 10. **Fast code for Q1** (`scripts/markelov_fast.py`): 600 of 600 texts identical to his; search driver identical.
+11. **Q1 code check** (`results/audit/q1_code_check.md`): EDITS NEEDED, 8 edits, none blocking, all made; both equality checks
+   repeated on the final code (600 of 600 texts identical).
+12. **Gate G2** (`results/stage1_826.json`, 2026-12-23): **recovery FAILS**. DOES NOT FIT averages 6.2% over the three deciding
+   sets (17%, 0.5%, 1%; limit 5%). All three p_fit pass (0.85, 0.98, 0.10). NOT DISTINGUISHED averages 38% (5.5%, 89%, 19.5%).
+   The Naibbe control passes with DOES NOT FIT. By the frozen rule Q1 stops here. B's metrics have not been measured.
+   - The failure comes from one search (T1a): its set fits the text it was fitted to, but not new texts from the same scribe
+     (p_test < 0.01 in 84%).
+   - Reported only: the three second texts gave 0%, 0.5% and 0%. They cannot change the gate.
+   - G2 used one search in place of the six that Q1 would use. Whether six would behave better is not tested.
 
 ## Reading of Q2 (signed off by the user, 2026-12-23; phase record only)
 > In Currier B (hand 3, Stars, bifolia T1–T6; 8,254 certain-space pairs), the first unit of a word depends on the previous word
