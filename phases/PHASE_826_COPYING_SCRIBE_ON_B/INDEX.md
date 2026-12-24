@@ -1,6 +1,6 @@
 # PHASE_826 — Markelov's copying scribe refitted to Currier B
 
-**Status: v1, FREEZE A (2026-12-23): Q2 frozen, B's R not yet measured.** Q1 stays open until freeze B. See `PRE_REGISTRATION.md`.
+**Status: v1, FREEZE A (2026-12-23); Q2 run and checked (ACCEPT WITH EDITS), reading signed off; Q1 plan in `PLAN_Q1.md` (draft).** Q1 stays open until freeze B. See `PRE_REGISTRATION.md`.
 
 - **Question:** refitted to B (hand 3, Stars), does the scribe match 18 of his 19 metrics on fitted and held-out pages (Q1,
   open)? Can settings sampled from his ranges reach B's R (Q2, anticipated no)?
@@ -23,3 +23,23 @@
    R (power 0.82 at 0.010) and fails for R_x30 (0.44) and R_xv (target never reached). Q2 can go ahead on R. "Routing" and
    "ending" are lost for stage 0.
 7. **Freeze A** (`freeze826A_hashes.json`, 18 files), on the user's word, 2026-12-23. B's R is measured after this commit.
+8. **Q2 result** (`results/stage0_826.json`, 2026-12-23): **NOT REPRODUCED OVER HIS RANGES** (anticipated). B's R on arm S is
+   0.0173 (p 0.001). Highest R of any generated text: reference 0.0060 (1,000 texts), envelope 0.0076 (200 sets),
+   candidates 0.0124 (17 sets, 100 texts each; smallest z 3.7). R_nr gets the same label (not scored for 51 of the
+   200 sets); R_xv too, but its gate failed; R_x30 is QUESTIONABLE and its gate failed.
+   "Routing" and "ending" are not claimed (gates failed before the run). Reading below.
+9. **Results check** (`results/audit/stage0_results_check.md`, 2026-12-23): **ACCEPT WITH EDITS**. Labels rebuilt from the caches,
+   B's R reproduced by independent code. Wording edits: the 17 candidate sets are the top five on each of four statistics, not
+   the 17 closest on R; previous-word length is a further open explanation (post hoc: holding it fixed lowers B's R to 0.0074,
+   against about 0.0124 for a random factor of the same sizes); no setting has been fitted to B yet.
+10. **Fast code for Q1** (`scripts/markelov_fast.py`): 600 of 600 texts identical to his; search driver identical.
+
+## Reading of Q2 (signed off by the user, 2026-12-23; phase record only)
+> In Currier B (hand 3, Stars, bifolia T1–T6; 8,254 certain-space pairs), the first unit of a word depends on the previous word
+> beyond that word's last unit (R 0.0173 bits, p 0.001). Markelov's scribe, given B's exemplar, layout and three constants, does
+> not reach this value. The highest R was 0.0060 in 1,000 texts at his published parameters, 0.0076 in one text at each of 200
+> settings (the published one, 99 random, 100 at range limits), and 0.0124 in 100 texts from each of 17 of those settings (the
+> five highest on each of four statistics). This was anticipated: his scribe sees only the last glyph of the previous word. No
+> setting was fitted to B; that test is still to come. "Routing" and "ending" are not claimed: their gates failed, and without
+> the most frequent words the result is QUESTIONABLE. Recurring word pairs and the previous word's length remain open
+> explanations. This does not exclude copying in general, or a scribe with a longer memory. Phase record only, no constraint.
