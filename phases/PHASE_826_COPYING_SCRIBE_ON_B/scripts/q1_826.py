@@ -80,8 +80,18 @@ def loss(F, params, seeds, target18, scale18, top_mean):
 
 
 # ================================================================================================ the search
-def search(lossfn, ranges, default, seed, generations=GENS, runs=RUNS, ckpt=None, meta=None, log=None):
-    """His EvolutionarySearch.run, one process, with a checkpoint after every generation.
+def save(path, obj):
+    """JSON, flushed to disk before it replaces the old file, so a stopped PC leaves the old or the new one whole."""
+    tmp = Path(str(path) + '.tmp')
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump(obj, f)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+
+def search(lossfn, ranges, default, seed, generations=GENS, runs=RUNS, ckpt=None, meta=None, log=None, every=1):
+    """His EvolutionarySearch.run, one process, with a checkpoint after every `every` generations.
     Returns (survivors, their losses, trace of best losses)."""
     rng = random.Random(seed)
     pop, first, trace, scored = [], 0, [], []
@@ -115,11 +125,8 @@ def search(lossfn, ranges, default, seed, generations=GENS, runs=RUNS, ckpt=None
                 par = a if rng.random() < 0.5 else b
                 child[k] = min(hi, max(lo, par[k] + rng.gauss(0, step * (hi - lo))))
             pop.append(child)
-        if ckpt is not None:
-            tmp = Path(str(ckpt) + '.tmp')
-            tmp.write_text(json.dumps(dict(meta=meta, rng=rng.getstate(), pop=pop, next=gen + 1, trace=trace,
-                                           scored=scored)), encoding='utf-8')
-            os.replace(tmp, ckpt)
+        if ckpt is not None and ((gen + 1) % every == 0 or gen == generations - 1):
+            save(ckpt, dict(meta=meta, rng=rng.getstate(), pop=pop, next=gen + 1, trace=trace, scored=scored))
     return [p for _, p in scored], [x for x, _ in scored], trace
 
 

@@ -1,6 +1,6 @@
 # PHASE_826 — Markelov's copying scribe refitted to Currier B
 
-**Status: v1, FREEZE A (2026-12-23); Q2 run and checked (ACCEPT WITH EDITS), reading signed off; Q1 STOPPED at gate G2 (recovery failed, 6.2% against 5%); nothing fitted to B.** Q1 stays open until freeze B. See `PRE_REGISTRATION.md`.
+**Status: v1, FREEZE A (2026-12-23); Q2 run and checked (ACCEPT WITH EDITS), reading signed off; Q1: gate G2 FAILED (6.2% against 5%); the user chose one revision, gate G2R, which PASSED (4.0%); nothing fitted to B.** Q1 stays open until freeze B. See `PRE_REGISTRATION.md`.
 
 - **Question:** refitted to B (hand 3, Stars), does the scribe match 18 of his 19 metrics on fitted and held-out pages (Q1,
   open)? Can settings sampled from his ranges reach B's R (Q2, anticipated no)?
@@ -42,6 +42,17 @@
      (p_test < 0.01 in 84%).
    - Reported only: the three second texts gave 0%, 0.5% and 0%. They cannot change the gate.
    - G2 used one search in place of the six that Q1 would use. Whether six would behave better is not tested.
+13. **Revision G2R** (`PLAN_Q1.md` section 6, on the user's decision, 2026-12-24): a second gate with six searches per text, on new
+   texts. The frozen plan does not provide for it. Check (`results/audit/g2r_check.md`): EDITS NEEDED, 5 edits, none blocking, all
+   made before the run. If G2R fails, Q1 ends in this phase.
+14. **Gate G2R** (`results/stage1r_826.json`, 2026-12-24; files unchanged since `g2r_hashes.json`): **PASSES**. DOES NOT FIT averages
+   4.0% over six texts and 1.7% over the first three (limit 5% on both). Every chosen set's p_fit is at least 0.20. The new Naibbe
+   passage gets DOES NOT FIT (all six sets p 0.001).
+   - Per text DOES NOT FIT: R1a 0%, R2a 4.5%, R3a 0.5%, R1b **16%**, R2b 3%, R3b 0%. The published herbal A set again has a text far
+     over 5%, so six searches do not remove the problem seen in G2; the pass is on the average.
+   - NOT DISTINGUISHED averages 40% (10% to 66.5%), UNCLEAR 56%. This is below 50%, so UNCLEAR is the likeliest result for B even if
+     B were written by such a scribe. The plan requires telling the user this before stage 2.
+   - B's metrics have still not been measured. Next: stage 2 and 3 code, its check, freeze B on the user's word.
 
 ## Reading of Q2 (signed off by the user, 2026-12-23; phase record only)
 > In Currier B (hand 3, Stars, bifolia T1–T6; 8,254 certain-space pairs), the first unit of a word depends on the previous word

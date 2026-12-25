@@ -51,3 +51,41 @@ search stands in for six.
 ## 5. Compute
 Measured in the smoke run beside another job: about 22 ms per text in the search, so about 16 minutes per search. Stage 1 is
 seven searches, about 35 to 45 minutes at 4 Idle workers. Stage 2 is six, about the same. The old estimate was 1 to 4 days.
+
+## 6. Revision after G2 failed: gate G2R (written 2026-12-24, before any G2R text was measured; checked in `results/audit/g2r_check.md`)
+**What happened.** G2's recovery failed: 6.2% wrong DOES NOT FIT against a limit of 5% (`results/stage1_826.json`, committed before
+this section was written). One search of three found a set that fits its own text but not new texts from the same scribe. The
+frozen plan stops Q1 there. Section 9 lets Q1's rules change before freeze B in response to G2, on scribe-written or control texts
+only. It does not provide for a second gate. **G2R is therefore a departure from the frozen plan**, made on the user's decision
+(2026-12-24) after G2's result was known, and it is reported as such with any Q1 result.
+
+**The change.** G2 let one search stand in for six. G2R runs the procedure that B would get: six searches per text (seeds 11 to 16),
+the choice by the smallest loss over 100 re-runs, and the label rule of section 6 as written. Q1's own rules do not change.
+
+| | G2 | G2R |
+|---|---|---|
+| Searches per text | 1 | 6, as for B |
+| Known texts | 3 | 6 new ones, two from each of the same three sets |
+| Naibbe control | words from 1,000 and 10,000 | a new passage: words from 16,000 and 22,000; same exemplar |
+| Limits | DOES NOT FIT at most 5%; every p_fit at least 0.05 | **the same, met twice**: at most 5% averaged over R1a, R2a, R3a, and over all six; every chosen set's p_fit at least 0.05 |
+| Control | not NOT DISTINGUISHED | the same; its label is reported |
+
+**Pass:** both. A text without p-values counts as not judged, and the gate then does not pass.
+**If G2R fails, Q1 ends in this phase.** There is no further revision. G2's failure is reported with any later Q1 result.
+**If the control alone fails,** section 8 applies: Q1 can only return DOES NOT FIT or UNCLEAR.
+**Reported:** the NOT DISTINGUISHED rate (Q1's power); for each text the share of its six sets that would have failed alone; the
+result with G2's texts beside it. If the NOT DISTINGUISHED rate is below 50%, the user is told before stage 2.
+
+**Limits of G2R.**
+- With six sets DOES NOT FIT needs all six to fail, so wrong rejections should fall by design, and so should the chance of catching
+  a wrong scribe. The Naibbe passage is the only test of the second.
+- The rate rests on six fitted texts.
+- The three known sets are the same as in G2. The texts are new. All share the six search seeds, as B will.
+- G2R was designed after seeing G2, including its second texts. With one search each, G2's six texts average 3.2%.
+- Recovery is now hard to fail: a wrong rejection needs all six sets to reject. A pass is weak evidence.
+- Texts written continuously over the arm are not scored again; G2's figures stand.
+- Smoke runs used their own seeds for the known texts. The NAI2 passage has no seed, so they did measure and briefly fit it (2 of
+  70 rounds). The limits were not changed after that, except that recovery was made stricter on the check's advice.
+
+**Compute:** 42 searches at about 33 minutes with 4 Idle workers side by side (G2's measured time), plus scoring: 6 to 7 hours. Code:
+`scripts/stage1r_826.py`. The hold watcher lists it.

@@ -1,0 +1,52 @@
+01:12:33 G2R RUN fd117083-2ed3427f-f7646988-b85140ad-0a4d7a74-30139136 ['R1a', 'R2a', 'R3a', 'NAI2', 'R1b', 'R2b', 'R3b']
+01:42:09 search R1a 13 loss 6.4 secs 1773
+01:43:30 search R1a 14 loss 6.33 secs 1854
+01:44:27 search R1a 11 loss 7.06 secs 1911
+01:45:29 search R1a 12 loss 6.35 secs 1974
+05:09:32 search R1a 16 loss 6.32 secs 12362
+05:10:24 search R1a 15 loss 6.87 secs 12495
+05:22:01 search R2a 12 loss 5.57 secs 12992
+05:22:26 search R2a 11 loss 9.28 secs 13079
+05:51:20 search R2a 13 loss 6.23 secs 2508
+05:55:22 search R2a 14 loss 6.19 secs 2698
+06:00:27 search R2a 15 loss 9.18 secs 2306
+06:01:54 search R2a 16 loss 5.03 secs 2369
+06:20:36 search R3a 11 loss 5.19 secs 1756
+06:28:15 search R3a 12 loss 4.31 secs 1973
+06:32:54 search R3a 13 loss 4.48 secs 1947
+06:37:56 search R3a 14 loss 3.55 secs 2162
+06:47:44 search R3a 15 loss 6.34 secs 1628
+06:51:39 search R3a 16 loss 5.13 secs 1404
+06:55:28 search NAI2 11 loss 19.55 secs 1354
+07:01:46 search NAI2 12 loss 20.99 secs 1429
+07:10:04 search NAI2 13 loss 21.69 secs 1341
+07:15:34 search NAI2 14 loss 20.27 secs 1435
+07:18:53 search NAI2 15 loss 19.82 secs 1406
+07:29:49 search NAI2 16 loss 23.6 secs 1683
+07:39:23 search R1b 11 loss 7.3 secs 1758
+07:45:16 search R1b 12 loss 9.34 secs 1781
+07:48:12 search R1b 13 loss 8.77 secs 1758
+08:00:13 search R1b 14 loss 9.12 secs 1824
+08:08:43 search R1b 15 loss 8.74 secs 1761
+08:16:02 search R1b 16 loss 9.1 secs 1847
+08:16:06 search R2b 11 loss 3.26 secs 1675
+08:26:43 search R2b 12 loss 3.93 secs 1590
+08:31:38 search R2b 13 loss 3.16 secs 1375
+08:37:20 search R2b 15 loss 4.1 secs 1274
+08:39:11 search R2b 14 loss 4.75 secs 1389
+08:58:25 search R2b 16 loss 5.96 secs 1901
+09:05:16 search R3b 11 loss 5.18 secs 2018
+09:28:18 search R3b 13 loss 4.55 secs 2947
+09:29:25 search R3b 12 loss 4.59 secs 3125
+09:52:26 search R3b 15 loss 5.78 secs 2830
+09:55:14 search R3b 14 loss 5.48 secs 3410
+09:59:44 search R3b 16 loss 5.06 secs 1886
+10:10:51 TEXT R1a chosen 12 p_fit [0.923, 0.947, 0.857, 0.887, 0.699, 0.862] {'DOES NOT FIT': 0.0, 'NOT DISTINGUISHED': 0.665, 'UNCLEAR': 0.335}
+10:11:40 TEXT R2a chosen 12 p_fit [0.72, 0.912, 0.615, 0.132, 0.803, 0.96] {'DOES NOT FIT': 0.045, 'NOT DISTINGUISHED': 0.32, 'UNCLEAR': 0.635}
+10:12:03 TEXT R3a chosen 14 p_fit [0.435, 0.646, 0.011, 0.584, 0.413, 0.134] {'DOES NOT FIT': 0.005, 'NOT DISTINGUISHED': 0.38, 'UNCLEAR': 0.615}
+10:12:15 TEXT NAI2 chosen 11 p_fit [0.001, 0.001, 0.001, 0.001, 0.001, 0.001] {'DOES NOT FIT': 1.0, 'NOT DISTINGUISHED': 0.0, 'UNCLEAR': 0.0}
+10:12:38 TEXT R1b chosen 16 p_fit [0.843, 0.431, 0.739, 0.695, 0.721, 0.814] {'DOES NOT FIT': 0.16, 'NOT DISTINGUISHED': 0.1, 'UNCLEAR': 0.74}
+10:12:54 TEXT R2b chosen 14 p_fit [0.976, 0.855, 0.979, 0.949, 0.912, 0.952] {'DOES NOT FIT': 0.03, 'NOT DISTINGUISHED': 0.375, 'UNCLEAR': 0.595}
+10:13:25 TEXT R3b chosen 16 p_fit [0.27, 0.363, 0.083, 0.218, 0.039, 0.198] {'DOES NOT FIT': 0.0, 'NOT DISTINGUISHED': 0.57, 'UNCLEAR': 0.43}
+10:13:25 G2R {"p_fit_chosen": {"R1a": 0.9470529470529471, "R2a": 0.9120879120879121, "R3a": 0.5844155844155844, "NAI2": 0.000999000999000999, "R1b": 0.8141858141858141, "R2b": 0.949050949050949, "R3b": 0.1978021978021978}, "by_text": {"R1a": {"DOES NOT FIT": 0.0, "NOT DISTINGUISHED": 0.665, "UNCLEAR": 0.335}, "R2a": {"DOES NOT FIT": 0.045, "NOT DISTINGUISHED": 0.32, "UNCLEAR": 0.635}, "R3a": {"DOES NOT FIT": 0.005, "NOT DISTINGUISHED": 0.38, "UNCLEAR": 0.615}, "NAI2": {"DOES NOT FIT": 1.0, "NOT DISTINGUISHED": 0.0, "UNCLEAR": 0.0}, "R1b": {"DOES NOT FIT": 0.16, "NOT DISTINGUISHED": 0.1, "UNCLEAR": 0.74}, "R2b": {"DOES NOT FIT": 0.03, "NOT DISTINGUISHED": 0.375, "UNCLEAR": 0.595}, "R3b": {"DOES NOT FIT": 0.0, "NOT DISTINGUISHED": 0.57, "UNCLEAR": 0.43}}, "does_not_fit": 0.04, "does_not_fit_first_three": 0.016666666666666666, "alone": {"R1a": [0.0, 0.0, 0.0, 0.0, 0.02, 0.005], "R2a": [0.01, 0.045, 0.325, 0.935, 0.055, 0.105], "R3a": [0.0, 0.0, 0.095, 0.005, 0.005, 0.0], "NAI2": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0], "R1b": [0.085, 0.115, 0.03, 0.01, 0.33, 0.225], "R2b": [0.0, 0.115, 0.04, 0.08, 0.055, 0.01], "R3b": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "power_not_distinguished": 0.40166666666666667, "recovery_judged": true, "recovery_pass": true, "control_judged": true, "control": "DOES NOT FIT", "control_pass": true}
+10:13:25 done in 32452 s; failed []

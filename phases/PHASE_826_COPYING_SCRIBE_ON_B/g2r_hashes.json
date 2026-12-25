@@ -1,0 +1,12 @@
+{
+ "written": "2026-12-24 01:12:12",
+ "files": {
+  "PLAN_Q1.md": "8a37a034091bf43d3b8c0d4230f7caf1ad01e21d26e9aee45866cbd41b30bc70",
+  "scripts/stage1r_826.py": "b85140add99f5c083c5db93b0c097c9620fd726c276192ffcca22553b05d120b",
+  "scripts/q1_826.py": "f764698847d9a3ebac9dfc41e0834df9c7e043665a3576c66b68c871f8a3b4f5",
+  "scripts/markelov_fast.py": "2ed3427fe9096215725adf9495091982a3f843e84a950a40aadad67a82a25c94",
+  "scripts/g826.py": "fd117083bce5b0a1757a9c7a4d1b9a95a6928d1464c28385749fbb0cd6ac9004",
+  "results/check_search826.json": "d2a4e42ba89385618e9e752ebf59794436fc1e3113b432bf5328748466eb796b",
+  "results/audit/g2r_check.md": "49dc5c54602024e52b18fff3f82bcc878fc173f91662d8a3f31625ffcfee67ab"
+ }
+}
